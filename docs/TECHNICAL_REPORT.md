@@ -642,8 +642,11 @@ Offline re-scoring of any published table needs no GPU: predictions are committe
 qwen reader on the open-domain setting (one run) to complete the 2×2 of §11. 3. Manuscript figures:
 (F1) the A/B/C decomposition across the three settings of §11.2 as grouped bars — the thesis in one
 image; (F2) architecture with **E**₀ carried into **E**₁ and zero retrieval arrows — drafted as Figure 1 in §5, needs only re-typesetting; (F3)
-accuracy-vs-tokens scatter with the §10.1 frontier and oracle line; (F4) §9's constraint-lifting
-waterfall. Tables T1–T4 map from §7, §8, §10.1, §12.
+accuracy-vs-tokens scatter with the §10.1 frontier — the oracle line first planned here is
+dropped, since no oracle run exists on that same 300-question set and figures carry only measured
+points; (F4) §9's constraint-lifting waterfall. **F1, F3 and F4 are drafted in `figures/`**
+(`make_figures.py` regenerates them; numbers transcribed from §11.2, §10.1 and §9). Tables T1–T4
+map from §7, §8, §10.1, §12.
 
 ## 19. Abstract skeleton (six sentences)
 
