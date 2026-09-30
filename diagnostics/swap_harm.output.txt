@@ -1,0 +1,2 @@
+triggered      n=94: evict-lowest would remove a GOLD doc in 4/94 = 4%  (gold share among incumbents = 39%)
+non-triggered  n=206: evict-lowest would remove a GOLD doc in 19/206 = 9%  (gold share among incumbents = 50%)

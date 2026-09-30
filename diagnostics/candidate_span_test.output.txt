@@ -1,0 +1,31 @@
+=== TRIGGERED (94): gold answer presence in evidence text vs in candidate-span list ===
+  backbone  ans_in_text      cand_MISSING: 32
+  backbone  ans_in_text      cand_exact  : 12
+  backbone  ans_in_text      cand_fuzzy  : 7
+  backbone  ans_not_in_text  cand_MISSING: 42
+  backbone  ans_not_in_text  cand_fuzzy  : 1
+  recovery  ans_in_text      cand_MISSING: 13
+  recovery  ans_in_text      cand_exact  : 11
+  recovery  ans_in_text      cand_fuzzy  : 7
+  recovery  ans_not_in_text  cand_MISSING: 60
+  recovery  ans_not_in_text  cand_fuzzy  : 3
+
+=== NON-TRIGGERED (206): same test, split by exact-match correctness ===
+  EM    ans_in_text      cand_MISSING: 38
+  EM    ans_in_text      cand_exact  : 58
+  EM    ans_in_text      cand_fuzzy  : 26
+  EM    ans_not_in_text  cand_MISSING: 11
+  WRONG ans_in_text      cand_MISSING: 26
+  WRONG ans_in_text      cand_exact  : 23
+  WRONG ans_in_text      cand_fuzzy  : 17
+  WRONG ans_not_in_text  cand_MISSING: 7
+
+=== examples: answer in text but NOT among candidate spans ===
+{"ds": "2wiki", "q": "Which film has the director died first, Crimen A Las Tres or The Working Class G", "gold": "The Working Class Goes To Heaven", "n": 45, "cands": ["Italian", "Argentine", "Luis Saslavsky", "April 21, 1903", "March 20, 1995", "Grand Prix", "Citizen Kane", "Salvatore Giuliano", "Luis Saslavsky Luis Saslavsky", "April", "March", "Jewish. Saskavsky"]}
+{"ds": "2wiki", "q": "Which film has the director born first, Once A Gentleman or The Girl In White?", "gold": "Once A Gentleman", "n": 45, "cands": ["American", "English", "Henry Moore (cricketer", "John Sturges", "January 3, 1910", "August 18, 1992", "Bad Day at Black Rock", "Ice Station Zebra", "Henry Moore", "Henry Walter Moore", "John Sturges John Eliot Sturges", "James Cruze and"]}
+{"ds": "2wiki", "q": "Which film has the director who died earlier, Il Seduttore or The Trial Of Joan ", "gold": "The Trial Of Joan Of Arc", "n": 45, "cands": ["American", "French", "Italian", "English", "Daniel Hobbins", "new English translation?", "Bowling Green State University", "Jeannette", "Bruno Dumont. It", "Directors' Fortnight", "Dumont and", "Lise Leplat Prudhomme"]}
+{"ds": "2wiki", "q": "Why did Grand Duke Kirill Vladimirovich Of Russia's wife die?", "gold": "stroke", "n": 45, "cands": ["British", "Russian", "Japanese", "2 January 1928", "28 September 1990", "1898 – 1946", "25 November 1876", "2 March 1936", "1894", "1903", "1905", "14 May 1879"]}
+{"ds": "2wiki", "q": "Which film has the director who died earlier, Tangled Destinies or The Daltons' ", "gold": "Tangled Destinies", "n": 45, "cands": ["American", "July 4, 1907", "April 23, 1997", "Tommy Carr", "Thomas Carr", "Fuzzy", "s films for Ron Ormond", "United Kingdom. Thomas Carr", "July", "April", "Hollywood", "Often"]}
+{"ds": "2wiki", "q": "Which film has the director died earlier, Poker In Bed or The Machine To Kill Ba", "gold": "The Machine To Kill Bad People", "n": 45, "cands": ["Italian", "Greek", "Le Masque de la Méduse", "Roberto Rossellini", "8 May 1906", "3 June 1977", "Rome, Open City", "Paisan", "Germany, Year Zero", "General Della Rovere", "Giuliano Carnimeo", "La Macchina"]}
+{"ds": "2wiki", "q": "Which film whose director is younger, Heads I Win, Tails You Lose or The Incredi", "gold": "Heads I Win, Tails You Lose", "n": 45, "cands": ["British", "Italian", "Danny Murphy (British actor", "Anthony Mendleson", "7 February 1915", "5 September 1996", "Young Winston", "Danny Murphy", "Danny Murphy ( born", "Anthony Mendleson Anthony Mendleson", "Nino Manfredi", "Richard Fleischer and"]}
+{"ds": "2wiki", "q": "Which film has the director died earlier, Condemned Women or Faces In The Dark?", "gold": "Condemned Women", "n": 45, "cands": ["British", "American", "French", "German", "Greek", "English", "Le Masque de la Méduse", "Querelle", "March 18, 1938", "It marked Fassbinder", "Les Visages de l", "Méduse"]}

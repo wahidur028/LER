@@ -1,0 +1,20 @@
+{
+  "corpus": "union of every paragraph of every question in the cohort, per dataset",
+  "dataset_files": {
+    "2wiki": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+    "hotpotqa": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+    "musique": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl"
+  },
+  "dense_model_name": "models/hf/bge-m3-safetensors-complete",
+  "gold_used": false,
+  "max_evidence_m": 4,
+  "ollama_model": "gemma4:latest",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "pool_size_P": 20,
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+  "role": "open-domain backbone: union corpus -> BGE-M3 hybrid top-P -> rerank top-m -> reader",
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "schema_version": "recover.opendomain_run_manifest.v1",
+  "seed": 42
+}

@@ -1,0 +1,92 @@
+{
+ "n": 900,
+ "systems": {
+  "Anchored Cascade (ours)": {
+   "macro_f1": 0.6303413500080165,
+   "macro_em": 0.5233333333333333,
+   "per_dataset_f1": {
+    "musique": 0.42880443630443627,
+    "2wiki": 0.6986878676878675,
+    "hotpotqa": 0.763531746031746
+   },
+   "abstentions": 150,
+   "kind": "conditional",
+   "trigger_coverage": "280/280",
+   "gen_per_trigger": 3.25,
+   "ce_per_trigger": 8.935714285714285,
+   "lat_per_trigger_s": 18.680100929234843
+  },
+  "BGE-M3 hybrid + rerank (backbone)": {
+   "macro_f1": 0.5099283802617135,
+   "macro_em": 0.41888888888888887,
+   "per_dataset_f1": {
+    "musique": 0.3346164021164021,
+    "2wiki": 0.4803988973988974,
+    "hotpotqa": 0.7147698412698411
+   },
+   "abstentions": 280,
+   "support_recall": 0.8638899999999997,
+   "kind": "always-on"
+  },
+  "BM25 + rerank": {
+   "macro_f1": 0.5088172691506024,
+   "macro_em": 0.4177777777777778,
+   "per_dataset_f1": {
+    "musique": 0.3312830687830688,
+    "2wiki": 0.47706556406556405,
+    "hotpotqa": 0.7181031746031745
+   },
+   "abstentions": 280,
+   "support_recall": 0.8616677777777775,
+   "kind": "always-on"
+  },
+  "RECOVER LearnedTraj": {
+   "macro_f1": 0.4392876115896381,
+   "macro_em": 0.3666666666666667,
+   "per_dataset_f1": {
+    "musique": 0.18899114164722144,
+    "2wiki": 0.4894603174603174,
+    "hotpotqa": 0.6394113756613756
+   },
+   "abstentions": 374,
+   "support_recall": 0.7707413333333332,
+   "kind": "always-on"
+  },
+  "RECOVER LinkedConn LLMRepair": {
+   "macro_f1": 0.4236680745315047,
+   "macro_em": 0.3566666666666667,
+   "per_dataset_f1": {
+    "musique": 0.17488337222366257,
+    "2wiki": 0.4791957671957672,
+    "hotpotqa": 0.6169250841750843
+   },
+   "abstentions": 389,
+   "support_recall": 0.7555556666666666,
+   "kind": "always-on"
+  },
+  "RECOVER LinkedConn NoRepair": {
+   "macro_f1": 0.414684850802667,
+   "macro_em": 0.3477777777777778,
+   "per_dataset_f1": {
+    "musique": 0.16719072179417002,
+    "2wiki": 0.46445502645502645,
+    "hotpotqa": 0.6124088041588043
+   },
+   "abstentions": 387,
+   "support_recall": 0.7546296666666666,
+   "kind": "always-on"
+  },
+  "RECOVER ConnOnly": {
+   "macro_f1": 0.403216391604533,
+   "macro_em": 0.3344444444444445,
+   "per_dataset_f1": {
+    "musique": 0.1710935452579691,
+    "2wiki": 0.4283412698412698,
+    "hotpotqa": 0.6102143597143599
+   },
+   "abstentions": 398,
+   "support_recall": 0.7408335555555555,
+   "kind": "always-on"
+  }
+ }
+}

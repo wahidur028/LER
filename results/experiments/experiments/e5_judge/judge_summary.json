@@ -1,0 +1,26 @@
+{
+  "judge_model": "qwen3:30b",
+  "n_admitted_judged": 184,
+  "judge_correct": {
+    "yes": 157,
+    "no": 27
+  },
+  "judge_supported": {
+    "yes": 158,
+    "no": 26
+  },
+  "judge_correct_rate": 0.8532608695652174,
+  "judge_supported_rate": 0.8586956521739131,
+  "benchmark_exact_rate": 0.7554347826086957,
+  "agreement_matrix": {
+    "exact|yes": 124,
+    "zero|no": 10,
+    "partial|yes": 23,
+    "exact|no": 15,
+    "zero|yes": 10,
+    "partial|no": 2
+  },
+  "benchmark_zero_but_judge_correct": 10,
+  "benchmark_zero_and_judge_incorrect": 10,
+  "note": "answers the benchmark scores zero but an independent judge calls correct are evidence that EM/F1 understates the method; the reverse are genuine errors"
+}

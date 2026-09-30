@@ -1,0 +1,51 @@
+
+=== LIVE backbone evidence (triggered): full-gold-coverage cases, do gold sentences survive the sentence filter? ===
+  ('2wiki', 'SOME_GOLD_SENTENCE_DROPPED') 2
+  ('2wiki', 'all_gold_sentences_kept') 8
+  ('ALL', 'SOME_GOLD_SENTENCE_DROPPED') 2
+  ('ALL', 'all_gold_sentences_kept') 28
+  ('hotpotqa', 'all_gold_sentences_kept') 6
+  ('musique', 'all_gold_sentences_kept') 14
+  ex: {"ds": "2wiki", "q": "Why did Grand Duke Kirill Vladimirovich Of Russia's wife die?", "dropped": ["In 1905, he married his paternal first cousin, Princess Victoria Melita of Saxe-Coburg and Gotha.", "Victoria died after suffering a stroke while visiting her daughter Maria in Amorbach."]}
+  ex: {"ds": "2wiki", "q": "Where was the wife of Douglas Leiterman born?", "dropped": ["In 1968 he divorced Mary and married Beryl Fox, who had worked for him at CBC, and had one daughter."]}
+
+=== LIVE recovery evidence (triggered): full-gold-coverage cases, do gold sentences survive the sentence filter? ===
+  ('2wiki', 'all_gold_sentences_kept') 6
+  ('ALL', 'all_gold_sentences_kept') 15
+  ('hotpotqa', 'all_gold_sentences_kept') 6
+  ('musique', 'all_gold_sentences_kept') 3
+
+=== LIVE backbone evidence (NON-triggered, for comparison): full-gold-coverage cases, do gold sentences survive the sentence filter? ===
+  ('2wiki', 'SOME_GOLD_SENTENCE_DROPPED') 1
+  ('2wiki', 'all_gold_sentences_kept') 60
+  ('ALL', 'SOME_GOLD_SENTENCE_DROPPED') 1
+  ('ALL', 'all_gold_sentences_kept') 195
+  ('hotpotqa', 'all_gold_sentences_kept') 86
+  ('musique', 'all_gold_sentences_kept') 49
+  ex: {"ds": "2wiki", "q": "Where does Karin Stoltenberg's husband work at?", "dropped": ["In 1990 he became the United Nations High Commissioner for Refugees, but served only one year before"]}
+
+=== HISTORICAL backbone evidence (302 triggers): full-gold-coverage cases, do gold sentences survive the sentence filter? ===
+  ('2wiki', 'SOME_GOLD_SENTENCE_DROPPED') 5
+  ('2wiki', 'all_gold_sentences_kept') 22
+  ('ALL', 'SOME_GOLD_SENTENCE_DROPPED') 10
+  ('ALL', 'all_gold_sentences_kept') 74
+  ('hotpotqa', 'all_gold_sentences_kept') 18
+  ('musique', 'SOME_GOLD_SENTENCE_DROPPED') 5
+  ('musique', 'all_gold_sentences_kept') 34
+  ex: {"ds": "2wiki", "q": "Which award the composer of film Howrah Bridge (Film) earned?", "dropped": ["The Music Director was O. P. Nayyar."]}
+  ex: {"ds": "2wiki", "q": "Who is the father of the performer of song Still (Tim Mcgraw Song)?", "dropped": ["He has been married to singer Faith Hill since 1996, and is a son of baseball player Tug McGraw."]}
+  ex: {"ds": "2wiki", "q": "Who is the paternal grandfather of Uskhal Khan Tögüs Temür?", "dropped": ["Tögüs Temür was Biligtü Khan's younger brother and son of Toghon Temür, the last Yuan emperor in Chi"]}
+  ex: {"ds": "2wiki", "q": "Who is the spouse of the director of film The Golden Calf (1930 Film)?", "dropped": ["Mary Eaton married Webb in 1929, but they separated."]}
+
+=== HISTORICAL current_recover evidence (302 triggers): full-gold-coverage cases, do gold sentences survive the sentence filter? ===
+  ('2wiki', 'SOME_GOLD_SENTENCE_DROPPED') 4
+  ('2wiki', 'all_gold_sentences_kept') 35
+  ('ALL', 'SOME_GOLD_SENTENCE_DROPPED') 7
+  ('ALL', 'all_gold_sentences_kept') 75
+  ('hotpotqa', 'all_gold_sentences_kept') 18
+  ('musique', 'SOME_GOLD_SENTENCE_DROPPED') 3
+  ('musique', 'all_gold_sentences_kept') 22
+  ex: {"ds": "2wiki", "q": "Which award the composer of film Howrah Bridge (Film) earned?", "dropped": ["The Music Director was O. P. Nayyar."]}
+  ex: {"ds": "2wiki", "q": "Who is the father of the performer of song Still (Tim Mcgraw Song)?", "dropped": ["He has been married to singer Faith Hill since 1996, and is a son of baseball player Tug McGraw."]}
+  ex: {"ds": "2wiki", "q": "Who is the paternal grandfather of Uskhal Khan Tögüs Temür?", "dropped": ["Tögüs Temür was Biligtü Khan's younger brother and son of Toghon Temür, the last Yuan emperor in Chi"]}
+  ex: {"ds": "2wiki", "q": "Where did Niklas Frank's father die?", "dropped": ["After the war, Frank was found guilty of war crimes and crimes against humanity at the Nuremberg tri"]}

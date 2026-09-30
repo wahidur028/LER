@@ -1,0 +1,155 @@
+{
+ "hotpotqa": {
+  "Anchored Cascade (ours)": {
+   "em": 0.5833333333333334,
+   "f1": 0.7408437015702127,
+   "answered": 289,
+   "abstain": 11
+  },
+  "BGE-M3 hybrid + rerank (backbone)": {
+   "em": 0.5466666666666666,
+   "f1": 0.6843251830516941,
+   "answered": 262,
+   "abstain": 38
+  },
+  "BM25 + rerank": {
+   "em": 0.5466666666666666,
+   "f1": 0.6829918497183609,
+   "answered": 262,
+   "abstain": 38
+  },
+  "RECOVER LearnedTraj": {
+   "em": 0.49333333333333335,
+   "f1": 0.6264177596282862,
+   "answered": 247,
+   "abstain": 53
+  },
+  "RECOVER LinkedConn NoRepair": {
+   "em": 0.5033333333333333,
+   "f1": 0.6225336369072069,
+   "answered": 239,
+   "abstain": 61
+  },
+  "RECOVER LinkedConn LLMRepair": {
+   "em": 0.4866666666666667,
+   "f1": 0.6123131050236313,
+   "answered": 238,
+   "abstain": 62
+  },
+  "RECOVER ConnOnly": {
+   "em": 0.49333333333333335,
+   "f1": 0.6128383061383064,
+   "answered": 233,
+   "abstain": 67
+  },
+  "_bootstrap_vs_backbone": {
+   "delta": 0.05651851851851852,
+   "ci95": [
+    0.033888888888888885,
+    0.08229629629629628
+   ]
+  }
+ },
+ "2wiki": {
+  "Anchored Cascade (ours)": {
+   "em": 0.6366666666666667,
+   "f1": 0.7072414622414624,
+   "answered": 256,
+   "abstain": 44
+  },
+  "BGE-M3 hybrid + rerank (backbone)": {
+   "em": 0.44333333333333336,
+   "f1": 0.49842905242905233,
+   "answered": 186,
+   "abstain": 114
+  },
+  "BM25 + rerank": {
+   "em": 0.44333333333333336,
+   "f1": 0.49842905242905233,
+   "answered": 186,
+   "abstain": 114
+  },
+  "RECOVER LearnedTraj": {
+   "em": 0.44666666666666666,
+   "f1": 0.49791053391053386,
+   "answered": 183,
+   "abstain": 117
+  },
+  "RECOVER LinkedConn NoRepair": {
+   "em": 0.43333333333333335,
+   "f1": 0.4853749213749214,
+   "answered": 188,
+   "abstain": 112
+  },
+  "RECOVER LinkedConn LLMRepair": {
+   "em": 0.4533333333333333,
+   "f1": 0.5011883116883116,
+   "answered": 184,
+   "abstain": 116
+  },
+  "RECOVER ConnOnly": {
+   "em": 0.4066666666666667,
+   "f1": 0.46096751396751395,
+   "answered": 181,
+   "abstain": 119
+  },
+  "_bootstrap_vs_backbone": {
+   "delta": 0.2088124098124098,
+   "ci95": [
+    0.16444444444444445,
+    0.25406637806637805
+   ]
+  }
+ },
+ "musique": {
+  "Anchored Cascade (ours)": {
+   "em": 0.3233333333333333,
+   "f1": 0.39339141238454756,
+   "answered": 184,
+   "abstain": 116
+  },
+  "BGE-M3 hybrid + rerank (backbone)": {
+   "em": 0.25,
+   "f1": 0.3031183151114501,
+   "answered": 146,
+   "abstain": 154
+  },
+  "BM25 + rerank": {
+   "em": 0.25,
+   "f1": 0.3031183151114501,
+   "answered": 145,
+   "abstain": 155
+  },
+  "RECOVER LearnedTraj": {
+   "em": 0.12666666666666668,
+   "f1": 0.1764409713093923,
+   "answered": 94,
+   "abstain": 206
+  },
+  "RECOVER LinkedConn NoRepair": {
+   "em": 0.12666666666666668,
+   "f1": 0.1710309368993579,
+   "answered": 96,
+   "abstain": 204
+  },
+  "RECOVER LinkedConn LLMRepair": {
+   "em": 0.12333333333333334,
+   "f1": 0.16514178901021,
+   "answered": 94,
+   "abstain": 206
+  },
+  "RECOVER ConnOnly": {
+   "em": 0.11,
+   "f1": 0.15746121714542763,
+   "answered": 93,
+   "abstain": 207
+  },
+  "_bootstrap_vs_backbone": {
+   "delta": 0.09027309727309728,
+   "ci95": [
+    0.060193732193732204,
+    0.12282336182336183
+   ]
+  }
+ }
+}

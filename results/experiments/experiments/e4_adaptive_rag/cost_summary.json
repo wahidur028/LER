@@ -1,0 +1,24 @@
+{
+  "method": "adaptive_rag",
+  "n": 300,
+  "mean_prompt_tokens": 2248.8566666666666,
+  "mean_completion_tokens": 2068.4,
+  "mean_total_tokens": 4317.256666666667,
+  "mean_generation_calls": 4.083333333333333,
+  "mean_retrieval_calls": 4.553333333333334,
+  "mean_cross_encoder_pairs": 4.9,
+  "mean_latency_ms": 17776.59804447554,
+  "abstention_rate": 0.35333333333333333,
+  "route_distribution": {
+    "A": 7,
+    "B": 108,
+    "C": 185
+  },
+  "gpu": {
+    "torch_peak_alloc_mb": 4600.40283203125,
+    "torch_peak_reserved_mb": 5112.0,
+    "torch_current_alloc_mb": 4340.00634765625,
+    "device_used_mb": 32298.0,
+    "device_total_mb": 40960.0
+  }
+}

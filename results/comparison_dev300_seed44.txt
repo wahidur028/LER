@@ -1,0 +1,23 @@
+=== FULL COMPARISON on the dev300 cohort, n=900 questions (300 per dataset) ===
+all systems re-scored with cessa_phase1.evaluation.metrics_answer; macro = equal dataset weight
+
+system                             type          macroEM  macroF1  hotpot   2wiki  musique  abst  supRec
+--------------------------------------------------------------------------------------------------------
+Anchored Cascade (ours)            conditional    0.5144   0.6138  0.7408  0.7072   0.3934   171       -
+BGE-M3 hybrid + rerank (backbone)  always-on      0.4133   0.4953  0.6843  0.4984   0.3031   306  0.8678
+BM25 + rerank                      always-on      0.4133   0.4948  0.6830  0.4984   0.3031   307  0.8662
+RECOVER LearnedTraj                always-on      0.3556   0.4336  0.6264  0.4979   0.1764   376  0.7700
+RECOVER LinkedConn NoRepair        always-on      0.3544   0.4263  0.6225  0.4854   0.1710   377  0.7514
+RECOVER LinkedConn LLMRepair       always-on      0.3544   0.4262  0.6123  0.5012   0.1651   384  0.7531
+RECOVER ConnOnly                   always-on      0.3367   0.4104  0.6128  0.4610   0.1575   393  0.7390
+
+=== paired stratified bootstrap vs Anchored Cascade (ours) (20,000 replicates, seed 20260923) ===
+  Anchored Cascade (ours) - BGE-M3 hybrid + rerank (backbone) delta=+0.1185 ci95=[+0.0990, +0.1390]  significant
+  Anchored Cascade (ours) - BM25 + rerank                    delta=+0.1190 ci95=[+0.0994, +0.1393]  significant
+  Anchored Cascade (ours) - RECOVER LearnedTraj              delta=+0.1802 ci95=[+0.1497, +0.2114]  significant
+  Anchored Cascade (ours) - RECOVER LinkedConn NoRepair      delta=+0.1875 ci95=[+0.1576, +0.2178]  significant
+  Anchored Cascade (ours) - RECOVER LinkedConn LLMRepair     delta=+0.1876 ci95=[+0.1578, +0.2183]  significant
+  Anchored Cascade (ours) - RECOVER ConnOnly                 delta=+0.2034 ci95=[+0.1738, +0.2337]  significant
+
+=== cost of the conditional branch (per triggered question) ===
+  Anchored Cascade (ours)          triggers covered=  306/306  retrieval calls=0  cross-encoder pairs=9.3  generation calls=3.35  latency=19.2s

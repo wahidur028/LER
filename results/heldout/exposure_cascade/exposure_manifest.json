@@ -1,0 +1,42 @@
+{
+  "schema_version": "recover.exposure_registry.v2",
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "scan_dirs": [
+    "reports/recover_anchored_cascade_v1",
+    "reports/recover_conditional_false_abstention_final",
+    "reports/recover_controlled_mechanism_collection_v1",
+    "RECOVER_CONTROLLED_MECHANISM_COMPARISON_V1",
+    "outputs/dev300_random_seed42_20260613_014358_connonly_gemma4_verified_full300",
+    "outputs/dev300_random_seed43_verified_strong_baselines_verified_full300",
+    "outputs/dev300_random_seed44_verified_strong_baselines_verified_full300",
+    "data/benchmarks/official"
+  ],
+  "excluded_globs": [
+    "*_validation.jsonl",
+    "*_train.jsonl",
+    "*_dev.jsonl"
+  ],
+  "datasets": {
+    "hotpotqa": {
+      "universe": 7405,
+      "exposed": 945,
+      "untouched": 6460,
+      "raw_tokens_matched": 995,
+      "raw_not_in_universe": 50
+    },
+    "2wiki": {
+      "universe": 12576,
+      "exposed": 972,
+      "untouched": 11604,
+      "raw_tokens_matched": 2826,
+      "raw_not_in_universe": 1854
+    },
+    "musique": {
+      "universe": 2417,
+      "exposed": 858,
+      "untouched": 1559,
+      "raw_tokens_matched": 908,
+      "raw_not_in_universe": 50
+    }
+  }
+}

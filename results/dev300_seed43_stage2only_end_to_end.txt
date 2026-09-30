@@ -1,0 +1,5 @@
+=== cohort dev300_random_seed43_verified_strong_baselines_verified_full300: n=900, backbone triggers=280, cascade rows present=280 ===
+  backbone               n= 900 macroF1=0.5099 macroEM=0.4189 abstentions=280 | 2wiki=0.4804 hotpotqa=0.7148 musique=0.3346
+  conditional_cascade    n= 900 macroF1=0.6270 macroEM=0.5222 abstentions=158 | 2wiki=0.6974 hotpotqa=0.7658 musique=0.4178
+  conditional_cascade - backbone: delta=+0.1170 ci95=[0.0975, 0.1371]
+  triggers: answered=122 exact=93 zero_f1=8 remaining_abstentions=158

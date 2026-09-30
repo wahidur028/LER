@@ -1,0 +1,102 @@
+{
+ "n": 900,
+ "systems": {
+  "Anchored Cascade (ours)": {
+   "macro_f1": 0.607064004998025,
+   "macro_em": 0.5144444444444444,
+   "per_dataset_f1": {
+    "2wiki": 0.659488788988789,
+    "hotpotqa": 0.7546298844388092,
+    "musique": 0.4070733415664767
+   },
+   "abstentions": 196,
+   "kind": "conditional",
+   "trigger_coverage": "302/302",
+   "gen_per_trigger": 3.4701986754966887,
+   "ce_per_trigger": 10.175496688741722,
+   "lat_per_trigger_s": 19.935289076618876
+  },
+  "Old RECOVER conditional (prior work)": {
+   "macro_f1": 0.5567440595114128,
+   "macro_em": 0.46444444444444444,
+   "per_dataset_f1": {
+    "2wiki": 0.5852295297295299,
+    "hotpotqa": 0.7202626405715653,
+    "musique": 0.36474000823314334
+   },
+   "abstentions": 243,
+   "kind": "always-on"
+  },
+  "BGE-M3 hybrid + rerank (backbone)": {
+   "macro_f1": 0.5096733524407057,
+   "macro_em": 0.42777777777777776,
+   "per_dataset_f1": {
+    "2wiki": 0.49811841861841866,
+    "hotpotqa": 0.686050519359444,
+    "musique": 0.3448511193442544
+   },
+   "abstentions": 302,
+   "kind": "always-on"
+  },
+  "RECOVER LearnedTraj": {
+   "macro_f1": 0.4279180527827872,
+   "macro_em": 0.35333333333333333,
+   "per_dataset_f1": {
+    "2wiki": 0.4779660894660895,
+    "hotpotqa": 0.6204583060525094,
+    "musique": 0.1853297628297628
+   },
+   "abstentions": 373,
+   "support_recall": 0.7614819999999999,
+   "kind": "always-on"
+  },
+  "RECOVER LinkedConn LLMRepair": {
+   "macro_f1": 0.42059811962952076,
+   "macro_em": 0.35111111111111115,
+   "per_dataset_f1": {
+    "2wiki": 0.47337686387686384,
+    "hotpotqa": 0.6113691729633763,
+    "musique": 0.17704832204832202
+   },
+   "abstentions": 378,
+   "support_recall": 0.7513891111111111,
+   "kind": "always-on"
+  },
+  "RECOVER LinkedConn NoRepair": {
+   "macro_f1": 0.4131452096838572,
+   "macro_em": 0.3522222222222222,
+   "per_dataset_f1": {
+    "2wiki": 0.4708054353054354,
+    "hotpotqa": 0.6017160523319947,
+    "musique": 0.1669141414141414
+   },
+   "abstentions": 386,
+   "support_recall": 0.7508335555555555,
+   "kind": "always-on"
+  },
+  "RECOVER ConnOnly": {
+   "macro_f1": 0.39258249770447845,
+   "macro_em": 0.3344444444444445,
+   "per_dataset_f1": {
+    "2wiki": 0.4362922077922078,
+    "hotpotqa": 0.5788903502562925,
+    "musique": 0.16256493506493505
+   },
+   "abstentions": 404,
+   "support_recall": 0.7278705555555555,
+   "kind": "always-on"
+  },
+  "RECOVER BestInternal v7": {
+   "macro_f1": 0.3900933031334761,
+   "macro_em": 0.3233333333333333,
+   "per_dataset_f1": {
+    "2wiki": 0.4327101972101972,
+    "hotpotqa": 0.5894256905198938,
+    "musique": 0.14814402167033744
+   },
+   "abstentions": 398,
+   "support_recall": 0.7402781111111111,
+   "kind": "always-on"
+  }
+ }
+}

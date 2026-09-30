@@ -1,0 +1,51 @@
+=== corpus size per example (docs) & gold docs per example ===
+  2wiki: docs mean=10.0 min=10 max=10 | gold docs mean=2.42
+  hotpotqa: docs mean=9.9 min=2 max=10 | gold docs mean=2.00
+  musique: docs mean=20.0 min=20 max=20 | gold docs mean=1.96
+
+=== backbone selected docs count / recovery selected docs count (triggered) ===
+  backbone |sel| distribution: {4: 299, 2: 1}
+  recovery |sel| distribution: {4: 44, 1: 31, 2: 17, 3: 2}
+
+=== TRIGGERED (94): coarse buckets ===
+  A: backbone had ALL gold docs (generator false abstention): 30
+  B: backbone had SOME gold docs (missed hop): 64
+
+  gold answer string literally inside backbone-selected text: 51 / 94
+  gold answer string inside example corpus at all: 94 / 94
+
+=== TRIGGERED: what RECOVER did to gold coverage (backbone_cov -> recovery_cov) ===
+  full     -> full    : 5
+  full     -> none    : 2
+  full     -> partial : 23
+  partial  -> full    : 10
+  partial  -> none    : 6
+  partial  -> partial : 48
+
+=== TRIGGERED: recovery outcome by recovery gold coverage ===
+  rec_cov=full     NOT_FOUND  F1=0: 4
+  rec_cov=full     answered   F1=0: 1
+  rec_cov=full     answered   F1>0: 10
+  rec_cov=none     NOT_FOUND  F1=0: 7
+  rec_cov=none     answered   F1=0: 1
+  rec_cov=partial  NOT_FOUND  F1=0: 67
+  rec_cov=partial  answered   F1=0: 3
+  rec_cov=partial  answered   F1>0: 1
+
+=== TRIGGERED: gold answer string inside RECOVER-selected text vs outcome ===
+  ans_in_recovery_sel=False NOT_FOUND: 58
+  ans_in_recovery_sel=False answered: 5
+  ans_in_recovery_sel=True  NOT_FOUND: 20
+  ans_in_recovery_sel=True  answered: 11
+
+=== TRIGGERED per dataset: backbone_cov buckets ===
+  2wiki: {'partial': 24, 'full': 10}
+  hotpotqa: {'partial': 6, 'full': 6}
+  musique: {'partial': 34, 'full': 14}
+
+=== NON-TRIGGERED (206): backbone coverage vs correctness ===
+  backbone_cov=full     F1>0: 172
+  backbone_cov=full     WRONG(F1=0): 24
+  backbone_cov=none     F1>0: 1
+  backbone_cov=partial  F1>0: 2
+  backbone_cov=partial  WRONG(F1=0): 7

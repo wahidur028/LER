@@ -1,0 +1,139 @@
+{
+ "n": 302,
+ "systems": {
+  "cascade_final": {
+   "n": 302.0,
+   "em": 78.0,
+   "f1": 87.6515873015873,
+   "answered": 106.0
+  },
+  "cascade_stage1_only": {
+   "n": 302.0,
+   "em": 15.0,
+   "f1": 20.184920634920633,
+   "answered": 28.0
+  },
+  "current_recover": {
+   "n": 302.0,
+   "em": 34.0,
+   "f1": 42.69696969696969,
+   "answered": 59.0
+  },
+  "query_rewrite_bge": {
+   "n": 302.0,
+   "em": 21.0,
+   "f1": 24.72222222222222,
+   "answered": 38.0
+  },
+  "larger_bge_pool": {
+   "n": 302.0,
+   "em": 9.0,
+   "f1": 11.622222222222224,
+   "answered": 17.0
+  },
+  "same_evidence_retry": {
+   "n": 302.0,
+   "em": 9.0,
+   "f1": 11.622222222222224,
+   "answered": 17.0
+  },
+  "bge_evidence_learned_context": {
+   "n": 302.0,
+   "em": 8.0,
+   "f1": 12.200000000000001,
+   "answered": 19.0
+  }
+ },
+ "rescues": {
+  "cascade_final": {
+   "exact": 78,
+   "partial": 15,
+   "zero_f1": 13
+  },
+  "query_rewrite_bge": {
+   "exact": 21,
+   "partial": 7,
+   "zero_f1": 10
+  },
+  "current_recover": {
+   "exact": 34,
+   "partial": 14,
+   "zero_f1": 11
+  },
+  "cascade_stage1_only": {
+   "partial": 8,
+   "exact": 15,
+   "zero_f1": 5
+  },
+  "larger_bge_pool": {
+   "exact": 9,
+   "zero_f1": 4,
+   "partial": 4
+  },
+  "same_evidence_retry": {
+   "exact": 9,
+   "zero_f1": 4,
+   "partial": 4
+  },
+  "bge_evidence_learned_context": {
+   "exact": 8,
+   "partial": 7,
+   "zero_f1": 4
+  }
+ },
+ "bootstrap_cascade_minus_current_recover": {
+  "n": 302,
+  "datasets": {
+   "2wiki": 114,
+   "hotpotqa": 33,
+   "musique": 155
+  },
+  "replicates": 20000,
+  "seed": 20260922,
+  "delta_right_minus_left": 0.20040472242149454,
+  "ci95": [
+   0.12082027496340404,
+   0.27645114469675874
+  ]
+ },
+ "bootstrap_stage1_minus_current_recover": {
+  "n": 302,
+  "datasets": {
+   "2wiki": 114,
+   "hotpotqa": 33,
+   "musique": 155
+  },
+  "replicates": 20000,
+  "seed": 20260922,
+  "delta_right_minus_left": -0.05278449859455159,
+  "ci95": [
+   -0.13501879074395406,
+   0.029557799531560913
+  ]
+ },
+ "evidence": {
+  "('incumbent', 'partial')": 200,
+  "('stage2_augmented', 'full')": 176,
+  "('incumbent', 'none')": 18,
+  "('stage2_augmented', 'partial')": 95,
+  "('incumbent', 'full')": 84,
+  "('stage2_augmented', 'none')": 3
+ },
+ "final_stage": {
+  "2": 78,
+  "0": 196,
+  "1": 28
+ },
+ "cost": {
+  "cascade": {
+   "ce_pairs": 10.175496688741722,
+   "gen": 3.4701986754966887,
+   "latency_s": 19.935289076618876
+  },
+  "current_recover": {
+   "retrieval": 230.66887417218544,
+   "gen": 1.8344370860927153,
+   "latency_s": 15.991808629139078
+  }
+ }
+}

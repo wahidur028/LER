@@ -1,0 +1,8 @@
+=== END-TO-END conditional scoring, n=900 questions, triggers=302 ===
+  backbone             macroF1=0.5097 macroEM=0.4278 abstentions=302 | 2wiki=0.4981 hotpotqa=0.6861 musique=0.3449
+  conditional_recover  macroF1=0.5567 macroEM=0.4644 abstentions=243 | 2wiki=0.5852 hotpotqa=0.7203 musique=0.3647
+  conditional_cascade  macroF1=0.6071 macroEM=0.5144 abstentions=196 | 2wiki=0.6595 hotpotqa=0.7546 musique=0.4071
+  conditional_cascade - backbone: delta=+0.0974 ci95=[0.079, 0.1164]
+  conditional_cascade - conditional_recover: delta=+0.0503 ci95=[0.0325, 0.0689]
+  conditional_recover - backbone: delta=+0.0471 ci95=[0.0344, 0.0607]
+  normal backbone answers changed by cascade = 0

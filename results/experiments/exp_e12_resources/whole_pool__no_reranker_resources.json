@@ -1,0 +1,42 @@
+{
+  "label": "whole pool, no reranker",
+  "returncode": 0,
+  "elapsed_s": 383.8309939596802,
+  "samples": 184,
+  "interval_s": 2.0,
+  "baseline_device_gpu_mb": 5331.0,
+  "baseline_ollama_gpu_mb": 0,
+  "peak": {
+    "device_gpu_mb": 8595.0,
+    "runner_gpu_mb": 0.0,
+    "ollama_gpu_mb": 0.0,
+    "runner_rss_mb": 1222.64453125,
+    "ollama_rss_mb": 10214.25,
+    "system_used_gb": 78.41241455078125
+  },
+  "peak_gpu_above_baseline_mb": 3264.0,
+  "command": [
+    "/home/jovyan/anaconda3/envs/care/bin/python",
+    "RECOVER_ANCHORED_CASCADE_V1/backbone_runner.py",
+    "--root",
+    "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+    "--output-dir",
+    "reports/exp_e12_resources/r_all",
+    "--context-mode",
+    "all",
+    "--max-docs-for-prompt",
+    "25",
+    "--no-sentence-filter",
+    "--max-candidate-spans",
+    "200",
+    "--simple-prompt",
+    "--source",
+    "p",
+    "--dataset-file",
+    "hotpotqa=reports/exp_e12_resources/cohort/hotpotqa_p.jsonl",
+    "--dataset-file",
+    "2wiki=reports/exp_e12_resources/cohort/2wiki_p.jsonl",
+    "--dataset-file",
+    "musique=reports/exp_e12_resources/cohort/musique_p.jsonl"
+  ]
+}

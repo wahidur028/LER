@@ -1,0 +1,10 @@
+scikit-learn
+requests
+nbformat
+nbclient
+pytest
+pandas
+pyyaml
+numpy
+sentence-transformers
+pytrec_eval

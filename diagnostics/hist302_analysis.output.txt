@@ -1,0 +1,40 @@
+matched examples: 302 of 302
+unmatched/skipped: 4
+
+=== 302 historical triggers: backbone gold coverage ===
+  ('backbone_cov', 'full') 84
+  ('backbone_cov', 'none') 14
+  ('backbone_cov', 'partial') 200
+
+=== backbone_cov -> current_recover_cov ===
+  ('full', '->', 'full') 51
+  ('full', '->', 'none') 4
+  ('full', '->', 'partial') 29
+  ('none', '->', 'none') 7
+  ('none', '->', 'partial') 7
+  ('partial', '->', 'full') 31
+  ('partial', '->', 'none') 15
+  ('partial', '->', 'partial') 154
+
+=== answer-in-text vs candidate-span presence (backbone evidence / recovery evidence) ===
+  ('backbone', False, 'MISSING') 116
+  ('backbone', False, 'fuzzy') 4
+  ('backbone', True, 'MISSING') 84
+  ('backbone', True, 'exact') 63
+  ('backbone', True, 'fuzzy') 31
+  ('recovery', False, 'MISSING') 136
+  ('recovery', False, 'fuzzy') 7
+  ('recovery', True, 'MISSING') 67
+  ('recovery', True, 'exact') 54
+  ('recovery', True, 'fuzzy') 34
+
+=== current_recover outcome by recovery gold coverage ===
+  ('full', 'NOT_FOUND', 'F1=0') 47
+  ('full', 'answered', 'F1=0') 2
+  ('full', 'answered', 'F1>0') 33
+  ('none', 'NOT_FOUND', 'F1=0') 23
+  ('none', 'answered', 'F1=0') 1
+  ('none', 'answered', 'F1>0') 2
+  ('partial', 'NOT_FOUND', 'F1=0') 172
+  ('partial', 'answered', 'F1=0') 8
+  ('partial', 'answered', 'F1>0') 10

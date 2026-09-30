@@ -1,0 +1,14 @@
+{
+  "processed": 300,
+  "rows": 300,
+  "triggered": 75,
+  "total_expected": 300,
+  "questions_per_minute": 8.437973872663376,
+  "gpu": {
+    "torch_peak_alloc_mb": 4600.96533203125,
+    "torch_peak_reserved_mb": 5104.0,
+    "torch_current_alloc_mb": 4340.00634765625,
+    "device_used_mb": 32290.0,
+    "device_total_mb": 40960.0
+  }
+}

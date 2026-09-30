@@ -1,0 +1,7 @@
+=== cohort dev300_random_seed43_verified_strong_baselines_verified_full300: n=900, backbone triggers=280, cascade rows present=280 ===
+  backbone               n= 900 macroF1=0.5099 macroEM=0.4189 abstentions=280 | 2wiki=0.4804 hotpotqa=0.7148 musique=0.3346
+  conditional_cascade    n= 900 macroF1=0.6303 macroEM=0.5233 abstentions=150 | 2wiki=0.6987 hotpotqa=0.7635 musique=0.4288
+  BM25_Rerank            n= 900 macroF1=0.5088 macroEM=0.4178 abstentions=280 | 2wiki=0.4771 hotpotqa=0.7181 musique=0.3313
+  conditional_cascade - backbone: delta=+0.1204 ci95=[0.1005, 0.1411]
+  conditional_cascade - BM25_Rerank: delta=+0.1215 ci95=[0.1015, 0.1423] (paired on 900 questions)
+  triggers: answered=130 exact=94 zero_f1=14 remaining_abstentions=150

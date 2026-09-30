@@ -1,0 +1,26 @@
+{
+  "rank_mode": "ce_evidence_link",
+  "k_add": 2,
+  "stages": [
+    2
+  ],
+  "reader": "grounded",
+  "retry": true,
+  "verify": false,
+  "ollama_model": "gemma4:latest",
+  "n": 21,
+  "mean_prompt_tokens": 2042.5714285714287,
+  "mean_completion_tokens": 1247.7619047619048,
+  "mean_total_tokens": 3290.3333333333335,
+  "mean_generation_calls": 1.8571428571428572,
+  "mean_cross_encoder_pairs": 9.761904761904763,
+  "mean_retrieval_calls": 0.0,
+  "mean_latency_ms": 10927.027275076225,
+  "gpu": {
+    "torch_peak_alloc_mb": 2530.19287109375,
+    "torch_peak_reserved_mb": 2840.0,
+    "torch_current_alloc_mb": 2174.06787109375,
+    "device_used_mb": 8677.0,
+    "device_total_mb": 40960.0
+  }
+}

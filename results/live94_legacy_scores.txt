@@ -1,0 +1,47 @@
+=== trigger-subset results, n=94 ===
+system                       answered  exact  partial  zeroF1  microF1  macroF1  macroEM
+cascade_final                      45     32       11       2   0.4185   0.4655   0.3391
+cascade_stage1_only                 6      1        5       0   0.0423   0.0587   0.0098
+current_recover                    16      6        5       5   0.1006   0.1429   0.0739
+
+=== per-dataset macro F1 (cascade_final vs current_recover) ===
+  2wiki     n= 34  cascade=0.5756  current_recover=0.1176
+  hotpotqa  n= 12  cascade=0.5456  current_recover=0.2631
+  musique   n= 48  cascade=0.2754  current_recover=0.0479
+
+=== paired stratified bootstrap: cascade_final - current_recover (macro F1) ===
+  delta=+0.3227 ci95=[0.2289, 0.4212] n=94
+  stage1_only - current_recover: delta=-0.0842 ci95=[-0.1882, 0.0187]
+
+=== evidence coverage of gold docs ===
+   ('incumbent', 'full') 30
+   ('incumbent', 'partial') 64
+   ('stage2_augmented', 'full') 67
+   ('stage2_augmented', 'partial') 21
+
+=== final stage distribution === {2: 39, 0: 49, 1: 6}
+=== reader outcome reasons ===
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=18 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=26 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=29 | free_extractive_mode') 2
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=34 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=35 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=37 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=38 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=39 | free_extractive_mode') 2
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=40 | free_extractive_mode') 2
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=41 | free_extractive_mode') 2
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=43 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=44 | free_extractive_mode') 1
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=45 | candidate_mode') 6
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=45 | free_extractive_mode') 71
+   ('stage1', 'generated using gated extractive Gemma answerer | candidates=45 | recovered_by_retry | free_extractive_mode') 1
+   ('stage2', 'generated using gated extractive Gemma answerer | candidates=34 | free_extractive_mode') 1
+   ('stage2', 'generated using gated extractive Gemma answerer | candidates=38 | free_extractive_mode') 2
+   ('stage2', 'generated using gated extractive Gemma answerer | candidates=45 | candidate_mode') 5
+   ('stage2', 'generated using gated extractive Gemma answerer | candidates=45 | free_extractive_mode') 78
+   ('stage2', 'generated using gated extractive Gemma answerer | candidates=45 | recovered_by_retry | free_extractive_mode') 2
+
+=== cost per trigger ===
+  cascade        : retrieval calls=0, cross-encoder pairs=10.2, generation calls=3.43, latency=15.2s
+  current_recover: retrieval calls=416.1, generation calls=2.41, latency=18.6s

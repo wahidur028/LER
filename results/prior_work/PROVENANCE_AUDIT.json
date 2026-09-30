@@ -1,0 +1,21 @@
+{
+  "answer_evidence_lineage_rows": 1800,
+  "backbone_mechanism": "bge_m3_hybrid_rerank witness state, answered with heuristic context",
+  "generation_contract_note": "Same AnswerAgent implementation; evidence and context kind differ. This is a system comparison, not an evidence-only ablation.",
+  "historical_package_file_checksums": "all_match",
+  "historical_vs_exact_abstention_parser_differences": 0,
+  "important_limit": "Historical source lineage and cached outputs verified; no live model digest or fresh execution verified in this task.",
+  "inputs": {
+    "answers/dev300_answer_rows.jsonl": "0abdf83b04f7b3c9eae482ef91ee81335d2f16c0f4d8bdde05dbc699e698683b",
+    "candidate_bank/dev300_candidate_state_bank.jsonl": "34da5f88590e43ae7dd53d4e555c3e4130b96b416c9a455a6d2dee11d9ce1fd4",
+    "proposals/dev300_proposals.jsonl": "2602ee7784159865ad529c871ba46bac3b51940e576221161d409ff7566112f4"
+  },
+  "question_state_uid_ordered_doc_ids_context_mismatches": 0,
+  "recovery_mechanism": "candidate bank official_dual:current state from retriever._run_search(learned_context), answered with learned_completed context",
+  "sources": {
+    "audit/ref_dev300_code/RECOVER_LISTWISE_FROZEN_VERIFIER_DEV300_CONFIRMATORY_V1/collect_answers.py": "fd9838cf389c480939a4aade54e49142ce17dc8684f9d1b075ce09c21c27276b",
+    "audit/ref_dev300_code/RECOVER_LISTWISE_FROZEN_VERIFIER_DEV300_CONFIRMATORY_V1/collect_candidate_bank.py": "8fd77710e05111bb392b0909601e4e2d81c01f4037dc23d0c4df08a583047c3c",
+    "audit/ref_preflight_inputs/scripts/frozen_answer_verifier_runtime_v1/live_adapter.py": "968f968cf9465f9d9f95f3c8333f574a19f73b656bfa2cd993835e5d749a7786"
+  },
+  "status": "PASS"
+}

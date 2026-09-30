@@ -1,0 +1,23 @@
+{
+  "context_mode": "topk",
+  "max_evidence": 16,
+  "ollama_model": "gemma4:latest",
+  "n": 60,
+  "mean_prompt_tokens": 2551.9,
+  "mean_completion_tokens": 657.4166666666666,
+  "mean_total_tokens": 3209.3166666666666,
+  "mean_generation_calls": 1.2,
+  "mean_retrieval_calls": 2.0,
+  "mean_cross_encoder_pairs": 13.333333333333334,
+  "mean_latency_ms": 6212.491375487298,
+  "wall_clock_s_this_invocation": 387.94458813685924,
+  "questions_per_minute": 9.279675783826093,
+  "trigger_rate": 0.25,
+  "gpu": {
+    "torch_peak_alloc_mb": 4600.96533203125,
+    "torch_peak_reserved_mb": 5104.0,
+    "torch_current_alloc_mb": 4340.00634765625,
+    "device_used_mb": 10941.0,
+    "device_total_mb": 40960.0
+  }
+}

@@ -1,0 +1,45 @@
+AGGREGATE COST TO ANSWER 300 QUESTIONS
+
+arm                                    F1     EM  correct    tokens    gen     CE   wall s  tok/correct
+-------------------------------------------------------------------------------------------------------
+LER k=2     (unconstrained)        0.6293 0.5433      163    761493    542   4901   2752.0         4672
+rerank K=16 (unconstrained)        0.6286 0.5333      160    885511    357   3999   1834.1         5534
+LER k=2     (shipped)              0.6269 0.5433      163    725958    531   4880   2596.0         4454
+whole pool  (unconstrained)        0.6267 0.5400      162    967166    353      0   1921.1         5970
+LER k=4     (unconstrained)        0.6248 0.5367      161    786334    538   4901   2760.7         4884
+rerank K=8  (unconstrained)        0.6015 0.5167      155    737144    376   3999   1823.7         4756
+rerank K=8  (shipped)              0.5690 0.4867      146    663434    372   3999   1936.0         4544
+rerank K=4  (shipped)              0.5220 0.4433      133    484402    386   3999   1738.3         3642
+rerank K=4  (unconstrained)        0.5152 0.4367      131    515084    395   3999   1733.0         3932
+no rerank, whole pool (shipped)    0.3348 0.2667       80    781448    447      0   2783.1         9768
+
+MARGINAL COST over rerank K=4  (shipped) (133 correct, 484402 tokens)
+  arm                                 +correct   +tokens   tokens per extra correct
+  LER k=2     (unconstrained)               30    277091                       9236
+  rerank K=16 (unconstrained)               27    401109                      14856
+  LER k=2     (shipped)                     30    241556                       8052
+  whole pool  (unconstrained)               29    482764                      16647
+  LER k=4     (unconstrained)               28    301932                      10783
+  rerank K=8  (unconstrained)               22    252742                      11488
+  rerank K=8  (shipped)                     13    179032                      13772
+
+CONDITIONAL SPENDING — the argument for repairing only what failed
+  LER k=2     (shipped)              extra work on 90/300 questions (30.0%); a uniform strategy pays on 100%.
+  LER k=2     (unconstrained)        extra work on 91/300 questions (30.3%); a uniform strategy pays on 100%.
+  LER k=4     (unconstrained)        extra work on 91/300 questions (30.3%); a uniform strategy pays on 100%.
+
+prefill cost from the micro-benchmark: 144.0 microseconds per prompt token
+
+MEMORY
+  LER k=2     (unconstrained)        reranker peak     4601 MiB   documents the reader must hold: 25
+  rerank K=16 (unconstrained)        reranker peak     4601 MiB   documents the reader must hold: 25
+  LER k=2     (shipped)              reranker peak     4601 MiB   documents the reader must hold: 8
+  whole pool  (unconstrained)        reranker peak     2434 MiB   documents the reader must hold: 25
+  LER k=4     (unconstrained)        reranker peak     4601 MiB   documents the reader must hold: 25
+  rerank K=8  (unconstrained)        reranker peak     4601 MiB   documents the reader must hold: 25
+  rerank K=8  (shipped)              reranker peak     4601 MiB   documents the reader must hold: 8
+  rerank K=4  (shipped)              reranker peak     4601 MiB   documents the reader must hold: 8
+  rerank K=4  (unconstrained)        reranker peak     4601 MiB   documents the reader must hold: 25
+  no rerank, whole pool (shipped)    reranker peak     2434 MiB   documents the reader must hold: 8
+
+written -> reports/e11b_aggregate_cost.json

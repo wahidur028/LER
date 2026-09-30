@@ -1,0 +1,39 @@
+{
+  "schema_version": "recover.exposure_registry.v2",
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "scan_dirs": [
+    "reports",
+    "outputs",
+    "data/benchmarks",
+    "data/runs",
+    "data/learned_su"
+  ],
+  "excluded_globs": [
+    "*_validation.jsonl",
+    "*_train.jsonl",
+    "*_dev.jsonl"
+  ],
+  "datasets": {
+    "hotpotqa": {
+      "universe": 7405,
+      "exposed": 7405,
+      "untouched": 0,
+      "raw_tokens_matched": 11971,
+      "raw_not_in_universe": 4566
+    },
+    "2wiki": {
+      "universe": 12576,
+      "exposed": 12576,
+      "untouched": 0,
+      "raw_tokens_matched": 4091179,
+      "raw_not_in_universe": 4078603
+    },
+    "musique": {
+      "universe": 2417,
+      "exposed": 2417,
+      "untouched": 0,
+      "raw_tokens_matched": 6816,
+      "raw_not_in_universe": 4399
+    }
+  }
+}

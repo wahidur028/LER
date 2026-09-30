@@ -1,0 +1,30 @@
+{
+  "corpus_mode": "example_context_docs",
+  "dataset_files": {
+    "2wiki": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+    "hotpotqa": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+    "musique": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl"
+  },
+  "gold_used": false,
+  "incumbent_evidence_policy": "never removed (monotone augmentation)",
+  "k_adaptive": false,
+  "k_add": 2,
+  "k_add_max": 4,
+  "link_first": true,
+  "manifest": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e2_backbone_qwen/trigger_manifest.jsonl",
+  "ollama_model": "qwen3:30b",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "rank_mode": "ce_evidence_link",
+  "reader": "grounded",
+  "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+  "retry": true,
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "schema_version": "recover.anchored_cascade.run_manifest.v1",
+  "seed": 42,
+  "stages": [
+    2
+  ],
+  "trigger_source": "frozen manifest of backbone NOT_FOUND triggers; gold never loaded",
+  "verify": false
+}

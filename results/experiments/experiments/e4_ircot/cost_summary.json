@@ -1,0 +1,20 @@
+{
+  "method": "ircot",
+  "n": 300,
+  "mean_prompt_tokens": 2970.71,
+  "mean_completion_tokens": 2247.4366666666665,
+  "mean_total_tokens": 5218.1466666666665,
+  "mean_generation_calls": 4.18,
+  "mean_retrieval_calls": 6.193333333333333,
+  "mean_cross_encoder_pairs": 0.0,
+  "mean_latency_ms": 19024.43378750545,
+  "abstention_rate": 0.37333333333333335,
+  "route_distribution": null,
+  "gpu": {
+    "torch_peak_alloc_mb": 2434.4599609375,
+    "torch_peak_reserved_mb": 2762.0,
+    "torch_current_alloc_mb": 2174.0634765625,
+    "device_used_mb": 29948.0,
+    "device_total_mb": 40960.0
+  }
+}

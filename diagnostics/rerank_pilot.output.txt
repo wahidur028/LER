@@ -1,0 +1,22 @@
+
+=== LIVE 94 triggers (backbone evidence): partial-coverage n=64, cross-encoder pairs per case per query ≈ 11.1, wall 32s (0.50s per case for 3 queries) ===
+query formulation             any@1  all@1  any@2  all@2  any@3  all@3
+q_only                           12      7     25     22     32     28
+q+inc_titles                     20     16     29     23     33     29
+q+inc_snippet                    25     19     30     29     36     35
+link_first+q+inc_snippet         35     28     38     37     44     44
+  per-dataset all_missing@1 / @2 (q+inc_snippet -> link_first):
+    2wiki     n= 24  snippet@1=  8 @2= 15 | link_first@1= 15 @2= 21 | q_only@1=  5
+    hotpotqa  n=  6  snippet@1=  4 @2=  6 | link_first@1=  5 @2=  6 | q_only@1=  2
+    musique   n= 34  snippet@1=  7 @2=  8 | link_first@1=  8 @2= 10 | q_only@1=  0
+
+=== HISTORICAL 302 triggers (backbone evidence): partial-coverage n=200, cross-encoder pairs per case per query ≈ 11.6, wall 103s (0.52s per case for 3 queries) ===
+query formulation             any@1  all@1  any@2  all@2  any@3  all@3
+q_only                           73     44    106     77    123     92
+q+inc_titles                     69     41     97     65    119     88
+q+inc_snippet                    91     54    118     80    136    102
+link_first+q+inc_snippet        111     70    135    108    152    124
+  per-dataset all_missing@1 / @2 (q+inc_snippet -> link_first):
+    2wiki     n= 76  snippet@1= 27 @2= 45 | link_first@1= 43 @2= 67 | q_only@1= 22
+    hotpotqa  n= 13  snippet@1= 10 @2= 11 | link_first@1=  8 @2= 11 | q_only@1=  7
+    musique   n=111  snippet@1= 17 @2= 24 | link_first@1= 19 @2= 30 | q_only@1= 15

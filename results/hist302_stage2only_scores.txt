@@ -1,0 +1,36 @@
+=== trigger-subset results, n=302 ===
+system                       answered  exact  partial  zeroF1  microF1  macroF1  macroEM
+cascade_final                     104     74       19      11   0.2852   0.3658   0.2894
+cascade_stage1_only                 0      0        0       0   0.0000   0.0000   0.0000
+current_recover                    59     34       14      11   0.1414   0.1891   0.1466
+query_rewrite_bge                  38     21        7      10   0.0819   0.1005   0.0862
+larger_bge_pool                    17      9        4       4   0.0385   0.0618   0.0455
+same_evidence_retry                17      9        4       4   0.0385   0.0618   0.0455
+bge_evidence_learned_context       19      8        7       4   0.0404   0.0685   0.0426
+
+=== per-dataset macro F1 (cascade_final vs current_recover) ===
+  2wiki     n=114  cascade=0.4305  current_recover=0.2380
+  hotpotqa  n= 33  cascade=0.5437  current_recover=0.2908
+  musique   n=155  cascade=0.1232  current_recover=0.0385
+
+=== paired stratified bootstrap: cascade_final - current_recover (macro F1) ===
+  delta=+0.1767 ci95=[0.1002, 0.2517] n=302
+  stage1_only - current_recover: delta=-0.1891 ci95=[-0.2442, -0.1372]
+
+=== evidence coverage of gold docs ===
+   ('incumbent', 'full') 84
+   ('incumbent', 'none') 18
+   ('incumbent', 'partial') 200
+   ('stage2_augmented', 'full') 204
+   ('stage2_augmented', 'none') 3
+   ('stage2_augmented', 'partial') 95
+
+=== final stage distribution === {2: 104, 0: 198}
+=== reader outcome reasons ===
+   ('stage2', 'answered_grounded') 104
+   ('stage2', 'model_abstained') 179
+   ('stage2', 'rejected_ungrounded') 19
+
+=== cost per trigger ===
+  cascade        : retrieval calls=0, cross-encoder pairs=11.0, generation calls=1.68, latency=10.4s
+  current_recover: retrieval calls=230.7, generation calls=1.83, latency=16.0s

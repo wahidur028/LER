@@ -1,0 +1,94 @@
+{
+  "model": "gemma4:latest",
+  "baseline_device_mb": 5331.0,
+  "length_sweep": [
+    {
+      "target_words": 100,
+      "prompt_tokens": 159,
+      "prefill_s": 0.053822,
+      "decode_s": 0.122789,
+      "wall_s": 0.20128483977168798,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 338.50314465408803
+    },
+    {
+      "target_words": 400,
+      "prompt_tokens": 526,
+      "prefill_s": 0.10991,
+      "decode_s": 0.125621,
+      "wall_s": 0.28555761836469173,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 208.95437262357413
+    },
+    {
+      "target_words": 1000,
+      "prompt_tokens": 1267,
+      "prefill_s": 0.230635,
+      "decode_s": 0.12623,
+      "wall_s": 0.46628771629184484,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 182.03235990528808
+    },
+    {
+      "target_words": 2000,
+      "prompt_tokens": 2489,
+      "prefill_s": 0.407895,
+      "decode_s": 0.128354,
+      "wall_s": 0.6841061096638441,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 163.8790678987545
+    },
+    {
+      "target_words": 4000,
+      "prompt_tokens": 4927,
+      "prefill_s": 0.743437,
+      "decode_s": 0.129294999,
+      "wall_s": 1.1361748771741986,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 150.8903998376294
+    },
+    {
+      "target_words": 8000,
+      "prompt_tokens": 9808,
+      "prefill_s": 1.44295,
+      "decode_s": 0.131015999,
+      "wall_s": 2.033072772435844,
+      "device_mb": 5331.0,
+      "ms_per_1k_prompt_tokens": 147.11969820554648
+    }
+  ],
+  "ctx_sweep": [
+    {
+      "num_ctx": 4096,
+      "prompt_tokens": 1204,
+      "prefill_s": 0.224593,
+      "wall_s": 0.4918385483324528,
+      "device_mb": 4695.0,
+      "delta_mb": 0.0
+    },
+    {
+      "num_ctx": 8192,
+      "prompt_tokens": 1203,
+      "prefill_s": 0.218531,
+      "wall_s": 0.4886847613379359,
+      "device_mb": 4897.0,
+      "delta_mb": 202.0
+    },
+    {
+      "num_ctx": 32768,
+      "prompt_tokens": 1210,
+      "prefill_s": 0.223695,
+      "wall_s": 0.4545872416347265,
+      "device_mb": 5329.0,
+      "delta_mb": 634.0
+    },
+    {
+      "num_ctx": 131072,
+      "prompt_tokens": 1194,
+      "prefill_s": 0.210371,
+      "wall_s": 0.4353525619953871,
+      "device_mb": 7559.0,
+      "delta_mb": 2864.0
+    }
+  ]
+}

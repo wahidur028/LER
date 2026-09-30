@@ -1,0 +1,345 @@
+{
+  "T1": {
+    "seed101": {
+      "n": 1500,
+      "backbone_macro_f1": 0.5067968104536219,
+      "cascade_macro_f1": 0.6103790578358693,
+      "delta": 0.10358224738224737,
+      "ci95": [
+        0.08876324786324785,
+        0.11871664261664262
+      ],
+      "backbone_per_dataset": {
+        "2wiki": 0.5006551990493168,
+        "hotpotqa": 0.693221156621157,
+        "musique": 0.3265140756903917
+      },
+      "cascade_per_dataset": {
+        "2wiki": 0.6772344198285376,
+        "hotpotqa": 0.7552220113220119,
+        "musique": 0.3986807423570583
+      },
+      "normal_answers_changed": 0
+    },
+    "seed102": {
+      "n": 1500,
+      "backbone_macro_f1": 0.4835693769272243,
+      "cascade_macro_f1": 0.606341052755422,
+      "delta": 0.12277167582819759,
+      "ci95": [
+        0.10705112713373582,
+        0.13902343517995694
+      ],
+      "backbone_per_dataset": {
+        "2wiki": 0.46561906981906953,
+        "hotpotqa": 0.6698283137152706,
+        "musique": 0.31526074724733283
+      },
+      "cascade_per_dataset": {
+        "2wiki": 0.6949776445776448,
+        "hotpotqa": 0.7289806946676517,
+        "musique": 0.39506481902096957
+      },
+      "normal_answers_changed": 0
+    },
+    "seed103": {
+      "n": 1500,
+      "backbone_macro_f1": 0.49988471679343366,
+      "cascade_macro_f1": 0.6261080268167437,
+      "delta": 0.12622331002331003,
+      "ci95": [
+        0.11076934176934178,
+        0.14207995337995338
+      ],
+      "backbone_per_dataset": {
+        "2wiki": 0.49968001998002,
+        "hotpotqa": 0.7001188189003978,
+        "musique": 0.2998553114998829
+      },
+      "cascade_per_dataset": {
+        "2wiki": 0.7567525474525476,
+        "hotpotqa": 0.742607707789287,
+        "musique": 0.37896382520839667
+      },
+      "normal_answers_changed": 0
+    }
+  },
+  "T2": {
+    "seed101": {
+      "trigger_rate": 0.322,
+      "backbone_latency_s": 6.2460732963699845,
+      "recovery_latency_s_per_trigger": 10.186838965126416,
+      "expected_extra_latency_s_per_question": 3.2801621467707056
+    },
+    "seed102": {
+      "trigger_rate": 0.3526666666666667,
+      "backbone_latency_s": 6.359056183463584,
+      "recovery_latency_s_per_trigger": 10.043467430360897,
+      "expected_extra_latency_s_per_question": 3.5419961804406097
+    },
+    "seed103": {
+      "trigger_rate": 0.33666666666666667,
+      "backbone_latency_s": 6.185384882935633,
+      "recovery_latency_s_per_trigger": 9.843006868070304,
+      "expected_extra_latency_s_per_question": 3.313812312250336
+    }
+  },
+  "T3": {
+    "MAIN (stage2, k=2, ce_evidence_link)": {
+      "n": 483,
+      "answered": 184,
+      "exact": 139,
+      "zero_f1": 20,
+      "trigger_macro_f1": 0.3936731235728325,
+      "trigger_macro_em": 0.3242431817433669,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.6480331262939958,
+      "latency_s": 10.186838965126416
+    },
+    "k1": {
+      "n": 483,
+      "answered": 150,
+      "exact": 106,
+      "zero_f1": 19,
+      "trigger_macro_f1": 0.3236362676742274,
+      "trigger_macro_em": 0.26087521191322666,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.7060041407867494,
+      "latency_s": 10.267362400017849
+    },
+    "k3": {
+      "n": 483,
+      "answered": 203,
+      "exact": 154,
+      "zero_f1": 24,
+      "trigger_macro_f1": 0.4218531176514107,
+      "trigger_macro_em": 0.3535111244156956,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.6066252587991718,
+      "latency_s": 10.074659648939475
+    },
+    "k4": {
+      "n": 483,
+      "answered": 208,
+      "exact": 157,
+      "zero_f1": 23,
+      "trigger_macro_f1": 0.4314721523953175,
+      "trigger_macro_em": 0.35953522080123773,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.5962732919254659,
+      "latency_s": 10.275318632623485
+    },
+    "k4_noretry": {
+      "n": 483,
+      "answered": 186,
+      "exact": 144,
+      "zero_f1": 21,
+      "trigger_macro_f1": 0.37616295938980887,
+      "trigger_macro_em": 0.31763375222200274,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.0,
+      "latency_s": 6.464155810460927
+    },
+    "rank_ce_evidence_nolink": {
+      "n": 483,
+      "answered": 160,
+      "exact": 122,
+      "zero_f1": 17,
+      "trigger_macro_f1": 0.356010605516017,
+      "trigger_macro_em": 0.29568093068997303,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.68944099378882,
+      "latency_s": 10.328707998115222
+    },
+    "rank_ce_question": {
+      "n": 483,
+      "answered": 135,
+      "exact": 90,
+      "zero_f1": 21,
+      "trigger_macro_f1": 0.2683108254501281,
+      "trigger_macro_em": 0.20871395417736519,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.7391304347826086,
+      "latency_s": 10.66037812405584
+    },
+    "rank_ce_question_link": {
+      "n": 483,
+      "answered": 183,
+      "exact": 139,
+      "zero_f1": 18,
+      "trigger_macro_f1": 0.38886042634719004,
+      "trigger_macro_em": 0.32008078420238334,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.639751552795031,
+      "latency_s": 10.181511448910287
+    },
+    "rank_link_only": {
+      "n": 483,
+      "answered": 168,
+      "exact": 125,
+      "zero_f1": 21,
+      "trigger_macro_f1": 0.3308108195681028,
+      "trigger_macro_em": 0.27334748831391137,
+      "ce_pairs": 0.0,
+      "gen_calls": 1.6853002070393375,
+      "latency_s": 10.083488845706032
+    },
+    "rank_oracle": {
+      "n": 483,
+      "answered": 222,
+      "exact": 168,
+      "zero_f1": 28,
+      "trigger_macro_f1": 0.4427871445351363,
+      "trigger_macro_em": 0.38084433018961095,
+      "ce_pairs": 0.0,
+      "gen_calls": 1.5693581780538302,
+      "latency_s": 9.695366667849678
+    },
+    "rank_random": {
+      "n": 483,
+      "answered": 85,
+      "exact": 59,
+      "zero_f1": 15,
+      "trigger_macro_f1": 0.18845221151245908,
+      "trigger_macro_em": 0.159025446046481,
+      "ce_pairs": 0.0,
+      "gen_calls": 1.8322981366459627,
+      "latency_s": 10.768319714729584
+    },
+    "reader_legacy": {
+      "n": 483,
+      "answered": 176,
+      "exact": 129,
+      "zero_f1": 20,
+      "trigger_macro_f1": 0.32080757982281594,
+      "trigger_macro_em": 0.28067366803278687,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.670807453416149,
+      "latency_s": 8.908065728982043
+    },
+    "reader_noretry": {
+      "n": 483,
+      "answered": 167,
+      "exact": 134,
+      "zero_f1": 12,
+      "trigger_macro_f1": 0.3711807808659236,
+      "trigger_macro_em": 0.31357036753571665,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 1.0,
+      "latency_s": 6.18238325587495
+    },
+    "reader_verify": {
+      "n": 483,
+      "answered": 83,
+      "exact": 62,
+      "zero_f1": 7,
+      "trigger_macro_f1": 0.20800082461160238,
+      "trigger_macro_em": 0.1664614400223846,
+      "ce_pairs": 10.710144927536232,
+      "gen_calls": 2.018633540372671,
+      "latency_s": 11.479228271587942
+    },
+    "stage1_only": {
+      "n": 483,
+      "answered": 53,
+      "exact": 28,
+      "zero_f1": 16,
+      "trigger_macro_f1": 0.11766270455227101,
+      "trigger_macro_em": 0.08781900141549807,
+      "ce_pairs": 0.0,
+      "gen_calls": 1.8819875776397517,
+      "latency_s": 10.210537979980897
+    },
+    "stages_1and2": {
+      "n": 483,
+      "answered": 193,
+      "exact": 140,
+      "zero_f1": 27,
+      "trigger_macro_f1": 0.3879091406453243,
+      "trigger_macro_em": 0.32208881633089737,
+      "ce_pairs": 9.56935817805383,
+      "gen_calls": 3.3850931677018634,
+      "latency_s": 19.47411925248285
+    }
+  },
+  "T4": {
+    "B \u00b7 one or more gold documents missing": 309,
+    "A \u00b7 reader failure, all gold already in the prompt": 168,
+    "C \u00b7 no gold document retrieved": 6
+  },
+  "T5": {
+    "before": {
+      "partial": 309,
+      "full": 168,
+      "none": 6
+    },
+    "after": {
+      "full": 355,
+      "partial": 126,
+      "none": 2
+    },
+    "coverage_lost": 0
+  },
+  "T6": {
+    "exact": 139,
+    "kept NOT_FOUND": 299,
+    "zero-F1 (wrong)": 20,
+    "partial": 25
+  },
+  "T7": {
+    "2wiki/bridge_comparison": {
+      "n": 105,
+      "trig": 73,
+      "rec": 65,
+      "exact": 65
+    },
+    "2wiki/compositional": {
+      "n": 219,
+      "trig": 69,
+      "rec": 21,
+      "exact": 15
+    },
+    "2wiki/comparison": {
+      "n": 118,
+      "trig": 0,
+      "rec": 0,
+      "exact": 0
+    },
+    "2wiki/inference": {
+      "n": 58,
+      "trig": 24,
+      "rec": 7,
+      "exact": 5
+    },
+    "hotpotqa/bridge": {
+      "n": 408,
+      "trig": 56,
+      "rec": 39,
+      "exact": 19
+    },
+    "hotpotqa/comparison": {
+      "n": 92,
+      "trig": 5,
+      "rec": 3,
+      "exact": 1
+    },
+    "musique/2hop": {
+      "n": 252,
+      "trig": 113,
+      "rec": 23,
+      "exact": 19
+    },
+    "musique/3hop": {
+      "n": 171,
+      "trig": 90,
+      "rec": 15,
+      "exact": 9
+    },
+    "musique/4hop": {
+      "n": 77,
+      "trig": 53,
+      "rec": 11,
+      "exact": 6
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataset_files": {
+    "2wiki": "data/benchmarks/official/2wiki_dev.jsonl",
+    "hotpotqa": "data/benchmarks/official/hotpotqa_dev.jsonl",
+    "musique": "data/benchmarks/official/musique_dev.jsonl"
+  },
+  "incumbent_evidence_policy": "never removed (monotone augmentation)",
+  "k_add": 1,
+  "link_first": true,
+  "manifest": "reports/recover_anchored_cascade_v1/trigger_manifest.jsonl",
+  "ollama_model": "gemma4:latest",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "reader": "grounded",
+  "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+  "retry": true,
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "schema_version": "recover.anchored_cascade.run_manifest.v1",
+  "seed": 42,
+  "stages": [
+    1,
+    2
+  ],
+  "trigger_source": "frozen manifest of backbone NOT_FOUND triggers; gold never loaded",
+  "verify": false
+}

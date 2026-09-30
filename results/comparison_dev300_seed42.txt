@@ -1,0 +1,25 @@
+=== FULL COMPARISON on the dev300 cohort, n=900 questions (300 per dataset) ===
+all systems re-scored with cessa_phase1.evaluation.metrics_answer; macro = equal dataset weight
+
+system                             type          macroEM  macroF1  hotpot   2wiki  musique  abst  supRec
+--------------------------------------------------------------------------------------------------------
+Anchored Cascade (ours)            conditional    0.5144   0.6071  0.7546  0.6595   0.4071   196       -
+Old RECOVER conditional (prior work) always-on      0.4644   0.5567  0.7203  0.5852   0.3647   243       -
+BGE-M3 hybrid + rerank (backbone)  always-on      0.4278   0.5097  0.6861  0.4981   0.3449   302       -
+RECOVER LearnedTraj                always-on      0.3533   0.4279  0.6205  0.4780   0.1853   373  0.7615
+RECOVER LinkedConn LLMRepair       always-on      0.3511   0.4206  0.6114  0.4734   0.1770   378  0.7514
+RECOVER LinkedConn NoRepair        always-on      0.3522   0.4131  0.6017  0.4708   0.1669   386  0.7508
+RECOVER ConnOnly                   always-on      0.3344   0.3926  0.5789  0.4363   0.1626   404  0.7279
+RECOVER BestInternal v7            always-on      0.3233   0.3901  0.5894  0.4327   0.1481   398  0.7403
+
+=== paired stratified bootstrap vs Anchored Cascade (ours) (20,000 replicates, seed 20260923) ===
+  Anchored Cascade (ours) - Old RECOVER conditional (prior work) delta=+0.0503 ci95=[+0.0322, +0.0688]  significant
+  Anchored Cascade (ours) - BGE-M3 hybrid + rerank (backbone) delta=+0.0974 ci95=[+0.0788, +0.1164]  significant
+  Anchored Cascade (ours) - RECOVER LearnedTraj              delta=+0.1791 ci95=[+0.1491, +0.2095]  significant
+  Anchored Cascade (ours) - RECOVER LinkedConn LLMRepair     delta=+0.1865 ci95=[+0.1568, +0.2163]  significant
+  Anchored Cascade (ours) - RECOVER LinkedConn NoRepair      delta=+0.1939 ci95=[+0.1645, +0.2234]  significant
+  Anchored Cascade (ours) - RECOVER ConnOnly                 delta=+0.2145 ci95=[+0.1839, +0.2448]  significant
+  Anchored Cascade (ours) - RECOVER BestInternal v7          delta=+0.2170 ci95=[+0.1866, +0.2473]  significant
+
+=== cost of the conditional branch (per triggered question) ===
+  Anchored Cascade (ours)          triggers covered=  302/302  retrieval calls=0  cross-encoder pairs=10.2  generation calls=3.47  latency=19.9s

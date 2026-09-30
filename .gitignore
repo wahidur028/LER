@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local run outputs (results/ is committed deliberately; runs/ is not)
+runs/
+*.log
+nohup.out
+*.pid
+*.done
+
+# Large artifacts that must never be committed
+*.pt
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+models/
+data/benchmarks/full_validation/
+data/benchmarks/official/*_train*.jsonl
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,73 @@
+{
+  "schema_version": "recover.untouched_cohort.v1",
+  "per_dataset": 500,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "exposure_dir": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/exposure_cascade",
+  "datasets": {
+    "hotpotqa": {
+      "untouched_pool": 6460,
+      "per_seed": 500
+    },
+    "2wiki": {
+      "untouched_pool": 11604,
+      "per_seed": 500
+    },
+    "musique": {
+      "untouched_pool": 1559,
+      "per_seed": 500
+    }
+  },
+  "files": {
+    "reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": {
+      "sha256": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": {
+      "sha256": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl": {
+      "sha256": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": {
+      "sha256": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": {
+      "sha256": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl": {
+      "sha256": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": {
+      "sha256": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": {
+      "sha256": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+      "n": 500
+    },
+    "reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl": {
+      "sha256": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+      "n": 500
+    }
+  },
+  "pairwise_overlap": {
+    "hotpotqa:seed101-seed102": 0,
+    "hotpotqa:seed101-seed103": 0,
+    "hotpotqa:seed102-seed103": 0,
+    "2wiki:seed101-seed102": 0,
+    "2wiki:seed101-seed103": 0,
+    "2wiki:seed102-seed103": 0,
+    "musique:seed101-seed102": 0,
+    "musique:seed101-seed103": 0,
+    "musique:seed102-seed103": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_files": {
+    "2wiki": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+    "hotpotqa": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+    "musique": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl"
+  },
+  "deviation_from_original": "complexity classifier is a zero-shot prompt on the same reader, not the paper's trained T5-large",
+  "gold_used": false,
+  "k_init": 4,
+  "k_step": 2,
+  "max_steps": 4,
+  "method": "adaptive_rag",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "reader": "gemma4:latest",
+  "reranker": "models/hf/bge-reranker-v2-m3-complete",
+  "retriever": "models/hf/bge-m3-safetensors-complete",
+  "role": "Adaptive-RAG re-implementation: zero-shot complexity router over no/one/iterative retrieval",
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "schema_version": "recover.baseline_run_manifest.v1"
+}

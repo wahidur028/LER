@@ -1,0 +1,20 @@
+{
+  "context_mode": "topk",
+  "dataset_files": {
+    "2wiki": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+    "hotpotqa": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+    "musique": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl"
+  },
+  "dense_model_name": "models/hf/bge-m3-safetensors-complete",
+  "gold_used": false,
+  "max_evidence": 2,
+  "ollama_model": "gemma4:latest",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "rerank_candidate_top_k": 20,
+  "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+  "role": "frozen backbone: BGE-M3 hybrid retrieval -> cross-encoder rerank -> AnswerAgent",
+  "root": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER",
+  "schema_version": "recover.backbone_run_manifest.v2",
+  "seed": 42
+}
