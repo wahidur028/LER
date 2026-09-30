@@ -66,7 +66,7 @@ stage-2 local hop completion. Live 94: 43 answered / 32 exact vs 16 / 6; dev300 
   historical set; on held-out both significant). The published walkthrough artifact was corrected.
 * *"Stage-2-only loses nothing and has zero wrong answers"* — true on 94 triggers, did **not**
   replicate at scale (seed42: 0.390 vs 0.366); README and results docs corrected, commit
-  `93faa9b`/`98df597` documents the change. Final design keeps the repair stage only (the separate
+  `3787461` documents the change. Final design keeps the repair stage only (the separate
   re-read pass remained not-significant at double cost on held-out too).
 
 ## Phase 4 — Three-seed development + full baseline table (2026-09-23)
