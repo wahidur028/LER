@@ -150,6 +150,48 @@ question — global search is both expensive and harmful when the defect is loca
 
 ## 5. System architecture and method
 
+**Figure 1 (manuscript figure F2).** How the system works, end to end. Blue is the frozen backbone;
+amber is Local Evidence Repair, entered *only* on the exact abstention sentinel. The repair stage
+touches nothing outside the already-retrieved pool **P** — note the absence of any arrow back to
+retrieval — and evidence only ever grows (**E**₀ ⊆ **E**₁).
+
+```mermaid
+flowchart TD
+    Q(["question q"]) --> S["sparse search (BM25), top-20"]
+    Q --> D["dense search (BGE-M3 hybrid), top-20"]
+    S --> P["pool P: deduplicated candidates (≤20)<br/><i>everything below happens inside P</i>"]
+    D --> P
+    P --> R["cross-encoder rerank ρ(q, d)<br/>(bge-reranker-v2-m3)"]
+    R --> E0["E₀ = top-4 selected evidence"]
+    R -.->|"discarded (mean 10.5 docs)"| C["P ∖ E₀ — retrieved, then dropped"]
+    E0 --> G["reader g(q, E₀) — gemma4, temp 0"]
+    G -->|"a ≠ ⊥ &nbsp; (66.3%)"| A1(["answer a returned <b>unchanged</b><br/>preservation by contract"])
+    subgraph REP["Local Evidence Repair — zero retrieval calls"]
+        direction TB
+        SC["re-score every c ∈ P ∖ E₀ with the <b>same</b> reranker,<br/>new query: ρ(q ⊕ σ(E₀), c)<br/>σ = 220-char snippet of each incumbent doc"]
+        SC --> O["order candidates: title mentioned verbatim<br/>in E₀'s text first, then by score"]
+        O --> E1["E₁ = E₀ ∪ top-k &nbsp;(k = 2, pre-registered)<br/>monotone: E₀ ⊆ E₁, coverage cannot drop"]
+        E1 --> G2["grounded reader g′(q, E₁):<br/>verbatim quote required, string-level<br/>grounding check, one retry, no verify call"]
+    end
+    G -->|"exact NOT_FOUND ⊥ &nbsp; (33.7%)"| SC
+    C --> SC
+    G2 --> A2(["answer, or ⊥ kept"])
+
+    classDef backbone fill:#e8eef7,stroke:#7a93b5,color:#1a2b45;
+    classDef repair fill:#fff3dc,stroke:#d99a2b,color:#4a3000;
+    classDef out fill:#e6f4e8,stroke:#4d9e55,color:#173d1b;
+    class Q,S,D,P,R,E0,G,C backbone;
+    class SC,O,E1,G2 repair;
+    class A1,A2 out;
+    style REP fill:#fffdf4,stroke:#d99a2b,stroke-dasharray:4 3;
+```
+
+Cost printed on the diagram's amber path, per triggered question: **0 retrieval calls**, mean
+**10.5 cross-encoder pairs**, **1–2 generation calls** (≈ 10 s); since only *p*⊥ = 0.337 of
+questions trigger, the expected extra cost per question is ≈ 3.4 s (§5.3, §10). The two green
+terminals carry the two contracts verified at scale: 0 of 4,500 non-abstaining answers changed, and
+0 coverage regressions in 483 triggers.
+
 ### 5.1 Components
 
 | Component | Implementation | Parameters | Role |
@@ -598,7 +640,7 @@ Offline re-scoring of any published table needs no GPU: predictions are committe
 1. **Human half of E5** (two annotators; package ready). 2. Optional but valuable: LER with the
 qwen reader on the open-domain setting (one run) to complete the 2×2 of §11. 3. Manuscript figures:
 (F1) the A/B/C decomposition across the three settings of §11.2 as grouped bars — the thesis in one
-image; (F2) architecture with **E**₀ carried into **E**₁ and zero retrieval arrows; (F3)
+image; (F2) architecture with **E**₀ carried into **E**₁ and zero retrieval arrows — drafted as Figure 1 in §5, needs only re-typesetting; (F3)
 accuracy-vs-tokens scatter with the §10.1 frontier and oracle line; (F4) §9's constraint-lifting
 waterfall. Tables T1–T4 map from §7, §8, §10.1, §12.
 
