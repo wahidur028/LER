@@ -171,7 +171,7 @@ flowchart TD
         SC["re-score every c ∈ P ∖ E₀ with the <b>same</b> reranker,<br/>new query: ρ(q ⊕ σ(E₀), c)<br/>σ = 220-char snippet of each incumbent doc"]
         SC --> O["order candidates: title mentioned verbatim<br/>in E₀'s text first, then by score"]
         O --> E1["E₁ = E₀ ∪ top-k &nbsp;(k = 2, pre-registered)<br/>monotone: E₀ ⊆ E₁, coverage cannot drop"]
-        E1 --> G2["grounded reader g′(q, E₁):<br/>verbatim quote required, string-level<br/>grounding check, one retry, no verify call"]
+        E1 --> G2["grounded re-read g′(q, E₁) — <b>same gemma4</b>,<br/>called again with stricter rules: verbatim quote<br/>required, string-level grounding check,<br/>one retry, no verify call"]
     end
     G -->|"exact NOT_FOUND ⊥ &nbsp; (33.7%)"| SC
     C --> SC
@@ -234,7 +234,8 @@ E₁ ← E₀ ∪ order[1..k]                      # monotone: E₀ ⊆ E₁, k 
 return g′(q, E₁)                           # grounded reader; ⊥ if still unanswerable
 ```
 
-The grounded reader *g′* shows full paragraphs, supplies the heuristic answer type, lists options
+The grounded reader *g′* is not a new model: it is the same served gemma4, invoked a second
+time on the augmented evidence under a stricter prompting contract. It shows full paragraphs, supplies the heuristic answer type, lists options
 named in comparison questions as admissible answers, requires a verbatim supporting quote, and admits
 an answer only if the quote is found in the evidence and the answer string is grounded in it (one
 retry on ⊥; no LLM verification call — §8 shows it harmful).
