@@ -654,8 +654,10 @@ map from §7, §8, §10.1, §12. 4. **Fold in the citation audit**
 (`docs/Citation-verification-and-venue-report.md`, 2026-09-30; verified bibliography in
 `docs/references.bib`): ten related-work additions listed in its §4 (SetR is the closest uncited
 competitor; Du et al. 2025 is the counter-position the §9 finding must engage), and the venue
-recommendation — TOIS (primary), IP&M (backup; double-anonymized **and no public preprint/repo
-before decision**), TKDE if an IEEE venue is required.
+**decision (2026-10-01): ACM Transactions on Information Systems (TOIS)** — chosen over IP&M
+(backup; double-anonymized and no public preprint/repo before decision) and TKDE (the only
+defensible IEEE option). Draft in `acmart` journal format; confirm the APC / ACM Open status of
+the institution before submission.
 
 ## 19. Abstract skeleton (six sentences)
 
