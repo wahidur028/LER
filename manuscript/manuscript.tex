@@ -666,33 +666,51 @@ the top $k$ are appended:
 \begin{equation}\label{eq:augment}
 \E_1 \;=\; \Phi(q,\E_0,\Pool) \;=\; \E_0 \;\cup\; \mathrm{top}_k^{\,\prec}(C).
 \end{equation}
-Algorithm~\ref{alg:ler} states the procedure in full. Note that the \emph{same}
-relevance function $\rho$ is used in (\ref{eq:condscore}) as in (\ref{eq:select});
-\LER{} introduces no additional trained component, and in our instantiation no
-component of the system is fine-tuned at all.
+Algorithm~\ref{alg:ler} states the whole procedure, and it is deliberately short:
+one guard, one scoring pass, one sort, one union, one call to the reader. Each design
+requirement of Section~\ref{sec:requirements} is discharged by a single line.
+Line~2 discharges R1 --- the repair never inspects a committed answer, so it cannot
+perturb one. Line~4 discharges R3 --- the search space is the set of candidates the
+retriever already produced, and no line below it touches an index. Line~10 discharges
+R2 --- the incumbent set enters the union unchanged, so nothing can be removed. Lines~5--9
+are the ranking rule itself: line~6 is the conditional score of
+Eq.~(\ref{eq:condscore}), line~7 the structural indicator of Eq.~(\ref{eq:link}),
+and line~9 their lexicographic combination.
+
+Two properties of the procedure are easier to see here than in the equations. The
+\emph{same} relevance function $\rho$ appears in line~6 as in Eq.~(\ref{eq:select}):
+\LER{} adds no trained component, and in our instantiation nothing in the system is
+fine-tuned at all. And every quantity the algorithm consumes --- the pool, the
+incumbent set, the base answer --- is already computed by the pipeline in the course
+of answering the question, so the operator is a pure post-process that can be bolted
+onto an existing deployment without touching its retrieval or indexing path.
 
 \begin{algorithm}[t]
-\caption{Local Evidence Repair}\label{alg:ler}
+\caption{Local Evidence Repair. On a question the pipeline answered, the procedure
+stops at line~2. On a question it refused, the cost is $|\Pool| - m$ evaluations of
+$\rho$, at most two of $g'$, and \emph{no} retrieval call.}
+\label{alg:ler}
 \begin{algorithmic}[1]
-\Require question $q$; pool $\Pool$; incumbent $\E_0 \subseteq \Pool$; base answer
-$a$; relevance $\rho$; reader $g'$; budget $k$
-\Ensure final answer in $\mathcal{A} \cup \{\abst\}$
-\If{$a \neq \abst$} \State \Return $a$
-   \Comment{R1: committed answers are never seen}
+\Require question $q$; pool $\Pool$; incumbent evidence $\E_0 \subseteq \Pool$;
+         base answer $a$; budget $k$
+\Ensure  an answer, or the refusal $\abst$
+\If{$a \neq \abst$}
+  \State \Return $a$ \Comment{R1: a committed answer is never inspected}
 \EndIf
 \State $C \gets \Pool \setminus \E_0$
-   \Comment{R3: already retrieved, then discarded}
+       \Comment{R3: already retrieved, then discarded}
 \ForAll{$c \in C$}
-  \State $s(c) \gets \rho(q \oplus \sigma(\E_0),\, c)$
-     \Comment{marginal-gain surrogate}
-  \State $\lambda(c) \gets \mathbb{1}[\mathrm{title}(c) \subseteq \mathrm{text}(\E_0)]$
+  \State $s(c) \gets \rho\!\left(q \oplus \sigma(\E_0),\, c\right)$
+         \Comment{score against $q$ \emph{and} the evidence}
+  \State $\lambda(c) \gets 1$ if $\mathrm{title}(c)$ occurs in $\mathrm{text}(\E_0)$,
+         else $0$
 \EndFor
-\State $L \gets \textsc{SortDesc}(\{c : \lambda(c)=1\},\, s)$
-\State $U \gets \textsc{SortDesc}(\{c : \lambda(c)=0\},\, s)$
-\State $\E_1 \gets \E_0 \cup \textsc{First}(L \,\Vert\, U,\, k)$
-   \Comment{R2: union only}
+\State sort $C$ by the key $\bigl(\lambda(c),\, s(c)\bigr)$, descending
+       \Comment{linked candidates first}
+\State $\E_1 \gets \E_0 \cup \{\text{first } k \text{ of } C\}$
+       \Comment{R2: union only, so $\E_0 \subseteq \E_1$}
 \State \Return $g'(q, \E_1)$
-   \Comment{$\abst$ if still unanswerable}
+       \Comment{same reader; $\abst$ if still unanswerable}
 \end{algorithmic}
 \end{algorithm}
 

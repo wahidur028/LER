@@ -6,6 +6,11 @@
 | `supplementary.tex` | implementation constants, protocol detail, full tables (S1–S6), artifact-to-table trace. |
 | `references.bib` | 117 entries, every one verified against the real paper (see `../Citation-verification-and-venue-report.md`). |
 
+Algorithm 1 (§IV-A) is the method in 11 numbered lines, set with
+`algorithm` + `algpseudocode`. The prose around it cites those line numbers
+(2, 4, 5–9, 10), so if you edit the pseudocode, re-check that the numbering still
+matches — `\EndIf` and `\EndFor` each consume a line number.
+
 Figure 1 is drawn inline with TikZ (`\usetikzlibrary{arrows.meta}` — present on
 Overleaf, absent from older TeX Live installs). Do not rename the `term` node style
 to `out`: `out` is a reserved TikZ key and silently breaks the picture.
