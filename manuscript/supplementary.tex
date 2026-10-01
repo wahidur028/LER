@@ -71,9 +71,9 @@ $\approx$2{,}530\,MiB, reader $\approx$5{,}331\,MiB at the served window.
 
 \subsection{Constants}
 
-The digest $\sigma(\E_0)$ of Eq.~(6) concatenates the first 220 characters of each
+The digest $\sigma(\E_0)$ of Eq.~(5) concatenates the first 220 characters of each
 incumbent document, in rank order, after the question. The selection size is $m = 4$
-and the repair budget $k = 2$. The link predicate of Eq.~(7) tests for a verbatim,
+and the repair budget $k = 2$. The link predicate of Eq.~(6) tests for a verbatim,
 case-insensitive occurrence of the candidate's title string in the concatenated text
 of $\E_0$. The grounded reader is allowed one retry when it returns $\abst$ on its
 first call, and performs no verification call. All constants were fixed on
@@ -292,19 +292,19 @@ Result & Runner / driver & Predictions \\
 \midrule
 Exposure registry & \texttt{build\_exposure.py} & \texttt{results/heldout/exposure\_cascade/} \\
 Cohorts & \texttt{build\_test\_cohort.py} & \texttt{results/heldout/cohorts/seed10*/} \\
-Main (Tab.~II) & \texttt{backbone\_runner.py}, & \texttt{results/heldout/seed10*/} \\
+Main (Tab.~III) & \texttt{backbone\_runner.py}, & \texttt{results/heldout/seed10*/} \\
  & \texttt{cascade\_runner.py} & \texttt{\{backbone,main\_stage2\}/} \\
-Ablations (Tab.~IV) & \texttt{cascade\_runner.py} flags & \texttt{results/heldout/ablations/} \\
-Baselines (Tab.~V) & \texttt{exp\_e4\_baselines.py} & \texttt{results/experiments/e4\_*/} \\
+Ablations (Tab.~V) & \texttt{cascade\_runner.py} flags & \texttt{results/heldout/ablations/} \\
+Baselines (Tab.~VI) & \texttt{exp\_e4\_baselines.py} & \texttt{results/experiments/e4\_*/} \\
 Second reader & driver \S E2 & \texttt{results/experiments/e2\_*\_qwen/} \\
-Open domain (Tab.~VI) & \texttt{opendomain\_runner.py} & \texttt{results/experiments/e3\_*/} \\
+Open domain (Tab.~VII) & \texttt{opendomain\_runner.py} & \texttt{results/experiments/e3\_*/} \\
 Judge audit & \texttt{exp\_e5\_judge.py} & \texttt{results/experiments/e5\_judge/} \\
 $k$ replication & driver \S E6 & \texttt{results/experiments/e6\_k*\_seed102/} \\
 Adaptive budget & \texttt{--k-adaptive} & \texttt{results/experiments/e7\_*/} \\
-Context budget (Tab.~S3) & \texttt{exp\_e1\_efficiency.sh} & \texttt{results/exp\_e1\_efficiency/} \\
-Constraints (Tab.~S4) & \texttt{exp\_e9\_why\_context\_fails.sh} & \texttt{results/exp\_e9\_*/} \\
-Cost (Tab.~VII) & \texttt{score\_e11\_aggregate\_cost.py} & \texttt{results/exp\_e10\_*,e11\_*/} \\
-Resources (Tab.~S5) & \texttt{profile\_resources.py} & \texttt{results/exp\_e12\_resources/} \\
+Context budget (Tab.~S2) & \texttt{exp\_e1\_efficiency.sh} & \texttt{results/exp\_e1\_efficiency/} \\
+Constraints (Tab.~S3) & \texttt{exp\_e9\_why\_context\_fails.sh} & \texttt{results/exp\_e9\_*/} \\
+Cost (Tab.~VIII) & \texttt{score\_e11\_aggregate\_cost.py} & \texttt{results/exp\_e10\_*,e11\_*/} \\
+Resources (Tab.~S4) & \texttt{profile\_resources.py} & \texttt{results/exp\_e12\_resources/} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -318,7 +318,6 @@ SQuAD-style normalization, with MuSiQue scored best-over-aliases.
 camera-ready. The release contains every prediction row, run manifest, scorer and
 figure script, so all tables in both documents regenerate offline without any model.}
 
-\bibliographystyle{IEEEtran}
-\bibliography{references}
+% No citations in the supplement; the bibliography lives in the main paper.
 
 \end{document}

@@ -74,7 +74,7 @@ macro $F_1$ from 0.497 to 0.614 ($+0.118$; every 95\% CI excludes zero), elimina
 41\% of abstentions, changes none of the 2{,}983 committed answers, and transfers to
 a second reader family. Under matched retriever and reader it exceeds
 re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$ macro $F_1$ at
-less than half their token cost. A second finding is reported with equal weight: the
+roughly half their token cost and latency. A second finding is reported with equal weight: the
 apparent failure of long-context prompting in this pipeline is an implementation
 artifact of the reading stage rather than a limitation of the model, and once
 removed, a 16-document context matches \LER{} on accuracy while costing 16\% more
@@ -159,7 +159,7 @@ interval excluding zero, eliminates 41\% of abstentions, and changes none of the
 development data before the cohorts were drawn was $+0.112$. It transfers to a second
 reader family of a different architecture, and under a matched retriever, reader and
 pool it exceeds re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$
-macro $F_1$ at less than half their token cost and latency.
+macro $F_1$ at roughly half their token cost and latency.
 
 A second finding emerged while testing the obvious alternative --- simply reading more
 documents --- and we report it with equal weight, because it corrects a conclusion
@@ -259,8 +259,9 @@ learning to emit search calls during reasoning
 \cite{song2025r1searcher}, Search-o1 embeds an agentic search loop inside a reasoning
 model \cite{li2025searcho1}, and CoRAG learns to retrieve along a chain
 \cite{wang2025corag}. A parallel line attacks the resulting cost: FrugalRAG fine-tunes
-for fewer hops \cite{java2026frugalrag}, while EfficientRAG and STEC compress what each
-round contributes \cite{zhuang2024efficientrag,li2026stec}. Every member of this family
+for fewer hops \cite{java2026frugalrag}, while EfficientRAG replaces the per-round LLM call with
+lightweight models \cite{zhuang2024efficientrag} and STEC compresses the evidence each
+round contributes \cite{li2026stec}. Every member of this family
 spends retrieval on every question, and every one answers an insufficient evidence set
 by widening the search. Our measurement indicates that, where first-stage recall is
 high, those rounds are spent re-finding material the pipeline had already fetched and
@@ -332,7 +333,7 @@ well established in multi-hop retrieval. MDR encodes the question together with 
 first passage to retrieve the second \cite{xiong2021mdr}; FE2H selects the second
 document conditioned on the first \cite{li2023fe2h}; Beam Retrieval maintains an
 end-to-end beam over evidence chains \cite{zhang2024beamretrieval} and BeamAggR
-aggregates over such beams \cite{chu2024beamaggr}; KiRAG assembles knowledge
+applies beam-style aggregation to multi-source reasoning \cite{chu2024beamaggr}; KiRAG assembles knowledge
 iteratively \cite{fang2025kirag}; BridgeRAG makes bridge conditioning training-free
 \cite{bacellar2026bridgerag}. The structural cue is equally established: HGN,
 PathRetriever and HopRetriever follow hyperlinks out of first-hop passages
@@ -519,7 +520,7 @@ ranked \emph{last of six} candidates under $\rho(q,\cdot)$, below five distracto
 that merely echoed the question's wording.
 
 The deeper statement is about the objective rather than the scorer. Downstream
-utility is a property of the evidence \emph{set}: with $u(\E) = \mathbb{1}[\Gold
+utility is a property of the evidence \emph{set}: with $u(\E) = \mathbf{1}[\Gold
 \subseteq \E]$, the gold documents are \emph{complementary},
 \begin{equation}\label{eq:complement}
 u(\{d_1,d_2\}) - u(\{d_1\}) \;>\; u(\{d_2\}) - u(\emptyset) \;=\; 0 ,
@@ -658,7 +659,7 @@ s(c) \;=\; \rho\!\left(q \oplus \sigma(\E_0),\; c\right), \qquad c \in C,
 \end{equation}
 with $\oplus$ string concatenation, and the \emph{structural link indicator}
 \begin{equation}\label{eq:link}
-\lambda(c) \;=\; \mathbb{1}\!\left[\,\mathrm{title}(c) \text{ occurs verbatim in }
+\lambda(c) \;=\; \mathbf{1}\!\left[\,\mathrm{title}(c) \text{ occurs verbatim in }
 \mathrm{text}(\E_0)\,\right].
 \end{equation}
 Candidates are ordered by the lexicographic key $(\lambda(c), s(c))$, descending, and
@@ -837,8 +838,8 @@ questions along hyperlinks \cite{yang2018hotpotqa}; 2WikiMultihopQA composes hop
 Wikidata triples under the constraint that the first passage mention the bridge
 entity \cite{ho2020twowikimultihopqa}; MuSiQue is composed by a different procedure
 \cite{trivedi2022musique} and, as Section~\ref{sec:res-general} shows, the link
-contributes almost nothing there. Exploiting dataset construction has been criticized
-as a design bias \cite{mavi2024multihop}; we therefore ablate the signal explicitly
+contributes almost nothing there. Exploiting such construction artifacts has been criticized, for
+HotpotQA in particular, as a design bias \cite{mavi2024multihop}; we therefore ablate the signal explicitly
 rather than fold it into the scorer.
 
 The two are combined \emph{lexicographically} rather than by a weighted sum. A
@@ -1081,8 +1082,8 @@ re-read only, no repair & 53 & 0.1177 & 1.88 & 0.302\\
 \end{tabular}
 \end{table}
 
-\emph{The ranking signals.} Over the plain reranker (0.2683), the link alone adds
-$+0.121$, evidence conditioning alone adds $+0.088$, and the two together add
+\emph{The ranking signals.} Starting from the plain reranker (0.2683), adding the link prior gives
+$+0.121$, adding evidence conditioning gives $+0.088$, and adding both gives
 $+0.125$. Both are individually significant, and they are substantially
 \emph{redundant}: they identify overlapping sets of bridge documents, which is what
 Section~\ref{sec:signals} predicts of a semantic and a symbolic view of the same
@@ -1124,22 +1125,22 @@ pool on a common 300-question set, so that differences reflect the policy alone.
 \caption{Matched comparison: same retriever, same reader, same pool, 300 questions.}
 \label{tab:baselines}
 \centering\small
-\begin{tabular}{@{}lrrrrrr@{}}
+\begin{tabular}{@{}lrrrrrrr@{}}
 \toprule
-System & $F_1$ & EM & Abst. & Tok./q & Gen./q & Retr./q \\
+System & $F_1$ & EM & Abst. & Tok./q & Gen./q & Retr./q & Lat. \\
 \midrule
-IRCoT \cite{trivedi2023ircot} & 0.4528 & 0.3867 & 0.37 & 5218 & 4.18 & 6.19\\
-Adaptive-RAG \cite{jeong2024adaptiverag} & 0.4841 & 0.4133 & 0.35 & 4317 & 4.08 & 4.55\\
-Backbone (ours) & 0.5284 & 0.4533 & 0.30 & 1605 & 1.29 & 2.00\\
+IRCoT \cite{trivedi2023ircot} & 0.4528 & 0.3867 & 0.37 & 5218 & 4.18 & 6.19 & 19.0\,s\\
+Adaptive-RAG \cite{jeong2024adaptiverag} & 0.4841 & 0.4133 & 0.35 & 4317 & 4.08 & 4.55 & 17.8\,s\\
+Backbone (ours) & 0.5284 & 0.4533 & 0.30 & 1605 & 1.29 & 2.00 & 5.9\,s\\
 \textbf{Backbone $+$ \LER{}} & \textbf{0.6230} & \textbf{0.5367} & \textbf{0.18}
-  & 2417 & 1.77 & 2.00\\
+  & 2417 & 1.77 & 2.00 & 8.9\,s\\
 \bottomrule
 \end{tabular}
 \end{table}
 
 Paired deltas are $+0.1702$ [0.121, 0.221] over IRCoT and $+0.1390$ [0.096, 0.184]
-over Adaptive-RAG, obtained at less than half the tokens and half the latency of
-either. Two observations deserve emphasis for their own sake. First, a plain
+over Adaptive-RAG, obtained at 46\% and 56\% of their respective token cost and
+47\% and 50\% of their latency. Two observations deserve emphasis for their own sake. First, a plain
 retrieve--rerank--read backbone already outperforms both iterative policies under
 matched conditions, which is a reminder that reported gains for retrieval policies
 can be confounded by differences in the underlying stack. Second, the iterative
@@ -1150,8 +1151,8 @@ Section~\ref{sec:res-taxonomy} shows to be empty in this setting.
 
 \emph{A second reader family.} Replacing the reader with Qwen3-30B-A3B on cohort~3
 raises the base pipeline to 0.5701 and \LER{} to 0.6797, a gain of $+0.1096$ [0.094,
-0.125] --- statistically indistinguishable from the $+0.104$ obtained with the smaller
-reader on the same cohort. The stronger reader abstains less (21.5\% versus 33.7\%),
+0.125], against $+0.126$ [0.111, 0.142] for the smaller reader on the same cohort; the
+two intervals overlap. The stronger reader abstains less (21.5\% versus 33.7\%),
 so fewer questions are eligible, yet the gain per eligible question persists, and
 again no committed answer changed. The effect is a property of the pipeline's
 selection stage, not of one model's idiosyncrasies.
@@ -1420,7 +1421,7 @@ changed on 4{,}500 held-out questions, and evidence coverage never decreased. Ac
 three disjoint cohorts the method adds $+0.118$ macro $F_1$, removes 41\% of
 abstentions, replicates a development estimate made before the cohorts were drawn,
 transfers to a second reader family, and under matched conditions exceeds
-re-implementations of two published adaptive policies at less than half their cost.
+re-implementations of two published adaptive policies at roughly half their cost.
 
 Two results bound and qualify that one. The scope is governed by a measurable
 quantity: a pool-confined repair can reach only the share of abstentions whose

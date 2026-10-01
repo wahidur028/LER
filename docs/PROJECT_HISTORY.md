@@ -148,6 +148,9 @@ replicate; k=2 stays the headline.
 | "Cannot reach LER by enlarging the prompt" | pipeline-cap artifact | E9/E10; report §9–§10 |
 | First E5 judge output; first E11a benchmark | invalid runs, discarded | reruns in `reports/experiments/e5_judge/`, `exp_e11_cost_profile/` |
 | k=4 as the better default | not confirmed on seed102 | report §8.3 |
+| Second-reader comparator "gemma4 +0.104 on the same cohort" (§11.1) | wrong cohort's number; seed103 gemma is +0.126 | manuscript verification 2026-10-01; report §11.1 |
+| "<½ tokens and <½ latency" vs IRCoT/Adaptive-RAG (§1, §12, claim 6) | false for Adaptive-RAG tokens (56%); now "roughly half" with exact ratios | same |
+| C1 "on 1,517 held-out abstentions" | taxonomy measured on one cohort's 483 | report §2 |
 
 ## Chronology of compute
 

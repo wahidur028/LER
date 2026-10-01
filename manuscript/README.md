@@ -80,3 +80,35 @@ load-bearing for a claim made elsewhere in the paper.
    multi-stage data-system defect with formal operator properties and a cost model;
    that framing should be checked for consistency once more before submission, and
    ACM TOIS remains the better-matched fallback.
+
+## Verification log
+
+**2026-10-01 — full pass over both documents.** Every one of the 256 numeric tokens in
+the paper and supplement was swept mechanically against `../TECHNICAL_REPORT.md` and
+the raw result JSON; all trace. Three substantive errors were found — all originated in
+the technical report and had been inherited by the paper — and are now corrected in
+both, with entries in `../PROJECT_HISTORY.md`'s corrections index:
+
+1. **§VI-E second-reader comparator.** The report compared qwen's gain to "gemma4's
+   +0.104 on the same cohort"; +0.104 is cohort 1's figure. The qwen run was on
+   cohort 3 (verified from `run_manifest.json`), where gemma gives +0.126 [0.111, 0.142]
+   against qwen's +0.110 [0.094, 0.125]. The intervals overlap; the paper now says so
+   and quotes the right number.
+2. **"Less than half the tokens" vs IRCoT and Adaptive-RAG** (abstract, §I, §VI-D,
+   §VIII, report claim 6). False for Adaptive-RAG: 2,417 / 4,317 = 0.56. Now "roughly
+   half", with the exact ratios (46% / 56% tokens, 47% / 50% latency) stated in §VI-D
+   and a latency column added to Table VI so the claim is checkable from the table.
+3. **Human-audit sample size.** The report said 150; the prepared package holds 141
+   (150 were requested, 141 were drawn). Supplement and report now agree on 141.
+
+Also fixed: the supplement's hardcoded references to main-paper tables had drifted by
+one after Table I was added (main results = Table III, ablations = V, baselines = VI,
+open domain = VII, cost = VIII) and to equations (conditioned score = Eq. 5, link =
+Eq. 6) — **these cannot be `\ref`-ed across documents, so re-check them whenever a table
+or numbered equation is added**; `\mathbb{1}` (not an amssymb glyph) → `\mathbf{1}`;
+the ablation prose now says "adding the link to the plain reranker" (0.389) so it
+cannot be confused with the link-only row (0.331); two related-work mechanism
+descriptions (EfficientRAG, BeamAggR) tightened to what the papers actually do; the
+"design bias" remark scoped to HotpotQA as the audit requires; the supplement's empty
+bibliography removed. Claims-register sweep: no "first", "state-of-the-art", "novel",
+"untouched" or general-superiority wording anywhere in the paper.

@@ -63,7 +63,8 @@ developing the method, LER raises macro F1 from 0.497 to 0.614 (mean **+0.118**,
 excluding zero), converts 41% of abstentions into answers of which 75.5% are exactly correct and
 85.3% are judged correct by an independent model, and changes zero non-abstaining answers. Under the
 same retriever and reader it outperforms re-implemented IRCoT by +0.170 and Adaptive-RAG by +0.139
-macro F1 at less than half their token cost and latency.
+macro F1 at roughly half their token cost and latency (46–56% of their tokens, 47–50% of their
+latency).
 
 A second, unplanned finding emerged and is reported with equal weight. The apparent failure of
 long-context prompting in this system — accuracy collapsing when the whole pool is shown to the
@@ -465,7 +466,8 @@ model — 30.5B total but ≈3.3B active parameters per token (Ollama architectu
 The manuscript must say so wherever it stands beside dense readers.*
 
 Backbone 0.5701 → LER **0.6797**, Δ = **+0.1096 [0.0942, 0.1249]** — statistically indistinguishable
-from gemma4's +0.104 on the same cohort. The abstention rate falls to 21.5% (322 triggers) with the
+from gemma4's **+0.1262 [0.1108, 0.1421]** on the same cohort (seed103; the intervals overlap —
+an earlier version of this sentence wrongly quoted seed101's +0.104 here). The abstention rate falls to 21.5% (322 triggers) with the
 larger reader, and the gain survives. Zero answers changed. The finding is about the problem, not one
 model's quirks.
 
@@ -514,7 +516,8 @@ checkpoint), which routed 100% of this multi-hop subset to iterative retrieval.
 | **backbone + LER (ours)** | **0.6230** | **0.5367** | **0.18** | 2,417 | 1.77 | 2.00 | 8.9 s |
 
 Paired deltas: ours − IRCoT **+0.1702 [0.121, 0.221]**; ours − Adaptive-RAG **+0.1390 [0.096, 0.184]**.
-Ours is more accurate at less than half the tokens and half the latency of either. A strong
+Ours is more accurate at 46% / 56% of their tokens (IRCoT / Adaptive-RAG) and 47% / 50% of their
+latency — "roughly half", not "less than half": 2,417 / 4,317 = 0.56. A strong
 retrieve-rerank-read backbone alone already beats both under matched conditions, which itself is
 worth a sentence.
 
@@ -535,8 +538,8 @@ All 184 admitted recovery answers (seed101) were judged by an **independent mode
 
 Half of the benchmark's "errors" are alias/wording artifacts ("1986 to 2013" vs "from 1986 to
 2013"), so the real error rate among admitted answers is ≈5.4%, not 10.9%. Report the judge column
-alongside EM. **Outstanding:** the two-annotator human audit — blinded sheets for 150 stratified
-items, instructions and a κ-scoring script are prepared (`reports/experiments/e5_judge/
+alongside EM. **Outstanding:** the two-annotator human audit — blinded sheets for 141 stratified
+items (150 requested; 141 delivered by the stratified draw), instructions and a κ-scoring script are prepared (`reports/experiments/e5_judge/
 human_annotation/`) and must be completed by people before submission; the paper reports it as
 pending until then.
 
@@ -586,8 +589,9 @@ trigger-population evaluation against matched controls and an oracle.
    question.
 5. 88.9% of the oracle ceiling at the pre-registered k=2 (97.4% at k=4, not significant on the
    replication seed).
-6. Beats matched re-implementations of IRCoT (+0.170) and Adaptive-RAG (+0.139) at <½ tokens and
-   <½ latency.
+6. Beats matched re-implementations of IRCoT (+0.170) and Adaptive-RAG (+0.139) at roughly half
+   their tokens (46% / 56%) and latency (47% / 50%). Do not write "less than half" — it is false
+   for Adaptive-RAG's tokens.
 7. Gain replicates on a second reader family (+0.110 with qwen3:30b).
 8. The long-context collapse is a pipeline artifact (+0.292 recovered by removing three
    implementation constraints; window sweep flat; no position effect).
