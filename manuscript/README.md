@@ -6,6 +6,10 @@
 | `supplementary.tex` | implementation constants, protocol detail, full tables (S1–S6), artifact-to-table trace. |
 | `references.bib` | 117 entries, every one verified against the real paper (see `../Citation-verification-and-venue-report.md`). |
 
+Figure 1 is drawn inline with TikZ (`\usetikzlibrary{arrows.meta}` — present on
+Overleaf, absent from older TeX Live installs). Do not rename the `term` node style
+to `out`: `out` is a reserved TikZ key and silently breaks the picture.
+
 ## Building
 
 `IEEEtran.cls` is not installed on the lab server and CTAN is unreachable from it, so
@@ -19,8 +23,8 @@ BibTeX. Both files were syntax-checked locally against a stubbed class: 0 errors
 TKDE regular papers are **14 pages including references**; beyond that, overlength
 charges apply per page.
 
-Current content: ~9,500 words of body text, 8 tables, 1 algorithm, 71 references.
-Estimated at **13.9–15.2 pages** in IEEEtran — the spread depends on how the class
+Current content: ~9,600 words of body text, 8 tables, 1 algorithm, 1 full-width
+TikZ figure, 71 references. Estimated at **14.3–15.6 pages** in IEEEtran — the spread depends on how the class
 sets the tables, so the real number is only knowable from the first Overleaf
 compile. Check it there before doing any cutting.
 
@@ -58,9 +62,11 @@ load-bearing for a claim made elsewhere in the paper.
 1. **Author block, affiliations, acknowledgments, funding** — deliberately blank.
 2. **The two-annotator human audit.** §VI-F reports it as pending; when the sheets
    come back, replace that sentence with the agreement statistics.
-3. **Figures.** F1, F3 and F4 exist as PDFs in `../figures/` but are not yet
-   `\includegraphics`-ed; F2 (architecture) must be re-typeset from the Mermaid
-   diagram in `../TECHNICAL_REPORT.md` §5. Decide placement against the page budget.
+3. **Figures.** Figure 1 (the block diagram, formerly F2) is **done**: drawn inline
+   in TikZ at the head of §IV, so it needs no external file and scales with the
+   class. F1, F3 and F4 exist as PDFs in `../figures/` but are not yet
+   `\includegraphics`-ed — decide their placement against the page budget, since
+   each full-width figure costs roughly 0.4 pp.
 4. **Repository URL / archival DOI** in the supplement's availability paragraph.
    TKDE permits preprints, so the GitHub repos may stay public.
 5. **One read-through for venue fit.** The citation audit rated TKDE a *possible*

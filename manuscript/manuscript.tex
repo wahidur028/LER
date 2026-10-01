@@ -21,6 +21,8 @@
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
 \usepackage{algorithm}
 \usepackage{algpseudocode}
 \usepackage{url}
@@ -435,6 +437,8 @@ highest,
 a selection rule we will return to, because the form of the objective in
 (\ref{eq:select}) is the origin of the failure this paper repairs.
 
+The composition is drawn in the upper half of Fig.~\ref{fig:framework}.
+
 \emph{Reading} $g$ maps the question and the selected evidence to an answer or to an
 explicit refusal,
 \begin{equation}
@@ -565,6 +569,70 @@ scales with the failure rate rather than with traffic.
 It is defined entirely by the formulation above: R1 fixes its trigger, R2 fixes its
 set algebra, R3 fixes its search space, and the complementarity argument of
 Section~\ref{sec:bridge-gap} fixes its scoring function.
+Figure~\ref{fig:framework} shows the whole system; the statements that follow name
+the parts of it that are guaranteed rather than merely observed.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,
+ box/.style={draw,rounded corners=1pt,align=center,minimum height=12mm,text width=25mm,inner sep=3pt},
+ rep/.style={draw,rounded corners=1pt,align=center,minimum height=12mm,text width=25mm,inner sep=3pt,fill=black!5},
+ term/.style={draw,align=center,minimum height=12mm,text width=25mm,inner sep=3pt},
+ lab/.style={font=\scriptsize,fill=white,inner sep=1.5pt},
+ flow/.style={->,semithick},
+ trig/.style={->,semithick,densely dashed}]
+
+%---------------- (a) the pipeline we do not modify ----------------
+\node[anchor=west,font=\small\bfseries] at (-2.0,1.15)
+ {(a) Frozen pipeline, unchanged by this work};
+\node[box]  (q)    at (0,0)    {Question $q$};
+\node[box]  (ret)  at (3.4,0)  {Hybrid retrieval\\pool $\Pool$, $\le 20$ docs};
+\node[box]  (sel)  at (6.8,0)  {Rerank $\rho(q,d)$\\select $\E_0 =$ top-4};
+\node[box]  (read) at (10.2,0) {Reader\\$g(q,\E_0)$};
+\node[term] (ans)  at (13.6,0) {Answer $a$\\\emph{unchanged}};
+\draw[flow] (q)--(ret);
+\draw[flow] (ret)--(sel);
+\draw[flow] (sel)--(read);
+\draw[flow] (read)--node[lab]{$a \neq \abst$}(ans);
+
+%---------------- (b) the repair ----------------
+\node[anchor=west,font=\small\bfseries] at (-1.45,-1.85)
+ {(b) Local Evidence Repair: fires only on $\abst$};
+\node[rep]  (cand)   at (0,-2.95)    {Discarded candidates\\$C = \Pool \setminus \E_0$};
+\node[rep]  (score)  at (3.4,-2.95)  {Re-score on $q \oplus \sigma(\E_0)$\\order by $(\lambda,s)$};
+\node[rep]  (e1)     at (6.8,-2.95)  {$\E_1 = \E_0 \cup \mathrm{top}_k$\\\emph{add only}, $k=2$};
+\node[rep]  (reread) at (10.2,-2.95) {Grounded re-read\\$g'(q,\E_1)$, \emph{same reader}};
+\node[term] (out2)   at (13.6,-2.95) {Answer,\\or $\abst$ kept};
+\draw[flow] (cand)--(score);
+\draw[flow] (score)--(e1);
+\draw[flow] (e1)--(reread);
+\draw[flow] (reread)--(out2);
+
+%---------------- the only two things that cross between the panels ----------------
+% the emitted refusal, and nothing else, starts the repair
+\draw[trig] (read.south) -- node[lab,pos=0.55]{$a = \abst$} (10.2,-1.25)
+            -- (-2.0,-1.25) -- (-2.0,-2.95) -- (cand.west);
+% the incumbent evidence is carried forward unchanged (white gap marks the crossing)
+\draw[white,line width=2.4pt] (sel.south)--(e1.north);
+\draw[trig] (sel.south)--node[lab,pos=0.30]{$\E_0$ kept}(e1.north);
+\end{tikzpicture}
+\caption{The pipeline and the repair. Solid arrows are the ordinary data path; the two
+dashed arrows are the only things that cross from (a) into (b). Panel (b) runs
+\emph{only} when the reader emits the abstention sentinel $\abst$: a committed answer
+leaves along the top row and is never seen by the repair, which is
+Proposition~\ref{prop:preserve}. The repair draws its material from $C$, the
+candidates the retriever had already fetched and the reranker had discarded, so no
+arrow returns to retrieval and $\E_1 \subseteq \Pool$ throughout
+(Proposition~\ref{prop:retrievalfree}). Evidence is only ever added --- $\E_0$ is
+carried into $\E_1$ unchanged --- so coverage cannot fall
+(Proposition~\ref{prop:monotone}). The re-read uses the \emph{same} reader under a
+stricter output contract, not a second model. The ranking key $(\lambda,s)$ places
+candidates whose title occurs verbatim in $\E_0$ ahead of the rest and orders within
+each group by the evidence-conditioned score of Eq.~(\ref{eq:condscore}); the full
+procedure is Algorithm~\ref{alg:ler}.}
+\label{fig:framework}
+\end{figure*}
+
 
 \subsection{The operator}
 
