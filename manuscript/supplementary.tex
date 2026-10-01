@@ -1,0 +1,324 @@
+%==============================================================================
+%  Supplementary material for
+%  "The Missing Evidence Is Already Retrieved"   (TKDE submission)
+%  Everything here is deliberately excluded from the main paper: implementation
+%  constants, protocol detail, full tables, and the artifact-to-table trace.
+%==============================================================================
+\documentclass[10pt,journal,compsoc]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\newcommand{\abst}{\perp}
+\newcommand{\E}{\mathbf{E}}
+\newcommand{\Pool}{\mathbf{P}}
+\newcommand{\Gold}{\mathbf{G}}
+\newcommand{\LER}{\textsc{LER}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\begin{document}
+
+\title{Supplementary Material\\
+\large The Missing Evidence Is Already Retrieved: Local Repair of False
+Abstention in Multi-Hop Retrieval-Augmented Generation}
+\author{}
+\maketitle
+
+\noindent Section numbers of the main paper are referenced as ``Sec.~III'' etc.
+All artifacts named here are released; Section~\ref{sup:trace} maps every table in
+both documents to the script and prediction file that produced it.
+
+%==============================================================================
+\section{Implementation}\label{sup:impl}
+%==============================================================================
+
+\subsection{Components and versions}
+
+\begin{table}[h]
+\caption{Frozen components. No component is fine-tuned in this work; every
+checkpoint is public.}
+\label{tab:components}
+\centering\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Role & Checkpoint & Params \\
+\midrule
+Sparse retrieval & BM25 over the pool & --- \\
+Dense retrieval & \texttt{BAAI/bge-m3}, hybrid $\alpha = 0.5$ & 568\,M \\
+Relevance $\rho$ & \texttt{BAAI/bge-reranker-v2-m3}, max len 512 & 568\,M \\
+Reader $g, g'$ & \texttt{gemma4:latest} = Gemma~4~E4B, Q4\_K\_M & 8.0\,B \\
+Second reader & \texttt{qwen3:30b} = Qwen3-30B-A3B (MoE) & 30.5\,B / 3.3\,B act. \\
+Judge & \texttt{qwen3:30b} (independent family) & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Decoding is deterministic: temperature 0, top-$p$ 1, top-$k$ 1, fixed seed, served
+window 32{,}768 tokens. Software: Python 3.10.19, torch 2.5.1 (CUDA),
+transformers 5.7.0, Ollama 0.34.2. Hardware: one NVIDIA A100-SXM4-40GB. Steady-state
+GPU residency: dense retriever $\approx$2{,}434\,MiB, cross-encoder
+$\approx$2{,}530\,MiB, reader $\approx$5{,}331\,MiB at the served window.
+
+\subsection{Constants}
+
+The digest $\sigma(\E_0)$ of Eq.~(6) concatenates the first 220 characters of each
+incumbent document, in rank order, after the question. The selection size is $m = 4$
+and the repair budget $k = 2$. The link predicate of Eq.~(7) tests for a verbatim,
+case-insensitive occurrence of the candidate's title string in the concatenated text
+of $\E_0$. The grounded reader is allowed one retry when it returns $\abst$ on its
+first call, and performs no verification call. All constants were fixed on
+development data before the held-out cohorts were drawn.
+
+\subsection{The re-reading contract}
+
+$g'$ differs from $g$ in the output contract, not the model or its weights. It (i)
+presents full paragraphs rather than sentence-filtered excerpts, (ii) supplies the
+heuristically determined answer type, (iii) for comparison questions enumerates the
+entities named in the question as admissible answers, and (iv) requires a verbatim
+supporting quotation. An answer is admitted only if the quotation is located in
+$\E_1$ and the answer string is grounded in that quotation; otherwise the output is
+$\abst$. The grounding predicate can only convert an answer to $\abst$: it never
+rewrites answer content.
+
+\subsection{What was inherited unchanged}
+
+The prompt formatter, candidate-answer extraction and abstention parser come
+unchanged from the archived pipeline this work builds on. This matters for
+Sec.~VI-G: the eight-document cap, the sentence filter and the 45-span
+candidate list that produced the apparent context ceiling are all properties of that
+inherited reading stage, not of the method or of the model.
+
+%==============================================================================
+\section{Protocol detail}\label{sup:protocol}
+%==============================================================================
+
+\subsection{Exposure registry and cohort construction}
+
+\textbf{Step 1.} Scan every artifact produced while developing or evaluating this
+method --- 140 files: run outputs, diagnostics, notebooks, logs --- for strings
+matching the identifier grammar of each benchmark.
+
+\textbf{Step 2.} Validate each match against the dataset's true identifier universe,
+discarding coincidental matches. Two implementation hazards are worth recording
+because both silently produced empty registries before being caught: POSIX extended
+regular expressions do not support non-capturing groups, and Python's alternation is
+first-match, so identifier patterns must be ordered longest-first. The scanner now
+refuses to emit a registry when files known to contain identifiers yield none.
+
+\textbf{Step 3.} Exclude all matched questions: 945 (HotpotQA), 972 (2Wiki), 858
+(MuSiQue).
+
+\textbf{Step 4.} Draw three pairwise-disjoint cohorts of 500 questions per dataset
+under fixed seeds; verify pairwise overlap is zero; freeze with SHA-256.
+
+\subsection{Exposure disclosure in full}\label{sup:disclosure}
+
+A second, deliberately broader scan over the entire project history (6{,}987 files)
+found that 100\% of all three development sets appear somewhere in that history. The
+cause is a \emph{prior} system, superseded by this work, whose support-unit model was
+trained on splits carved from the full development sets. The method evaluated in this
+paper uses no component trained on benchmark data of any kind. The disclosure we make,
+and the only form of it that is accurate, is: \emph{test questions are disjoint from
+everything used to develop, tune or evaluate the proposed method; they are not
+disjoint from data used to train a component of the prior baseline, which therefore
+holds a contamination advantage on these questions.} We do not write, and ask that
+readers do not infer, that these questions are untouched by any part of the project.
+
+\subsection{Open-domain protocol}
+
+For each dataset we pool every paragraph of every cohort question into a union corpus
+(4{,}932 / 3{,}334 / 5{,}836 documents for HotpotQA / 2Wiki / MuSiQue), retrieve the
+top $P$ with the same hybrid retriever, rerank to $m=4$, and read. The abstention
+taxonomy is then recomputed against the retrieved pool rather than the benchmark pool,
+which is what allows $\psi$ to fall below 1.
+
+\subsection{Independent-judge protocol}
+
+The judge is a different model family from the reader and is shown the question, the
+proposed answer, and the evidence actually used --- never the gold answer. It returns
+two independent verdicts, correctness and support, with a one-sentence justification.
+Of 184 admitted answers it judged 157 correct (85.3\%) and 158 supported (85.9\%).
+Cross-tabulated against the benchmark: 124 exact-and-correct, 23 partial-and-correct,
+10 zero-but-correct, 15 exact-but-incorrect, 10 zero-and-incorrect, 2
+partial-and-incorrect.
+
+\subsection{Human audit (pending)}
+
+A stratified sample of 141 items was prepared as blinded sheets for two independent
+annotators, each carrying the question, the proposed answer, and the full text of
+every evidence passage, with system identity and gold answer removed. Annotators
+assign correctness (correct / partial / incorrect) and support (full / partial /
+none) independently, and inter-annotator agreement is scored by a released script.
+This audit is outstanding at the time of writing and is reported as pending rather
+than substituted for by the model judgement.
+
+%==============================================================================
+\section{Additional results}\label{sup:results}
+%==============================================================================
+
+\subsection{Context budget as shipped, and the cap signature}
+
+Table~\ref{tab:e1} is the measurement that opened the context-ceiling investigation,
+taken with the reading stage \emph{as inherited}.
+
+\begin{table}[h]
+\caption{Uniform context budget in the pipeline as shipped (300 questions). The
+identical rows at $K{=}8$ and $K{=}10$ are the signature of an eight-document cap in
+the prompt formatter.}
+\label{tab:e1}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Arm & $F_1$ & EM & Abst. & Tokens/q \\
+\midrule
+Whole pool, no reranking & 0.3348 & 0.2667 & 0.51 & 2605 \\
+Rerank $K{=}2$ & 0.3981 & 0.3433 & 0.45 & 1285 \\
+Rerank $K{=}4$ (backbone) & 0.5220 & 0.4433 & 0.30 & 1615 \\
+Rerank $K{=}6$ & 0.5565 & 0.4667 & 0.29 & 1966 \\
+Rerank $K{=}8$ & 0.5690 & 0.4867 & 0.25 & 2211 \\
+Rerank $K{=}10$ & 0.5690 & 0.4867 & 0.25 & 2211 \\
+\textbf{\LER{} $k{=}2$} & \textbf{0.6269} & \textbf{0.5433} & \textbf{0.18} & 2420 \\
+\LER{} $k{=}4$ & 0.6234 & 0.5367 & 0.17 & 2493 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Constraint lifting, window sweep and position}
+
+\begin{table}[h]
+\caption{Lifting the inherited reading constraints one at a time, whole pool in the
+prompt, 300 questions.}
+\label{tab:constraints}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Configuration & $F_1$ & Abstention \\
+\midrule
+Whole pool, pipeline as shipped & 0.3348 & 0.51 \\
+$+$ document cap $8 \rightarrow 25$ & 0.6069 & 0.20 \\
+$+$ candidate-span list $45 \rightarrow 200$ & 0.6183 & 0.18 \\
+$+$ no sentence filter & 0.5985 & 0.21 \\
+$+$ simple prompt (no span list) & 0.6014 & 0.22 \\
+$+$ all constraints removed & \textbf{0.6267} & 0.18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Served window.} At fixed $K=4$, macro $F_1$ is 0.5254 / 0.5193 / 0.5193 at
+num\_ctx 4{,}096 / 32{,}768 / 131{,}072 --- a spread of 0.006. Prompts average 955
+tokens: 2.9\% of the served window and 0.73\% of the reader's native 131{,}072.
+
+\emph{Position.} With oracle placement of the gold document, $F_1$ is 0.6022
+(gold first), 0.5999 (gold last) and 0.5963 (random order): no measurable
+lost-in-the-middle effect at this prompt length.
+
+\emph{Clean-pipeline sweep.} With the constraints removed, $K=4$ 0.5152, $K=8$
+0.6015, $K=16$ 0.6286, whole pool 0.6267.
+
+\subsection{Prompt cost and provisioning}
+
+\begin{table}[h]
+\caption{Peak resources sampled every 2\,s during matched runs.}
+\label{tab:resources}
+\centering\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Policy & Peak GPU & Scorer components & Peak host RAM \\
+\midrule
+Rerank $K{=}4$ / $K{=}16$ & 10{,}941\,MiB & retriever $+$ reranker & 2.0 / 9.6\,GB \\
+Whole pool, no reranker & \textbf{8{,}595\,MiB} & retriever only & 10.2\,GB \\
+\LER{} repair step & 8{,}677\,MiB & reranker only & 10.2\,GB \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Prefill scales linearly at 144\,\textmu s per prompt token (0.054\,s at 159 tokens;
+1.443\,s at 9{,}808); decode time is flat. Device memory is constant across prompt
+lengths and is instead reserved by the configured window: 4{,}695\,MiB at num\_ctx
+4{,}096 rising to 7{,}559\,MiB at 131{,}072. Document count does not move peak device
+memory ($K{=}4$ and $K{=}16$ are identical).
+
+\emph{Measurement note.} Per-process GPU attribution through \texttt{nvidia-smi} is
+not possible inside our container, which reports host-namespace process identifiers;
+attribution here uses in-process allocator counters plus device totals. Three further
+measurement hazards were encountered and are recorded so that others can avoid them:
+a shared prompt prefix lets the serving process reuse a cached key-value prefix and
+makes prefill appear free; changing the configured window reloads the model
+mid-measurement; and concurrent GPU work contaminates every timing. The reported
+micro-benchmark uses uniquely generated prompts, an idle guard, and a settle-and-warm
+step at each window.
+
+\subsection{$k$ replication}
+
+On cohort~1, $k=4$ exceeds the pre-registered $k=2$ by $+0.038$ with an interval
+excluding zero. Re-run on cohort~2 (529 triggers, where $k$ had never been selected):
+$k=2$ 0.3918, $k=3$ 0.3786, $k=4$ 0.4196, giving $k=4 - k=2 = +0.028$ [$-0.006$,
+$+0.063$], not significant. The headline remains $k=2$.
+
+\subsection{Failed adaptive budget}
+
+A label-free rule that adds one document per unmet question requirement scores 0.320
+against 0.394 for fixed $k=2$, because it selects $k=1$ on 94\% of triggers. We report
+it as a negative result: requirement counting on the question text alone is too
+conservative a signal for sizing the repair budget.
+
+%==============================================================================
+\section{Artifact-to-table trace}\label{sup:trace}
+%==============================================================================
+
+Every runner writes a configuration manifest and a status file, is resumable, and
+never loads gold; every scorer opens gold only after predictions exist. The two
+oracle diagnostics that require gold are gated behind explicit flags and stamp
+\texttt{gold\_used} in their manifests.
+
+\begin{table}[h]
+\caption{Each result to the script and prediction set that produced it. Paths are
+relative to the released repository.}
+\label{tab:trace}
+\centering\scriptsize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Result & Runner / driver & Predictions \\
+\midrule
+Exposure registry & \texttt{build\_exposure.py} & \texttt{results/heldout/exposure\_cascade/} \\
+Cohorts & \texttt{build\_test\_cohort.py} & \texttt{results/heldout/cohorts/seed10*/} \\
+Main (Tab.~II) & \texttt{backbone\_runner.py}, & \texttt{results/heldout/seed10*/} \\
+ & \texttt{cascade\_runner.py} & \texttt{\{backbone,main\_stage2\}/} \\
+Ablations (Tab.~IV) & \texttt{cascade\_runner.py} flags & \texttt{results/heldout/ablations/} \\
+Baselines (Tab.~V) & \texttt{exp\_e4\_baselines.py} & \texttt{results/experiments/e4\_*/} \\
+Second reader & driver \S E2 & \texttt{results/experiments/e2\_*\_qwen/} \\
+Open domain (Tab.~VI) & \texttt{opendomain\_runner.py} & \texttt{results/experiments/e3\_*/} \\
+Judge audit & \texttt{exp\_e5\_judge.py} & \texttt{results/experiments/e5\_judge/} \\
+$k$ replication & driver \S E6 & \texttt{results/experiments/e6\_k*\_seed102/} \\
+Adaptive budget & \texttt{--k-adaptive} & \texttt{results/experiments/e7\_*/} \\
+Context budget (Tab.~S3) & \texttt{exp\_e1\_efficiency.sh} & \texttt{results/exp\_e1\_efficiency/} \\
+Constraints (Tab.~S4) & \texttt{exp\_e9\_why\_context\_fails.sh} & \texttt{results/exp\_e9\_*/} \\
+Cost (Tab.~VII) & \texttt{score\_e11\_aggregate\_cost.py} & \texttt{results/exp\_e10\_*,e11\_*/} \\
+Resources (Tab.~S5) & \texttt{profile\_resources.py} & \texttt{results/exp\_e12\_resources/} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Statistics} All intervals are paired stratified question bootstraps:
+resample questions within each dataset, average the three dataset means to form the
+macro statistic, 20{,}000 replicates, fixed seeds. Scoring uses the official
+SQuAD-style normalization, with MuSiQue scored best-over-aliases.
+
+\paragraph{Availability} \todo{Insert the public repository URL and archival DOI at
+camera-ready. The release contains every prediction row, run manifest, scorer and
+figure script, so all tables in both documents regenerate offline without any model.}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
