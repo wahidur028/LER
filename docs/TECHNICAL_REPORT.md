@@ -80,7 +80,9 @@ inference. Neither dominates; §10 states the trade-off precisely.
 ## 2. Contributions
 
 **C1 — A measured decomposition of multi-hop abstention** into reader failure (A), selection failure
-(B) and retrieval failure (C), on 1,517 held-out abstentions: A 34.8%, B 65.2%, C 0% in the
+(B) and retrieval failure (C), on the 483 held-out abstentions of one cohort (the taxonomy
+requires per-question gold-vs-pool comparison and was run on cohort seed101, not on all 1,517
+triggers): A 34.8%, B 65.2%, C 0% in the
 closed-pool setting, and A 9–11%, B 8–16%, C 74–83% under open-domain retrieval, scaling with
 first-stage recall. This is the paper's empirical core and reframes "retrieval failure" as
 predominantly *mis-ranked* retrieval wherever recall is high.

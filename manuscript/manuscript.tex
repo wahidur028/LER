@@ -44,13 +44,16 @@
 \title{The Missing Evidence Is Already Retrieved:\\
 Local Repair of False Abstention in\\ Multi-Hop Retrieval-Augmented Generation}
 
-\author{Wahidur~Rahman and Co-Authors% <-- replace with the final author block
-\IEEEcompsocitemizethanks{\IEEEcompsocthanksitem Affiliation, Gwangju Institute of
-Science and Technology (GIST), Republic of Korea. E-mail: sm.wahidur@gm.gist.ac.kr.}}
+%------------------------------------------------------------------
+%  AUTHOR BLOCK -- intentionally left blank; fill before submission.
+%  \author{A.~Author, B.~Author and C.~Author
+%  \IEEEcompsocitemizethanks{\IEEEcompsocthanksitem Affiliations.
+%  E-mail: ...}\thanks{Manuscript received ...; revised ...}}
+%------------------------------------------------------------------
+\author{\ }
 
 \IEEEtitleabstractindextext{%
 \begin{abstract}
-\todo{final abstract; six-sentence skeleton in TECHNICAL\_REPORT.md Sec. 19.}
 Retrieval-augmented generation pipelines for multi-hop question answering abstain
 on roughly a third of questions, emitting an explicit refusal rather than an answer.
 The standard remedy is to retrieve again. We show that this remedy addresses the
@@ -89,41 +92,316 @@ evidence selection, reranking, conditional computation, large language models.
 
 %==============================================================================
 \section{Introduction}\label{sec:intro}
-%==============================================================================
-\todo{Write last. Outline, in order:
-(i) RAG pipelines are data systems: retrieve, select, read; each stage is a design
-choice with measurable failure modes.
-(ii) A capable pipeline still refuses on ~1/3 of multi-hop questions; the literature
-answers refusal with more retrieval (iterative, agentic, corrective).
-(iii) Our measurement: in benchmark pools the evidence was already fetched --
-state A/B/C = 34.8/65.2/0 -- so the dominant defect is \emph{selection}, not retrieval.
-(iv) Structural cause: pointwise relevance $\rho(q,\cdot)$ is the wrong conditioning
-variable for hop-2 documents (Sec.~\ref{sec:bridge-gap}).
-(v) The proposal in one sentence + the two guarantees (Props.~\ref{prop:preserve},
-\ref{prop:monotone}).
-(vi) Contributions C1--C4, matching TECHNICAL\_REPORT.md Sec. 2.
-(vii) Roadmap.}
+
+Retrieval-augmented generation (RAG) answers a question by assembling evidence from
+a document collection and reading it with a language model. For \emph{multi-hop}
+questions --- those whose answer requires composing facts stated in different
+documents --- the assembly is the hard part, and in deployed systems it is not one
+operation but a pipeline: a retriever proposes candidates, a selection stage keeps
+the few that fit the reader's context budget, and a reader produces an answer. Each
+stage is an engineering decision with its own failure modes. The object of study is
+therefore a multi-stage data system, and, as this paper shows, a behaviour that looks
+like a limitation of the language model can turn out to belong to a stage wrapped
+around it.
+
+A carefully built pipeline of this kind refuses to answer a substantial fraction of
+the questions it receives. Refusal is a designed and desirable behaviour: a reader
+instructed to emit an explicit sentinel when the evidence before it is insufficient
+is preferable to one that fabricates. But in the pipeline we study the sentinel fires
+on a third of multi-hop questions, which is too large a share to accept as the price
+of caution. The dominant response in the literature is to treat the refusal --- or the
+uncertainty that precedes it --- as a signal to \emph{retrieve more}: interleave
+retrieval with reasoning \cite{trivedi2023ircot,shao2023iterretgen}, train a policy
+to issue search queries \cite{jin2025searchr1,song2025r1searcher}, route by predicted
+question complexity \cite{jeong2024adaptiverag}, or correct a failed retrieval by
+fetching from elsewhere \cite{yan2024crag}.
+
+This paper starts by asking whether retrieval is the stage that actually failed. The
+question is answerable by direct measurement, because for a benchmark question the
+supporting documents are known. At the moment of refusal the gold evidence is in
+exactly one of three places: already inside the reader's prompt, in the candidate pool
+but not selected, or absent from the pool altogether. The three cases have different
+correct remedies, and only the third is a retrieval failure. Measuring 483 held-out
+abstentions of a strong retrieve--rerank--read pipeline on HotpotQA, 2WikiMultihopQA
+and MuSiQue, we find that the third class is \emph{empty}: 34.8\% of refusals occur
+with every gold document already in the prompt, and the remaining 65.2\% with the
+missing document already fetched and then discarded by the reranker. Not one refusal
+is a retrieval failure. The instinctive remedy addresses an empty class, while the
+dominant defect sits in the selection stage.
+
+That the defect sits there is not an accident of a weak reranker. Selection scores
+each candidate against the question alone and keeps the highest few --- a modular
+objective, a sum of pointwise scores. The utility it stands in for is not modular:
+for a bridge question the second document is valuable only once the first has been
+selected, because the entity linking them appears in the first document and, by
+construction, not in the question. A pointwise function of question and document
+cannot express that dependence, so ranking by it systematically demotes exactly the
+document the question requires. In one measured case the single necessary document
+ranked last of six, below five distractors that merely echoed the question's wording.
+
+We propose \emph{Local Evidence Repair} (\LER), a repair operator that acts only when
+the pipeline refuses. It keeps the documents already selected, re-scores the discarded
+candidates with the \emph{same} cross-encoder but conditioned on the question
+\emph{and} the evidence already in hand, promotes candidates whose title occurs
+verbatim in that evidence, appends the top two, and re-reads. It issues no retrieval
+call and never removes a document, which gives it two properties that hold by
+construction rather than on average: a committed answer is never seen and therefore
+never changed, and evidence coverage can only increase. Both are verified in the
+released predictions at full scale.
+
+On three disjoint held-out cohorts of 1{,}500 questions --- drawn under an exposure
+registry that excludes every question touched while the method was developed --- \LER{}
+raises macro $F_1$ from 0.497 to 0.614, a mean gain of $+0.118$ with every confidence
+interval excluding zero, eliminates 41\% of abstentions, and changes none of the
+2{,}983 committed answers. The effect replicates out of sample: the estimate formed on
+development data before the cohorts were drawn was $+0.112$. It transfers to a second
+reader family of a different architecture, and under a matched retriever, reader and
+pool it exceeds re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$
+macro $F_1$ at less than half their token cost and latency.
+
+A second finding emerged while testing the obvious alternative --- simply reading more
+documents --- and we report it with equal weight, because it corrects a conclusion
+that had favoured us. Enlarging the prompt appeared to fail: accuracy saturated and
+then collapsed. It is not a model limitation. Prompts occupied under 1\% of the
+reader's native context window, the served window made no difference, and there was no
+position effect; the collapse was produced by the reading stage's own inherited
+constraints, chiefly an undocumented cap of eight documents in a prompt formatter,
+worth $+0.272$ $F_1$ on its own. With the constraints removed, a 16-document context
+matches \LER{} on accuracy, and the honest comparison is a trade-off rather than a
+victory: repair spends 14\% fewer tokens and buys each additional correct answer at
+roughly 55--60\% of the price, while the uniform context budget is about 50\% faster.
+
+Finally, we bound the claim. Repair confined to the retrieved pool can only help where
+the needed evidence is in that pool, and under open-domain retrieval it frequently is
+not: the locally repairable share of abstentions falls from 100\% to 17.4\% at a pool
+of 20 documents, rising to 26.4\% at 50, with the measured gain tracking it
+($+0.104 \rightarrow +0.032 \rightarrow +0.049$). This is a confirmed prediction of the
+formulation rather than a caveat appended to it, and it states precisely where local
+repair, and where better retrieval, is the correct investment.
+
+\smallskip\noindent\textbf{Contributions.}
+\begin{itemize}
+\item \textbf{C1.} A measured decomposition of multi-hop abstention into reader,
+selection and retrieval failure, in both closed-pool and open-domain regimes, which
+reframes ``retrieval failure'' as predominantly \emph{mis-ranked} retrieval wherever
+first-stage recall is high (Sections~\ref{sec:taxonomy}, \ref{sec:res-taxonomy},
+\ref{sec:res-general}).
+\item \textbf{C2.} An account of why the selection stage fails structurally --- a
+modular surrogate for an objective bearing complementarity --- and \LER, the
+retrieval-free, monotone repair operator it implies, with its guarantees proved and
+then verified at scale (Sections~\ref{sec:bridge-gap}, \ref{sec:method},
+\ref{sec:res-main}).
+\item \textbf{C3.} A controlled attribution of long-context failure to the reading
+pipeline rather than the model, with the resulting cost frontier, and a measurement
+of what prompt length actually costs in time, host memory and device memory
+(Section~\ref{sec:res-cost}).
+\item \textbf{C4.} An exposure-registry protocol for constructing held-out cohorts on
+heavily reused benchmarks, an honest non-replication of a post-hoc hyperparameter
+observation, and a full release of predictions, manifests and scorers
+(Sections~\ref{sec:exposure}, \ref{sec:res-ablation}).
+\end{itemize}
+
+We claim novelty for none of the individual components. Cross-encoder reranking,
+conditioning on a first-hop document, hyperlink priors and refusal-triggered routing
+all exist, and Section~\ref{sec:related} attributes each. What we offer is the
+measurement that reorders the problem, the operator that follows from it with
+guarantees instead of averages, and the scope law that says when it applies.
+
+\smallskip\noindent\textbf{Organization.}
+Section~\ref{sec:related} positions the work. Section~\ref{sec:problem} formalizes the
+pipeline, the abstention taxonomy and the structural cause of selection failure.
+Section~\ref{sec:method} defines the operator and proves its properties.
+Sections~\ref{sec:setup} and \ref{sec:results} give the protocol and the results, and
+Section~\ref{sec:discussion} discusses what the findings do and do not support.
 
 %==============================================================================
 \section{Related Work}\label{sec:related}
-%==============================================================================
-\todo{Write from TECHNICAL\_REPORT.md Sec. 15 plus the ten additions in the citation
-audit Sec. 4. Nine families, each contrasted on the same two axes used throughout
-this paper -- \emph{what triggers extra work} and \emph{where the extra evidence
-comes from}: iterative/agentic retrieval \cite{trivedi2023ircot,shao2023iterretgen,
-jin2025searchr1,song2025r1searcher}; adaptive/selective retrieval
-\cite{jeong2024adaptiverag,jiang2023flare,asai2024selfrag,su2024dragin,wang2026targ};
-corrective RAG \cite{yan2024crag,wang2025astuterag,li2026s2grag}; refusal-routed
-reading \cite{li2024selfroute}; bridge-conditioned retrieval
-\cite{xiong2021mdr,zhang2024beamretrieval,li2023fe2h,bacellar2026bridgerag};
-hyperlink-graph retrieval \cite{fang2020hgn,asai2020pathretriever,li2021hopretriever};
-set-wise / feedback-driven selection \cite{lee2025setr,sun2025dynamicrag};
-budgeted evidence editing \cite{lahmy2025sealrag,guo2026adagate}; abstention and
-sufficiency \cite{joren2025sufficientcontext,srinivasan2024recoverr,wen2025knowyourlimits,
-muhamed2026refusalbench}; long-context analyses
-\cite{jin2025longcontextrag,du2025contextlength,bai2024longbench}.
-Close with the gap statement as a \emph{candidate} gap from a targeted review, never
-as a priority claim.}
+
+We organize the field by the two questions this paper puts to it: \emph{what triggers
+extra work}, and \emph{where the extra evidence comes from}. Table~\ref{tab:related}
+summarizes the placement. Throughout, we describe mechanisms rather than quote
+benchmark numbers from these papers, because the settings, readers and corpora differ
+enough that cross-paper figures are not comparable; the one comparison we make is
+against re-implementations run on our own stack (Section~\ref{sec:res-baselines}).
+
+\begin{table}[t]
+\caption{Placement of the present work. ``Trigger'' is what causes extra work;
+``source'' is where additional evidence comes from.}
+\label{tab:related}
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Family & Trigger & Source of evidence \\
+\midrule
+Iterative / agentic & every question & new retrieval \\
+Adaptive / selective & uncertainty, router & new retrieval \\
+Corrective & grader verdict & new retrieval (often web) \\
+Refusal-routed reading & emitted refusal & whole context \\
+Set-wise selection & every question & retrieved pool \\
+Bridge-conditioned retrieval & every question & new retrieval \\
+Budgeted evidence editing & heuristic & pool, with replacement \\
+\textbf{\LER{} (ours)} & \textbf{emitted refusal} & \textbf{discarded pool, add only} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Retrieving again: iterative and agentic pipelines}
+
+The established response to an incomplete evidence set is another retrieval round.
+IRCoT interleaves chain-of-thought reasoning with retrieval, using generated text as
+the next query \cite{trivedi2023ircot}; Iter-RetGen alternates generation and
+retrieval over a fixed number of rounds \cite{shao2023iterretgen}. Recent systems
+learn the policy rather than fix it: Search-R1 and ReSearch train with reinforcement
+learning to emit search calls during reasoning
+\cite{jin2025searchr1,chen2025research}, R1-Searcher incentivizes the same capability
+\cite{song2025r1searcher}, Search-o1 embeds an agentic search loop inside a reasoning
+model \cite{li2025searcho1}, and CoRAG learns to retrieve along a chain
+\cite{wang2025corag}. A parallel line attacks the resulting cost: FrugalRAG fine-tunes
+for fewer hops \cite{java2026frugalrag}, while EfficientRAG and STEC compress what each
+round contributes \cite{zhuang2024efficientrag,li2026stec}. Every member of this family
+spends retrieval on every question, and every one answers an insufficient evidence set
+by widening the search. Our measurement indicates that, where first-stage recall is
+high, those rounds are spent re-finding material the pipeline had already fetched and
+discarded.
+
+\subsection{Deciding when to retrieve}
+
+A second family gates the extra work. FLARE triggers retrieval when generation
+confidence drops \cite{jiang2023flare}; DRAGIN gates on attention and uncertainty
+\cite{su2024dragin}; Self-RAG trains the model to emit retrieval and critique tokens
+\cite{asai2024selfrag}; Adaptive-RAG routes by a predicted complexity class
+\cite{jeong2024adaptiverag} and MBA-RAG learns a bandit over strategies
+\cite{tang2025mbarag}; Probing-RAG reads internal states \cite{baek2025probingrag};
+SR-RAG binds selective retrieval to knowledge verbalization \cite{wu2025srrag}; TARG
+gates training-free on entropy or margin \cite{wang2026targ}. Critical evaluations
+temper the family: simple uncertainty estimators are competitive with elaborate
+adaptive schemes \cite{moskvoretskii2025adaptive}, and budget-aware analyses question
+whether the gating repays its own overhead
+\cite{qian2026budgetaware,bouchard2026escalation}.
+
+All of these decide \emph{whether to retrieve}. Our trigger decides something
+different --- that the pipeline has already failed --- and the action it licenses is
+not retrieval. The operational distinction is calibration: an entropy or margin gate
+needs a threshold that must be tuned per deployment and can drift with the model,
+whereas an emitted sentinel is a discrete, verifiable event with no free parameter.
+Self-Route \cite{li2024selfroute} is the closest trigger design in the literature: it
+lets the model declare a question unanswerable from the retrieved context and routes
+it to long-context reading. Its trigger is essentially ours; its remedy is the uniform
+context budget we compare against in Section~\ref{sec:res-cost}.
+
+\subsection{Correcting a retrieval that failed}
+
+Corrective methods act after retrieval. CRAG grades retrieved documents with a
+lightweight evaluator and falls back to web search when they are judged incorrect
+\cite{yan2024crag}; Astute RAG reconciles internal and retrieved knowledge
+\cite{wang2025astuterag}; CoV-RAG adds a verification chain \cite{he2024covrag};
+S2G-RAG judges sufficiency and emits gap items that drive new retrieval
+\cite{li2026s2grag}; FAIR-RAG iterates on evidence adequacy
+\cite{aghajaniasl2025fairrag}; DeepNote drives iterative retrieval through accumulated
+notes \cite{wang2025deepnote}. The shared premise is that a deficient evidence set is
+repaired by acquiring more documents. We accept the diagnosis and reject the remedy:
+the repair material is already inside the pool, and Section~\ref{sec:res-ablation}
+shows that a verification call of the kind these systems employ is, in our pipeline,
+actively harmful.
+
+\subsection{Choosing better among what was already retrieved}
+
+Closest to our mechanism is work that improves the selection stage itself. Beyond
+standard cross-encoder reranking, LLM-based rerankers such as RankGPT
+\cite{sun2023rankgpt} and attention-derived zero-shot rerankers \cite{chen2025icr}
+improve the ordering while keeping it pointwise or listwise over the question alone.
+Two lines question that assumption directly. SetR reframes retrieval as \emph{set
+selection}, choosing a complementary set rather than the top-$m$ by independent score,
+via a selector fine-tuned and run on every query \cite{lee2025setr}; DynamicRAG trains
+a reranker from generator feedback to choose both the order and the number of documents
+\cite{sun2025dynamicrag}; Adaptive-$k$ sizes the context without tuning
+\cite{taguchi2025adaptivek}. Section~\ref{sec:bridge-gap} supplies the reason this
+family exists --- a modular objective cannot represent complementarity --- and our
+operator is its conditional, training-free special case: a single greedy step on a
+marginal-gain surrogate, taken only where an emitted refusal has already demonstrated
+that modular selection failed. The contrast in cost is the point: a trained set
+selector runs on every query, whereas our step runs on the abstaining minority and
+reuses the cross-encoder the pipeline already contains.
+
+\subsection{Conditioning on the first hop, and link structure}
+
+Scoring a candidate against the question \emph{and} an already-selected document is
+well established in multi-hop retrieval. MDR encodes the question together with the
+first passage to retrieve the second \cite{xiong2021mdr}; FE2H selects the second
+document conditioned on the first \cite{li2023fe2h}; Beam Retrieval maintains an
+end-to-end beam over evidence chains \cite{zhang2024beamretrieval} and BeamAggR
+aggregates over such beams \cite{chu2024beamaggr}; KiRAG assembles knowledge
+iteratively \cite{fang2025kirag}; BridgeRAG makes bridge conditioning training-free
+\cite{bacellar2026bridgerag}. The structural cue is equally established: HGN,
+PathRetriever and HopRetriever follow hyperlinks out of first-hop passages
+\cite{fang2020hgn,asai2020pathretriever,li2021hopretriever}, and graph- or index-based
+systems including HippoRAG, its successor and PropRAG build such structure explicitly
+\cite{gutierrez2024hipporag,gutierrez2025hipporag2,wang2025proprag}.
+
+We claim neither signal as new, and say so plainly. What differs is \emph{where} they
+are applied. These systems place conditioning and link structure in the retriever and
+pay for them on every question; we apply them after a refusal, over candidates the
+retriever has already produced and the reranker has already thrown away, at a cost of
+roughly ten scorer evaluations on a third of traffic. A corollary of that placement is
+that our method requires no index access at repair time at all.
+
+\subsection{Editing evidence under a budget}
+
+SEAL-RAG replaces evidence rather than expanding it \cite{lahmy2025sealrag}; AdaGATE
+gates evidence acquisition under a budget \cite{guo2026adagate}; Doctor-RAG distils a
+diagnosis step for retrieval decisions \cite{jiao2026doctorrag}. Replacement and
+compression can remove a document that was already sufficient --- exactly the outcome
+Proposition~\ref{prop:monotone} excludes by construction, and one we have measured: a
+global evidence-set search applied to the same abstentions destroyed already-complete
+evidence in 25 of 30 cases where it was present.
+
+\subsection{Abstention, sufficiency and error analysis}
+
+Whether a model should answer at all has its own literature. Wen et al. survey
+abstention in large language models \cite{wen2025knowyourlimits}; AbstentionBench and
+RefusalBench evaluate it
+\cite{kirichenko2025abstentionbench,muhamed2026refusalbench}; Joren et al. define
+\emph{sufficient context} and show that models answer confidently without it
+\cite{joren2025sufficientcontext}; Trust-Align trains readers to refuse correctly
+\cite{song2025trustalign}; and over-refusal in retrieval-augmented readers has been
+studied directly \cite{zhou2026ralmsknow}. In vision-language question answering,
+ReCoVERR reduces unnecessary abstention by acquiring additional evidence before
+refusing \cite{srinivasan2024recoverr}; it is the nearest ancestor of the present work,
+differing in modality and in that it acquires new evidence where we re-rank evidence
+already held. Error taxonomies for RAG name the defect we repair --- necessary chunks
+ranked too low to be forwarded --- without quantifying how often it hides behind a
+refusal \cite{leung2026ragerrors,barnett2024sevenfailure}, and multi-hop failure
+analyses attribute a large share of errors to cases where recall was already perfect
+\cite{zhang2026weakestlink,mo2026factgrounding}, which is precisely the residual class
+our method exposes and does not solve.
+
+\subsection{Long context versus retrieval}
+
+If selection is the problem, one answer is to stop selecting. Self-Route measures when
+long-context reading can replace retrieval \cite{li2024selfroute}; Jin et al. report
+that answer quality rises and then falls as more passages enter the prompt, attributing
+the decline to hard negatives \cite{jin2025longcontextrag}; Du et al. argue that input
+length alone degrades accuracy even under perfect retrieval
+\cite{du2025contextlength}; LongBench supplies much of the evaluation substrate
+\cite{bai2024longbench}. Section~\ref{sec:res-cost} contributes a cautionary
+measurement to this debate rather than a position within it: in our pipeline the
+apparent long-context collapse was caused by an undocumented constraint inside the
+reading stage, and once removed, a 16-document prompt matched our method's accuracy.
+We therefore read such results as evidence that stage-level auditing must precede any
+attribution of behaviour to model capacity.
+
+\subsection{Positioning}
+
+Every ingredient of \LER{} exists in prior work: refusal-conditioned routing
+\cite{li2024selfroute}, evidence-conditioned scoring
+\cite{xiong2021mdr,li2023fe2h}, link priors \cite{fang2020hgn}, budgeted evidence
+editing \cite{lahmy2025sealrag}, and recovery from abstention
+\cite{srinivasan2024recoverr}. From a targeted review we did not locate work combining
+an emitted abstention as the sole trigger, repair confined to already-retrieved
+discarded candidates with zero new retrieval, strictly monotone augmentation carrying a
+preservation guarantee, and evaluation on the trigger population against matched
+controls and an oracle. We state this as a candidate gap identified by our review, not
+as a claim of priority.
 
 %==============================================================================
 \section{Problem Formulation}\label{sec:problem}
@@ -897,16 +1175,15 @@ therefore do not claim general efficiency superiority; the policies differ in wh
 resource they spend.
 
 \emph{What a long prompt actually costs.} A controlled micro-benchmark separates the
-components. Prefill time scales linearly at 144\,\textmu s per prompt token (0.054\,s at
-159 tokens, 1.443\,s at 9{,}808); decode time is flat. GPU memory is
-\emph{constant} across prompt lengths and is instead reserved by the configured
-window (4{,}695\,MiB at 4K, 7{,}559\,MiB at 131K). Host memory, by contrast, grows with
-prompt content: the serving process holds 2.0\,GB when reading four documents and
-9.6\,GB at sixteen. Long prompts therefore cost time and host RAM, not GPU memory ---
-a distinction that matters for provisioning and is, in our experience, commonly
-assumed the other way around. Sampled during matched runs, peak device memory is
-10{,}941\,MiB for the reranking policies against 8{,}595\,MiB for the whole-pool policy,
-which needs no cross-encoder: an honest advantage of the policy we compare against.
+components, with full tables in the supplement. Prefill scales linearly at
+144\,\textmu s per prompt token and decode time is flat, so prompt length costs
+\emph{time}. It also costs host memory: the serving process grows from 2.0\,GB when
+reading four documents to 9.6\,GB at sixteen. It does \emph{not} cost device memory,
+which is constant across prompt lengths and is instead reserved by the configured
+context window --- a distinction that matters for provisioning and is, in our
+experience, commonly assumed the other way around. The one resource on which the
+uniform policy is cheaper is the GPU: it needs no cross-encoder, and so holds
+8{,}595\,MiB against 10{,}941\,MiB for the reranking policies.
 
 \emph{The deployment argument that survives.} \LER{}'s prompt contains $m + k = 6$
 documents, below the inherited cap of eight, so it reaches 0.627 inside the system
@@ -1039,18 +1316,49 @@ footprint of a cross-encoder.
 
 %==============================================================================
 \section{Conclusion}\label{sec:conclusion}
-%==============================================================================
-\todo{Write last, after the introduction. Restate: the measurement (abstentions are
-mis-ranked, not un-retrieved, wherever recall is high); the operator and its two
-guarantees; the held-out result and its replication; the recall-dependence law as the
-scope statement; and the methodological lesson about auditing pipeline stages before
-attributing behaviour to models. No future-work laundry list: name the two items that
-follow from the analysis --- an adaptive budget conditioned on the estimated gap size
-(the simple rule tested here was insufficient), and reading failure on sufficient
-evidence as the exposed frontier.}
+
+We asked whether a multi-hop RAG pipeline that refuses to answer has failed to
+retrieve. In benchmark pools the measured answer is that it never has: at the moment
+of refusal the supporting evidence was always already fetched, and in a third of cases
+already in the reader's prompt. The dominant defect is in the selection stage, and it
+is structural rather than incidental --- a stage that ranks candidates by a modular
+score cannot express the complementarity that makes a second document valuable only
+once the first has been chosen.
+
+Local Evidence Repair follows from that diagnosis rather than from a search over
+designs. It fires only on the emitted refusal, re-scores the discarded candidates
+conditioned on the evidence already held, appends two documents, and re-reads, with no
+retrieval call and no component trained for the purpose. Its two guarantees hold by
+construction and were confirmed in the released predictions: no committed answer was
+changed on 4{,}500 held-out questions, and evidence coverage never decreased. Across
+three disjoint cohorts the method adds $+0.118$ macro $F_1$, removes 41\% of
+abstentions, replicates a development estimate made before the cohorts were drawn,
+transfers to a second reader family, and under matched conditions exceeds
+re-implementations of two published adaptive policies at less than half their cost.
+
+Two results bound and qualify that one. The scope is governed by a measurable
+quantity: a pool-confined repair can reach only the share of abstentions whose
+evidence is already in the pool, and as first-stage recall degrades that share falls
+from 100\% to 17--26\%, with the realized gain tracking it. Local repair and better
+retrieval are therefore complements addressing disjoint classes of the same partition,
+and which to invest in is decidable in advance from a deployment's own abstentions.
+The second qualification is methodological. The alternative we set out to beat ---
+simply reading more --- failed for a reason that lay in our own pipeline rather than in
+the model, and once that constraint was removed it matched our accuracy, leaving a
+trade-off in which resource is spent rather than a victory. We report it because the
+discipline it implies generalizes beyond this paper: in a multi-stage data system, a
+claim about the model is only as sound as the audit of the stages wrapped around it.
+
+Two directions follow directly from the analysis. The repair budget is currently fixed,
+yet the evidence gap is not: a budget conditioned on an estimate of how many documents
+are missing should dominate, though the simple requirement-counting rule we tested was
+far too conservative to deliver it. And the frontier the method exposes is the one it
+does not address --- reading failure on evidence that is already sufficient, which
+after repair accounts for most of what remains unanswered, and which no amount of
+evidence engineering will reach.
 
 \section*{Acknowledgments}
-\todo{funding, compute, annotators.}
+% Intentionally left blank; add funding, compute and annotators before submission.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}

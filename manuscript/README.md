@@ -2,7 +2,7 @@
 
 | File | Contents |
 |---|---|
-| `manuscript.tex` | the paper. **Written:** Sec. III Problem Formulation, IV Local Evidence Repair, V Experimental Setup, VI Results, VII Discussion. **To write:** Sec. I Introduction, II Related Work, VIII Conclusion — each is a `\todo{}` holding a point-by-point outline. |
+| `manuscript.tex` | the complete paper: abstract, I Introduction, II Related Work, III Problem Formulation, IV Local Evidence Repair, V Experimental Setup, VI Results, VII Discussion, VIII Conclusion. No `\todo{}` markers remain. Author block and acknowledgments are intentionally blank. |
 | `supplementary.tex` | implementation constants, protocol detail, full tables (S1–S6), artifact-to-table trace. |
 | `references.bib` | 117 entries, every one verified against the real paper (see `../Citation-verification-and-venue-report.md`). |
 
@@ -14,11 +14,31 @@ replace its `.tex` with these files and upload `references.bib`. Two passes plus
 BibTeX. Both files were syntax-checked locally against a stubbed class: 0 errors,
 0 undefined references, BibTeX resolves every key.
 
-Length: TKDE regular papers are 14 pages including references; overlength pages carry
-mandatory charges. The five written sections currently occupy ~10 pages in a
-two-column 10pt layout, which leaves roughly 4 pages for introduction, related work,
-conclusion and references — tight. Move material to `supplementary.tex` rather than
-cutting evidence; it is already the overflow destination by design.
+## Length
+
+TKDE regular papers are **14 pages including references**; beyond that, overlength
+charges apply per page.
+
+Current content: ~9,500 words of body text, 8 tables, 1 algorithm, 71 references.
+Estimated at **13.9–15.2 pages** in IEEEtran — the spread depends on how the class
+sets the tables, so the real number is only knowable from the first Overleaf
+compile. Check it there before doing any cutting.
+
+If it comes in over 14, trim in this order; the first three cost no evidence:
+
+1. **Table I (related-work placement)** — the prose in §II states the same
+   trigger/source contrast for every family. Saves ~0.3 pp.
+2. **§I Introduction** — the longest non-evidence section at ~1,250 words; the
+   second-finding and scope paragraphs can merge. Saves ~0.3 pp.
+3. **§VII-F Practical guidance** — restates conclusions drawn earlier. Saves ~0.2 pp.
+4. **§VI-C ablation table** — move the four italic diagnostic rows (oracle, random)
+   to the supplement, keeping their numbers in the prose. Saves ~0.2 pp.
+5. Only then consider moving a results subsection wholesale to `supplementary.tex`,
+   which is the overflow destination by design.
+
+Do **not** trim by deleting the exposure disclosure (§V-B), the negative results
+(§VI-C), the admitted-answer error column, or the open-domain table (§VI-E): each is
+load-bearing for a claim made elsewhere in the paper.
 
 ## Rules this draft follows
 
@@ -35,8 +55,17 @@ cutting evidence; it is already the overflow destination by design.
 
 ## Still outstanding before submission
 
-1. Introduction, related work, conclusion, abstract final pass.
-2. Author block, affiliations, acknowledgments, funding.
-3. The two-annotator human audit (Sec. VI-F reports it as pending).
-4. Insert the public repository URL / archival DOI in the supplement's availability
-   paragraph — note TKDE permits preprints, so the GitHub repos may be public.
+1. **Author block, affiliations, acknowledgments, funding** — deliberately blank.
+2. **The two-annotator human audit.** §VI-F reports it as pending; when the sheets
+   come back, replace that sentence with the agreement statistics.
+3. **Figures.** F1, F3 and F4 exist as PDFs in `../figures/` but are not yet
+   `\includegraphics`-ed; F2 (architecture) must be re-typeset from the Mermaid
+   diagram in `../TECHNICAL_REPORT.md` §5. Decide placement against the page budget.
+4. **Repository URL / archival DOI** in the supplement's availability paragraph.
+   TKDE permits preprints, so the GitHub repos may stay public.
+5. **One read-through for venue fit.** The citation audit rated TKDE a *possible*
+   rather than a good scope match, since TKDE's scope statement never names NLP or
+   question answering. The draft answers this by framing the contribution as a
+   multi-stage data-system defect with formal operator properties and a cost model;
+   that framing should be checked for consistency once more before submission, and
+   ACM TOIS remains the better-matched fallback.
