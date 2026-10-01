@@ -3,13 +3,19 @@
 | File | Contents |
 |---|---|
 | `manuscript.tex` | the complete paper: abstract, I Introduction, II Related Work, III Problem Formulation, IV Local Evidence Repair, V Experimental Setup, VI Results, VII Discussion, VIII Conclusion. No `\todo{}` markers remain. Author block and acknowledgments are intentionally blank. |
-| `supplementary.tex` | implementation constants, protocol detail, full tables (S1–S6), artifact-to-table trace. |
+| `supplementary.tex` | the complete experimental record, 13 sections / 29 tables: S1 implementation · S2 protocol · S3 held-out campaign in full (per cohort × dataset, cost per cohort, taxonomy on all three cohorts, coverage, the sixteen-arm ablation with every interval, question types) · S4 repair budget (k sweep + CIs, failed adaptive rule) · S5 matched baselines per dataset + cost + router distribution · S6 second reader in full · S7 open domain in full (A/B/C counts, per dataset, coverage) · S8 judge audit incl. all ten disagreements · S9 context ceiling (window, constraints, position, clean K sweep) · S10 cost (shipped, aggregate, marginal, micro-benchmark) · S11 resources · S12 development-phase evidence incl. the prior global-search system and five controls · S13 artifact trace. Numbers not previously on disk come from `../supplement_numbers.py`, which reproduces every published macro to 4 d.p. |
 | `references.bib` | 117 entries, every one verified against the real paper (see `../Citation-verification-and-venue-report.md`). |
 
 Algorithm 1 (§IV-A) is the method in 11 numbered lines, set with
 `algorithm` + `algpseudocode`. The prose around it cites those line numbers
 (2, 4, 5–9, 10), so if you edit the pseudocode, re-check that the numbering still
 matches — `\EndIf` and `\EndFor` each consume a line number.
+
+The main text points into the supplement by section number ("supplement S3" …).
+Those pointers, and the supplement's references to main-paper tables (Tab. III, V,
+VI, VII, VIII) and equations (Eq. 5, 6), are hardcoded because `\ref` cannot cross
+documents — re-check both directions whenever either document gains a table, an
+equation or a section.
 
 Figure 1 is drawn inline with TikZ (`\usetikzlibrary{arrows.meta}` — present on
 Overleaf, absent from older TeX Live installs). Do not rename the `term` node style
@@ -28,8 +34,9 @@ BibTeX. Both files were syntax-checked locally against a stubbed class: 0 errors
 TKDE regular papers are **14 pages including references**; beyond that, overlength
 charges apply per page.
 
-Current content: ~9,600 words of body text, 8 tables, 1 algorithm, 1 full-width
-TikZ figure, 71 references. Estimated at **14.3–15.6 pages** in IEEEtran — the spread depends on how the class
+Current content: ~9,900 words of body text, 8 tables (4 of them full-width after the
+overfull fix), 1 algorithm, 1 full-width TikZ figure, 71 references. Estimated at
+**15–16 pages** in IEEEtran — the spread depends on how the class
 sets the tables, so the real number is only knowable from the first Overleaf
 compile. Check it there before doing any cutting.
 
@@ -44,6 +51,9 @@ If it comes in over 14, trim in this order; the first three cost no evidence:
    to the supplement, keeping their numbers in the prose. Saves ~0.2 pp.
 5. Only then consider moving a results subsection wholesale to `supplementary.tex`,
    which is the overflow destination by design.
+
+The supplement absorbed the question-type detail, the full ablation, the budget
+experiments and every per-dataset breakdown on 2026-10-01; the next lever is Table I.
 
 Do **not** trim by deleting the exposure disclosure (§V-B), the negative results
 (§VI-C), the admitted-answer error column, or the open-domain table (§VI-E): each is
@@ -112,3 +122,17 @@ descriptions (EfficientRAG, BeamAggR) tightened to what the papers actually do; 
 "design bias" remark scoped to HotpotQA as the audit requires; the supplement's empty
 bibliography removed. Claims-register sweep: no "first", "state-of-the-art", "novel",
 "untouched" or general-superiority wording anywhere in the paper.
+
+**2026-10-01 — supplement expanded to the full record; fifth inherited error.** The
+supplement grew from 3 to 13 sections / 29 tables (see the file table above). While
+assembling it, the Adaptive-RAG router statement was checked against
+`e4_adaptive_rag/cost_summary.json`: the report and paper said the zero-shot router
+sent 100% of the subset to iterative retrieval; it actually sent 7 / 108 / 185 of 300
+to no-retrieval / single-step / iterative (2% / 36% / 62%). Corrected in §V-E, the
+report (§12) and the history index. The abstention taxonomy was recomputed on all
+three cohorts (495 / 1,022 / 0 pooled; C = 0 on every cohort), so the abstract and
+introduction now cite all 1,517 abstentions with the pooled 32.6% / 67.4% split rather
+than cohort 1 alone. All numbers in both documents (660 tokens) trace to the report,
+the raw result JSON, or `supplement_numbers.py`. Overfull-box audit: 21 tables in the
+two documents were too wide for an IEEE column; the wide ones are now `table*`, the
+moderate ones `\resizebox`'d — none remain over 7 pt.

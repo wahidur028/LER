@@ -81,9 +81,9 @@ inference. Neither dominates; §10 states the trade-off precisely.
 ## 2. Contributions
 
 **C1 — A measured decomposition of multi-hop abstention** into reader failure (A), selection failure
-(B) and retrieval failure (C), on the 483 held-out abstentions of one cohort (the taxonomy
-requires per-question gold-vs-pool comparison and was run on cohort seed101, not on all 1,517
-triggers): A 34.8%, B 65.2%, C 0% in the
+(B) and retrieval failure (C), on all 1,517 held-out abstentions: pooled A 32.6%, B 67.4%,
+C 0% (per cohort 34.8/65.2/0, 34.2/65.8/0, 28.9/71.1/0; recomputed 2026-10-01 by
+`supplement_numbers.py`, which reproduces every published macro) in the
 closed-pool setting, and A 9–11%, B 8–16%, C 74–83% under open-domain retrieval, scaling with
 first-stage recall. This is the paper's empirical core and reframes "retrieval failure" as
 predominantly *mis-ranked* retrieval wherever recall is high.
@@ -140,6 +140,19 @@ never at inference.
 | A — every gold document already in the prompt | 168 | **34.8%** |
 | B — all gold in the pool, not selected | 315 | **65.2%** |
 | C — a gold document missing from the pool | 0 | 0.0% |
+
+The same partition on the other two cohorts (added 2026-10-01, `supplement_numbers.py`):
+
+| Cohort | Triggers | A | B | C | A % | B % |
+|---|---:|---:|---:|---:|---:|---:|
+| seed101 | 483 | 168 | 315 | 0 | 34.8 | 65.2 |
+| seed102 | 529 | 181 | 348 | 0 | 34.2 | 65.8 |
+| seed103 | 505 | 146 | 359 | 0 | 28.9 | 71.1 |
+| **pooled** | **1,517** | **495** | **1,022** | **0** | **32.6** | **67.4** |
+
+(The scorer's own third bucket, "no gold among the four selected", is 6 / 3 / 3 triggers and is a
+sub-case of B, since the closed pool contains the gold by construction.) Coverage after repair:
+full 355 / 408 / 391, coverage lost 0 on every cohort.
 
 100% of closed-pool abstentions are recoverable without any retrieval call. (C = 0 is partly by
 construction — the benchmark pool contains the gold — which is exactly why §11.2 repeats this
@@ -506,7 +519,10 @@ two-document gap — the natural motivation for future adaptive budgets (the sim
 Re-implementations, run over the identical pool with the identical reader; deviations disclosed:
 IRCoT retrieves from the question's pool rather than full Wikipedia; Adaptive-RAG's complexity
 classifier is a zero-shot prompt on the same reader rather than the paper's trained T5 (no public
-checkpoint), which routed 100% of this multi-hop subset to iterative retrieval.
+checkpoint). **Correction 2026-10-01:** it did *not* route 100% to iterative retrieval as earlier
+versions of this report said; `e4_adaptive_rag/cost_summary.json` records routes A (no retrieval) 7,
+B (single-step) 108, C (iterative) 185 of 300 — 2% / 36% / 62% — with mean retrieval calls 0.0 /
+2.0 / 6.2 by route.
 
 | System | F1 | EM | Abstain | Tokens/q | Gen/q | Retrieval/q | Latency |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -638,6 +654,7 @@ Env: `/home/jovyan/anaconda3/envs/care/bin/python`; Ollama at `~/.local/ollama/b
 | E11a prompt-cost micro-benchmark | `exp_e11_cost_profile.py` (unique prompts, idle guard) | `reports/exp_e11_cost_profile/e11a_micro_benchmark.json` | self-reporting |
 | E11b aggregate cost | `score_e11_aggregate_cost.py` | reads E1/E9/E10 rows | `…/aggregate_cost.txt`, `e11b_aggregate_cost.json` |
 | E12 resource profile | `profile_resources.py` via `reports/exp_e12_resources/run.sh` | `reports/exp_e12_resources/*_resources.json` (+2 s sample traces) | §10.3 |
+| Supplement recompute (3-cohort taxonomy, open-domain A/B/C counts, per-dataset E2/E3/E4, E6 CIs, E7) | `supplement_numbers.py` | reads the rows above | `reports/supplement_recompute/supplement_numbers.json` (every published macro reproduced to 4 d.p.) |
 | Instrumentation | `instrumentation.py` | exact tokens from Ollama's `prompt_eval_count`/`eval_count`; retrieval/CE counters; GPU peaks | used by all runners |
 | Development evidence | `RESULTS_DEV300_THREE_SEEDS.md`, `RESULTS_PER_DATASET.md`, `COMPARISON_TABLE.md`; diagnostics in `reports/recover_conditional_false_abstention_final/diagnostics_20260922/` | dev300 cohorts, 302-trigger controls | committed outputs |
 

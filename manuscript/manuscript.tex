@@ -59,11 +59,11 @@ Local Repair of False Abstention in\\ Multi-Hop Retrieval-Augmented Generation}
 Retrieval-augmented generation pipelines for multi-hop question answering abstain
 on roughly a third of questions, emitting an explicit refusal rather than an answer.
 The standard remedy is to retrieve again. We show that this remedy addresses the
-wrong failure. Decomposing 1{,}517 held-out abstentions by where the supporting
+wrong failure. Decomposing all 1{,}517 held-out abstentions by where the supporting
 evidence actually was, we find that in benchmark pools \emph{none} are retrieval
-failures: in 34.8\% of them every gold document was already inside the reader's
-prompt, and in the remaining 65.2\% the missing document had already been fetched
-and was discarded by the reranker. We propose \emph{Local Evidence Repair} (\LER),
+failures: in a third of them (32.6\%) every gold document was already inside the
+reader's prompt, and in the remaining 67.4\% the missing document had already been
+fetched and was discarded by the reranker. We propose \emph{Local Evidence Repair} (\LER),
 a repair operator triggered only by the emitted refusal, which re-scores the
 discarded candidates conditioned on the question \emph{and} the evidence already
 selected, promotes candidates whose title occurs verbatim in that evidence, appends
@@ -123,12 +123,13 @@ question is answerable by direct measurement, because for a benchmark question t
 supporting documents are known. At the moment of refusal the gold evidence is in
 exactly one of three places: already inside the reader's prompt, in the candidate pool
 but not selected, or absent from the pool altogether. The three cases have different
-correct remedies, and only the third is a retrieval failure. Measuring 483 held-out
-abstentions of a strong retrieve--rerank--read pipeline on HotpotQA, 2WikiMultihopQA
-and MuSiQue, we find that the third class is \emph{empty}: 34.8\% of refusals occur
-with every gold document already in the prompt, and the remaining 65.2\% with the
-missing document already fetched and then discarded by the reranker. Not one refusal
-is a retrieval failure. The instinctive remedy addresses an empty class, while the
+correct remedies, and only the third is a retrieval failure. Measuring all 1{,}517
+held-out abstentions of a strong retrieve--rerank--read pipeline on HotpotQA,
+2WikiMultihopQA and MuSiQue, we find that the third class is \emph{empty}: 32.6\% of
+refusals occur with every gold document already in the prompt, and the remaining
+67.4\% with the missing document already fetched and then discarded by the reranker,
+a split that is stable across all three held-out cohorts. Not one refusal is a
+retrieval failure. The instinctive remedy addresses an empty class, while the
 dominant defect sits in the selection stage.
 
 That the defect sits there is not an accident of a weak reranker. Selection scores
@@ -226,7 +227,7 @@ benchmark numbers from these papers, because the settings, readers and corpora d
 enough that cross-paper figures are not comparable; the one comparison we make is
 against re-implementations run on our own stack (Section~\ref{sec:res-baselines}).
 
-\begin{table}[t]
+\begin{table*}[t]
 \caption{Placement of the present work. ``Trigger'' is what causes extra work;
 ``source'' is where additional evidence comes from.}
 \label{tab:related}
@@ -245,7 +246,7 @@ Budgeted evidence editing & heuristic & pool, with replacement \\
 \textbf{\LER{} (ours)} & \textbf{emitted refusal} & \textbf{discarded pool, add only} \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 \subsection{Retrieving again: iterative and agentic pipelines}
 
@@ -878,6 +879,7 @@ $k$ repair budget, $T$ iteration count, $b$ beam width, $r$ decomposed requireme
 $p_{\abst}$ abstention rate.}
 \label{tab:complexity}
 \centering\small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccc@{}}
 \toprule
 Policy & Retrieval & Scorer & Reader \\
@@ -887,7 +889,7 @@ Global evidence search & $O(b\,T\,r)$ & $O(b\,T\,r)$ & $O(T)$ \\
 Uniform context budget & $0$ & $O(n)$ & $O(1)$, longer prompt \\
 \textbf{\LER{} (ours)} & $\mathbf{0}$ & $p_{\abst}\,O(n-m)$ & $p_{\abst}\,O(1)$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 %==============================================================================
@@ -943,8 +945,10 @@ within dataset, averaging dataset means) with 20{,}000 replicates. All predictio
 written to disk before gold is opened, and the runners never load gold; the two oracle
 diagnostics that do are labelled and gated behind explicit flags. The configuration
 ($m=4$, $k=2$, lexicographic ranking, grounded re-read, no verification call) was
-fixed on development data \emph{before} the held-out cohorts were drawn;
-Section~\ref{sec:res-ablation} reports an instance where we declined to revise it.
+fixed on development data \emph{before} the held-out cohorts were drawn
+(supplement S12 reports that development evidence, including the comparison against
+the prior global-search system); Section~\ref{sec:res-ablation} reports an instance
+where we declined to revise it.
 
 \subsection{Baselines}
 
@@ -954,8 +958,9 @@ identical pool with the identical reader, so that differences are attributable t
 policy rather than to retriever or model. Two deviations are disclosed: our IRCoT
 retrieves from the question's pool rather than from full Wikipedia, and
 Adaptive-RAG's complexity classifier is a zero-shot prompt on the same reader rather
-than the paper's trained T5 (no public checkpoint), which routed 100\% of this
-multi-hop subset to iterative retrieval. We additionally compare against a
+than the paper's trained T5 (no public checkpoint); on this subset it routed 2\% of
+questions to no retrieval, 36\% to single-step and 62\% to iterative retrieval
+(supplement S5). We additionally compare against a
 \emph{uniform context budget} policy --- reranking $K$ documents into every prompt ---
 which is the policy Remark~\ref{rem:conditional} identifies as the true alternative.
 
@@ -976,11 +981,13 @@ costs relative to the alternative of simply reading more (\ref{sec:res-cost}).
 The pipeline abstains on 1{,}517 of 4{,}500 held-out questions (33.7\%). Classifying
 the 483 abstentions of cohort~1 by Definition~\ref{def:abc} gives
 \[
-|A| = 168\;(34.8\%), \qquad |B| = 315\;(65.2\%), \qquad |C| = 0\;(0\%),
+|A| = 168\,(34.8\%),\quad |B| = 315\,(65.2\%),\quad |C| = 0\,(0\%),
 \]
-hence $\psi = 1.0$: in the closed-pool setting \emph{every} abstention is repairable
-without a retrieval call, and a third of them occur on evidence that was already
-sufficient. The distribution is the paper's empirical core. It says that the
+and the split replicates on the other two cohorts --- 181 / 348 / 0 and 146 / 359 / 0,
+or 495 / 1{,}022 / 0 pooled (32.6\% / 67.4\% / 0\%; supplement S3). Hence
+$\psi = 1.0$ on every cohort: in the closed-pool setting \emph{every} abstention is
+repairable without a retrieval call, and a third of them occur on evidence that was
+already sufficient. The distribution is the paper's empirical core. It says that the
 instinctive remedy --- retrieve again --- addresses a class that is empty here, and
 that the dominant defect is the selection stage, exactly as
 Section~\ref{sec:bridge-gap} predicts. That $|C|=0$ is partly by construction, since
@@ -992,7 +999,7 @@ Proposition~\ref{prop:ceiling} requires, the achievable gain falls with it.
 
 Table~\ref{tab:main} reports the three disjoint cohorts.
 
-\begin{table}[t]
+\begin{table*}[t]
 \caption{Held-out conditional QA, three disjoint cohorts of 1{,}500 questions.
 ``Changed'' counts non-abstaining answers altered by repair
 (Proposition~\ref{prop:preserve}).}
@@ -1009,7 +1016,7 @@ Cohort & Base $F_1$ & \LER{} $F_1$ & $\Delta$ [95\% CI] & Trig. & Unans. & Chg. 
 Mean & 0.4968 & \textbf{0.6143} & $\mathbf{+0.1175}$ & 1517 & 895 & \textbf{0}\\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 Macro $F_1$ rises from 0.497 to 0.614, a mean gain of $+0.118$ with every interval
 excluding zero; exact match rises from 0.410 to 0.516. Abstentions fall from 1{,}517
@@ -1019,9 +1026,10 @@ sample.
 
 Two audited invariants accompany the gain. No committed answer changed, on any of the
 2{,}983 non-abstaining questions, confirming Proposition~\ref{prop:preserve} in the
-released predictions. Evidence coverage never decreased on any of the 483 triggers of
-cohort~1, confirming Proposition~\ref{prop:monotone}; sufficient evidence sets rose
-from 168 to 355 of 483.
+released predictions. Evidence coverage never decreased on any of the 1{,}517 triggers,
+confirming Proposition~\ref{prop:monotone}; sufficient evidence sets more than doubled
+on every cohort (168 $\rightarrow$ 355, 181 $\rightarrow$ 408, 146 $\rightarrow$ 391).
+Per-cohort, per-dataset and cost tables are in supplement S3.
 
 Per dataset (Table~\ref{tab:perdataset}) the gain is strongly heterogeneous, and the
 ordering is stable across all three cohorts.
@@ -1030,6 +1038,7 @@ ordering is stable across all three cohorts.
 \caption{Per-dataset macro $F_1$, mean of three cohorts.}
 \label{tab:perdataset}
 \centering\small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrl@{}}
 \toprule
 Dataset & Base & \LER{} & $\Delta$ & Across cohorts \\
@@ -1038,7 +1047,7 @@ HotpotQA & 0.6877 & 0.7423 & $+0.0546$ & $+0.043 \ldots +0.062$\\
 2WikiMultihopQA & 0.4887 & 0.7097 & $\mathbf{+0.2210}$ & $+0.177 \ldots +0.257$\\
 MuSiQue & 0.3139 & 0.3909 & $+0.0770$ & $+0.072 \ldots +0.080$\\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 The ordering tracks two quantities the formulation identifies: the abstention rate,
@@ -1050,7 +1059,9 @@ would conceal this, so we report the breakdown wherever we report the mean.
 
 Table~\ref{tab:ablation} isolates each design decision on the 483 triggers of
 cohort~1, scored on the trigger subpopulation. Deltas are paired bootstrap estimates
-against the pre-registered configuration.
+against the pre-registered configuration; the complete sixteen-arm table with every
+column and interval is supplement S3, and the budget experiments in full are
+supplement S4.
 
 \begin{table}[t]
 \caption{Ablations on 483 held-out triggers (trigger-subset macro $F_1$). ``Err.'' is
@@ -1059,6 +1070,7 @@ Corollary~\ref{cor:monotone-metric}. Italic rows are diagnostics, not deployable
 policies.}
 \label{tab:ablation}
 \centering\small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 Configuration & Answ. & $F_1$ & Gen. & Err. \\
@@ -1079,7 +1091,7 @@ $+$ yes/no verification call & 83 & 0.2080 & 2.02 & 0.084\\
 \emph{random $k$ documents} & 85 & \emph{0.1885} & 1.83 & 0.176\\
 re-read only, no repair & 53 & 0.1177 & 1.88 & 0.302\\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \emph{The ranking signals.} Starting from the plain reranker (0.2683), adding the link prior gives
@@ -1119,9 +1131,10 @@ remains $k=2$ and the sweep is reported as suggestive only.
 \subsection{Comparison with published policies}\label{sec:res-baselines}
 
 Table~\ref{tab:baselines} compares policies under an identical retriever, reader and
-pool on a common 300-question set, so that differences reflect the policy alone.
+pool on a common 300-question set, so that differences reflect the policy alone;
+per-dataset results and full cost accounting are in supplement S5.
 
-\begin{table}[t]
+\begin{table*}[t]
 \caption{Matched comparison: same retriever, same reader, same pool, 300 questions.}
 \label{tab:baselines}
 \centering\small
@@ -1136,7 +1149,7 @@ Backbone (ours) & 0.5284 & 0.4533 & 0.30 & 1605 & 1.29 & 2.00 & 5.9\,s\\
   & 2417 & 1.77 & 2.00 & 8.9\,s\\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 Paired deltas are $+0.1702$ [0.121, 0.221] over IRCoT and $+0.1390$ [0.096, 0.184]
 over Adaptive-RAG, obtained at 46\% and 56\% of their respective token cost and
@@ -1155,13 +1168,15 @@ raises the base pipeline to 0.5701 and \LER{} to 0.6797, a gain of $+0.1096$ [0.
 two intervals overlap. The stronger reader abstains less (21.5\% versus 33.7\%),
 so fewer questions are eligible, yet the gain per eligible question persists, and
 again no committed answer changed. The effect is a property of the pipeline's
-selection stage, not of one model's idiosyncrasies.
+selection stage, not of one model's idiosyncrasies; the per-dataset breakdown, the
+trigger-level results and the taxonomy under this reader (A 21\%, B 79\%, C 0\%) are
+in supplement S6.
 
 \emph{Degrading retrieval recall.} Proposition~\ref{prop:ceiling} predicts the gain
 should track $\psi$. Table~\ref{tab:opendomain} tests this by replacing the benchmark
 pool with real retrieval over a union corpus.
 
-\begin{table}[t]
+\begin{table*}[t]
 \caption{Effect of first-stage recall. $\psi$ is local repairability
 (Definition~\ref{def:psi}); A, B, C are the abstention classes.}
 \label{tab:opendomain}
@@ -1175,22 +1190,23 @@ Open, $P{=}20$ & 0.3436 & 0.3756 & $+0.032$ [0.024, 0.041] & 9.1 & 8.2 & 82.6 & 
 Open, $P{=}50$ & 0.3660 & 0.4149 & $+0.049$ [0.039, 0.060] & 10.9 & 15.5 & 73.6 & 26.4\%\\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 Under real retrieval the majority of abstentions become genuine retrieval failures and
 $\psi$ collapses to 17.4\%, with the gain falling to $+0.032$. Widening the pool from
 20 to 50 moves failures out of class C and into class B ($\psi$ rises to 26.4\%) and
 the gain rises correspondingly to $+0.049$. The gain is still significant, and the
-preservation guarantee still holds exactly. This is the paper's most important scope
-statement, and it is a confirmed prediction rather than a caveat: local repair
+preservation guarantee still holds exactly. Per-dataset results, trigger-level outcomes and coverage under both pool sizes are in
+supplement S7. This is the paper's most important scope statement, and it is a
+confirmed prediction rather than a caveat: local repair
 recovers abstentions \emph{in proportion to how often the needed evidence has already
 been retrieved}.
 
-\emph{Question types.} Recovery concentrates where the mechanism predicts.
-2WikiMultihopQA bridge-comparison questions abstain at 69.5\% and 65 of 73 are
-recovered, all exactly correct. MuSiQue degrades with hop count --- abstention 44.8\%,
-52.6\% and 68.8\% at two, three and four hops, with recovery falling in step --- since
-a budget of $k=2$ can close at most a two-document gap.
+\emph{Question types.} Recovery concentrates where the mechanism predicts: 2Wiki
+bridge-comparison questions abstain at 69.5\% and 65 of 73 are recovered, all exactly
+correct, while MuSiQue abstention rises with hop count (44.8\%, 52.6\%, 68.8\% at two,
+three and four hops) and recovery falls with it, since $k=2$ closes at most a
+two-document gap (full table, supplement S3).
 
 \subsection{Are the admitted answers correct?}\label{sec:res-audit}
 
@@ -1202,8 +1218,9 @@ exactly correct; the judge calls 85.3\% correct and 85.9\% supported by the cite
 evidence. Of the 20 answers the benchmark scores zero, the judge calls 10 correct, and
 inspection confirms these are alias and formatting artifacts (``1986 to 2013'' against
 ``from 1986 to 2013''). The error rate among admitted answers is therefore
-approximately 5.4\% rather than the 10.9\% that exact match implies. A two-annotator
-human audit on a stratified sample is prepared and, at the time of writing, pending;
+approximately 5.4\% rather than the 10.9\% that exact match implies. The full verdict matrix and all ten disagreements are listed in supplement S8. A
+two-annotator human audit on a stratified sample is prepared and, at the time of
+writing, pending;
 we report it as such rather than substituting the model judgement for it.
 
 \subsection{What it costs, and the context ceiling}\label{sec:res-cost}
@@ -1231,14 +1248,19 @@ the signature of that cap.
 With the constraints removed, more context genuinely does help: $K=4$ 0.5152, $K=8$
 0.6015, $K=16$ \textbf{0.6286}, whole pool 0.6267.
 
+Every table of that study --- window sweep, constraint lifting, position test and the
+clean $K$ sweep --- is in supplement S9.
+
 \emph{The fair comparison.} Table~\ref{tab:cost} therefore compares both policies with
-the reading stage unconstrained.
+the reading stage unconstrained; the full ten-policy accounting and the marginal-cost
+computation are in supplement S10.
 
 \begin{table}[t]
 \caption{Matched cost comparison, unconstrained reader, same 300 questions. Marginal
 cost is tokens per additional correct answer over the $K{=}4$ reference.}
 \label{tab:cost}
 \centering\small
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
 Policy & $F_1$ & Corr. & Tokens & Wall & Marg. cost \\
@@ -1249,7 +1271,7 @@ Rerank $K{=}16$ & 0.6286 & 160 & 885{,}511 & \textbf{1834\,s} & 14.9k\\
 Whole pool & 0.6267 & 162 & 967{,}166 & 1921\,s & 16.6k\\
 Rerank $K{=}4$ (ref.) & 0.5152 & 131 & 515{,}084 & 1733\,s & ---\\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 On accuracy the two policies tie ($\Delta = 0.0007$). On tokens, repair uses 14\% fewer
@@ -1262,7 +1284,7 @@ therefore do not claim general efficiency superiority; the policies differ in wh
 resource they spend.
 
 \emph{What a long prompt actually costs.} A controlled micro-benchmark separates the
-components, with full tables in the supplement. Prefill scales linearly at
+components (supplement S10--S11). Prefill scales linearly at
 144\,\textmu s per prompt token and decode time is flat, so prompt length costs
 \emph{time}. It also costs host memory: the serving process grows from 2.0\,GB when
 reading four documents to 9.6\,GB at sixteen. It does \emph{not} cost device memory,

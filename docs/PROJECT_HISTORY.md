@@ -150,7 +150,8 @@ replicate; k=2 stays the headline.
 | k=4 as the better default | not confirmed on seed102 | report §8.3 |
 | Second-reader comparator "gemma4 +0.104 on the same cohort" (§11.1) | wrong cohort's number; seed103 gemma is +0.126 | manuscript verification 2026-10-01; report §11.1 |
 | "<½ tokens and <½ latency" vs IRCoT/Adaptive-RAG (§1, §12, claim 6) | false for Adaptive-RAG tokens (56%); now "roughly half" with exact ratios | same |
-| C1 "on 1,517 held-out abstentions" | taxonomy measured on one cohort's 483 | report §2 |
+| C1 "on 1,517 held-out abstentions" | was true only for cohort 1 (483); taxonomy then recomputed on all three cohorts and the pooled claim is now correct (495/1,022/0) | report §2, §4; `supplement_numbers.py` |
+| "Adaptive-RAG router sent 100% of the subset to iterative retrieval" (§12, paper §V-E) | false; cost_summary records 7/108/185 (2/36/62%) | manuscript supplement expansion 2026-10-01 |
 
 ## Chronology of compute
 

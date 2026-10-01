@@ -1,8 +1,17 @@
 %==============================================================================
 %  Supplementary material for
-%  "The Missing Evidence Is Already Retrieved"   (TKDE submission)
-%  Everything here is deliberately excluded from the main paper: implementation
-%  constants, protocol detail, full tables, and the artifact-to-table trace.
+%  "The Missing Evidence Is Already Retrieved"   (IEEE TKDE submission)
+%
+%  Policy: the main paper carries one headline table per research question; this
+%  document carries every full table, every control, every seed, and every
+%  measurement behind them. TKDE supplements have no page limit.
+%
+%  Every number here either (a) appears in TECHNICAL_REPORT.md, or (b) was
+%  recomputed from the released prediction rows by anchored_cascade/
+%  supplement_numbers.py, whose output (results/supplement_recompute/
+%  supplement_numbers.json) reproduces every published macro to four decimals.
+%  Table/equation/section numbers of the MAIN paper are hardcoded (\ref cannot
+%  cross documents): re-check them whenever the main paper gains a table.
 %==============================================================================
 \documentclass[10pt,journal,compsoc]{IEEEtran}
 
@@ -10,6 +19,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
+\usepackage{multirow}
 \usepackage{graphicx}
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
@@ -20,7 +30,6 @@
 \newcommand{\Pool}{\mathbf{P}}
 \newcommand{\Gold}{\mathbf{G}}
 \newcommand{\LER}{\textsc{LER}}
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -34,9 +43,28 @@ Abstention in Multi-Hop Retrieval-Augmented Generation}
 \author{}
 \maketitle
 
-\noindent Section numbers of the main paper are referenced as ``Sec.~III'' etc.
-All artifacts named here are released; Section~\ref{sup:trace} maps every table in
-both documents to the script and prediction file that produced it.
+\noindent This document carries the complete experimental record behind the main
+paper: every table in full, every control arm, every cohort, and the measurements
+behind every cost figure. Main-paper sections, tables and equations are referenced
+as ``Sec.~VI'', ``Table~V'' and ``Eq.~(5)''. Section~\ref{sup:trace} maps every
+number in both documents to the script and prediction file that produced it. All
+prediction rows are released; every table here regenerates offline, without any
+model.
+
+\medskip\noindent\textbf{Reading guide.}
+S\ref{sup:impl}--S\ref{sup:protocol}: implementation and protocol.
+S\ref{sup:heldout}: the held-out campaign in full (all cohorts, all datasets, the
+sixteen-arm ablation with every confidence interval, question types, answer quality).
+S\ref{sup:kbudget}: the repair budget --- the pre-registered $k$, its replication, and
+the failed adaptive rule.
+S\ref{sup:baselines}--S\ref{sup:opendomain}: matched baselines, the second reader,
+and open-domain retrieval, each per dataset.
+S\ref{sup:audit}: the independent correctness audit, including every answer on which
+the judge and the benchmark disagree.
+S\ref{sup:context}--S\ref{sup:resources}: the context-ceiling study, cost, and
+resource provisioning in full.
+S\ref{sup:dev}: the development-phase evidence that preceded the held-out draw.
+S\ref{sup:trace}: artifact trace.
 
 %==============================================================================
 \section{Implementation}\label{sup:impl}
@@ -44,7 +72,7 @@ both documents to the script and prediction file that produced it.
 
 \subsection{Components and versions}
 
-\begin{table}[h]
+\begin{table*}[t]
 \caption{Frozen components. No component is fine-tuned in this work; every
 checkpoint is public.}
 \label{tab:components}
@@ -61,7 +89,7 @@ Second reader & \texttt{qwen3:30b} = Qwen3-30B-A3B (MoE) & 30.5\,B / 3.3\,B act.
 Judge & \texttt{qwen3:30b} (independent family) & --- \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 Decoding is deterministic: temperature 0, top-$p$ 1, top-$k$ 1, fixed seed, served
 window 32{,}768 tokens. Software: Python 3.10.19, torch 2.5.1 (CUDA),
@@ -77,7 +105,7 @@ and the repair budget $k = 2$. The link predicate of Eq.~(6) tests for a verbati
 case-insensitive occurrence of the candidate's title string in the concatenated text
 of $\E_0$. The grounded reader is allowed one retry when it returns $\abst$ on its
 first call, and performs no verification call. All constants were fixed on
-development data before the held-out cohorts were drawn.
+development data (S\ref{sup:dev}) before the held-out cohorts were drawn.
 
 \subsection{The re-reading contract}
 
@@ -94,9 +122,9 @@ rewrites answer content.
 
 The prompt formatter, candidate-answer extraction and abstention parser come
 unchanged from the archived pipeline this work builds on. This matters for
-Sec.~VI-G: the eight-document cap, the sentence filter and the 45-span
-candidate list that produced the apparent context ceiling are all properties of that
-inherited reading stage, not of the method or of the model.
+Sec.~VI-G and S\ref{sup:context}: the eight-document cap, the sentence filter and the
+45-span candidate list that produced the apparent context ceiling are all properties
+of that inherited reading stage, not of the method or of the model.
 
 %==============================================================================
 \section{Protocol detail}\label{sup:protocol}
@@ -116,7 +144,7 @@ first-match, so identifier patterns must be ordered longest-first. The scanner n
 refuses to emit a registry when files known to contain identifiers yield none.
 
 \textbf{Step 3.} Exclude all matched questions: 945 (HotpotQA), 972 (2Wiki), 858
-(MuSiQue).
+(MuSiQue), from universes of 7{,}405 / 12{,}576 / 2{,}417.
 
 \textbf{Step 4.} Draw three pairwise-disjoint cohorts of 500 questions per dataset
 under fixed seeds; verify pairwise overlap is zero; freeze with SHA-256.
@@ -131,8 +159,9 @@ paper uses no component trained on benchmark data of any kind. The disclosure we
 and the only form of it that is accurate, is: \emph{test questions are disjoint from
 everything used to develop, tune or evaluate the proposed method; they are not
 disjoint from data used to train a component of the prior baseline, which therefore
-holds a contamination advantage on these questions.} We do not write, and ask that
-readers do not infer, that these questions are untouched by any part of the project.
+holds a contamination advantage on these questions.} This applies to every number in
+S\ref{sup:dev} that involves the prior system. We do not write, and ask that readers
+do not infer, that these questions are untouched by any part of the project.
 
 \subsection{Open-domain protocol}
 
@@ -142,15 +171,20 @@ top $P$ with the same hybrid retriever, rerank to $m=4$, and read. The abstentio
 taxonomy is then recomputed against the retrieved pool rather than the benchmark pool,
 which is what allows $\psi$ to fall below 1.
 
+\subsection{Statistics}
+
+All intervals are paired stratified question bootstraps: resample questions within
+each dataset, average the three dataset means to form the macro statistic, 20{,}000
+replicates, fixed seeds. Scoring uses the official SQuAD-style normalization, with
+MuSiQue scored best-over-aliases. Trigger-subset macro $F_1$ is the mean over
+triggers within each dataset, averaged over datasets; an abstention scores zero.
+
 \subsection{Independent-judge protocol}
 
 The judge is a different model family from the reader and is shown the question, the
 proposed answer, and the evidence actually used --- never the gold answer. It returns
 two independent verdicts, correctness and support, with a one-sentence justification.
-Of 184 admitted answers it judged 157 correct (85.3\%) and 158 supported (85.9\%).
-Cross-tabulated against the benchmark: 124 exact-and-correct, 23 partial-and-correct,
-10 zero-but-correct, 15 exact-but-incorrect, 10 zero-and-incorrect, 2
-partial-and-incorrect.
+Full results in S\ref{sup:audit}.
 
 \subsection{Human audit (pending)}
 
@@ -163,114 +197,799 @@ This audit is outstanding at the time of writing and is reported as pending rath
 than substituted for by the model judgement.
 
 %==============================================================================
-\section{Additional results}\label{sup:results}
+\section{The held-out campaign in full}\label{sup:heldout}
 %==============================================================================
 
-\subsection{Context budget as shipped, and the cap signature}
+\subsection{Per cohort and per dataset}
 
-Table~\ref{tab:e1} is the measurement that opened the context-ceiling investigation,
-taken with the reading stage \emph{as inherited}.
+Table~\ref{tab:perseed} expands Table~III of the main paper to every cohort and
+dataset. The ordering of the per-dataset gain --- 2WikiMultihopQA, then MuSiQue, then
+HotpotQA --- holds on every cohort.
 
 \begin{table}[h]
-\caption{Uniform context budget in the pipeline as shipped (300 questions). The
-identical rows at $K{=}8$ and $K{=}10$ are the signature of an eight-document cap in
-the prompt formatter.}
-\label{tab:e1}
+\caption{End-to-end macro $F_1$ by cohort and dataset (500 questions per cell).}
+\label{tab:perseed}
+\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Cohort & Dataset & Backbone & \LER{} & $\Delta$ \\
+\midrule
+1 & HotpotQA & 0.6932 & 0.7552 & $+0.0620$ \\
+1 & 2WikiMultihopQA & 0.5007 & 0.6772 & $+0.1766$ \\
+1 & MuSiQue & 0.3265 & 0.3987 & $+0.0722$ \\
+\addlinespace
+2 & HotpotQA & 0.6698 & 0.7290 & $+0.0592$ \\
+2 & 2WikiMultihopQA & 0.4656 & 0.6950 & $+0.2294$ \\
+2 & MuSiQue & 0.3153 & 0.3951 & $+0.0798$ \\
+\addlinespace
+3 & HotpotQA & 0.7001 & 0.7426 & $+0.0425$ \\
+3 & 2WikiMultihopQA & 0.4997 & 0.7568 & $+0.2571$ \\
+3 & MuSiQue & 0.2999 & 0.3790 & $+0.0791$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cost per cohort}
+
+\begin{table*}[t]
+\caption{Backbone cost per question and repair cost per trigger, by cohort. The
+repair issues zero retrieval calls on every cohort; expected extra cost per question is
+the trigger rate times the per-trigger cost.}
+\label{tab:costseed}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Backbone / question} & & \multicolumn{3}{c}{Repair / trigger} & Expected \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-8}
+Cohort & Retr. & Gen. & Lat. & Trig. rate & CE pairs & Gen. & Lat. & extra s/q \\
+\midrule
+1 & 2.00 & 1.33 & 6.25\,s & 0.322 & 10.7 & 1.65 & 10.2\,s & 3.28 \\
+2 & 2.00 & 1.35 & 6.36\,s & 0.353 & 10.2 & 1.61 & 10.0\,s & 3.54 \\
+3 & 2.00 & 1.34 & 6.19\,s & 0.337 & 10.7 & 1.59 & 9.8\,s & 3.31 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{The abstention taxonomy on all three cohorts}\label{sup:taxonomy}
+
+The main paper reports the taxonomy of Definition~2 on cohort~1. Table~\ref{tab:tax3}
+repeats it on all three cohorts and pooled. Class~C is empty on every cohort, so
+$\psi = 1$ throughout; the reader-failure share varies between 29\% and 35\%.
+
+\begin{table}[h]
+\caption{Abstention classes (Definition~2 of the main paper) on each held-out cohort.
+A: gold $\subseteq \E_0$. B: gold $\subseteq \Pool$ but $\not\subseteq \E_0$. C: gold
+$\not\subseteq \Pool$.}
+\label{tab:tax3}
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Cohort & Triggers & A & B & C & A (\%) & B (\%) & $\psi$ \\
+\midrule
+1 & 483 & 168 & 315 & 0 & 34.8 & 65.2 & 100\% \\
+2 & 529 & 181 & 348 & 0 & 34.2 & 65.8 & 100\% \\
+3 & 505 & 146 & 359 & 0 & 28.9 & 71.1 & 100\% \\
+\midrule
+Pooled & 1517 & 495 & 1022 & 0 & 32.6 & 67.4 & 100\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{A note on the scorer's buckets.} The released scorer reports coverage of the
+\emph{incumbent} set in three levels, full / partial / none, where ``none'' means no
+gold document among the four selected. In the closed-pool setting the pool contains
+the gold by construction, so ``none'' is a sub-case of class~B, not class~C. The
+incumbent-coverage counts are 168 / 309 / 6 (cohort~1), 181 / 345 / 3 (cohort~2) and
+146 / 356 / 3 (cohort~3); Table~\ref{tab:tax3} folds the third bucket into B.
+
+\subsection{Evidence coverage before and after repair}
+
+\begin{table}[h]
+\caption{Gold coverage of the evidence set, before and after repair, per cohort.
+``Lost'' counts triggers whose coverage decreased; Proposition~3 requires zero.}
+\label{tab:coverage}
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Incumbent $\E_0$} & \multicolumn{3}{c}{Repaired $\E_1$} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Cohort & Full & Partial & None & Full & Partial & None & Lost \\
+\midrule
+1 & 168 & 309 & 6 & 355 & 126 & 2 & \textbf{0} \\
+2 & 181 & 345 & 3 & 408 & 120 & 1 & \textbf{0} \\
+3 & 146 & 356 & 3 & 391 & 113 & 1 & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Sufficient evidence sets more than double on every cohort (168 $\rightarrow$ 355,
+181 $\rightarrow$ 408, 146 $\rightarrow$ 391), and no trigger's coverage ever falls.
+
+\subsection{The complete ablation}\label{sup:ablation}
+
+Table~\ref{tab:ablfull} is the full sixteen-arm ablation on cohort~1's 483 triggers,
+with every column the scorer produces; Table~V of the main paper is a subset.
+Table~\ref{tab:abldeltas} gives every paired contrast against the pre-registered
+configuration with its interval.
+
+\begin{table*}[t]
+\caption{All sixteen ablation arms on the 483 triggers of cohort~1 (trigger-subset
+scoring). Italic rows are diagnostics, not deployable policies. ``Err.'' is the
+zero-$F_1$ rate among admitted answers.}
+\label{tab:ablfull}
+\centering\small
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Arm & Answ. & Exact & Partial & Zero & Trig.\ $F_1$ & Trig.\ EM & CE pairs & Gen. & Lat. & Err. \\
+\midrule
+\emph{oracle: gold documents added} & 222 & 168 & 26 & 28 & \emph{0.4428} & 0.3808 & 0.0 & 1.57 & 9.7\,s & 0.126 \\
+$k=4$ & 208 & 157 & 28 & 23 & 0.4315 & 0.3595 & 10.7 & 1.60 & 10.3\,s & 0.111 \\
+$k=3$ & 203 & 154 & 25 & 24 & 0.4219 & 0.3535 & 10.7 & 1.61 & 10.1\,s & 0.118 \\
+\textbf{\LER{} ($k=2$, pre-registered)} & 184 & 139 & 25 & 20 & \textbf{0.3937} & 0.3242 & 10.7 & 1.65 & 10.2\,s & 0.109 \\
+conditioning on $q$ only $+$ link & 183 & 139 & 26 & 18 & 0.3889 & 0.3201 & 10.7 & 1.64 & 10.2\,s & 0.098 \\
+re-read $\E_0$ first, then repair & 193 & 140 & 26 & 27 & 0.3879 & 0.3221 & 9.6 & 3.39 & 19.5\,s & 0.140 \\
+$k=4$, no reader retry & 186 & 144 & 21 & 21 & 0.3762 & 0.3176 & 10.7 & 1.00 & 6.5\,s & 0.113 \\
+$k=2$, no reader retry & 167 & 134 & 21 & 12 & 0.3712 & 0.3136 & 10.7 & 1.00 & 6.2\,s & 0.072 \\
+conditioned, no link & 160 & 122 & 21 & 17 & 0.3560 & 0.2957 & 10.7 & 1.69 & 10.3\,s & 0.106 \\
+link only, no scorer & 168 & 125 & 22 & 21 & 0.3308 & 0.2733 & 0.0 & 1.69 & 10.1\,s & 0.125 \\
+$k=1$ & 150 & 106 & 25 & 19 & 0.3236 & 0.2609 & 10.7 & 1.71 & 10.3\,s & 0.127 \\
+prior (non-grounded) reader & 176 & 129 & 27 & 20 & 0.3208 & 0.2807 & 10.7 & 1.67 & 8.9\,s & 0.114 \\
+plain reranker, $\rho(q,\cdot)$ & 135 & 90 & 24 & 21 & 0.2683 & 0.2087 & 10.7 & 1.74 & 10.7\,s & 0.156 \\
+$+$ yes/no verification call & 83 & 62 & 14 & 7 & 0.2080 & 0.1665 & 10.7 & 2.02 & 11.5\,s & 0.084 \\
+\emph{random $k$ documents} & 85 & 59 & 11 & 15 & \emph{0.1885} & 0.1590 & 0.0 & 1.83 & 10.8\,s & 0.176 \\
+re-read only, no repair & 53 & 28 & 9 & 16 & 0.1177 & 0.0878 & 0.0 & 1.88 & 10.2\,s & 0.302 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[h]
+\caption{Paired bootstrap of \LER{} ($k{=}2$) minus each arm, trigger-subset macro
+$F_1$, 20{,}000 replicates. Negative means the arm scored higher.}
+\label{tab:abldeltas}
+\centering\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrlc@{}}
+\toprule
+\LER{} minus & $\Delta$ & 95\% CI & \\
+\midrule
+re-read only & $+0.2760$ & [$+0.232$, $+0.321$] & sig. \\
+random $k$ & $+0.2052$ & [$+0.160$, $+0.251$] & sig. \\
+verification call & $+0.1857$ & [$+0.144$, $+0.228$] & sig. \\
+plain reranker & $+0.1254$ & [$+0.078$, $+0.173$] & sig. \\
+prior reader & $+0.0729$ & [$+0.032$, $+0.114$] & sig. \\
+$k=1$ & $+0.0700$ & [$+0.028$, $+0.113$] & sig. \\
+link only & $+0.0629$ & [$+0.017$, $+0.110$] & sig. \\
+conditioned, no link & $+0.0377$ & [$+0.013$, $+0.063$] & sig. \\
+no reader retry & $+0.0225$ & [$-0.005$, $+0.051$] & n.s. \\
+$k=4$, no retry & $+0.0175$ & [$-0.021$, $+0.056$] & n.s. \\
+re-read then repair & $+0.0058$ & [$-0.021$, $+0.033$] & n.s. \\
+$q$-only $+$ link & $+0.0048$ & [$-0.037$, $+0.047$] & n.s. \\
+$k=3$ & $-0.0282$ & [$-0.064$, $+0.007$] & n.s. \\
+$k=4$ & $-0.0378$ & [$-0.070$, $-0.006$] & arm better \\
+oracle & $-0.0491$ & [$-0.092$, $-0.008$] & arm better \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Two readings not in the main paper. First, the no-retry variants are the efficiency
+operating points: exactly one generation call and 6.2--6.5\,s per trigger, at a cost
+of $+0.0225$ (not significant) for $k=2$, and with the lowest error rate among
+admitted answers of any arm (0.072). Second, the ``re-read first, then repair'' arm
+answers more questions (193) than \LER{} but at a higher error rate (0.140) and double
+the generation cost, which is why the final design has no separate re-read stage.
+
+\subsection{By question type}
+
+\begin{table*}[t]
+\caption{Abstention and recovery by benchmark question type, cohort~1. ``Recovered''
+counts triggers that received an answer; ``Exact'' counts those scored exactly
+correct.}
+\label{tab:qtype}
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Dataset & Type & $n$ & Abst. & Rate & Recov. & Exact \\
+\midrule
+2Wiki & bridge-comparison & 105 & 73 & 69.5\% & 65 & 65 \\
+2Wiki & comparison & 118 & 0 & 0.0\% & 0 & 0 \\
+2Wiki & compositional & 219 & 69 & 31.5\% & 21 & 15 \\
+2Wiki & inference & 58 & 24 & 41.4\% & 7 & 5 \\
+HotpotQA & bridge & 408 & 56 & 13.7\% & 39 & 19 \\
+HotpotQA & comparison & 92 & 5 & 5.4\% & 3 & 1 \\
+MuSiQue & 2-hop & 252 & 113 & 44.8\% & 23 & 19 \\
+MuSiQue & 3-hop & 171 & 90 & 52.6\% & 15 & 9 \\
+MuSiQue & 4-hop & 77 & 53 & 68.8\% & 11 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The pattern is the mechanism's signature. 2Wiki bridge-comparison questions ---
+``which of X and Y was born first'' --- abstain most often (the reader needs both
+entities' pages, and the reranker selects one) and are repaired almost perfectly,
+all 65 recoveries exactly correct. MuSiQue abstention rises with hop count and
+recovery falls with it, since a budget of $k=2$ can close at most a two-document gap.
+
+\subsection{Quality of recovered answers}
+
+Of 184 admitted answers on cohort~1: 139 exact (75.5\%), 25 partial (13.6\%), 20
+zero-$F_1$ (10.9\%); 299 triggers kept $\abst$. The independent audit of the 20
+zero-$F_1$ answers is in S\ref{sup:audit}.
+
+%==============================================================================
+\section{The repair budget}\label{sup:kbudget}
+%==============================================================================
+
+\subsection{Pre-registered $k$ and its replication}
+
+On cohort~1, $k=4$ beat the pre-registered $k=2$ by $+0.038$ with an interval
+excluding zero (Table~\ref{tab:abldeltas}). Because that was observed on held-out
+data, $k \in \{2,3,4\}$ was re-run on cohort~2, where $k$ had never been selected.
+
+\begin{table*}[t]
+\caption{Budget sweep on cohort~2 (529 triggers). Intervals are paired bootstraps
+against $k=2$.}
+\label{tab:ksweep}
+\centering\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$k$ & Answ. & Exact & Partial & Zero & Trig.\ $F_1$ & Err. & Tokens & $\Delta$ vs $k{=}2$ [95\% CI] \\
+\midrule
+2 & 222 & 168 & 37 & 17 & 0.3918 & 0.077 & 2765 & --- \\
+3 & 229 & 167 & 35 & 27 & 0.3786 & 0.118 & 2930 & $-0.013$ [$-0.041$, $+0.014$] \\
+4 & 240 & 180 & 38 & 22 & 0.4196 & 0.092 & 3049 & $+0.028$ [$-0.007$, $+0.062$] \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Cross-encoder pairs (10.2) and generation calls (1.56--1.60) are identical across $k$;
+only prompt tokens grow. The direction of the cohort-1 observation is reproduced, the
+significance is not, and the headline stays at $k=2$.
+
+\subsection{The failed adaptive budget}
+
+A label-free rule that sets $k$ to the number of requirements in the question not yet
+satisfied by $\E_0$ was run on cohort~1's 483 triggers. It chose $k=1$ on 453 triggers
+(93.8\%), $k=2$ on 28, $k=3$ on 1 and $k=4$ on 1, and scored trigger macro $F_1$
+0.3197 (152 answered, 102 exact, 24 zero-$F_1$; error rate 0.158) against 0.3937 for
+fixed $k=2$: $\Delta = -0.074$ [$-0.116$, $-0.032$]. Requirement counting on the
+question text alone is far too conservative a signal for sizing the budget. We report
+it as a negative result; an adaptive budget conditioned on the estimated evidence gap
+remains the natural next step.
+
+%==============================================================================
+\section{Matched baselines in full}\label{sup:baselines}
+%==============================================================================
+
+Both baselines were re-implemented and run over the identical 300-question cohort,
+pool, retriever and reader. Deviations from the original papers: our IRCoT retrieves
+from the question's pool rather than from full Wikipedia; Adaptive-RAG's complexity
+classifier is a zero-shot prompt on the same reader rather than the paper's trained
+T5, since no public checkpoint exists. On this subset that router sent 7 questions to
+the no-retrieval strategy (A), 108 to single-step retrieval (B) and 185 to iterative
+retrieval (C), i.e.\ 2\% / 36\% / 62\%; mean retrieval calls by route were 0.0 / 2.0 /
+6.2 and mean generation calls 3.0 / 2.3 / 5.2.
+
+\begin{table}[h]
+\caption{Matched comparison per dataset: macro $F_1$ (abstention rate in
+parentheses), 100 questions per dataset.}
+\label{tab:e4ds}
+\centering\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+System & HotpotQA & 2Wiki & MuSiQue \\
+\midrule
+IRCoT & 0.538 (0.27) & 0.466 (0.39) & 0.354 (0.46) \\
+Adaptive-RAG & 0.570 (0.25) & 0.456 (0.40) & 0.426 (0.41) \\
+Backbone & 0.686 (0.12) & 0.476 (0.40) & 0.423 (0.38) \\
+\textbf{Backbone $+$ \LER{}} & \textbf{0.740} (0.05) & \textbf{0.653} (0.21) & \textbf{0.477} (0.28) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table*}[t]
+\caption{Matched comparison: cost per question (means over 300 questions; \LER{} rows
+include the repair on the 90 triggered questions).}
+\label{tab:e4cost}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+System & Prompt tok. & Compl.\ tok. & Total tok. & Gen. & Retr. & CE pairs & Latency \\
+\midrule
+IRCoT & 2971 & 2247 & 5218 & 4.18 & 6.19 & 0.0 & 19.0\,s \\
+Adaptive-RAG & 2249 & 2068 & 4317 & 4.08 & 4.55 & 4.9 & 17.8\,s \\
+Backbone & 950 & 655 & 1605 & 1.29 & 2.00 & 13.3 & 5.9\,s \\
+Backbone $+$ \LER{} & --- & --- & 2417 & 1.77 & 2.00 & 16.2 & 8.9\,s \\
+\quad repair step alone, per trigger & 1597 & 1107 & 2705 & 1.62 & 0.00 & 9.7 & 10.0\,s \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Macro EM: IRCoT 0.3867, Adaptive-RAG 0.4133, backbone 0.4533, backbone $+$ \LER{}
+0.5367. Abstentions: 90 $\rightarrow$ 54 of 300 after repair; no committed answer
+changed. Paired bootstraps, ours minus baseline, end-to-end macro $F_1$: IRCoT
+$+0.1702$ [$+0.1206$, $+0.2210$]; Adaptive-RAG $+0.1390$ [$+0.0954$, $+0.1839$].
+
+%==============================================================================
+\section{Second reader family in full}\label{sup:qwen}
+%==============================================================================
+
+Cohort~3 was re-run end to end with Qwen3-30B-A3B as the reader (both $g$ and $g'$),
+all else unchanged. This reader is a mixture-of-experts model with $\approx$3.3\,B
+active parameters and a long reasoning trace: it emits 3{,}283 completion tokens per
+question on average against the backbone's 655 with Gemma, which is why its latency
+is three to four times higher.
+
+\begin{table*}[t]
+\caption{Second reader, cohort~3 (500 questions per dataset): end-to-end macro $F_1$
+and abstentions before $\rightarrow$ after repair.}
+\label{tab:qwends}
 \centering\small
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
-Arm & $F_1$ & EM & Abst. & Tokens/q \\
+Dataset & Backbone & \LER{} & $\Delta$ & Abstentions \\
 \midrule
-Whole pool, no reranking & 0.3348 & 0.2667 & 0.51 & 2605 \\
-Rerank $K{=}2$ & 0.3981 & 0.3433 & 0.45 & 1285 \\
-Rerank $K{=}4$ (backbone) & 0.5220 & 0.4433 & 0.30 & 1615 \\
-Rerank $K{=}6$ & 0.5565 & 0.4667 & 0.29 & 1966 \\
-Rerank $K{=}8$ & 0.5690 & 0.4867 & 0.25 & 2211 \\
-Rerank $K{=}10$ & 0.5690 & 0.4867 & 0.25 & 2211 \\
-\textbf{\LER{} $k{=}2$} & \textbf{0.6269} & \textbf{0.5433} & \textbf{0.18} & 2420 \\
-\LER{} $k{=}4$ & 0.6234 & 0.5367 & 0.17 & 2493 \\
+HotpotQA & 0.7223 & 0.7656 & $+0.0433$ & 38 $\rightarrow$ 13 \\
+2WikiMultihopQA & 0.5737 & 0.7833 & $+0.2096$ & 129 $\rightarrow$ 20 \\
+MuSiQue & 0.4143 & 0.4901 & $+0.0759$ & 155 $\rightarrow$ 102 \\
+\midrule
+Macro & 0.5701 & 0.6797 & $+0.1096$ [0.094, 0.125] & 322 $\rightarrow$ 135 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Macro EM rises from 0.4840 to 0.5840; no committed answer changed. On the 322
+triggers: 187 answered, 150 exact, 22 partial, 15 zero-$F_1$ (error rate 0.080;
+trigger macro $F_1$ 0.5421). The abstention taxonomy is A 69 / B 253 / C 0 (21.4\% /
+78.6\% / 0\%): the stronger reader fails less often on sufficient evidence, so a larger
+share of its refusals are selection failures, which is exactly the class the repair
+addresses. Coverage before $\rightarrow$ after: full 69 $\rightarrow$ 249, partial 250
+$\rightarrow$ 72, none 3 $\rightarrow$ 1; coverage lost on 0 triggers. Cost: the Qwen
+backbone averages 4{,}216 tokens, 1.26 generation calls and 21.1\,s per question; the
+repair averages 5{,}318 tokens, 1.42 generation calls, 10.2 cross-encoder pairs and
+25.4\,s per trigger, with zero retrieval calls.
+
+%==============================================================================
+\section{Open-domain retrieval in full}\label{sup:opendomain}
+%==============================================================================
+
+\begin{table}[h]
+\caption{Open-domain retrieval over the union corpus, cohort~1. Abstention classes
+are counts of triggers; $\psi$ is the locally repairable share.}
+\label{tab:e3tax}
+\centering\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Pool $P$ & Triggers & A & B & C & $\psi$ & Corpus (H / 2W / Mu) \\
+\midrule
+20 & 776 & 71 & 64 & 641 & 17.4\% & 4932 / 3334 / 5836 \\
+50 & 749 & 82 & 116 & 551 & 26.4\% & 4932 / 3334 / 5836 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table*}[t]
+\caption{Open-domain end-to-end macro $F_1$ per dataset (500 questions each) and
+abstentions before $\rightarrow$ after repair.}
+\label{tab:e3ds}
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+$P$ & Dataset & Backbone & \LER{} & $\Delta$ & Abstentions \\
+\midrule
+20 & HotpotQA & 0.5905 & 0.6364 & $+0.0459$ & 108 $\rightarrow$ 76 \\
+20 & 2WikiMultihopQA & 0.3158 & 0.3489 & $+0.0331$ & 287 $\rightarrow$ 264 \\
+20 & MuSiQue & 0.1244 & 0.1414 & $+0.0170$ & 381 $\rightarrow$ 363 \\
+20 & Macro & 0.3436 & 0.3756 & $+0.0320$ [0.024, 0.040] & 776 $\rightarrow$ 703 \\
+\addlinespace
+50 & HotpotQA & 0.6272 & 0.6914 & $+0.0642$ & 94 $\rightarrow$ 50 \\
+50 & 2WikiMultihopQA & 0.3228 & 0.3791 & $+0.0563$ & 286 $\rightarrow$ 249 \\
+50 & MuSiQue & 0.1481 & 0.1744 & $+0.0263$ & 369 $\rightarrow$ 348 \\
+50 & Macro & 0.3660 & 0.4149 & $+0.0489$ [0.039, 0.060] & 749 $\rightarrow$ 647 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Macro EM: $P{=}20$ 0.2847 $\rightarrow$ 0.3067; $P{=}50$ 0.3033 $\rightarrow$ 0.3427.
+No committed answer changed in either setting. On the triggers: at $P{=}20$, 73
+answered, 33 exact, 23 partial, 17 zero-$F_1$ (error rate 0.233; trigger macro $F_1$
+0.0974); at $P{=}50$, 102 answered, 59 exact, 25 partial, 18 zero-$F_1$ (error rate
+0.176; trigger macro $F_1$ 0.1585). Coverage before $\rightarrow$ after: $P{=}20$ full
+71 $\rightarrow$ 121, partial 617 $\rightarrow$ 574, none 88 $\rightarrow$ 81; $P{=}50$
+full 82 $\rightarrow$ 165, partial 614 $\rightarrow$ 533, none 53 $\rightarrow$ 51;
+coverage lost on 0 triggers in both. Cost per trigger: 16 and 46 cross-encoder pairs
+(the discarded pool is $P - 4$), 1.91 and 1.87 generation calls, 10.8\,s and 11.4\,s,
+zero retrieval calls.
+
+Two things follow. The gain concentrates on HotpotQA, whose union corpus has the
+highest first-stage recall; MuSiQue, whose questions need three or four documents from
+a 5{,}836-document corpus, is dominated by class~C at both pool sizes. And widening
+the pool from 20 to 50 moves 52 triggers out of class~C (641 $\rightarrow$ 551 as a
+share of a slightly smaller trigger set) and nearly doubles the repair's exact
+recoveries (33 $\rightarrow$ 59) at 2.9$\times$ the scorer cost --- the trade the
+recall-dependence rule of Sec.~VII-A predicts.
+
+%==============================================================================
+\section{Independent correctness audit in full}\label{sup:audit}
+%==============================================================================
+
+All 184 admitted answers of cohort~1 were judged by Qwen3-30B-A3B, shown the question,
+the answer and the evidence used, never the gold.
+
+\begin{table}[h]
+\caption{Judge verdict against benchmark exact match, 184 admitted answers.}
+\label{tab:judgematrix}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Benchmark $\downarrow$ / Judge $\rightarrow$ & Correct & Incorrect & Total \\
+\midrule
+Exact match & 124 & 15 & 139 \\
+Partial overlap & 23 & 2 & 25 \\
+Zero overlap & 10 & 10 & 20 \\
+\midrule
+Total & 157 (85.3\%) & 27 & 184 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\subsection{Constraint lifting, window sweep and position}
+The judge also rated 158 (85.9\%) as supported by the cited evidence. The ten
+answers the benchmark scores zero but the judge calls correct are listed in full in
+Table~\ref{tab:judgefn}; each is an alias, granularity or formatting difference
+rather than a wrong answer. The ten the judge also calls wrong are the method's
+genuine errors on this cohort --- an error rate of 5.4\% among admitted answers, against
+the 10.9\% that exact match implies. The 15 answers the benchmark scores exact but the
+judge calls incorrect are cases where the judge, shown only six passages, could not
+confirm an answer that happens to match the gold string; we report them without
+adjudicating, since adjudication is the purpose of the pending human audit.
+
+\begin{table*}[t]
+\caption{The ten admitted answers scored zero by the benchmark and correct by the
+judge (cohort~1). Judge rationale verbatim.}
+\label{tab:judgefn}
+\centering\scriptsize
+\begin{tabular}{@{}p{0.34\textwidth}p{0.17\textwidth}p{0.43\textwidth}@{}}
+\toprule
+Question & Answer given & Judge rationale \\
+\midrule
+Which country Catherine of Thouars's father is from? & Occitan & Evidence states father was an Occitan noble. \\
+Which country Elizabeth Stuart, Queen of Bohemia's husband is from? & Palatinate & Evidence states husband is ``Frederick V of the Palatinate''. \\
+Where has Kerwin Swint's work appeared that draws 20.5 million unique visitors a month? & New York City & His work appeared in Mental Floss, which is based in New York City and draws 20.5 million visitors. \\
+How many Grammy awards were won by an album named after the Joni Mitchell song from Love Actually? & 2 & Evidence [1] states the album won two Grammy awards. \\
+What type of structure does 277 Park Avenue and 126 Madison Avenue have in common? & Skyscraper & Explicit for 126 Madison, implied for 277 Park by height ranking. \\
+Luisa Miller is an opera with three acts, whereas Don Quichotte is an opera with how many acts? & 5 & Evidence [2] explicitly states Don Quichotte is in five acts. \\
+How many albums did the company who released Tift Merritt's debut album release for Tift Merritt? & 2 & Evidence [1] explicitly states two albums for Lost Highway. \\
+The teaching method that Maggie Gripenberg was the first to introduce to Finland is used to teach what? & concepts of rhythm, structure, and musical expression & Evidence [5] explicitly states Dalcroze Eurhythmics teaches those concepts. \\
+Who is the head of the agency that created MYSTIC? & Keith B. Alexander & NSA used MYSTIC and Alexander was NSA director during its operation. \\
+Who is the owner of the record label of the performer responsible for the album Just Got Started Lovin' You? & James Conkling & Evidence [5] states James Conkling as the founder of Warner Bros. Records. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+%==============================================================================
+\section{The context-ceiling study in full}\label{sup:context}
+%==============================================================================
+
+All runs on the same 300 questions. ``Shipped'' means the inherited reading stage
+with its eight-document cap, sentence filter and 45-span candidate list.
 
 \begin{table}[h]
-\caption{Lifting the inherited reading constraints one at a time, whole pool in the
-prompt, 300 questions.}
+\caption{Served context window at fixed $K{=}4$, pipeline as shipped.}
+\label{tab:window}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+num\_ctx & $F_1$ & EM & Abst. & Prompt tok. \\
+\midrule
+4{,}096 & 0.5254 & 0.4367 & 0.293 & 947 \\
+32{,}768 (default) & 0.5193 & 0.4400 & 0.303 & 955 \\
+131{,}072 (native) & 0.5193 & 0.4400 & 0.303 & 955 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{Whole pool in the prompt. The first row is the pipeline as shipped; the second
+lifts the document cap alone; each of the next three lifts the document cap \emph{and}
+the one named constraint (one at a time, not cumulatively); the last lifts all of them.}
 \label{tab:constraints}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Configuration & $F_1$ & EM & Abst. & Prompt tok. \\
+\midrule
+As shipped (cap 8) & 0.3348 & 0.2667 & 0.510 & 1754 \\
+Document cap $8 \rightarrow 25$ & 0.6069 & 0.5167 & 0.197 & 2135 \\
+$+$ no sentence filter & 0.5985 & 0.4933 & 0.207 & 2249 \\
+$+$ candidate spans $45 \rightarrow 200$ & 0.6183 & 0.5200 & 0.180 & 2448 \\
+$+$ simple prompt (no span list) & 0.6014 & 0.5167 & 0.220 & 2179 \\
+All constraints removed & \textbf{0.6267} & 0.5400 & 0.180 & 2529 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[h]
+\caption{Position test: whole pool, cap 25, with oracle placement of the gold
+documents.}
+\label{tab:position}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Order & $F_1$ & EM & Abst. \\
+\midrule
+Reranked order (reference) & 0.6069 & 0.5167 & 0.197 \\
+Gold documents first & 0.6022 & 0.5100 & 0.203 \\
+Gold documents last & 0.5999 & 0.5033 & 0.200 \\
+Random order & 0.5963 & 0.5067 & 0.203 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Reranked documents in the prompt with the reading stage unconstrained, and
+the shipped reference points.}
+\label{tab:ksweepclean}
+\centering\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Configuration & $F_1$ & EM & Abst. & Prompt tok. \\
+\midrule
+$K{=}4$, unconstrained & 0.5152 & 0.4367 & 0.313 & 1086 \\
+$K{=}8$, unconstrained & 0.6015 & 0.5167 & 0.233 & 1792 \\
+$K{=}16$, unconstrained & \textbf{0.6286} & 0.5333 & 0.190 & 2312 \\
+Whole pool, unconstrained & 0.6267 & 0.5400 & 0.180 & 2529 \\
+\midrule
+$K{=}4$ as shipped & 0.5220 & 0.4433 & 0.300 & 952 \\
+$K{=}8$ as shipped & 0.5690 & 0.4867 & 0.250 & 1486 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The identical scores at $K{=}8$ and $K{=}10$ in the shipped pipeline
+(Table~\ref{tab:e1}) were the signature of the cap. Lifting the cap alone recovers
+$+0.272$ of the $+0.292$ total; the remaining constraints contribute at most
+$+0.02$ each and interact (the sentence filter and the span list both help or hurt
+depending on what else is lifted), which is why the ``all removed'' configuration is
+the one compared against in the main paper.
+
+%==============================================================================
+\section{Cost in full}\label{sup:cost}
+%==============================================================================
+
+\subsection{The context budget as shipped}
+
+\begin{table*}[t]
+\caption{Uniform context budget in the pipeline as shipped (300 questions). Per
+question means.}
+\label{tab:e1}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Arm & $F_1$ & EM & Abst. & Tokens & Gen. & CE & Latency \\
+\midrule
+Whole pool, no reranking & 0.3348 & 0.2667 & 0.51 & 2605 & 1.49 & 0.0 & 9.3\,s \\
+Rerank $K{=}2$ & 0.3981 & 0.3433 & 0.45 & 1285 & 1.44 & 13.3 & 5.3\,s \\
+Rerank $K{=}4$ (backbone) & 0.5220 & 0.4433 & 0.30 & 1615 & 1.29 & 13.3 & 5.8\,s \\
+Rerank $K{=}6$ & 0.5565 & 0.4667 & 0.29 & 1966 & 1.28 & 13.3 & 6.3\,s \\
+Rerank $K{=}8$ & 0.5690 & 0.4867 & 0.25 & 2211 & 1.24 & 13.3 & 6.5\,s \\
+Rerank $K{=}10$ & 0.5690 & 0.4867 & 0.25 & 2211 & 1.24 & 13.3 & 6.5\,s \\
+\textbf{\LER{} $k{=}2$} & \textbf{0.6269} & \textbf{0.5433} & \textbf{0.18} & 2420 & 1.77 & 16.3 & 8.7\,s \\
+\LER{} $k{=}4$ & 0.6234 & 0.5367 & 0.17 & 2493 & 1.76 & 16.3 & 8.7\,s \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Aggregate cost to answer 300 questions}
+
+\begin{table*}[t]
+\caption{Total cost to answer the same 300 questions under each policy, and the
+marginal token cost of each additional correct answer over the shipped $K{=}4$
+reference (133 correct, 484{,}402 tokens).}
+\label{tab:aggregate}
+\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Policy & $F_1$ & EM & Correct & Tokens & Gen. & CE & Wall & Tok./correct & Tok./extra correct \\
+\midrule
+\textbf{\LER{} $k{=}2$, unconstrained} & \textbf{0.6293} & 0.5433 & \textbf{163} & 761{,}493 & 542 & 4901 & 2752\,s & 4672 & 9{,}236 \\
+Rerank $K{=}16$, unconstrained & 0.6286 & 0.5333 & 160 & 885{,}511 & 357 & 3999 & 1834\,s & 5534 & 14{,}856 \\
+\LER{} $k{=}2$, shipped & 0.6269 & 0.5433 & 163 & 725{,}958 & 531 & 4880 & 2596\,s & 4454 & \textbf{8{,}052} \\
+Whole pool, unconstrained & 0.6267 & 0.5400 & 162 & 967{,}166 & 353 & 0 & 1921\,s & 5970 & 16{,}647 \\
+\LER{} $k{=}4$, unconstrained & 0.6248 & 0.5367 & 161 & 786{,}334 & 538 & 4901 & 2761\,s & 4884 & 10{,}783 \\
+Rerank $K{=}8$, unconstrained & 0.6015 & 0.5167 & 155 & 737{,}144 & 376 & 3999 & 1824\,s & 4756 & 11{,}488 \\
+Rerank $K{=}8$, shipped & 0.5690 & 0.4867 & 146 & 663{,}434 & 372 & 3999 & 1936\,s & 4544 & 13{,}772 \\
+Rerank $K{=}4$, shipped (reference) & 0.5220 & 0.4433 & 133 & 484{,}402 & 386 & 3999 & 1738\,s & 3642 & --- \\
+Rerank $K{=}4$, unconstrained & 0.5152 & 0.4367 & 131 & 515{,}084 & 395 & 3999 & 1733\,s & 3932 & --- \\
+Whole pool, shipped & 0.3348 & 0.2667 & 80 & 781{,}448 & 447 & 0 & 2783\,s & 9768 & --- \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\LER{} performs its extra work on 90 of 300 questions (30.0\%) in the shipped
+configuration and 91 (30.3\%) unconstrained; every uniform-budget policy pays on all
+300. The reranking policies hold a 4{,}601\,MiB reranker peak during the run; the
+whole-pool policy needs only the 2{,}434\,MiB retriever.
+
+\subsection{What a prompt token costs}
+
+\begin{table}[h]
+\caption{Prompt-length micro-benchmark on the reader, uniquely generated prompts,
+medians of five, idle GPU. Device memory is read after each length.}
+\label{tab:microlen}
+\centering\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Prompt tok. & Prefill & Decode & Wall & Device MiB \\
+\midrule
+159 & 0.054\,s & 0.123\,s & 0.201\,s & 5331 \\
+526 & 0.110\,s & 0.126\,s & 0.286\,s & 5331 \\
+1267 & 0.231\,s & 0.126\,s & 0.466\,s & 5331 \\
+2489 & 0.408\,s & 0.128\,s & 0.684\,s & 5331 \\
+4927 & 0.743\,s & 0.129\,s & 1.136\,s & 5331 \\
+9808 & 1.443\,s & 0.131\,s & 2.033\,s & 5331 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Configured context window at a fixed $\approx$1{,}200-token prompt.}
+\label{tab:microctx}
+\centering\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+num\_ctx & Prompt tok. & Prefill & Device MiB & $\Delta$ vs 4K \\
+\midrule
+4{,}096 & 1204 & 0.225\,s & 4695 & --- \\
+8{,}192 & 1203 & 0.219\,s & 4897 & $+202$ \\
+32{,}768 & 1210 & 0.224\,s & 5329 & $+634$ \\
+131{,}072 & 1194 & 0.210\,s & 7559 & $+2864$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Prefill is linear at 144\,\textmu s per prompt token (from 159 to 9{,}808 tokens:
+$+1.389$\,s over $+9{,}649$ tokens); decode is flat; device memory does not move with
+prompt length and is set by the configured window instead. Three measurement hazards
+were encountered and are recorded so that others avoid them: a shared prompt prefix
+lets the server reuse a cached key-value prefix and makes prefill appear free (an
+early run measured 1.8\,\textmu s per token); changing the window reloads the model
+mid-measurement; and concurrent GPU work contaminates every timing. The reported
+benchmark uses uniquely generated prompts, an idle guard, and a settle-and-warm step at
+each window.
+
+%==============================================================================
+\section{Resource provisioning in full}\label{sup:resources}
+%==============================================================================
+
+\begin{table*}[t]
+\caption{Peak resources sampled every 2\,s during matched 300-question runs. Runner
+RSS is the Python process holding retriever and reranker; Ollama RSS is the serving
+process holding the reader.}
+\label{tab:resources}
+\centering\scriptsize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & Peak device GPU & Runner RSS & Ollama RSS & Elapsed & Scorer components \\
+\midrule
+Rerank $K{=}4$ & 10{,}941\,MiB & 1.59\,GB & 2.03\,GB & 359\,s & retriever $+$ reranker \\
+Rerank $K{=}16$ & 10{,}941\,MiB & 1.59\,GB & 9.59\,GB & 400\,s & retriever $+$ reranker \\
+Whole pool, no reranker & \textbf{8{,}595\,MiB} & 1.22\,GB & 10.21\,GB & 384\,s & retriever only \\
+\LER{} repair step & 8{,}677\,MiB & 1.47\,GB & 10.19\,GB & 246\,s & reranker only \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Component residency from in-process allocator peaks: retriever 2{,}434\,MiB (the IRCoT
+arm, which loads no reranker), reranker 2{,}530\,MiB (the repair step, which loads no
+retriever), both together 4{,}601\,MiB. Document count does not move peak device memory
+($K{=}4$ and $K{=}16$ identical); it moves the serving process's host memory, from
+2.0\,GB at four documents to 9.6\,GB at sixteen. \emph{Measurement note.} Per-process
+GPU attribution through \texttt{nvidia-smi} is not possible inside our container, which
+reports host-namespace process identifiers; attribution here uses in-process allocator
+counters plus device totals. The host is shared, so system-wide RAM (75--79\,GB used
+during these runs) is not attributable to the experiment and is not reported as a cost.
+
+%==============================================================================
+\section{Development-phase evidence}\label{sup:dev}
+%==============================================================================
+
+Everything in this section was measured \emph{before} the held-out cohorts were drawn,
+on development cohorts (300 questions per dataset, seeds 42, 43, 44) that earlier work
+on this project had used. It is reported because it is where the configuration was
+fixed and the $+0.112$ prediction was formed, and because it contains the only
+head-to-head measurement against the prior global-search system. The contamination
+disclosure of S\ref{sup:disclosure} applies to every row involving the prior system.
+The development configuration included an optional first stage (a grounded re-read of
+$\E_0$ before repair) that the held-out ablation later showed to add cost without
+significant accuracy; the final method is the repair stage alone.
+
+\subsection{Three development cohorts}
+
+\begin{table*}[t]
+\caption{Development cohorts, end-to-end macro $F_1$ (900 questions each). ``Prior''
+is the superseded conditional beam-search system, run only on seed 42.}
+\label{tab:dev3}
+\centering\small
+\begin{tabular}{@{}lrrrlr@{}}
+\toprule
+Seed & Backbone & Prior & Repair & $\Delta$ vs backbone [95\% CI] & Abst. \\
+\midrule
+42 & 0.5097 & 0.5567 & 0.6071 & $+0.0974$ [0.079, 0.116] & 302 $\rightarrow$ 196 \\
+43 & 0.5099 & --- & 0.6303 & $+0.1204$ [0.101, 0.141] & 280 $\rightarrow$ 150 \\
+44 & 0.4953 & --- & 0.6138 & $+0.1185$ [0.099, 0.139] & 306 $\rightarrow$ 171 \\
+\midrule
+Mean & 0.5050 & & 0.6171 & $+0.112$ & 296 $\rightarrow$ 172 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+With the first stage removed (the final configuration), seeds 43 and 44 score 0.6270
+($+0.1170$ [0.098, 0.137]) and 0.6091 ($+0.1139$ [0.095, 0.133]). The held-out mean
+of $+0.118$ (Table~III, main paper) therefore replicated a prediction of $+0.112$ to
+$+0.117$ formed on these cohorts.
+
+\subsection{Against the prior global-search system and matched controls}
+
+\begin{table*}[t]
+\caption{Same 302 abstentions (seed 42), different recovery branch. Trigger-subset
+scoring. Retrieval calls are per trigger.}
+\label{tab:controls}
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Recovery branch & Answ. & Exact & Zero & Trig.\ $F_1$ & Retr. \\
+\midrule
+Retry on the same evidence & 17 & 9 & 4 & 0.0618 & 0 \\
+Learned context re-read & 19 & 8 & 4 & 0.0685 & 0 \\
+Larger first-stage pool & 17 & 9 & 4 & 0.0618 & 2 \\
+Query rewrite, then retrieve & 38 & 21 & 10 & 0.1005 & 2 \\
+Prior beam search over evidence sets & 59 & 34 & 11 & 0.1891 & 231 \\
+\textbf{Repair (stages 1$+$2)} & \textbf{106} & \textbf{78} & 13 & \textbf{0.3895} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Paired bootstrap, repair minus the prior beam search: $+0.2004$ [$+0.121$, $+0.277$].
+On the 94 live triggers of a separate development run the prior system answered 16 (6
+exact) at 416 retrieval calls per trigger against the repair's 43 (32 exact) at zero.
+A post-hoc diagnosis of the prior system's trajectories on these abstentions found that
+it \emph{destroyed} already-complete evidence in 25 of the 30 class-A cases it
+touched: global search over evidence sets is both expensive and harmful when the
+defect is local, which is the observation that motivated Proposition~3.
+
+\subsection{Why the design is conditional}
+
+\begin{table*}[t]
+\caption{Seed-averaged development comparison. Every always-on variant of the prior
+system scores below the plain backbone it was built to improve.}
+\label{tab:devbaselines}
 \centering\small
 \begin{tabular}{@{}lrr@{}}
 \toprule
-Configuration & $F_1$ & Abstention \\
+System & Macro $F_1$ (mean $\pm$ range) & Abst./900 \\
 \midrule
-Whole pool, pipeline as shipped & 0.3348 & 0.51 \\
-$+$ document cap $8 \rightarrow 25$ & 0.6069 & 0.20 \\
-$+$ candidate-span list $45 \rightarrow 200$ & 0.6183 & 0.18 \\
-$+$ no sentence filter & 0.5985 & 0.21 \\
-$+$ simple prompt (no span list) & 0.6014 & 0.22 \\
-$+$ all constraints removed & \textbf{0.6267} & 0.18 \\
+\textbf{Backbone $+$ repair (conditional)} & \textbf{0.617 $\pm$ 0.012} & \textbf{172} \\
+Prior system, conditional (seed 42 only) & 0.557 & 243 \\
+BGE-M3 hybrid $+$ rerank (backbone) & 0.505 $\pm$ 0.007 & 296 \\
+BM25 $+$ rerank (seeds 43--44) & 0.502 & 294 \\
+Prior system, always-on, learned trajectories & 0.434 $\pm$ 0.006 & 374 \\
+Prior system, always-on, linked $+$ LLM repair & 0.424 $\pm$ 0.003 & 384 \\
+Prior system, always-on, linked, no repair & 0.418 $\pm$ 0.007 & 383 \\
+Prior system, always-on, connections only & 0.402 $\pm$ 0.009 & 398 \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
-\emph{Served window.} At fixed $K=4$, macro $F_1$ is 0.5254 / 0.5193 / 0.5193 at
-num\_ctx 4{,}096 / 32{,}768 / 131{,}072 --- a spread of 0.006. Prompts average 955
-tokens: 2.9\% of the served window and 0.73\% of the reader's native 131{,}072.
-
-\emph{Position.} With oracle placement of the gold document, $F_1$ is 0.6022
-(gold first), 0.5999 (gold last) and 0.5963 (random order): no measurable
-lost-in-the-middle effect at this prompt length.
-
-\emph{Clean-pipeline sweep.} With the constraints removed, $K=4$ 0.5152, $K=8$
-0.6015, $K=16$ 0.6286, whole pool 0.6267.
-
-\subsection{Prompt cost and provisioning}
-
-\begin{table}[h]
-\caption{Peak resources sampled every 2\,s during matched runs.}
-\label{tab:resources}
-\centering\small
-\begin{tabular}{@{}lrlr@{}}
-\toprule
-Policy & Peak GPU & Scorer components & Peak host RAM \\
-\midrule
-Rerank $K{=}4$ / $K{=}16$ & 10{,}941\,MiB & retriever $+$ reranker & 2.0 / 9.6\,GB \\
-Whole pool, no reranker & \textbf{8{,}595\,MiB} & retriever only & 10.2\,GB \\
-\LER{} repair step & 8{,}677\,MiB & reranker only & 10.2\,GB \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Prefill scales linearly at 144\,\textmu s per prompt token (0.054\,s at 159 tokens;
-1.443\,s at 9{,}808); decode time is flat. Device memory is constant across prompt
-lengths and is instead reserved by the configured window: 4{,}695\,MiB at num\_ctx
-4{,}096 rising to 7{,}559\,MiB at 131{,}072. Document count does not move peak device
-memory ($K{=}4$ and $K{=}16$ are identical).
-
-\emph{Measurement note.} Per-process GPU attribution through \texttt{nvidia-smi} is
-not possible inside our container, which reports host-namespace process identifiers;
-attribution here uses in-process allocator counters plus device totals. Three further
-measurement hazards were encountered and are recorded so that others can avoid them:
-a shared prompt prefix lets the serving process reuse a cached key-value prefix and
-makes prefill appear free; changing the configured window reloads the model
-mid-measurement; and concurrent GPU work contaminates every timing. The reported
-micro-benchmark uses uniquely generated prompts, an idle guard, and a settle-and-warm
-step at each window.
-
-\subsection{$k$ replication}
-
-On cohort~1, $k=4$ exceeds the pre-registered $k=2$ by $+0.038$ with an interval
-excluding zero. Re-run on cohort~2 (529 triggers, where $k$ had never been selected):
-$k=2$ 0.3918, $k=3$ 0.3786, $k=4$ 0.4196, giving $k=4 - k=2 = +0.028$ [$-0.006$,
-$+0.063$], not significant. The headline remains $k=2$.
-
-\subsection{Failed adaptive budget}
-
-A label-free rule that adds one document per unmet question requirement scores 0.320
-against 0.394 for fixed $k=2$, because it selects $k=1$ on 94\% of triggers. We report
-it as a negative result: requirement counting on the question text alone is too
-conservative a signal for sizing the repair budget.
+Two facts set the direction of this work. Every always-on variant of the prior
+global-search system scores 0.40--0.44 against 0.50 for the plain retrieve--rerank
+backbone, so running an expensive search on every question made the system worse. And
+the two first-stage retrievers are statistically indistinguishable (0.509 vs 0.509 on
+seed 43, 0.495 vs 0.495 on seed 44), so the choice of retriever is not what drives
+the result; the backbone already reaches 0.86 support recall while abstaining on a
+third of questions.
 
 %==============================================================================
 \section{Artifact-to-table trace}\label{sup:trace}
@@ -279,44 +998,45 @@ conservative a signal for sizing the repair budget.
 Every runner writes a configuration manifest and a status file, is resumable, and
 never loads gold; every scorer opens gold only after predictions exist. The two
 oracle diagnostics that require gold are gated behind explicit flags and stamp
-\texttt{gold\_used} in their manifests.
+\texttt{gold\_used} in their manifests. Numbers in this supplement that no scorer had
+written to disk --- the three-cohort taxonomy, open-domain class counts, per-dataset
+breakdowns for the second reader, open domain and matched baselines, and the budget
+sweep's intervals --- are produced by \texttt{supplement\_numbers.py}, which reproduces
+every published macro to four decimals as a check on itself.
 
-\begin{table}[h]
+\begin{table*}[t]
 \caption{Each result to the script and prediction set that produced it. Paths are
 relative to the released repository.}
 \label{tab:trace}
 \centering\scriptsize
 \begin{tabular}{@{}lll@{}}
 \toprule
-Result & Runner / driver & Predictions \\
+Result & Runner / scorer & Predictions \\
 \midrule
 Exposure registry & \texttt{build\_exposure.py} & \texttt{results/heldout/exposure\_cascade/} \\
 Cohorts & \texttt{build\_test\_cohort.py} & \texttt{results/heldout/cohorts/seed10*/} \\
-Main (Tab.~III) & \texttt{backbone\_runner.py}, & \texttt{results/heldout/seed10*/} \\
- & \texttt{cascade\_runner.py} & \texttt{\{backbone,main\_stage2\}/} \\
-Ablations (Tab.~V) & \texttt{cascade\_runner.py} flags & \texttt{results/heldout/ablations/} \\
-Baselines (Tab.~VI) & \texttt{exp\_e4\_baselines.py} & \texttt{results/experiments/e4\_*/} \\
-Second reader & driver \S E2 & \texttt{results/experiments/e2\_*\_qwen/} \\
-Open domain (Tab.~VII) & \texttt{opendomain\_runner.py} & \texttt{results/experiments/e3\_*/} \\
-Judge audit & \texttt{exp\_e5\_judge.py} & \texttt{results/experiments/e5\_judge/} \\
-$k$ replication & driver \S E6 & \texttt{results/experiments/e6\_k*\_seed102/} \\
-Adaptive budget & \texttt{--k-adaptive} & \texttt{results/experiments/e7\_*/} \\
-Context budget (Tab.~S2) & \texttt{exp\_e1\_efficiency.sh} & \texttt{results/exp\_e1\_efficiency/} \\
-Constraints (Tab.~S3) & \texttt{exp\_e9\_why\_context\_fails.sh} & \texttt{results/exp\_e9\_*/} \\
-Cost (Tab.~VIII) & \texttt{score\_e11\_aggregate\_cost.py} & \texttt{results/exp\_e10\_*,e11\_*/} \\
-Resources (Tab.~S4) & \texttt{profile\_resources.py} & \texttt{results/exp\_e12\_resources/} \\
+Main (Tab.~III; S\ref{tab:perseed}--\ref{tab:costseed}) & \texttt{backbone\_runner.py}, \texttt{cascade\_runner.py} & \texttt{results/heldout/seed10*/} \\
+Taxonomy, coverage (S\ref{tab:tax3}--\ref{tab:coverage}) & \texttt{supplement\_numbers.py} & same rows \\
+Ablations (Tab.~V; S\ref{tab:ablfull}--\ref{tab:abldeltas}) & \texttt{cascade\_runner.py} flags; \texttt{manuscript\_report.py} & \texttt{results/heldout/ablations/} \\
+Question types (S\ref{tab:qtype}) & \texttt{manuscript\_report.py} & cohort~1 rows \\
+$k$ sweep, adaptive $k$ (S\ref{tab:ksweep}) & \texttt{supplement\_numbers.py} & \texttt{results/experiments/e6\_*, e7\_*} \\
+Baselines (Tab.~VI; S\ref{tab:e4ds}--\ref{tab:e4cost}) & \texttt{exp\_e4\_baselines.py}; \texttt{supplement\_numbers.py} & \texttt{results/experiments/e4\_*/} \\
+Second reader (S\ref{tab:qwends}) & \texttt{supplement\_numbers.py} & \texttt{results/experiments/e2\_*\_qwen/} \\
+Open domain (Tab.~VII; S\ref{tab:e3tax}--\ref{tab:e3ds}) & \texttt{opendomain\_runner.py}; \texttt{supplement\_numbers.py} & \texttt{results/experiments/e3\_*/} \\
+Judge audit (S\ref{tab:judgematrix}--\ref{tab:judgefn}) & \texttt{exp\_e5\_judge.py} & \texttt{results/experiments/e5\_judge/} \\
+Context ceiling (S\ref{tab:window}--\ref{tab:ksweepclean}) & \texttt{exp\_e9\_why\_context\_fails.sh}; \texttt{score\_e9\_*.py} & \texttt{results/exp\_e9\_*/} \\
+Context budget (S\ref{tab:e1}) & \texttt{exp\_e1\_efficiency.sh}; \texttt{score\_e1\_*.py} & \texttt{results/exp\_e1\_efficiency/} \\
+Aggregate cost (Tab.~VIII; S\ref{tab:aggregate}) & \texttt{score\_e11\_aggregate\_cost.py} & E1/E9/E10 rows \\
+Prompt cost (S\ref{tab:microlen}--\ref{tab:microctx}) & \texttt{exp\_e11\_cost\_profile.py} & \texttt{results/exp\_e11\_cost\_profile/} \\
+Resources (S\ref{tab:resources}) & \texttt{profile\_resources.py} & \texttt{results/exp\_e12\_resources/} \\
+Development (S\ref{tab:dev3}--\ref{tab:devbaselines}) & \texttt{end\_to\_end.py}, \texttt{comparison\_table.py} & \texttt{results/\{dev300\_*, hist302\_*, live94\_*\}} \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
-\paragraph{Statistics} All intervals are paired stratified question bootstraps:
-resample questions within each dataset, average the three dataset means to form the
-macro statistic, 20{,}000 replicates, fixed seeds. Scoring uses the official
-SQuAD-style normalization, with MuSiQue scored best-over-aliases.
-
-\paragraph{Availability} \todo{Insert the public repository URL and archival DOI at
+\paragraph{Availability} The public repository URL and archival DOI are inserted at
 camera-ready. The release contains every prediction row, run manifest, scorer and
-figure script, so all tables in both documents regenerate offline without any model.}
+figure script, so all tables in both documents regenerate offline without any model.
 
 % No citations in the supplement; the bibliography lives in the main paper.
 
