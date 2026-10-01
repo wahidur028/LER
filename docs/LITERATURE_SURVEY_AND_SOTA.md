@@ -1,5 +1,12 @@
 # Local Repair Beats Global Search After Abstention
 
+> **Citation status (2026-10-01).** Every citation and attributed number in this survey was
+> audited against the real papers: 46 corrections are recorded in
+> [Citation-verification-and-venue-report.md](Citation-verification-and-venue-report.md), which also
+> supplies the verified bibliography ([references.bib](references.bib)). **For the manuscript, take
+> citations and quoted numbers from that report, not from this file.** The survey also predates the
+> held-out campaign: its own-system numbers (dev-300) are superseded by TECHNICAL_REPORT.md.
+
 Research date 2026-09-22. Sources: five research notes in `research_notes/Multi hop RAG recovery SOTA survey/`, the project's earlier literature matrix and report section 7, and the project's own protocol, diagnostics and live-run files. Evidence grades carried over from the notes: **[V]** read in a primary or third-party artifact; **[S]** from a web-search summary, verify against the PDF; **[M]** from a researcher's memory, do not cite unverified. Everything without a grade came from a primary artifact (PDF, README, model card, Semantic Scholar abstract). Own-data numbers are cited to the project files.
 
 ## 1. Executive summary

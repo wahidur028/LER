@@ -199,7 +199,7 @@ terminals carry the two contracts verified at scale: 0 of 4,500 non-abstaining a
 | Sparse retrieval | BM25 over the pool | — | lexical first stage |
 | Dense retrieval | `BAAI/bge-m3` (hybrid with sparse, α = 0.5) | 568M | semantic first stage |
 | Reranker | `BAAI/bge-reranker-v2-m3` cross-encoder, max length 512, batch 8–16 | 568M | selects **E**₀; reused unchanged by LER |
-| Reader | `gemma4` (8.0B, Q4_K_M) served by Ollama 0.34.2; temperature 0, top-p 1, top-k 1, seed 42 | 8B | answers or emits ⊥ |
+| Reader | `gemma4:latest` = Gemma 4 E4B (8.0B total, ≈4.5B active; Q4_K_M; Ollama id c6eb396dbd59) served by Ollama 0.34.2; temperature 0, top-p 1, top-k 1, seed 42 | 8B total | answers or emits ⊥ |
 | LER: hop completion | `hop_completion.py` | none learned | ranks **P** \ **E**₀ |
 | LER: grounded reader | `reader.py` | none learned | answers with a quote requirement and a string-level grounding check |
 
@@ -458,6 +458,10 @@ choose by deployment currency.*
 
 ### 11.1 Second reader family (qwen3:30b, seed103 cohort, 1,500 questions)
 
+*Model identity (from the citation audit): `qwen3:30b` is Qwen3-30B-A3B, a mixture-of-experts
+model — 30.5B total but ≈3.3B active parameters per token (Ollama architecture `qwen3moe`).
+The manuscript must say so wherever it stands beside dense readers.*
+
 Backbone 0.5701 → LER **0.6797**, Δ = **+0.1096 [0.0942, 0.1249]** — statistically indistinguishable
 from gemma4's +0.104 on the same cohort. The abstention rate falls to 21.5% (322 triggers) with the
 larger reader, and the gain survives. Zero answers changed. The finding is about the problem, not one
@@ -646,7 +650,12 @@ accuracy-vs-tokens scatter with the §10.1 frontier — the oracle line first pl
 dropped, since no oracle run exists on that same 300-question set and figures carry only measured
 points; (F4) §9's constraint-lifting waterfall. **F1, F3 and F4 are drafted in `figures/`**
 (`make_figures.py` regenerates them; numbers transcribed from §11.2, §10.1 and §9). Tables T1–T4
-map from §7, §8, §10.1, §12.
+map from §7, §8, §10.1, §12. 4. **Fold in the citation audit**
+(`docs/Citation-verification-and-venue-report.md`, 2026-09-30; verified bibliography in
+`docs/references.bib`): ten related-work additions listed in its §4 (SetR is the closest uncited
+competitor; Du et al. 2025 is the counter-position the §9 finding must engage), and the venue
+recommendation — TOIS (primary), IP&M (backup; double-anonymized **and no public preprint/repo
+before decision**), TKDE if an IEEE venue is required.
 
 ## 19. Abstract skeleton (six sentences)
 

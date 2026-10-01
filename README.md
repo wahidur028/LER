@@ -195,9 +195,10 @@ and studies E2, E3 and E5.)
   remaining advantages are token cost, marginal cost per recovery, and working under the shipped cap.
 * The human half of the answer audit (two annotators) is still to be collected; the automatic-judge
   half is done.
-* Title-link-first ordering exploits the fact that HotpotQA and 2Wiki were constructed from Wikipedia hyperlinks. It
-  is ablated ([docs/RESULTS_DEV300_THREE_SEEDS.md](docs/RESULTS_DEV300_THREE_SEEDS.md) §3) and contributes almost
-  nothing on MuSiQue.
+* Title-link-first ordering exploits dataset structure: HotpotQA builds bridge questions along Wikipedia
+  hyperlinks, and 2WikiMultihopQA (built from Wikidata triples, not hyperlinks) requires the bridge entity to be
+  mentioned in the first passage. It is ablated ([docs/RESULTS_DEV300_THREE_SEEDS.md](docs/RESULTS_DEV300_THREE_SEEDS.md) §3)
+  and contributes almost nothing on MuSiQue.
 * MuSiQue remains weak: about 38 % of its questions are still unanswered after recovery.
 
 ## Datasets

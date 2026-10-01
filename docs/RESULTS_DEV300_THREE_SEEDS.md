@@ -89,9 +89,10 @@ Readings:
    the new prompt. The grounded reader's value is precision (it rejects ungrounded answers) rather than recall.
 3. **Adding two documents matters; adding one is not enough** (0.338 vs 0.438). The second slot covers questions whose
    missing hop is not the top-ranked candidate.
-4. **Title-link-first ordering contributes about +0.056 macro F1.** This is a real effect but it exploits how HotpotQA
-   and 2Wiki were built from Wikipedia hyperlinks; it must be disclosed as a dataset prior and is nearly absent on
-   MuSiQue.
+4. **Title-link-first ordering contributes about +0.056 macro F1.** This is a real effect but it exploits dataset structure: HotpotQA
+   builds bridge questions along Wikipedia hyperlinks, and 2Wiki (built from Wikidata triples, not hyperlinks)
+   requires the bridge entity to be mentioned in the first passage. It must be disclosed as a dataset prior and is
+   nearly absent on MuSiQue.
 5. **The yes/no verification call is harmful as implemented** (0.438 → 0.214). It rejects correct answers at a high
    rate. Do not ship it; if answer precision must be raised, use an entailment model rather than a second gemma4 call.
 
