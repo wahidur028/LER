@@ -28,8 +28,7 @@ Per triggered question: **0 retrieval calls**, 10.5 cross-encoder pairs, 1.6 gen
 global evidence-set search on the same abstentions, trigger F1 rises 0.189 → 0.394 while 231 retrieval calls
 become none. The method reaches 88.9% of the oracle ceiling at k=2. Twelve follow-up studies (E1–E12, all in
 [docs/TECHNICAL_REPORT.md](docs/TECHNICAL_REPORT.md)) add: the gain transfers to a second reader family (+0.110 with
-qwen3:30b); under matched conditions it beats re-implemented IRCoT by +0.170 and Adaptive-RAG by +0.139 at less than
-half their token cost; an independent judge rates 85.3% of admitted answers correct; the apparent failure of
+qwen3:30b); under matched conditions it beats re-implemented IRCoT by +0.170 and Adaptive-RAG by +0.139 at roughly half their token cost and latency; an independent judge rates 85.3% of admitted answers correct; the apparent failure of
 long-context prompting is an implementation artifact, and once repaired, a 16-document context ties this method on
 accuracy while costing 16% more tokens — the efficiency story is a measured trade-off, not a victory; and under
 open-domain retrieval the locally-fixable share of abstentions falls to 17–26%, scaling with first-stage recall,
