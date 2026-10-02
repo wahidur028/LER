@@ -1,6 +1,6 @@
 # Agent handover report: LER manuscript for IEEE TKDE
 
-**State as of 2026-10-02, 05:00 UTC; update 08:30 UTC:** cohort 101 finished at 08:19 UTC and is scored: all gates pass. LER − corrected backbone +0.112 [+0.097, +0.128]; LER − whole-pool re-read −0.012 [−0.022, −0.002]. Full numbers and their manuscript consequences are in `results/ler_tkde_validation_v1/AV2_AV3/INTERIM_REPORT_COHORT101.md`. Cohort 102 started at 08:19 UTC. For the agent that finishes the validation campaign and brings the
+**State as of 2026-10-02, 05:00 UTC; updated 21:45 UTC:** AV2/AV3 are complete on all three cohorts and scored; all gates pass. LER − corrected backbone: +0.112 / +0.125 / +0.133. LER − same-reader whole-pool re-read: −0.012 / −0.018 / −0.012, all significant. LER's robust advantage is cost (half the prompt tokens), not precision. Details and manuscript consequences: `results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md`. AV4 P=20 has been running since 20:13 UTC; P=50 follows. `score_av4.py` is still to be written (§5.2).
 manuscript up to date. Read the whole file before editing anything.
 
 Canonical copy: `agent_handover_report.md` at the root of GitHub `wahidur028/LER`, branch `tkde-validation`.

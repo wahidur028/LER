@@ -1,0 +1,64 @@
+{
+ "cohort": 103,
+ "questions_by_split": {
+  "identical_E0": 1335,
+  "changed_E0": 165
+ },
+ "backbone_answer_agreement": {
+  "identical_E0": {
+   "same": 1191,
+   "different": 144,
+   "same_rate": 0.8921348314606742
+  },
+  "changed_E0": {
+   "same": 108,
+   "different": 57,
+   "same_rate": 0.6545454545454545
+  }
+ },
+ "trigger_sets": {
+  "historical": 505,
+  "revised": 493,
+  "both": 452,
+  "historical_only": 53,
+  "revised_only": 41
+ },
+ "repair_answer_agreement_on_common_triggers": {
+  "AMBIGUOUS": {
+   "same": 60,
+   "different": 18
+  },
+  "UNAMBIGUOUS_RECONSTRUCTION": {
+   "same": 339,
+   "different": 35
+  }
+ },
+ "macro_f1": {
+  "historical_backbone": 0.49988471679343366,
+  "revised_backbone": 0.506493681166901,
+  "historical_LER_v1": 0.6261080268167437,
+  "revised_LER_v2": 0.6394442158174357,
+  "historical_gain": 0.12622331002331005,
+  "revised_gain": 0.13295053465053475,
+  "per_dataset": {
+   "2wiki": {
+    "hist_bb": 0.49968001998002,
+    "rev_bb": 0.4925186147186148,
+    "hist_ler": 0.7567525474525476,
+    "rev_ler": 0.7465331335331337
+   },
+   "hotpotqa": {
+    "hist_bb": 0.7001188189003978,
+    "rev_bb": 0.7027720212536002,
+    "hist_ler": 0.742607707789287,
+    "rev_ler": 0.755864084745664
+   },
+   "musique": {
+    "hist_bb": 0.2998553114998829,
+    "rev_bb": 0.32419040752848804,
+    "hist_ler": 0.37896382520839667,
+    "rev_ler": 0.4159354291735095
+   }
+  }
+ }
+}

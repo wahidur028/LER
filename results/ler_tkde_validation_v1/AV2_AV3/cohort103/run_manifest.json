@@ -1,0 +1,46 @@
+{
+  "arms": {
+    "LER_MATCHED": "E0 + top-k of discarded pool by (linked, conditioned CE score, pool index)",
+    "POOL_MATCHED": "E0 + every remaining pool passage in backbone CE order"
+  },
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "backbone_ce_batch": 8,
+    "clip": 1800,
+    "cohort_seed": 103,
+    "duplicate_check": 20,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "k": 2,
+    "limit_per_dataset": 0,
+    "m": 4,
+    "mode": "full",
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "repair_ce_batch": 16,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "snippet_chars": 220
+  },
+  "fingerprint": "539cfd4237bb25ce3c686c8679d060f3afeeec422e357bed078d47f2cd7439ee",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+    "hotpotqa": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+    "musique": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "reader_contract": "READER_CONTRACT.md: P1 permissive (historical, primary); P2 strict-visible logged only",
+  "schema_version": "ler_tkde_validation.v2_run_manifest.v1",
+  "started": "2026-10-02T14:12:40+0000",
+  "trigger_definition": "backbone final answer is exactly NOT_FOUND"
+}

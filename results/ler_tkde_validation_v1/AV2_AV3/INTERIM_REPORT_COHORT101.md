@@ -1,5 +1,9 @@
 # AV2/AV3 interim report: cohort 101 (primary population)
 
+> **Superseded in part (2026-10-02 21:45 UTC) by `REPORT_THREE_COHORTS.md`.** The precision difference
+> reported below (7.8% vs 13.5% zero-F1 among admitted answers) did not replicate on cohorts 102 and 103.
+> LER's robust advantage over the whole-pool re-read is cost, not precision.
+
 Run finished 2026-10-02 08:19 UTC (job wall 21,126 s), method LER-v2.0, fingerprint `f69ca1ad37f97962`;
 scored 08:23 UTC with `score_v2.py` and `hist_vs_revised.py` (CPU). Cohorts 102 and 103 are still running
 under the same frozen configuration and will show whether these estimates replicate.
