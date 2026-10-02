@@ -1,0 +1,1209 @@
+# Handover for the manuscript revision: Local Evidence Repair (LER), IEEE TKDE
+
+Prepared 2 October 2026, 22:00 UTC, for the agent that will revise the manuscript. This report is
+self-contained: every number you need is written here, and nothing in it asks you to look a number up
+elsewhere. Where the manuscript must change, the current wording to search for is quoted.
+
+---
+
+## Part 0. How to use this report
+
+**0.1 What you are editing.**
+- The main paper `manuscript/manuscript.tex` (IEEEtran, compsoc journal format) and the supplement
+  `manuscript/supplementary.tex`, with `manuscript/references.bib`.
+- Source: GitHub repository `wahidur028/LER`, branch `tkde-validation`, commit `fcb75b8` or later.
+- If you work from any other copy (for example an earlier Overleaf upload), first apply Part 3: the
+  repository version already contains 34 corrections that older copies lack.
+- An earlier uploaded copy, `LER_V1(1).tex`, also has an abstract error: it pairs 1,517 abstentions
+  with 34.8% / 65.2%, which are cohort-1 percentages. That pairing must not survive.
+
+**0.2 What you must deliver.** A revised paper and supplement in which:
+1. the corrected rerun (Part 5) supplies the headline results;
+2. historical results that were not rerun remain, labelled as historical;
+3. the new comparison against a whole-pool re-read (Part 5.8) is reported, and the paper's
+   cost–accuracy framing follows from it;
+4. all human-annotation text is removed (Part 8);
+5. the open-domain results stay historical until their corrected run reports (Part 7).
+
+**0.3 Five rules that override everything else.**
+1. Never present a historical number as a corrected one, or a corrected number as historical.
+2. Never claim a tie, parity, equivalence or non-inferiority. Report the estimate and its 95% interval.
+3. Re-reading the whole pool is *more accurate* than LER. Never imply otherwise. LER's advantage is cost.
+4. No human annotation anywhere in the paper or the supplement.
+5. Do not invent numbers. If a number is not in this report, it does not exist yet; leave a LaTeX comment
+   `% PENDING: <what>` instead.
+
+**0.4 Vocabulary used in this report.**
+- **Historical implementation:** the original code and runs the current manuscript reports.
+- **Passage-faithful rerun:** the corrected implementation, run on 2 October 2026. Inside the project it
+  is called LER-v2.0; the paper should describe it in words.
+- **Backbone:** the frozen pipeline: candidate pool → cross-encoder reranker selects m = 4 passages
+  (the set E0) → reader LLM answers or outputs the sentinel `NOT_FOUND`.
+- **Abstention / trigger:** a question whose backbone final answer is exactly `NOT_FOUND`. Repair runs
+  only on these.
+- **Whole-pool re-read:** the new comparator. On the same abstention, with the same reader, it reads E0
+  plus every other passage in the pool.
+- **Cohorts 1, 2, 3:** the three disjoint held-out cohorts of 1,500 questions each (500 per dataset).
+- **Project scorer / official scorer:** two answer normalizations (Part 1.6). The paper's primary
+  numbers use the project scorer.
+
+---
+
+## Part 1. The paper in brief (what you are revising)
+
+**1.1 Question.** Retrieval-augmented generation (RAG) pipelines for multi-hop question answering
+abstain on about a third of questions. The paper asks where the supporting evidence was when the
+pipeline abstained, and shows that, in benchmark pools, it was always already retrieved. Either it was
+already in the reader's prompt, or the reranker had discarded it.
+
+**1.2 Method: Local Evidence Repair (LER).**
+- **Trigger:** only the backbone's abstention (final answer exactly `NOT_FOUND`).
+- **Candidates:** every pool passage not in E0.
+- **Scoring:** the same cross-encoder re-scores each candidate against a query made of the question
+  plus a 220-character snippet of each E0 passage ("conditioned scoring").
+- **Ranking:** candidates whose title occurs verbatim in the E0 text come first (the "link prior");
+  then conditioned score; then pool order.
+- **Repair:** append the top k = 2 to E0, never removing or altering E0, and re-read with a grounded
+  reader that asks for a supporting quote and an answer.
+- **Cost:** no retrieval call and no trained component.
+- **Guarantees, by construction:**
+  - Preservation: an answer the backbone committed to is never changed, because repair never sees
+    non-abstaining questions.
+  - Monotone coverage: the repaired evidence always contains E0.
+- k = 2 and m = 4 were fixed on development data before the held-out cohorts were drawn
+  (pre-registration).
+
+**1.3 Evidence classes.** For an abstention:
+- **Class A:** every gold passage is already in E0 (reader failure).
+- **Class B:** some gold passage is missing from E0 but present in the pool (selection failure, locally
+  repairable).
+- **Class C:** some gold passage is missing from the pool (retrieval failure).
+
+Local repairability is ψ = (A + B) / all abstentions. ψ_k is the share of abstentions whose pool
+contains all gold passages and which miss at most k of them from E0.
+
+**1.4 Data.**
+- Datasets: development sets of HotpotQA (distractor), 2WikiMultihopQA and MuSiQue-Ans.
+- Closed pools: 10, 10 and 20 paragraphs per question.
+- Held-out cohorts: three pairwise-disjoint cohorts of 1,500 questions (500 per dataset; 4,500 in
+  all), drawn after an exposure registry removed every question that appeared in any development
+  artifact (945, 972 and 858 excluded), and frozen by SHA-256 before any run.
+- Disclosure, which must accompany every held-out claim: the test questions are disjoint from
+  everything used to develop, tune or evaluate LER, but not from data used to train a component of an
+  earlier system in the same project. LER itself uses no component trained on benchmark data.
+
+**1.5 Models.**
+- Retrieval: BM25 and BGE-M3 dense.
+- Cross-encoder: bge-reranker-v2-m3.
+- Reader: Gemma 4 E4B (8.0 B total parameters), served by Ollama.
+- Second reader family (historical only): Qwen3-30B-A3B, a mixture-of-experts model with about 3.3 B
+  active parameters.
+- Nothing is fine-tuned.
+
+**1.6 Metrics and statistics.**
+- Exact match (EM) and token F1, macro-averaged with equal weight per dataset; MuSiQue is scored as
+  the best over its answer aliases.
+- The project scorer replaces punctuation with spaces. The official SQuAD/HotpotQA function deletes
+  punctuation and gives yes/no answers no partial credit.
+- Intervals: paired stratified question bootstrap (resample questions within each dataset, average
+  the dataset means), 20,000 replicates, seed 20261002.
+
+**1.7 Framing for TKDE.**
+- Present the work as a multi-stage data-system problem: a selection stage that ranks candidates by a
+  modular (pointwise) score cannot express the complementarity of multi-hop evidence. LER is a
+  conditional, monotone, retrieval-free repair operator with a cost model.
+- Do not present it as an NLP leaderboard result.
+- Regular papers are limited to 14 pages including references.
+
+**1.8 Current manuscript structure.**
+- Abstract.
+- I Introduction, with contributions C1–C4.
+- II Related work, with Table I (families by trigger and evidence source).
+- III Problem formulation: pipeline abstention, classes A/B/C, ψ, and the bridge-term gap
+  (non-modularity).
+- IV Method: Figure 1 (TikZ block diagram), Algorithm 1, and propositions on preservation, monotone
+  coverage, cost and the repair ceiling; a remark on conditional vs uniform context budgets; a
+  corollary that abstention-as-zero scoring guarantees a non-negative gain.
+- V Setup:
+  - A datasets;
+  - B held-out construction and exposure disclosure;
+  - C models;
+  - D metrics, statistics and pre-registration;
+  - E baselines.
+- VI Results:
+  - A where abstentions come from;
+  - B held-out effectiveness (main table and per-dataset table);
+  - C ablation and diagnostic references (ablation table);
+  - D comparison with published policies (baselines table);
+  - E generalization (second reader; open-domain table);
+  - F are the admitted answers correct (model judge);
+  - G what it costs, and the context ceiling (cost table).
+- VII Discussion:
+  - A where local repair is the right instrument;
+  - B refusal as a control signal;
+  - C engineering artifacts that imitate model limitations;
+  - D where the remaining errors are;
+  - E threats to validity;
+  - F practical guidance.
+- VIII Conclusion.
+- Supplement:
+  - S1 implementation;
+  - S2 protocol detail;
+  - S3 held-out campaign in full;
+  - S4 repair budget;
+  - S5 matched baselines;
+  - S6 second reader;
+  - S7 open domain;
+  - S8 independent correctness audit;
+  - S9 context-ceiling study;
+  - S10 cost;
+  - S11 resource provisioning;
+  - S12 development-phase evidence;
+  - S13 artifact-to-table trace.
+- The main text cites supplement sections by hard-coded number (S2–S12); the supplement cites
+  main-text tables and equations by hard-coded number.
+
+---
+
+## Part 2. What was wrong in the historical implementation (all verified from the raw records)
+
+An external audit raised these points. Each was re-derived from the project's own raw prediction
+records before anything changed. All hold. None shows that the method fails; they show that the
+evaluated code and some reported statements did not match the method as described.
+
+**2.1 Titles were used as passage identity** (the main defect). Four places:
+
+**(a) Backbone deduplication.**
+- Candidates were deduplicated by lower-cased title, keeping one passage per title.
+- In the pools of the 1,517 historical abstentions, 1,328 passages (in 440 pools) were therefore never
+  scored by the cross-encoder.
+- 243 of those abstentions had a gold passage inside such a hidden group.
+
+**(b) Repair rebuilt E0 from titles,** keeping the last passage with each normalized title.
+- On 319 of the 1,517 abstentions the pool held several passages under one title (MuSiQue 307,
+  2WikiMultihopQA 12, HotpotQA 0).
+- A deterministic CPU replay of the backbone's candidate stage reproduces the recorded selection on all
+  319. It shows:
+  - On 89 (all MuSiQue) the rebuilt E0 matched what the backbone read.
+  - On 230 (MuSiQue 218, 2WikiMultihopQA 12; 74, 75 and 81 in cohorts 1–3) the repair read at least one
+    different passage under the same title (269 substitutions).
+  - The substitution replaced a gold passage with a non-gold one on 72 abstentions, and did the
+    reverse on 36. 43 of the 230 were answered by the historical repair.
+  - Example: the backbone read the gold passage "Shrek!"; the repair rebuilt "Shrek", a non-gold
+    passage with the same normalized title, and abstained.
+- Every substitution was decided by BM25 scores, which are deterministic, so the replay is exact.
+- Upper bound on how much of the historical gain the gold-gaining substitutions could have produced:
+  treat those repaired answers as abstentions, and the gain moves from +0.1036 to +0.1001 (cohort 1),
+  +0.1228 to +0.1214 (cohort 2) and +0.1262 to +0.1236 (cohort 3). At most 0.0035 per cohort.
+
+**(c) Repair candidates.** The same 319 abstentions had same-title passages excluded from the repair's
+candidates.
+
+**(d) Gold coverage was computed by title.** 244 abstentions had a gold title shared with a non-gold
+passage in the pool.
+
+**2.2 Reader admission policy, as actually run ("permissive policy P1").**
+- The grounded reader asks for a supporting quote but does not enforce it.
+- It always admits yes/no answers.
+- It admits an answer equal to an option named in the question ("X or Y?") by construction, and snaps
+  a paraphrase of a named option to that option.
+- It admits any other answer if the answer string occurs in the evidence passed to it (full passage
+  text, before display clipping).
+- Retry: if the cleaned first answer is `NOT_FOUND`, the reader is called once more with an added
+  instruction to re-read every passage and combine facts. An answer rejected by the admission check is
+  not retried.
+- In the historical runs, 74 of 622 admitted answers had no matching quote (56 span answers, 18
+  named-option answers), and 221 of 622 admissions were named-option answers.
+- The quote check joins passages with single spaces and also accepts a match of the quote's first 60
+  characters, so a quote spanning two adjacent passages can match.
+
+**2.3 Pipeline abstention.**
+- The historical backbone reader can produce `NOT_FOUND` through five post-processing paths besides
+  the model's own refusal, and raw outputs were not logged.
+- The paper therefore calls the trigger a *pipeline abstention*. In the passage-faithful rerun every
+  abstention was a raw model refusal (Part 5.14).
+
+**2.4 No-call shortcut.** 110 of the 4,500 historical backbone answers (25, 48 and 37 by cohort) came
+from a deterministic candidate shortcut with no model call.
+
+**2.5 Execution-to-execution variation.**
+- Two nominally identical executions of the cohort-2 repair, on identical inputs, differ on 53 of 529
+  final answers and on 337 of 529 raw responses, admitting 216 and 222 answers.
+- The historical records pin neither the model digest nor the serving configuration, so serving
+  variation cannot be separated from configuration drift.
+
+**2.6 Scoring.**
+- The project's answer normalization is SQuAD-style but not the official function.
+- Under the official SQuAD/HotpotQA function the historical gains are +0.1030, +0.1221 and +0.1258,
+  against +0.1036, +0.1228 and +0.1262 under the project scorer.
+- No gain moves by more than 0.0007, and absolute levels move by up to 0.009.
+- All 79 historical headline numbers reproduce from the raw files.
+
+**2.7 Retrieval wording.**
+- The historical backbone did not fuse scores. BM25 top-20 and BGE-M3 dense top-20 lists were unioned
+  (in closed pools the union is the whole pool), then deduplicated by title.
+- The "α = 0.5 hybrid" setting was used only by a no-rerank baseline.
+
+**2.8 Historical open-domain protocol.**
+- **Pools:** the candidate pools were the BM25 top-P alone. The dense list was appended after the
+  sparse list and the result truncated to P, so on all 1,500 cohort-1 questions, at both P = 20 and
+  P = 50, the dense list contributed nothing.
+- **Corpus:** the union corpus kept only the first passage per title.
+  - Of 4,970, 5,000 and 9,998 local passage occurrences (HotpotQA, 2Wiki, MuSiQue), it dropped 38,
+    1,666 and 4,162.
+  - Of those, 1, 7 and 1,658 occurrences carried text different from the kept passage. That is 1, 7
+    and **1,061 unique** passages missing from the corpora.
+  - Historical corpus sizes were 4,932, 3,334 and 5,836, against 4,933, 3,341 and 6,897 when passages
+    are identified by text.
+  - 1, 4 and 212 questions lost a gold passage at corpus construction.
+- **Class C:** of the historical class-C abstentions, 162 of 641 at P = 20 and 154 of 551 at P = 50 had
+  a gold passage missing from the corpus itself. The rest were genuine retrieval misses.
+
+**2.9 Ablation diagnostics.**
+- The "oracle" arm appends exactly k = 2 passages (missing gold first, then non-gold filler). It is a
+  gold-prioritized fixed-budget reference, not a ceiling: full title-level coverage on 464 of 483
+  abstentions, and 18 abstentions miss more than two gold titles.
+- The random arm is seeded through Python's process-randomized string hash, so it is not
+  reproducible bit for bit.
+
+**2.10 Model judge (historical).**
+- Cohort 1, 184 admitted answers. The judge (Qwen3-30B-A3B, shown question, answer and evidence, never
+  gold) called 85.3% correct and 14.7% incorrect.
+- The benchmark scored the same answers 75.5% exact, 13.6% partial and 10.9% zero-overlap.
+- Disagreement runs both ways:
+  - 10 zero-overlap answers were judged correct (some format or granularity differences, some
+    arguable judge errors);
+  - 15 exact and 2 partial answers were judged incorrect;
+  - 10 answers failed both.
+- The judge's inputs were defective: passages were looked up by title across the whole cohort, so 31
+  of 184 items showed a different passage than the reader had read, and the judge saw 1,200 characters
+  per passage where the reader saw 1,800.
+- Status: historical and inconclusive. No corrected error rate may be drawn from it.
+
+**2.11 Withdrawn annotation package.** The first human-annotation package (141 items) was withdrawn
+before any labels were collected: 31 items showed the wrong passage and 8 had unfindable quotes. Human
+annotation is now out of scope (Part 8).
+
+**2.12 Historical cost study (300 questions, reading constraints lifted).**
+
+| Policy | Macro F1 | Exact answers | Tokens | Summed request latency |
+|---|---|---|---|---|
+| LER | 0.6293 | 163 | 761,493 | 2,752 s |
+| Rerank K = 16 | 0.6286 | 160 | 885,511 | 1,834 s |
+| Uniform whole pool | 0.6267 | 162 | 967,166 | 1,921 s |
+| Rerank K = 4 (reference) | 0.5152 | 131 | 515,084 | 1,733 s |
+
+- Marginal tokens per additional exact answer over the K = 4 reference: LER 7,700, K = 16 12,773,
+  whole pool 14,583. LER therefore pays 53–60% of the uniform policies' price.
+- The readers differ: the uniform rows use the inherited backbone reader, LER the grounded reader.
+- The latency figure is a sum of per-question request latencies, not a measured job time.
+- Exact counts under the official scorer: 161, 158, 162 and 129.
+- The separate resource-profiling runs used 60 questions, not 300.
+
+**2.13 Historical four-arm ranking contrasts.** Cohort-1 abstentions, trigger-level macro F1:
+
+| Ranking rule | Trigger macro F1 |
+|---|---|
+| Plain reranker on the question | 0.2683 |
+| Plus link prior | 0.3889 |
+| Conditioned scoring without link | 0.3560 |
+| LER (both) | 0.3937 |
+
+| Contrast | Estimate [95% CI] |
+|---|---|
+| Link alone | +0.1205 [+0.0862, +0.1555] |
+| Conditioning alone | +0.0877 [+0.0395, +0.1365] |
+| Conditioning given the link | +0.0048 [−0.0366, +0.0464] (not significant) |
+| Link given conditioning | +0.0377 [+0.0127, +0.0627] |
+| Both | +0.1254 [+0.0774, +0.1729] |
+
+**2.14 Stage-2-only chronology.** The repair-only variant was chosen on development evidence before
+the held-out cohorts were drawn: generation calls fell from 3.35 to 1.56 and latency from 17.3 s to
+8.6 s per abstention, at a cost of about 0.004 end-to-end macro F1, and it was never less precise. The
+held-out ablation later checked that choice.
+
+---
+
+## Part 3. Corrections already in the repository manuscript (verify; apply if your copy lacks them)
+
+These describe historical facts only. Section labels refer to the manuscript structure in Part 1.8.
+
+1. **§IV reader paragraph and supplement S1:** the admission policy is P1 exactly as in Part 2.2, with
+   the 74/622 and 221/622 counts. It no longer says "admitted only if that quotation is found".
+2. **Figure 1 caption:** "different output contract (a quotation is requested; admission is a lexical
+   check)", not "stricter output contract".
+3. **§III-A:** ⊥ is the backbone's *final* output, from a model refusal or a post-processing guardrail,
+   and is called a *pipeline abstention*.
+4. **Abstract, Figure 1, §VII-B:** "the pipeline's abstention" and "the backbone returns", not
+   "emitted refusal" or "the reader emits".
+5. **§IV, §VII-B, §VII-F:** no "harmless". Repair cannot lose evidence, but it can turn a refusal into
+   a wrong answer (measured by the admitted-answer error rate); it cannot change committed answers.
+6. **§V-C and supplement:** "BM25 and BGE-M3 top-20 lists unioned, no score fusion; historically
+   deduplicated by title", not "BGE-M3 hybrid, α = 0.5".
+7. **§V-D and supplement S2:** the normalization is described as the project's implementation, with
+   the official-scorer re-score (gains move by at most 0.0007, levels by up to 0.009).
+8. **§V-B:** follow-up studies reused the held-out cohorts after the main result: re-evaluations on
+   frozen cohorts, not fresh held-out tests.
+9. **§VI-B:** the coverage statement says title-level, extended by item 33.
+10. **§VI-C, ablation table, supplement:** "gold-prioritized fixed-budget (k = 2) reference, not a
+    ceiling", with 464/483 and 18 more than two; the random arm is not bit-reproducible.
+11. **§VI-C and supplement S4:** the cohort-2 k replication is a separate execution (216 vs 222
+    admissions; 53/529 answers differ).
+12. **§VI-E and supplement:** historical open-domain pools were BM25-only and the corpus was
+    title-deduplicated; the direction was predicted, the magnitudes are protocol-specific. (A precision
+    fix remains, see Part 9, §VI-E.)
+13. **Abstract, §I, §VII-A, §VIII:** no "scales with", "tracking", "law" or "three quarters require
+    retrieval"; instead "the gain falls with it" (historical protocol).
+14. **§VI-F and supplement S8:** judge disagreement in both directions; no corrected error rate; judge
+    inputs defective on 31/184.
+15. **Supplement S2:** the first annotation package was withdrawn. This text must now be deleted
+    entirely (Part 8).
+16. **§VI-G and supplement:** the profiling runs used 60 questions (repair on 21 abstentions), not 300.
+17. **Everywhere:** "adapted re-implementations" of IRCoT and Adaptive-RAG.
+18. **§VII-E:** threats now cover passage identity in the evaluated code and execution variation.
+19. *(Pending; Part 9.)*
+20. *(Pending; Part 9.)*
+21. **Marginal cost over one reference** (unconstrained K = 4: 131 exact, 515,084 tokens):
+    - main cost table: 7.7k / 12.8k / 14.6k;
+    - the supplement's ten-row table: 7,700 / 12,773 / 6,590 / 14,583 / 9,042 / 9,252 / 9,890 / — /
+      — / —;
+    - the ratio is "53–60%", and the column is headed "Exact" rather than "Correct".
+22. **Latency:** "Σ latency" (sum of per-question request latencies); "about 50% more request latency
+    (2,752 s against 1,834 s)"; complete-job time was not measured.
+23. **§VI-G:** "Comparison with the constraints lifted" is a comparison of system policies, and the
+    readers differ.
+24. **Judge examples:** the "1986 to 2013" example is removed. The text now says "some plausibly
+    granularity or format differences, others arguably judge errors (supplement S8 lists all ten)",
+    and the supplement names two likely judge errors ("New York City", "Occitan").
+25. **Supplement S8:** the judge saw the first 1,200 characters per passage; the reader saw 1,800.
+26. **Gold handling:** "the loaders read benchmark files that contain gold fields, but no gold field
+    is passed to selection or reading; gold is used by the scorers and by flagged diagnostics", not
+    "the runners never load gold".
+27. **Supplement:** stage-2-only was chosen on development evidence (Part 2.14) and later checked by
+    the held-out ablation.
+28. **Ranking signals:** conditioning without the link +0.088 [+0.039, +0.136]; with the link present,
+    +0.005 [−0.037, +0.046], not significant.
+29. **§III:** non-modularity is a statement about what a pointwise objective can express, not a claim
+    that every pointwise ranker fails on every bridge question.
+30. **Variation:** "execution-to-execution variation", 53/529 final answers and 337/529 raw responses;
+    serving variation cannot be separated from configuration drift.
+31. **§IV reader:** the retry is described exactly (Part 2.2).
+32. **§III-A:** 110 of 4,500 answered by a deterministic candidate shortcut with no model call.
+33. **§VI-B and §VII-E:** the replay result (89 matched, 230 substituted; gold lost on 72, gained on
+    36).
+34. **Leftovers fixed:**
+    - LER's trigger is "pipeline abstention" in Table I, §II, §IV and §VIII;
+    - "taken only where the pipeline has already abstained";
+    - "a signal it already produces at no cost, marking the subpopulation on which repair acts";
+    - "how far it is from a gold-prioritized reference", and §VI-C is titled "Ablation and diagnostic
+      references";
+    - the conclusion states title-level coverage plus the 230 substitutions, and "the realized gain
+      falls with it";
+    - the supplement's development table reads "BM25 + BGE-M3 union + rerank".
+
+---
+
+## Part 4. The passage-faithful rerun: design
+
+**4.1 What changed.**
+- **Identity.** Every passage is identified by a question-scoped identifier (dataset, question,
+  index) plus a hash of its text. Titles are only a feature, used for the link prior.
+- **Backbone.** The cross-encoder scores every pool passage (no title deduplication) and selects the
+  top 4 by score, ties broken by pool order. In closed pools this is the union of the BM25 and dense
+  top-20 lists without deduplication.
+- **Repair input.** E0 is carried into the repair as the exact passages the reader saw. Candidates are
+  the pool minus E0, by identifier.
+- **Gold coverage.** Measured per passage:
+  - MuSiQue: the paragraphs marked as supporting.
+  - HotpotQA and 2WikiMultihopQA: supporting-fact titles mapped to the pool's passages. In these
+    cohorts no supporting title was carried by more than one passage.
+
+**4.2 What did not change.** The backbone reader and its prompts; the grounded reader, its P1
+admission policy and its single retry; the LER ranking rule and k = 2; m = 4; the cohorts; the metrics.
+
+**4.3 Serving, now pinned and logged.**
+- Gemma 4 E4B (Ollama model "gemma4:latest", digest beginning c6eb396dbd59), Ollama 0.34.2.
+- Temperature 0, top-p 1, top-k 1, seed 42, context window 32,768 tokens, one request at a time.
+- Every prompt, raw response, finish reason and token count is logged.
+
+**4.4 Two repair arms on every abstention,** sharing the same reader instance:
+- **LER:** E0 plus the top 2 by LER's ranking, 6 passages in all.
+- **Whole-pool re-read:** E0 plus every other pool passage in the backbone's cross-encoder order, with
+  no extra ranking: 10 passages for HotpotQA and 2WikiMultihopQA, 20 for MuSiQue.
+- Both arms: every passage displayed up to 1,800 characters, no cap on the number of passages, P1
+  admission, one retry, no verification call.
+- The order of the two arms alternates from one abstention to the next.
+- Determinism probe: the first 20 abstentions in each cohort repeat the LER request once. The repeat
+  is never scored.
+
+**4.5 Frozen protocol** (fixed on 2 October 2026 before any inference).
+- Primary contrast 1: end-to-end macro F1 of LER minus the corrected backbone, on cohort 1 (all 1,500
+  questions).
+- Primary contrast 2: LER minus the whole-pool re-read, on cohort 1.
+- Cohorts 2 and 3: replications run afterwards without any change.
+- No equivalence or non-inferiority claim. Secondary analyses are exploratory.
+
+**4.6 Execution.**
+- Finish times on 2 October 2026 (UTC): cohort 1 at 08:19, cohort 2 at 14:12, cohort 3 at 20:05.
+  Each ran in a single attempt with the configuration fingerprint unchanged.
+- Job time: about 5.9 hours per cohort (21,126 s, 21,162 s and 21,164 s).
+
+**4.7 Gold.** No gold field reaches selection or reading; only the scorer reads gold.
+
+---
+
+## Part 5. Results of the passage-faithful rerun (every number)
+
+Unless stated otherwise: macro F1 with the project scorer, intervals as [lower, upper] at 95%. The
+cohorts are reported in the order 1, 2, 3.
+
+**5.1 Health checks** (all passed in every cohort).
+- Every abstention was repaired by both arms.
+- E0 was preserved in both arms on every abstention (identical passage identifiers and text hashes).
+- Every appended passage came from the question's own pool, with no duplicates and zero retrieval
+  calls during repair.
+- Model requests: 3,508, 3,549 and 3,541. Every one finished normally, with 0 errors and no risk of
+  exceeding the context window. The largest prompt was 5,129 tokens.
+
+**5.2 Abstentions.**
+- The corrected backbone abstained on 473, 496 and 493 questions: 1,462 of 4,500 (32.5%).
+- The historical backbone abstained on 483, 529 and 505 (1,517).
+- By dataset, pooled over cohorts: HotpotQA 189 of 1,500 (12.6%), 2WikiMultihopQA 556 (37.1%), MuSiQue
+  717 (47.8%).
+
+**5.3 End-to-end results per cohort.**
+
+Macro F1:
+
+| Cohort | Corrected backbone | LER | Whole pool |
+|---|---|---|---|
+| 1 | 0.5098 | 0.6219 | 0.6342 |
+| 2 | 0.4936 | 0.6189 | 0.6364 |
+| 3 | 0.5065 | 0.6394 | 0.6513 |
+
+Macro EM:
+
+| Cohort | Corrected backbone | LER | Whole pool |
+|---|---|---|---|
+| 1 | 0.4173 | 0.5187 | 0.5280 |
+| 2 | 0.4060 | 0.5173 | 0.5313 |
+| 3 | 0.4213 | 0.5393 | 0.5533 |
+
+Macro F1 under the official scorer:
+
+| Cohort | Corrected backbone | LER | Whole pool |
+|---|---|---|---|
+| 1 | 0.5054 | 0.6164 | 0.6282 |
+| 2 | 0.4898 | 0.6142 | 0.6318 |
+| 3 | 0.5033 | 0.6351 | 0.6468 |
+
+Abstentions remaining after repair:
+
+| Cohort | LER | Whole pool |
+|---|---|---|
+| 1 | 281 | 243 |
+| 2 | 269 | 236 |
+| 3 | 254 | 236 |
+
+Per-dataset F1, as backbone / LER / whole pool:
+
+| Cohort | HotpotQA | 2WikiMultihopQA | MuSiQue |
+|---|---|---|---|
+| 1 | 0.6865 / 0.7462 / 0.7469 | 0.4906 / 0.6723 / 0.6872 | 0.3524 / 0.4473 / 0.4686 |
+| 2 | 0.6681 / 0.7310 / 0.7263 | 0.4719 / 0.7034 / 0.7093 | 0.3406 / 0.4223 / 0.4735 |
+| 3 | 0.7028 / 0.7559 / 0.7587 | 0.4925 / 0.7465 / 0.7564 | 0.3242 / 0.4159 / 0.4389 |
+
+Per-dataset EM, as backbone / LER / whole pool:
+
+| Cohort | HotpotQA | 2WikiMultihopQA | MuSiQue |
+|---|---|---|---|
+| 1 | 0.5600 / 0.6000 / 0.6000 | 0.4100 / 0.5860 / 0.6000 | 0.2820 / 0.3700 / 0.3840 |
+| 2 | 0.5360 / 0.5840 / 0.5780 | 0.4120 / 0.6300 / 0.6320 | 0.2700 / 0.3380 / 0.3840 |
+| 3 | 0.5780 / 0.6200 / 0.6220 | 0.4280 / 0.6640 / 0.6780 | 0.2580 / 0.3340 / 0.3600 |
+
+**5.4 Contrasts with intervals** (each cohort has n = 1,500).
+
+LER minus corrected backbone:
+
+| Cohort | F1 | EM | Official F1 |
+|---|---|---|---|
+| 1 | +0.1121 [+0.0971, +0.1277] | +0.1013 [+0.0867, +0.1167] | +0.1110 [+0.0961, +0.1267] |
+| 2 | +0.1253 [+0.1099, +0.1413] | +0.1113 [+0.0967, +0.1267] | +0.1244 [+0.1090, +0.1404] |
+| 3 | +0.1330 [+0.1169, +0.1494] | +0.1180 [+0.1027, +0.1340] | +0.1319 [+0.1159, +0.1483] |
+
+LER minus whole-pool re-read:
+
+| Cohort | F1 | EM | Official F1 |
+|---|---|---|---|
+| 1 | −0.0123 [−0.0223, −0.0023] | −0.0093 [−0.0187, +0.0000] (not significant) | −0.0118 [−0.0217, −0.0019] |
+| 2 | −0.0175 [−0.0274, −0.0076] | −0.0140 [−0.0233, −0.0047] | −0.0177 [−0.0276, −0.0078] |
+| 3 | −0.0119 [−0.0212, −0.0028] | −0.0140 [−0.0233, −0.0047] | −0.0116 [−0.0210, −0.0026] |
+
+The EM intervals for cohorts 2 and 3 coincide. This was checked: their per-question disagreement
+counts differ, but both net to −0.0140, and EM intervals fall on a grid of 1/1,500.
+
+Whole-pool re-read minus corrected backbone:
+
+| Cohort | F1 | EM | Official F1 |
+|---|---|---|---|
+| 1 | +0.1244 [+0.1088, +0.1407] | +0.1107 [+0.0953, +0.1267] | +0.1228 [+0.1073, +0.1390] |
+| 2 | +0.1428 [+0.1262, +0.1597] | +0.1253 [+0.1093, +0.1420] | +0.1421 [+0.1255, +0.1589] |
+| 3 | +0.1448 [+0.1279, +0.1618] | +0.1320 [+0.1153, +0.1487] | +0.1435 [+0.1267, +0.1604] |
+
+**5.5 Means over the three cohorts.**
+
+| | Corrected backbone | LER | Whole pool |
+|---|---|---|---|
+| Macro F1 | 0.5033 | 0.6268 | 0.6406 |
+| Macro EM | 0.4149 | 0.5251 | 0.5376 |
+| Official F1 | 0.4995 | 0.6219 | 0.6356 |
+| Abstentions | 1,462 | 804 | 715 |
+
+- LER resolves 45.0% of abstentions; the whole pool resolves 51.1%.
+- Mean contrasts:
+  - LER minus backbone: F1 +0.1235, EM +0.1102, official F1 +0.1224.
+  - LER minus whole pool: F1 −0.0139, EM −0.0124, official F1 −0.0137.
+  - Whole pool minus backbone: F1 +0.1373.
+- **Rounding warning.** At three decimals the mean F1 gain is +0.123 (0.12346 before rounding), even
+  though 0.627 − 0.503 = 0.124. Do not write "+0.124". Prefer quoting the three cohort gains (+0.112,
+  +0.125, +0.133), or use four decimals throughout (0.5033 → 0.6268, +0.1235).
+- Historical counterparts: mean backbone 0.4968, LER 0.6143, gain +0.1175 (+0.118); EM 0.410 → 0.516;
+  abstentions 1,517 → 895 (41%).
+
+**5.6 Per dataset, mean of the three cohorts.**
+
+| Dataset | Backbone | LER | Gain (range across cohorts) | Whole pool | LER − whole pool per cohort |
+|---|---|---|---|---|---|
+| HotpotQA | 0.6858 | 0.7444 | +0.0585 (+0.053 to +0.063) | 0.7440 | −0.0007, +0.0047, −0.0028 |
+| 2WikiMultihopQA | 0.4850 | 0.7074 | +0.2224 (+0.182 to +0.254) | 0.7176 | −0.0149, −0.0059, −0.0099 |
+| MuSiQue | 0.3391 | 0.4285 | +0.0895 (+0.082 to +0.095) | 0.4603 | −0.0213, −0.0512, −0.0230 |
+
+- Historical counterparts: HotpotQA 0.6877 → 0.7423 (+0.0546; +0.043 to +0.062); 2WikiMultihopQA
+  0.4887 → 0.7097 (+0.2210; +0.177 to +0.257); MuSiQue 0.3139 → 0.3909 (+0.0770; +0.072 to +0.080).
+- The ordering of the gains (2WikiMultihopQA > MuSiQue > HotpotQA) is unchanged and stable across
+  cohorts.
+
+**5.7 Evidence classes, at passage level, in the rerun.**
+
+| Cohort | Class A | Class B | Class C |
+|---|---|---|---|
+| 1 | 139 (29.4%) | 334 (70.6%) | 0 |
+| 2 | 145 (29.2%) | 351 (70.8%) | 0 |
+| 3 | 122 (24.7%) | 371 (75.3%) | 0 |
+| Pooled | 406 (27.8%) | 1,056 (72.2%) | 0 |
+
+- By dataset, pooled (A / B): HotpotQA 113 / 76 (class A 59.8%); 2WikiMultihopQA 145 / 411 (26.1%);
+  MuSiQue 148 / 569 (20.6%).
+
+| Cohort | ψ | ψ_2 | ψ_1 |
+|---|---|---|---|
+| 1 | 1.0 | 0.964 | 0.797 |
+| 2 | 1.0 | 0.964 | 0.800 |
+| 3 | 1.0 | 0.951 | 0.795 |
+
+- So 3.6–4.9% of abstentions miss more than two gold passages from E0, all of them MuSiQue-type
+  multi-hop chains.
+- The historical title-level split was 168 / 315 / 0, 181 / 348 / 0 and 146 / 359 / 0; pooled
+  495 / 1,022 / 0 (32.6% / 67.4% / 0%).
+- C = 0 is partly by construction: benchmark pools are built to contain the gold.
+
+**5.8 The new comparison: LER versus the whole-pool re-read** (same abstention, same reader, same
+display rules; only the appended evidence differs).
+
+- **Accuracy.** The whole-pool re-read is more accurate on every cohort: LER − whole pool =
+  −0.0123 [−0.0223, −0.0023], −0.0175 [−0.0274, −0.0076] and −0.0119 [−0.0212, −0.0028]. The mean is
+  −0.0139, and every interval excludes zero.
+- **Share of the gain.** LER recovers 90.1%, 87.8% and 91.8% of the whole-pool gain over the backbone
+  (89.9% of the mean gain).
+- **Where the difference lies.** Almost entirely in MuSiQue (−0.021, −0.051, −0.023), somewhat in
+  2WikiMultihopQA (−0.015, −0.006, −0.010), and essentially none in HotpotQA (−0.001, +0.005, −0.003).
+  MuSiQue questions chain up to four hops, and the k = 2 budget cannot add every missing passage when
+  more than two are missing (Part 5.7).
+- **By evidence class** (pooled):
+  - Class A (406 abstentions; every gold passage already in E0): LER answers 143, 83 exactly; the
+    whole pool answers 140, 71 exactly. Adding the whole pool to complete evidence costs exact answers.
+  - Class B (1,056): LER answers 515, 413 exactly; the whole pool answers 607, 481 exactly.
+- **Precision** (share of admitted answers with zero F1):
+  - LER 7.8%, 11.0% and 10.0%; whole pool 13.5%, 10.8% and 11.3%.
+  - Pooled: LER 64 of 658 (9.7%), whole pool 88 of 747 (11.8%).
+  - The cohort-1 gap did not replicate. **Do not claim LER is more precise.**
+- **Cost per abstention**, pooled (by cohort in Part 5.13):
+
+| | LER | Whole pool | Ratio |
+|---|---|---|---|
+| Prompt tokens | 1,596 | 3,229 | 49% |
+| Total tokens | 2,723 | 4,436 | 61% |
+| Generation calls | 1.58 | 1.52 | |
+| Summed request latency | 10.6 s | 11.5 s | about 8% less for LER |
+| Cross-encoder pairs | about 11 | 0 | |
+
+- **Cost per extra exact answer** over the backbone:
+
+| Cohort | LER | Whole pool |
+|---|---|---|
+| 1 | 8,643 | 12,931 |
+| 2 | 8,074 | 11,499 |
+| 3 | 7,454 | 10,998 |
+
+  LER pays about 67–70% of the whole pool's price per extra exact answer.
+- **Structural point** (an argument, not a measurement beyond these pools): LER's reading cost is
+  fixed at m + k = 6 passages, while the whole-pool re-read's grows with the pool. These pools hold 10
+  or 20 passages.
+
+**5.9 Admitted answers at the abstention level.**
+
+LER:
+
+| Cohort | Admitted | Exact / partial / zero F1 | Zero-F1 share | Trigger macro F1 | Trigger macro EM |
+|---|---|---|---|---|---|
+| 1 | 192 of 473 | 152 / 25 / 15 | 7.8% | 0.408 | 0.344 |
+| 2 | 227 of 496 | 167 / 35 / 25 | 11.0% | 0.407 | 0.349 |
+| 3 | 239 of 493 | 177 / 38 / 24 | 10.0% | 0.436 | 0.379 |
+
+- Pooled: 658 admitted; 496 exact (75.4%), 98 partial (14.9%), 64 zero (9.7%); mean trigger macro F1
+  0.417.
+- Historical cohort 1 (184 admitted): 75.5% exact, 13.6% partial, 10.9% zero.
+- Reader outcomes for LER: model abstained 259, 253 and 232 times; the admission check rejected 22, 16
+  and 22 answers.
+
+Whole pool:
+
+| Cohort | Admitted | Exact / partial / zero F1 | Zero-F1 share | Trigger macro F1 | Trigger macro EM |
+|---|---|---|---|---|---|
+| 1 | 230 | 166 / 33 / 31 | 13.5% | 0.439 | 0.367 |
+| 2 | 260 | 188 / 44 / 28 | 10.8% | 0.438 | 0.369 |
+| 3 | 257 | 198 / 30 / 29 | 11.3% | 0.468 | 0.414 |
+
+- Pooled: 747 admitted, 552 exact, 88 zero (11.8%); mean trigger macro F1 0.448.
+
+Strict-visible retrospective filter (P2):
+
+| Cohort | LER admissions kept | Trigger F1 under P2 | Whole-pool admissions kept | Trigger F1 under P2 |
+|---|---|---|---|---|
+| 1 | 174 | 0.368 | 213 | 0.408 |
+| 2 | 211 | 0.378 | 238 | 0.400 |
+| 3 | 213 | 0.378 | 236 | 0.424 |
+
+- P2 keeps an admission only if the quote and the answer appear in the text actually displayed to the
+  reader. It is a filter applied after the fact, not a simulated run.
+- Admitted answers without a matching quote: LER 18, 16 and 26; whole pool 17, 22 and 21.
+
+**5.10 Outcomes by evidence class, per cohort**, as answered / exact out of the class size:
+
+| Cohort | LER, class A | LER, class B | Whole pool, class A | Whole pool, class B |
+|---|---|---|---|---|
+| 1 | 46 / 32 of 139 | 146 / 120 of 334 | 44 / 25 | 186 / 141 |
+| 2 | 53 / 26 of 145 | 174 / 141 of 351 | 55 / 24 | 205 / 164 |
+| 3 | 44 / 25 of 122 | 195 / 152 of 371 | 41 / 22 | 216 / 176 |
+
+**5.11 What reached the reader (visibility ladder).** Counts out of 473, 496 and 493 abstentions:
+
+| Level | LER | Whole pool |
+|---|---|---|
+| L1: every gold passage in the pool | all | all |
+| L2: every gold passage in the evidence after repair | 329, 359, 364 (pooled 1,052 of 1,462, 72.0%) | all |
+| L3: L2 and every supporting sentence visible in the displayed prompt | 319, 352, 360 (pooled 1,031) | 463, 489, 486 (pooled 1,438) |
+| L4: every request fit the context window and finished normally | all | all |
+
+- Evidence covering every gold passage therefore rises with LER from 139 → 329, 145 → 359 and
+  122 → 364 (406 → 1,052 pooled). The historical title-level counts were 168 → 355, 181 → 408 and
+  146 → 391.
+- Even with every gold passage in the prompt (the whole pool), 715 of the 1,462 abstentions remain
+  unanswered.
+
+**5.12 Ranking mechanism at the selection level.**
+- Population: class-B abstentions, 334, 351 and 371 (1,056 pooled).
+- Each rule picks the top 2 discarded candidates. The measure is the share that adds every missing
+  gold passage, with the share that adds at least one in parentheses:
+
+| Ranking rule | Adds every missing gold passage | Adds at least one |
+|---|---|---|
+| Plain reranker on the question | 343 (32.5%) | 481 (45.5%) |
+| Question plus link prior | 591 (56.0%) | 703 (66.6%) |
+| Conditioned scoring without link | 516 (48.9%) | 653 (61.8%) |
+| LER: conditioned plus link | 646 (61.2%) | 763 (72.3%) |
+
+Per cohort, "every / at least one":
+
+| Ranking rule | Cohort 1 | Cohort 2 | Cohort 3 |
+|---|---|---|---|
+| Plain | 111 / 161 | 112 / 157 | 120 / 163 |
+| Link | 183 / 221 | 196 / 236 | 212 / 246 |
+| Conditioned | 152 / 195 | 168 / 216 | 196 / 242 |
+| LER | 190 / 227 | 214 / 255 | 242 / 281 |
+
+- Reading: both signals help, the link prior helps more, and they overlap; combined they are best.
+  This agrees with the historical F1-level contrasts in Part 2.13.
+
+**5.13 Costs in full, per cohort.**
+
+Per abstention:
+
+| Cohort | Prompt tokens, LER / whole | Total tokens, LER / whole | Summed latency, LER / whole |
+|---|---|---|---|
+| 1 | 1,633 / 3,321 | 2,778 / 4,538 | 10.9 s / 11.8 s |
+| 2 | 1,591 / 3,146 | 2,719 / 4,358 | 10.4 s / 11.4 s |
+| 3 | 1,565 / 3,225 | 2,676 / 4,417 | 10.5 s / 11.5 s |
+
+| Cohort | Generation calls per abstention, LER / whole | Cross-encoder pairs for LER |
+|---|---|---|
+| 1 | 1.62 / 1.54 | 5,276 (about 11 per abstention) |
+| 2 | 1.57 / 1.52 | 5,225 |
+| 3 | 1.56 / 1.50 | 5,424 |
+
+Whole cohort:
+
+| Cohort | Backbone tokens per question | Backbone calls per question | Extra tokens per question, LER / whole | Exact answers, backbone / LER / whole |
+|---|---|---|---|---|
+| 1 | 1,722 | 1.32 | 876 / 1,431 | 626 / 778 / 792 |
+| 2 | 1,735 | 1.33 | 899 / 1,441 | 609 / 776 / 797 |
+| 3 | 1,730 | 1.34 | 880 / 1,452 | 632 / 809 / 830 |
+
+| Cohort | Total tokens: backbone / backbone+LER / backbone+whole pool |
+|---|---|
+| 1 | 2,582,649 / 3,896,426 / 4,729,140 |
+| 2 | 2,601,911 / 3,950,337 / 4,763,678 |
+| 3 | 2,594,889 / 3,914,271 / 4,772,491 |
+
+**5.14 Where abstentions come from, and determinism.**
+- All 1,462 abstentions in the rerun were refusals emitted by the model itself. None came from a
+  post-processing rejection, and none from the no-call shortcut.
+- Determinism probe: repeating an identical LER request returned the same answer in 19 of 20, 20 of 20
+  and 18 of 20 cases (57 of 60).
+
+**5.15 Historical versus corrected, question by question.**
+
+| Cohort | Questions with E0 identical / changed | Backbone answers unchanged (identical E0) | Backbone answers unchanged (changed E0) |
+|---|---|---|---|
+| 1 | 1,342 / 158 | 89.6% | 65.8% |
+| 2 | 1,329 / 171 | 90.4% | 58.5% |
+| 3 | 1,335 / 165 | 89.2% | 65.5% |
+
+- The changed-E0 questions are mostly MuSiQue plus a few 2WikiMultihopQA.
+- The identical-E0 agreement is the serving variation between the historical and the new runs.
+
+| Cohort | Abstention sets: historical / corrected / both | Repair answers unchanged on shared abstentions, unambiguous / same-title |
+|---|---|---|
+| 1 | 483 / 473 / 432 | 327 of 356 / 58 of 76 |
+| 2 | 529 / 496 / 459 | 354 of 382 / 67 of 77 |
+| 3 | 505 / 493 / 452 | 339 of 374 / 60 of 78 |
+
+| Cohort | Backbone F1, historical → corrected | LER F1, historical → corrected | Gain, historical → corrected |
+|---|---|---|---|
+| 1 | 0.5068 → 0.5098 | 0.6104 → 0.6219 | +0.1036 → +0.1121 |
+| 2 | 0.4836 → 0.4936 | 0.6063 → 0.6189 | +0.1228 → +0.1253 |
+| 3 | 0.4999 → 0.5065 | 0.6261 → 0.6394 | +0.1262 → +0.1330 |
+
+Per dataset, historical → corrected:
+
+| Dataset | Cohort | Backbone | LER |
+|---|---|---|---|
+| HotpotQA | 1 | 0.6932 → 0.6865 | 0.7552 → 0.7462 |
+| HotpotQA | 2 | 0.6698 → 0.6681 | 0.7290 → 0.7310 |
+| HotpotQA | 3 | 0.7001 → 0.7028 | 0.7426 → 0.7559 |
+| 2WikiMultihopQA | 1 | 0.5007 → 0.4906 | 0.6772 → 0.6723 |
+| 2WikiMultihopQA | 2 | 0.4656 → 0.4719 | 0.6950 → 0.7034 |
+| 2WikiMultihopQA | 3 | 0.4997 → 0.4925 | 0.7568 → 0.7465 |
+| MuSiQue | 1 | 0.3265 → 0.3524 | 0.3987 → 0.4473 |
+| MuSiQue | 2 | 0.3153 → 0.3406 | 0.3951 → 0.4223 |
+| MuSiQue | 3 | 0.2999 → 0.3242 | 0.3790 → 0.4159 |
+
+- Reading: HotpotQA has no same-title pools, so its changes (within about ±0.013) are serving
+  variation. MuSiQue, where same-title passages occur, improves in every cohort for both the backbone
+  and LER.
+
+---
+
+## Part 6. What the results mean (use this to set the paper's claims)
+
+1. **The main effect survives the correction.** It is slightly larger on every cohort: +0.112, +0.125
+   and +0.133 (mean +0.1235), against +0.104, +0.123 and +0.126 historically. The official scorer
+   gives +0.111, +0.124 and +0.132. The preservation and monotone-coverage guarantees held at passage
+   level on every abstention. The 3,038 committed answers were never touched.
+2. **The diagnosis survives, with a smaller class A.** Every abstention in benchmark pools is locally
+   repairable (C = 0). At passage level, 27.8% occur with complete evidence already in the prompt
+   (class A) and 72.2% with a needed passage retrieved but discarded (class B). The old title-level
+   figures were 32.6% / 67.4%.
+3. **The honest comparison.** Reading the entire pool on each abstention, with the same reader, is
+   more accurate than LER by 0.012–0.018 macro F1 on every cohort. LER captures about 90% of that gain
+   while sending half the prompt tokens per abstention, and pays about two thirds of the whole pool's
+   price per extra exact answer. LER is the cheap repair, not the most accurate one. Its precision is
+   not reliably higher.
+4. **Why the whole pool wins, and where it loses.** The whole pool wins on MuSiQue, where chains
+   exceed the two-passage budget. On complete evidence (class A), adding the whole pool *lowers* exact
+   answers (71 vs 83 pooled), so more context is not free.
+5. **Mechanism.** The selection-level analysis shows conditioning and the link prior each add missing
+   gold passages that the plain reranker misses, with the link prior stronger and the two partly
+   redundant. LER adds every missing gold passage on 61.2% of class-B abstentions, against 32.5% for
+   the plain reranker.
+6. **Where the remaining errors are.** Reading, not evidence: with every gold passage present (whole
+   pool), 715 of 1,462 abstentions remain unanswered.
+7. **Abstentions are model refusals.** All 1,462 abstentions in the rerun were genuine model refusals,
+   so the "refusal as a control signal" argument is supported for this pipeline.
+
+---
+
+## Part 7. Still running: the corrected open-domain rerun (do not invent its numbers)
+
+**7.1 Design** (cohort 1, 1,500 questions).
+- **Corpus:** one per dataset, from every passage of every cohort-1 question. A passage is merged with
+  another only if title and text are byte-identical: 4,933, 3,341 and 6,897 passages, with no gold
+  passage lost.
+- **Retrieval:** BM25 top-P and BGE-M3 dense top-P over passage text; their union, with each score
+  min-max normalized over the union (missing score = 0); fused score = 0.5 × dense + 0.5 × sparse;
+  pool = top P by fused score. Fusion happens before truncation.
+- **Pipeline:** cross-encoder → E0 = top 4 → backbone reader. On abstention, LER (k = 2) with the same
+  reader configuration as Part 4.
+- Pool sizes: P = 20 and P = 50.
+
+**7.2 Status at 21:42 UTC on 2 October 2026.**
+- P = 20 is running: 408 of 1,500 questions done, expected to finish around 01:30–02:30 UTC on
+  3 October.
+- P = 50 runs afterwards and is expected to finish around 07:30–08:30 UTC.
+- Its scorer is still to be written, and it must be committed before it is run on these outputs.
+
+**7.3 What to do now.**
+- Keep §VI-E's open-domain table and text as historical, clearly labelled, with the disclosure of
+  Part 2.8. Keep the LaTeX comment markers `% PENDING-VALIDATION (AV4)` where they are.
+- In the abstract and the introduction, either keep the historical figures explicitly labelled as
+  coming from the historical protocol, or state the direction without numbers ("falls sharply under
+  open-domain retrieval") until the corrected values arrive.
+- Do not describe the corrected protocol's results.
+- You may already describe its design (7.1) in supplement S7, marked as the corrected protocol whose
+  results follow.
+
+**7.4 Historical open-domain figures** (protocol of Part 2.8; cohort 1; columns Base, LER, Δ [CI], A,
+B, C, ψ):
+
+| Setting | Base | LER | Δ [CI] | A | B | C | ψ |
+|---|---|---|---|---|---|---|---|
+| Closed pool | 0.5068 | 0.6104 | +0.104 [0.089, 0.119] | 34.8 | 65.2 | 0.0 | 100% |
+| Open, P = 20 | 0.3436 | 0.3756 | +0.032 [0.024, 0.041] | 9.1 | 8.2 | 82.6 | 17.4% |
+| Open, P = 50 | 0.3660 | 0.4149 | +0.049 [0.039, 0.060] | 10.9 | 15.5 | 73.6 | 26.4% |
+
+- When this table is updated, its closed-pool row should take the rerun's cohort-1 values:
+  0.5098 → 0.6219, +0.1121 [+0.0971, +0.1277], A 29.4%, B 70.6%, C 0, ψ 100%. Label rows by
+  protocol.
+
+---
+
+## Part 8. Human annotation: remove it (author decision)
+
+The author decided that this manuscript includes **no human annotation** unless a reviewer asks for
+it. Remove every trace:
+
+1. **§VI-F.** Replace "A two-annotator human audit, rebuilt from the reader's logged inputs, is
+   pending; we report it as such rather than substituting the model judgement for it." (and the
+   following `% PENDING-VALIDATION (AV5)` line) with: "We draw no corrected error rate from it; the
+   admitted-answer error rate under the benchmark scorer remains the operative risk measure." Then add
+   the rerun's admitted-answer figures from Part 5.9.
+2. **§VII-E, "Metric" paragraph.** Replace "…the admitted-answer error rate and the independent audit
+   are the measures that carry the actual risk information, and the human audit is still outstanding."
+   with "…the admitted-answer error rate is the measure that carries the actual risk information; the
+   model-judge audit is historical and inconclusive."
+3. **Acknowledgments comment.** "add funding, compute and annotators" becomes "add funding and
+   compute".
+4. **Supplement S2.** Delete the whole subsection "Human audit (pending)", including its
+   `% PENDING-VALIDATION (AV5)` line. No cross-reference depends on it.
+5. **Supplement S8.** "…reported as historical and inconclusive; adjudication is the purpose of the
+   pending human audit." becomes "…reported as historical and inconclusive."
+
+Afterwards, searching both files for "human" and "annotat" must find nothing.
+
+---
+
+## Part 9. Section-by-section edits
+
+**Presentation (default, recommended).**
+- The passage-faithful rerun supplies the primary results wherever the paper states the main effect:
+  the abstract, §I, §III, §VI-A, §VI-B, §VI-G (new comparison), §VII and §VIII.
+- Results that were not rerun stay where they are, labelled "historical implementation": the ablation
+  (§VI-C), the published-policy baselines (§VI-D), the second reader (§VI-E), the open domain (§VI-E,
+  until Part 7 reports), the context and cost study (§VI-G), and the model judge (§VI-F).
+- Collect Part 2 and Part 5.15 in a new final supplement section (see the supplement list below).
+- Describe the two implementations in words, for example "the historical implementation" and "the
+  passage-faithful rerun"; internal codes are unnecessary.
+- If the author prefers the historical numbers to stay primary, invert the labels, but never mix them
+  unlabelled.
+
+**Abstract.**
+- Current claims to replace: "1,517 held-out abstentions", "32.6%", "67.4%", "0.497 to 0.614
+  (+0.118 …)", "41% of abstentions", "2,983 committed answers".
+- New values: 1,462 abstentions; 27.8% with every gold passage already in the prompt and 72.2% with a
+  needed passage retrieved but discarded (say "passage"); gains +0.112, +0.125 and +0.133 (or mean
+  +0.1235 with four-decimal levels 0.5033 → 0.6268); 45% of abstentions resolved; none of the 3,038
+  committed answers changed.
+- Add one sentence for Part 6.3, for example: "Re-reading the entire candidate pool on the same
+  abstentions is more accurate still (by 0.014 macro F1) but sends twice the prompt tokens; LER
+  recovers about 90% of that gain at half the reading cost."
+- "transfers to a second reader family" is historical: drop it from the abstract, or qualify it as
+  "in the historical implementation".
+- The IRCoT (+0.170) and Adaptive-RAG (+0.139) comparison is historical: qualify it the same way, or
+  move it to the body. Recommended: qualify it if space allows.
+- The long-context sentence currently says a 16-document context "matches" LER, which is equivalence
+  wording. Write instead that, once the reading-stage constraints were removed, a uniform 16-document
+  context came within 0.001 macro F1 of LER while sending 16% more tokens (historical study, different
+  readers).
+- Open-domain sentence: see Part 7.3.
+- Keep within the IEEE TKDE abstract length limit; check the current author guidelines.
+
+**§I Introduction.** Same replacements as the abstract wherever they recur:
+- "Measuring all 1,517 … 32.6% … 67.4%" becomes the passage-level values above.
+- "raises macro F1 from 0.497 to 0.614 … +0.118 … 41% … 2,983" becomes the rerun's values.
+- "The effect replicates out of sample: the estimate formed on development data before the cohorts
+  were drawn was +0.112" is still true. The development estimate came from the historical
+  implementation, and the held-out rerun gives +0.112 to +0.133.
+- Add the whole-pool comparison to the second-finding paragraph, near the long-context finding.
+- Contribution C1 (the measured decomposition) takes the new class split.
+- Labelled historical claims stay: IRCoT and Adaptive-RAG, the long-context artifact, the open domain.
+- Remove any "matches" or "tie" wording.
+
+**§III-A.**
+- After the definition of the pipeline abstention, replace the comment line
+  `% PENDING-VALIDATION (AV2): share of raw refusals …` with a sentence such as: "In the
+  passage-faithful rerun every one of the 1,462 abstentions was a refusal emitted by the model itself;
+  none came from a post-processing rejection or from the shortcut."
+- Keep the general definition, because the historical pipeline did have five post-processing paths.
+
+**§IV Method.**
+- State passage identity explicitly where the pool, E0 and the candidates are defined: passages are
+  identified by question-scoped identifiers, never by title; E0 enters the repair as the exact passages
+  the reader saw; candidates are the pool minus E0 by identifier.
+- Algorithm 1 needs no change if it operates on passage sets.
+- After the propositions on preservation and monotone coverage, add: "Both properties were verified
+  at passage level in the rerun: no committed answer changed (3,038 questions), and on all 1,462
+  abstentions both repair arms kept E0 intact and appended only pool passages."
+
+**§V Setup.**
+- **§V-C:** add the rerun's selection rule (cross-encoder over every pool passage, top 4, ties by pool
+  order, no title deduplication) and the pinned serving configuration (Part 4.3). State that the second
+  reader was evaluated only in the historical implementation.
+- **§V-D:** add the frozen protocol (Part 4.5): both primary contrasts on cohort 1, replications on
+  cohorts 2 and 3, the bootstrap, both scorers, and no equivalence claims.
+- **§V-E:** add the conditional whole-pool re-read as a comparator: same trigger and same reader;
+  E0 plus every remaining pool passage in backbone order. It is the natural "just read more on
+  abstention" alternative, and it isolates evidence selection from reader differences.
+
+**§VI-A.**
+- Replace the 1,517 / 168 / 315 / 181 / 348 / 146 / 359 / 495 / 1,022 / 32.6% / 67.4% passage with
+  Part 5.7: 1,462 of 4,500 (32.5%); 139 / 334 / 0, 145 / 351 / 0, 122 / 371 / 0; pooled
+  406 / 1,056 / 0 (27.8% / 72.2% / 0%); ψ = 1.0; ψ_2 = 0.951–0.964.
+- Optionally add the per-dataset class-A shares (HotpotQA 59.8%, 2WikiMultihopQA 26.1%, MuSiQue
+  20.6%) and the abstention rates (12.6%, 37.1%, 47.8%).
+- "a third of them occur on evidence that was already sufficient" becomes "more than a quarter".
+
+**§VI-B.** Replace the main table's body with the rerun:
+```
+1 & 0.5098 & 0.6219 & $+0.1121$ [0.097, 0.128] & 473 & 281 & 0\\
+2 & 0.4936 & 0.6189 & $+0.1253$ [0.110, 0.141] & 496 & 269 & 0\\
+3 & 0.5065 & 0.6394 & $+0.1330$ [0.117, 0.149] & 493 & 254 & 0\\
+Mean & 0.5033 & \textbf{0.6268} & $\mathbf{+0.1235}$ & 1462 & 804 & \textbf{0}\\
+```
+- Optionally add a "Whole pool" F1 column: 0.6342, 0.6364, 0.6513; mean 0.6406.
+- State in the caption that these are passage-faithful rerun results.
+- **Text:**
+  - EM rises from 0.415 to 0.525.
+  - Abstentions fall from 1,462 to 804 (45.0%).
+  - Official-scorer gains: +0.111, +0.124, +0.132.
+  - The development estimate was +0.112 (historical development runs).
+  - Invariants: 3,038 committed answers unchanged; E0 intact at passage level on all 1,462;
+    evidence covering every gold passage rises 139 → 329, 145 → 359, 122 → 364.
+  - One sentence comparing with the historical implementation (Part 5.15): gains +0.104, +0.123,
+    +0.126 historically; the correction raised MuSiQue (LER F1 0.399 → 0.447, 0.395 → 0.422,
+    0.379 → 0.416) and left HotpotQA within run-to-run variation.
+  - Move the detailed replay paragraph (89 / 230, gold lost 72 / gained 36) to §VII-E and the new
+    supplement section, keeping at most one sentence here.
+  - Remove the comment `% PENDING-VALIDATION (AV2): passage-level check …`.
+- **Per-dataset table:**
+```
+HotpotQA & 0.6858 & 0.7444 & $+0.0585$ & $+0.053 \ldots +0.063$\\
+2WikiMultihopQA & 0.4850 & 0.7074 & $\mathbf{+0.2224}$ & $+0.182 \ldots +0.254$\\
+MuSiQue & 0.3391 & 0.4285 & $+0.0895$ & $+0.082 \ldots +0.095$\\
+```
+  Optionally add whole-pool F1: 0.7440, 0.7176, 0.4603. The "ordering" paragraph remains valid.
+
+**§VI-C.**
+- Label the ablation table and text "historical implementation, 483 cohort-1 abstentions".
+- Keep the historical numbers, including the four-arm contrasts as already corrected (Part 3,
+  item 28).
+- Add the rerun's selection-level mechanism (Part 5.12) as corroboration under passage identity: LER's
+  rule adds every missing gold passage on 61.2% of class-B abstentions; link only 56.0%; conditioning
+  only 48.9%; plain reranker 32.5%.
+
+**§VI-D.** Label the baselines as "historical implementation". The baselines' own code paths did not
+use the title-keyed repair, but the shared backbone deduplicated by title.
+
+**§VI-E.**
+- **Second reader:** historical, cohort 3. Qwen +0.1096 [+0.0942, +0.1249] against Gemma's historical
+  +0.1262 [+0.1108, +0.1421] on the same cohort. Write "comparable", not "indistinguishable".
+- **Open domain:** historical (Part 7). Fix one precision error: "dropping 1,658 distinct MuSiQue
+  passages" becomes "dropping 1,658 MuSiQue passage occurrences whose text differed from the kept
+  passage (1,061 unique passages)". The rest of the disclosure stands: 212 of 500 MuSiQue questions lost
+  a gold passage from the corpus.
+- You may add that about a quarter of historical class-C abstentions were caused by that corpus defect
+  rather than by retrieval (162 of 641 at P = 20; 154 of 551 at P = 50).
+
+**§VI-F.**
+- Remove the human audit (Part 8).
+- Keep the judge paragraph as historical and inconclusive.
+- Add the rerun's admitted-answer quality: LER admitted 658 answers across the three cohorts, 75.4%
+  exact, 14.9% partial, 9.7% zero-F1 (per cohort 7.8%, 11.0%, 10.0%). The strict-visible
+  retrospective filter keeps 598 of the 658.
+
+**§VI-G.** Add the new comparison as the main cost result, before or alongside the historical
+uniform-budget study.
+- **Why it matters:** this comparison isolates evidence selection: same trigger, same reader, same
+  display, only the appended passages differ.
+- **Numbers:** Part 5.8.
+- **Suggested new table** (rerun; per abstention, pooled where noted):
+
+| | LER | Whole-pool re-read |
+|---|---|---|
+| Mean F1 | 0.6268 | 0.6406 |
+| Difference per cohort (LER − whole pool) | −0.0123, −0.0175, −0.0119 | |
+| Prompt tokens per abstention | 1,596 | 3,229 |
+| Total tokens per abstention | 2,723 | 4,436 |
+| Summed latency per abstention | 10.6 s | 11.5 s |
+| Marginal tokens per extra exact answer | 8,643 / 8,074 / 7,454 | 12,931 / 11,499 / 10,998 |
+
+- **Historical study:** keep the context-ceiling result and the uniform-budget table, labelled
+  historical with different readers. Replace "On accuracy the two policies tie (Δ = 0.0007)" with
+  "On accuracy the two policies differ by 0.0007 macro F1" (no equivalence wording).
+- Remove the comment `% PENDING-VALIDATION (AV3) …`.
+- **Framing:**
+  - Within conditional policies, how much evidence to add is a cost–accuracy choice. LER is the
+    low-cost point (6 passages); the whole pool is the high-accuracy point (10–20 passages).
+  - Against uniform policies, the historical study's conclusion stands: a trade-off in which resource
+    is spent, not a win.
+
+**§VII-A.** Keep. Its open-domain numbers are historical (Part 7); update them only when the corrected
+values arrive.
+
+**§VII-B.**
+- "a third of our triggers (class A) fire on evidence that was already sufficient" becomes "more than
+  a quarter (27.8%)".
+- Add that every abstention in the rerun was a model refusal.
+
+**§VII-C.** Replace "the correct comparison — a tie on accuracy at 14% more tokens, not a defeat for
+long context —" with wording without "tie": the uniform 16-document context came within 0.0007 macro F1
+of LER while sending 16% more tokens.
+
+**§VII-D.** Update with Part 5.11:
+- After LER, evidence covers every gold passage on 1,052 of 1,462 abstentions; with the whole pool,
+  on all of them.
+- Yet 715 remain unanswered even with every gold passage present, so the frontier is reading failure
+  on sufficient evidence.
+- On class A, extra passages lower exact answers (whole pool 71 vs LER 83).
+
+**§VII-E (threats).** Rewrite three paragraphs:
+1. **Passage identity:** the historical implementation keyed passages by title (Part 2.1). The
+   passage-faithful rerun removes this. The corrected gains are close to the historical ones
+   (mean +0.1235 vs +0.1175). Results that were not rerun carry the caveat.
+2. **Execution variation:** in the rerun an identical request returned the same answer in 57 of 60
+   repeats. Between the historical and new runs, backbone answers on identical evidence differ on about
+   10% of questions. Every comparison in the paper is made within one execution, and the two repair
+   arms ran interleaved in the same execution.
+3. **Budget:** k = 2 limits LER on chains needing more than two added passages (3.6–4.9% of
+   abstentions), which is where the whole-pool re-read gains most.
+
+Keep the metric threat (rewritten per Part 8) and the contamination disclosure.
+
+**§VII-F (practical guidance).** Add the rule that follows from Part 6.3:
+- If accuracy on abstentions matters more than reading cost and pools are small, re-read the whole pool.
+- If reading cost matters, or pools are large, LER recovers about 90% of that gain at half the prompt
+  tokens.
+
+**§VIII Conclusion.**
+- "+0.118 macro F1, removes 41% of abstentions" becomes "+0.112 to +0.133 macro F1, resolves 45% of
+  abstentions".
+- Add the whole-pool trade-off in one sentence.
+- Keep "no committed answer changed". Coverage is now verified at passage level in the rerun, so the
+  sentence about the 230 historical substitutions may move to §VII-E.
+- Qualify the second-reader and published-baseline claims as historical.
+- Open-domain clause: Part 7.3.
+
+**Supplement.**
+- **S1:** add the rerun's implementation notes (identity, logging, pinned digest, no document cap,
+  1,800-character display).
+- **S2:**
+  - add the rerun protocol (Part 4);
+  - delete the human-audit subsection (Part 8);
+  - correct the open-domain "1,658" wording as in §VI-E;
+  - describe the corrected open-domain protocol's design (Part 7.1), results to follow.
+- **S3:** add the rerun's per-cohort, per-dataset F1 and EM for all three policies, all contrasts
+  (project and official, F1 and EM), the class split by dataset, ψ values, admitted-answer breakdowns,
+  outcomes by class, and the ladder (Parts 5.3–5.11). Keep the historical tables, labelled.
+- **S8:** remove the human-audit sentence (Part 8). The judge stays historical.
+- **S10:** add the rerun's cost per cohort (Part 5.13).
+- **S13 (artifact trace):** add the rerun's scripts: `ler_v2_runner.py` (runner), `score_v2.py`
+  (scorer), `hist_vs_revised.py` (historical comparison), `av1_replay_ambiguous.py` (replay),
+  `av0_rescore.py` (historical re-score), `av6_historical_rescore.py` (four-arm contrasts, cost
+  reference, substitution bound) and `opendomain_v2_runner.py` (open-domain rerun, results pending).
+- **New final section, "Historical runs and what changed":**
+  - add it *after* S13, so that no existing section number changes;
+  - contents: Part 2 and Part 5.15;
+  - the main text may cite it once from §VII-E.
+
+---
+
+## Part 10. Claims register: what may and may not be written
+
+**May be written:**
+- LER raises macro F1 by +0.112, +0.125 and +0.133 over the passage-faithful backbone on three
+  disjoint held-out cohorts, every interval excluding zero.
+- In benchmark pools every abstention is locally repairable: 27.8% occur with complete evidence and
+  72.2% with a discarded needed passage.
+- Re-reading the whole pool on the same abstentions is more accurate, by 0.012–0.018. LER recovers
+  about 90% of that gain at about half the prompt tokens per abstention.
+- All abstentions in the rerun were model refusals.
+- Committed answers are never changed, and E0 is preserved at passage level.
+
+**Must not be written:**
+- LER ties, matches or equals the whole-pool re-read, or any other policy.
+- LER is more precise than the whole-pool re-read.
+- LER is the most accurate repair, or state of the art.
+- "First" to repair abstentions.
+- General efficiency superiority over long-context prompting.
+- The second-reader transfer, or the published-baseline margins, as rerun results.
+- Corrected open-domain numbers (not available yet).
+- That the model or serving is deterministic.
+- Anything about human annotation.
+- "The runners never load gold" (use the precise wording of Part 3, item 26).
+- A fused "hybrid" score for the historical backbone.
+
+**Always:**
+- The exposure disclosure accompanies held-out claims.
+- k = 2 is the pre-registered configuration; k = 4 appears only as a historical ablation.
+- Intervals are written as [lower, upper].
+- F1 values take four decimals in tables and three in text, except where the rounding warning of
+  Part 5.5 applies.
+
+---
+
+## Part 11. Before you finish
+
+1. **Compile on Overleaf with IEEEtran.** The repository also offers a stub-class syntax check that
+   runs without IEEEtran: `python manuscript/stub_compile_check.py`.
+2. **Length:** 14 pages including references. The draft was already estimated at 15–16 pages before
+   these additions. Trim in this order:
+   1. Table I (its prose already says the same);
+   2. merge two paragraphs of §I;
+   3. shorten §VII-F;
+   4. move the ablation table's diagnostic rows to the supplement, keeping their numbers in the prose;
+   5. only then move whole result subsections to the supplement.
+
+   Never cut the exposure disclosure, the negative results, the admitted-answer error figures or the
+   open-domain table.
+3. **Cross-references:**
+   - recheck every hard-coded "supplement S…" citation in the main text, and every main-text table or
+     equation number cited in the supplement;
+   - adding the new supplement section at the end changes no existing number;
+   - adding a main-text table renumbers the later tables, so update the supplement's references to them.
+4. **Leftover markers:**
+   - every `% PENDING-VALIDATION (AV2)`, `(AV3)` and `(AV5)` comment must be gone;
+   - the `(AV4)` comments stay until the open-domain rerun reports;
+   - nothing may match "human" or "annotat".
+5. **Consistency:** the abstract, §I, §VI and §VIII must quote the same numbers. Check especially
+   1,462; 27.8 / 72.2; +0.112 / +0.125 / +0.133; 45%; 3,038; and −0.012 to −0.018.
+6. **Labels:** every number from the historical implementation is labelled as such wherever it sits
+   next to rerun numbers.

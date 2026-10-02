@@ -20,7 +20,7 @@ This report supersedes `INTERIM_REPORT_COHORT101.md` where the two differ (see �
 | 101 (primary) | 473 | 0.5098 | 0.6219 | 0.6342 | **+0.1121** [+0.0971, +0.1277] | +0.1036 | **−0.0123** [−0.0223, −0.0023] |
 | 102 | 496 | 0.4936 | 0.6189 | 0.6364 | **+0.1253** [+0.1099, +0.1413] | +0.1228 | **−0.0175** [−0.0274, −0.0076] |
 | 103 | 493 | 0.5065 | 0.6394 | 0.6513 | **+0.1330** [+0.1169, +0.1494] | +0.1262 | **−0.0119** [−0.0212, −0.0028] |
-| Mean | 1,462 | 0.5033 | 0.6267 | 0.6406 | +0.1235 | +0.1175 | −0.0139 |
+| Mean | 1,462 | 0.5033 | 0.6268 | 0.6406 | +0.1235 | +0.1175 | −0.0139 |
 
 - The gain over the corrected backbone replicates on every cohort and is slightly larger than the
   historical gain on each.
@@ -56,8 +56,8 @@ This report supersedes `INTERIM_REPORT_COHORT101.md` where the two differ (see �
   - MuSiQue LER F1: 0.399 → 0.447, 0.395 → 0.422, 0.379 → 0.416.
 
 ## 5. Consequences for the manuscript (Track B)
-1. The headline effect stands on all three cohorts under passage-faithful identity: mean +0.124,
-   against +0.118 historically. Report the LER-v2 values with version labels (handover §6.2).
+1. The headline effect stands on all three cohorts under passage-faithful identity: mean +0.1235
+   (+0.123 at three decimals; 0.12346 before rounding), against +0.1175 (+0.118) historically. Report the LER-v2 values with version labels (handover §6.2).
 2. Against the same-reader conditional whole-pool re-read, LER is **less accurate** by about 0.012–0.018
    macro F1 on every cohort. Its advantage is **cost**: half the prompt tokens per abstention and about
    30% fewer tokens per extra exact answer. Do not claim higher precision; the pooled difference is

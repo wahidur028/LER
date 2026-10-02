@@ -3,6 +3,8 @@
 **State as of 2026-10-02, 05:00 UTC; updated 21:45 UTC:** AV2/AV3 are complete on all three cohorts and scored; all gates pass. LER − corrected backbone: +0.112 / +0.125 / +0.133. LER − same-reader whole-pool re-read: −0.012 / −0.018 / −0.012, all significant. LER's robust advantage is cost (half the prompt tokens), not precision. Details and manuscript consequences: `results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md`. AV4 P=20 has been running since 20:13 UTC; P=50 follows. `score_av4.py` is still to be written (§5.2).
 manuscript up to date. Read the whole file before editing anything.
 
+**For the manuscript revision itself, use `manuscript_handover_for_gpt.md` (repository root).** It is self-contained, with every result written out, and supersedes §6–§7 of this file where they differ.
+
 Canonical copy: `agent_handover_report.md` at the root of GitHub `wahidur028/LER`, branch `tkde-validation`.
 Mirrors: the same path in `wahidur028/RECOVER` (same branch) and the server record
 `RECOVER/reports/ler_tkde_validation_v1/agent_handover_report.md`. If copies differ, the LER copy wins.
