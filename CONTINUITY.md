@@ -106,7 +106,10 @@ Expected outputs are committed beside each study (`*_scores.{txt,json}`, `analys
 ## 6. Integrity
 
 `SHA256SUMS.txt` at the repo root covers every tracked file:
-`sha256sum -c SHA256SUMS.txt` must pass. Cohort files reconstructed from the official benchmarks
+`sha256sum -c SHA256SUMS.txt` must pass. Regenerate it from the git index, never from the working
+tree (ignored files such as `*.log` would be listed but never published), after staging and before
+committing:
+`git ls-files -z | grep -zv '^SHA256SUMS.txt$' | xargs -0 sha256sum > SHA256SUMS.txt`. Cohort files reconstructed from the official benchmarks
 must match the digests recorded in `data/heldout_cohorts/cohort_manifest.json` and
 `data/README.md`. If any digest fails, trust nothing downstream of it and say so.
 

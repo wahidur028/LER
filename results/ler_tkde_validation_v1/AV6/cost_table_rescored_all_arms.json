@@ -1,0 +1,52 @@
+{
+ "LER k=2, unconstrained": {
+  "exact": 163,
+  "tokens": 761493,
+  "marginal_vs_unconstrained_K4": 7700
+ },
+ "Rerank K=16, unconstrained": {
+  "exact": 160,
+  "tokens": 885511,
+  "marginal_vs_unconstrained_K4": 12773
+ },
+ "LER k=2, shipped": {
+  "exact": 163,
+  "tokens": 725958,
+  "marginal_vs_unconstrained_K4": 6590
+ },
+ "Whole pool, unconstrained": {
+  "exact": 162,
+  "tokens": 967166,
+  "marginal_vs_unconstrained_K4": 14583
+ },
+ "LER k=4, unconstrained": {
+  "exact": 161,
+  "tokens": 786334,
+  "marginal_vs_unconstrained_K4": 9042
+ },
+ "Rerank K=8, unconstrained": {
+  "exact": 155,
+  "tokens": 737144,
+  "marginal_vs_unconstrained_K4": 9252
+ },
+ "Rerank K=8, shipped": {
+  "exact": 146,
+  "tokens": 663434,
+  "marginal_vs_unconstrained_K4": 9890
+ },
+ "Rerank K=4, shipped": {
+  "exact": 133,
+  "tokens": 484402,
+  "marginal_vs_unconstrained_K4": null
+ },
+ "Rerank K=4, unconstrained (reference)": {
+  "exact": 131,
+  "tokens": 515084,
+  "marginal_vs_unconstrained_K4": null
+ },
+ "Whole pool, shipped": {
+  "exact": 80,
+  "tokens": 781448,
+  "marginal_vs_unconstrained_K4": null
+ }
+}

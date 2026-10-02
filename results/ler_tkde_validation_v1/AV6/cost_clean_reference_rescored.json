@@ -1,0 +1,34 @@
+{
+ "LER k=2 (unconstrained)": {
+  "n": 300,
+  "exact_correct": 163,
+  "exact_correct_official": 161,
+  "total_tokens": 761493,
+  "marginal_tokens_per_extra_exact": 7700.28125,
+  "marginal_official": 7700.28125
+ },
+ "rerank K=16 (unconstrained)": {
+  "n": 300,
+  "exact_correct": 160,
+  "exact_correct_official": 158,
+  "total_tokens": 885511,
+  "marginal_tokens_per_extra_exact": 12773.344827586207,
+  "marginal_official": 12773.344827586207
+ },
+ "whole pool (unconstrained)": {
+  "n": 300,
+  "exact_correct": 162,
+  "exact_correct_official": 162,
+  "total_tokens": 967166,
+  "marginal_tokens_per_extra_exact": 14583.290322580646,
+  "marginal_official": 13699.454545454546
+ },
+ "rerank K=4 (unconstrained, reference)": {
+  "n": 300,
+  "exact_correct": 131,
+  "exact_correct_official": 129,
+  "total_tokens": 515084,
+  "marginal_tokens_per_extra_exact": null,
+  "marginal_official": null
+ }
+}

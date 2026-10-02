@@ -203,6 +203,13 @@ def P1_admits_named_option_without_evidence():
     assert r.answer == "Zanzibar" and r.grounded is True
 
 @test
+def P1_admits_yes_no_without_support():
+    """P1 permissive: a yes/no answer is grounded by construction, even when its quote matches nothing and the evidence contradicts it."""
+    P = mk_pool()
+    r = read(["Support: no such sentence anywhere\nAnswer: yes"], [p.item for p in P], q="Was Gustave Eiffel born in Lyon?")
+    assert r.answer == "yes" and r.grounded is True and r.quote_found is False and r.reason == "answered_grounded"
+
+@test
 def P1_rejects_answer_absent_from_evidence():
     """P1 still rejects a span answer that occurs nowhere in the evidence and is not a named option."""
     P = mk_pool()

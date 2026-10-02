@@ -173,7 +173,7 @@ constraints, chiefly an undocumented cap of eight documents in a prompt formatte
 worth $+0.272$ $F_1$ on its own. With the constraints removed, a 16-document context
 matches \LER{} on accuracy, and the honest comparison is a trade-off rather than a
 victory: repair spends 14\% fewer tokens and buys each additional correct answer at
-roughly 55--60\% of the price, while the uniform context budget is about 50\% faster.
+roughly 53--60\% of the price, while it accumulates about 50\% more request latency.
 
 Finally, we bound the claim. Repair confined to the retrieved pool can only help where
 the needed evidence is in that pool, and under open-domain retrieval it frequently is
@@ -455,7 +455,9 @@ answer. Abstention is thus an observable, discrete event in the system's output,
 a score that must be thresholded. In the evaluated pipeline $\abst$ is the backbone
 reader's \emph{final} output, which can come from the model's own refusal or from
 post-processing guardrails that reject an output the reader cannot parse or resolve;
-we therefore call it a \emph{pipeline abstention}.
+we therefore call it a \emph{pipeline abstention}. The backbone reader also answers some
+questions with no model call at all, through a deterministic candidate shortcut (110 of
+the 4{,}500 held-out questions).
 % PENDING-VALIDATION (AV2): share of raw refusals vs post-processing rejections, from logged raw outputs.
 
 For a question $q$ let $\Gold(q) \subseteq \mathcal{D}$ be its gold supporting set.
@@ -537,7 +539,10 @@ so $u$ is not submodular; it exhibits precisely the increasing-returns structure
 modular objectives cannot express. Equation~(\ref{eq:select}) maximizes a sum of
 pointwise scores --- a \emph{modular surrogate} --- and a modular surrogate is blind
 to complementarity by construction. The value of $d_2$ depends on whether $d_1$ has
-been selected, and no pointwise function of $(q,d)$ can represent that dependence.
+been selected, and no pointwise function of $(q,d)$ can represent that dependence. This
+is a statement about what the objective can express, not a claim that every pointwise
+ranker fails on every bridge question: a hop-2 passage that happens to share wording
+with the question is ranked well regardless.
 
 Two consequences follow, and they shape the rest of the paper. First, the appropriate
 quantity to score a candidate $c$ by, once $\E_0$ is fixed, is its \emph{marginal
@@ -810,7 +815,7 @@ it, and that the emitted refusal is a free, model-generated signal identifying
 precisely that subpopulation. Section~\ref{sec:res-cost} measures both sides of this
 inequality against each other, and finds the comparison is a genuine trade-off rather
 than a win: the two policies reach the same accuracy, repair spends fewer tokens, and
-the uniform policy spends less wall-clock.
+the uniform policy accumulates less request latency.
 \end{remark}
 
 \begin{proposition}[Repair ceiling]\label{prop:ceiling}
@@ -865,7 +870,9 @@ the rule reduces to ranking by (\ref{eq:condscore}) alone.
 $g'$ is not a new model. It is the same reader invoked a second time on $\E_1$ under a
 different output contract: every passage in full up to 1{,}800 characters, the
 heuristic answer type, the named options of comparison questions, and an instruction
-to copy the supporting sentence before answering, with one retry after a refusal.
+to copy the supporting sentence before answering. If the cleaned first answer is
+$\abst$, one retry adds an instruction to re-read every passage and combine facts across
+them; an answer rejected by the admission check is not retried.
 Admission is a lexical check, and we state it exactly because it is weaker than the
 instruction suggests. A yes/no answer is always admitted; an answer equal to a named
 option of the question is admitted by construction (and a paraphrase of an option is
@@ -968,8 +975,10 @@ supplement S2),
 with MuSiQue scored best-over-aliases, and macro-average with equal dataset weight.
 Confidence intervals come from a paired stratified question bootstrap (resampling
 within dataset, averaging dataset means) with 20{,}000 replicates. All predictions are
-written to disk before gold is opened, and the runners never load gold; the two oracle
-diagnostics that do are labelled and gated behind explicit flags. The configuration
+written to disk before gold is opened; the loaders read benchmark files that contain
+gold fields, but no gold field is passed to selection or reading --- gold is used only by
+the scorers and by the two oracle
+diagnostics, which are labelled and gated behind explicit flags. The configuration
 ($m=4$, $k=2$, lexicographic ranking, grounded re-read, no verification call) was
 fixed on development data \emph{before} the held-out cohorts were drawn
 (supplement S12 reports that development evidence, including the comparison against
@@ -1057,8 +1066,11 @@ released predictions. Title-level evidence coverage never decreased on any of th
 (168 $\rightarrow$ 355, 181 $\rightarrow$ 408, 146 $\rightarrow$ 391). The historical runs
 identified passages by title: on 319 triggers whose pools hold several passages under
 one title, the repair rebuilt the incumbent set with a different same-title rule than
-the backbone used, so passage-level preservation of $\E_0$ is not verifiable for those
-triggers from the historical records (Section~\ref{sec:threats}).
+the backbone used. A deterministic replay of the backbone's candidate stage, which
+reproduces its recorded selection on all 319, shows that the rebuilt set was the
+backbone's on 89 of them; on the other 230 the repair read at least one different
+passage of the same title, so passage-level preservation of $\E_0$ did not hold there
+(Section~\ref{sec:threats}).
 % PENDING-VALIDATION (AV2): passage-level check on the passage-faithful re-run.
 Per-cohort, per-dataset and cost tables are in supplement S3.
 
@@ -1161,8 +1173,9 @@ it and instead re-ran $k \in \{2,3,4\}$ on cohort~2, where $k$ had never been
 selected: $k=4 - k=2 = +0.028$ [$-0.006$, $+0.063$], not significant. This was a
 separate execution from the main cohort-2 run, and the comparison is made within it:
 under the identical $k=2$ configuration and identical inputs the two executions admit
-216 and 222 answers and disagree on 53 of 529 final answers, which measures the
-reader's run-to-run non-determinism at temperature zero. The direction
+216 and 222 answers and disagree on 53 of 529 final answers; with the model digest and
+the full serving configuration unrecorded for the historical runs, serving variation
+cannot be separated from configuration drift. The direction
 agrees; the significance does not replicate. The headline configuration therefore
 remains $k=2$ and the sweep is reported as suggestive only.
 
@@ -1260,9 +1273,9 @@ judged by an \emph{independent model family} shown the question, the answer and
 evidence, but never the gold answer. The benchmark scores 75.5\% of them exactly
 correct and 10.9\% with zero token overlap; the judge calls 85.3\% correct and 14.7\%
 incorrect. The two disagree in both directions: ten zero-overlap answers are judged
-correct (inspection shows alias and formatting differences such as ``1986 to 2013''
-against ``from 1986 to 2013''), while fifteen exact-match and two partial-overlap
-answers are judged incorrect; only ten answers are failed by both. We draw no
+correct --- some plausibly granularity or format differences, others arguably judge
+errors (supplement S8 lists all ten) --- while fifteen exact-match and two
+partial-overlap answers are judged incorrect; only ten answers are failed by both. We draw no
 corrected error rate from this. The judge's inputs were also defective: passages were
 looked up by title across the whole cohort, which on 31 of 184 items supplied a
 different passage text than the reader had read. The model judgement is therefore
@@ -1299,24 +1312,30 @@ With the constraints removed, more context genuinely does help: $K=4$ 0.5152, $K
 Every table of that study --- window sweep, constraint lifting, position test and the
 clean $K$ sweep --- is in supplement S9.
 
-\emph{The fair comparison.} Table~\ref{tab:cost} therefore compares both policies with
-the reading stage unconstrained; the full ten-policy accounting and the marginal-cost
-computation are in supplement S10.
+\emph{Comparison with the constraints lifted.} Table~\ref{tab:cost} compares both policies
+with the reading constraints lifted. It remains a comparison of system policies, not of
+evidence selection alone: the uniform policy reads with the inherited reader, \LER{} with
+the grounded re-reader. The full ten-policy accounting and the marginal-cost computation
+are in supplement S10.
+% PENDING-VALIDATION (AV3): same-reader conditional whole-pool comparison.
 
 \begin{table}[t]
-\caption{Matched cost comparison, unconstrained reader, same 300 questions. Marginal
-cost is tokens per additional correct answer over the $K{=}4$ reference.}
+\caption{Cost comparison on the same 300 questions, reading constraints lifted.
+$\Sigma$ latency sums recorded per-question request latencies. Marginal cost: tokens per
+additional exact answer over the $K{=}4$ reference row (131 exact, 515{,}084 tokens).
+Readers differ: the uniform rows use the inherited reader, \LER{} the grounded
+re-reader.}
 \label{tab:cost}
 \centering\small
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
-Policy & $F_1$ & Corr. & Tokens & Wall & Marg. cost \\
+Policy & $F_1$ & Exact & Tokens & $\Sigma$ latency & Marg. cost \\
 \midrule
 \textbf{\LER{} $k{=}2$} & \textbf{0.6293} & \textbf{163} & \textbf{761{,}493}
-  & 2752\,s & \textbf{8.1--9.2k}\\
-Rerank $K{=}16$ & 0.6286 & 160 & 885{,}511 & \textbf{1834\,s} & 14.9k\\
-Whole pool & 0.6267 & 162 & 967{,}166 & 1921\,s & 16.6k\\
+  & 2752\,s & \textbf{7.7k}\\
+Rerank $K{=}16$ & 0.6286 & 160 & 885{,}511 & \textbf{1834\,s} & 12.8k\\
+Whole pool & 0.6267 & 162 & 967{,}166 & 1921\,s & 14.6k\\
 Rerank $K{=}4$ (ref.) & 0.5152 & 131 & 515{,}084 & 1733\,s & ---\\
 \bottomrule
 \end{tabular}}
@@ -1326,8 +1345,9 @@ On accuracy the two policies tie ($\Delta = 0.0007$). On tokens, repair uses 14\
 than $K=16$ and 21\% fewer than the whole pool, because it spends extra context on the
 30\% of questions that abstain rather than on all of them --- the inequality of
 Remark~\ref{rem:conditional}, confirmed. Per additional correct answer it buys accuracy
-at roughly 55--60\% of the uniform policy's token price. On wall-clock it is about 50\%
-slower, because it issues more generation calls, each carrying fixed overhead. We
+at roughly 53--60\% of the uniform policy's token price. Its summed request latency is
+about 50\% higher (2{,}752\,s against 1{,}834\,s), because it issues more generation calls,
+each carrying fixed overhead; complete-job elapsed time was not measured separately. We
 therefore do not claim general efficiency superiority; the policies differ in which
 resource they spend.
 
@@ -1439,8 +1459,10 @@ this explicitly and we regard Table~\ref{tab:opendomain}, not
 Table~\ref{tab:main}, as the statement of generality.
 
 \emph{Dataset-structure prior.} The link signal exploits how HotpotQA and 2Wiki were
-constructed. We ablate it, report that it contributes almost nothing on MuSiQue, and
-note that the conditioned scorer remains significant without it ($+0.038$).
+constructed. We ablate it and report that it contributes almost nothing on MuSiQue.
+Without the link, the conditioned scorer still exceeds the plain reranker
+($+0.088$ [$+0.039$, $+0.136$]); with the link present, conditioning adds no
+significant further gain ($+0.005$ [$-0.037$, $+0.046$]).
 
 \emph{Reader coverage.} Two reader families, one replication. Both are open-weight
 models of modest size; behaviour under a substantially stronger proprietary reader,
@@ -1466,14 +1488,16 @@ outstanding.
 \emph{Passage identity in the evaluated code.} The evaluated code identified passages by
 title in three places: candidate deduplication before reranking, which hid 1{,}328
 same-title passages in 440 trigger pools from the cross-encoder; reconstruction of the
-incumbent set for repair, with a different same-title rule than the backbone's, on 319
-of 1{,}517 triggers; and gold coverage. Every affected question is in 2WikiMultihopQA
+incumbent set for repair, with a different same-title rule than the backbone's, which
+on 230 of 1{,}517 triggers gave the repair a different passage than the backbone had
+read under the same title (a gold passage lost on 72, gained on 36); and gold coverage. Every affected question is in 2WikiMultihopQA
 or MuSiQue.
 % PENDING-VALIDATION (AV2): passage-faithful re-evaluation.
 
-\emph{Reader non-determinism.} Re-executing an identical configuration on identical
-inputs at temperature zero changed 10\% of final answers (53 of 529); every comparison
-in this paper is made within a single execution.
+\emph{Execution-to-execution variation.} Re-executing a nominally identical configuration
+on identical inputs changed 10\% of final answers (53 of 529); the historical records
+cannot separate serving variation from configuration drift. Every comparison in this
+paper is made within a single execution.
 
 \subsection{Practical guidance}
 
@@ -1481,7 +1505,7 @@ For a practitioner the results reduce to three statements. If the pipeline absta
 and $\psi$ is high, repair locally: the operator is a dozen scorer calls and one
 re-read, requires no training and no index access, and cannot change answers the
 pipeline already commits to. If $\psi$ is low, the budget belongs in retrieval instead. And if the
-deployment can afford both a longer prompt and the wall-clock to read it, a uniform
+deployment can afford both a longer prompt and the time to read it, a uniform
 context budget reaches the same accuracy --- so the choice between them is a question
 of which resource is scarce: tokens and server memory, or latency and the GPU
 footprint of a cross-encoder.

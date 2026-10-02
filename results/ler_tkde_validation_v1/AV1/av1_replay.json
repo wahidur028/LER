@@ -1,0 +1,6303 @@
+{
+ "summary": {
+  "triggers": 1517,
+  "resolved_class": {
+   "UNAMBIGUOUS_RECONSTRUCTION": 1198,
+   "MISMATCH": 230,
+   "EXACT": 89
+  },
+  "replayed": 319,
+  "replay_reproduces_recorded_selection": 319,
+  "exact_title_mismatches": [
+   [
+    102,
+    "musique",
+    "2hop__126299_396277"
+   ]
+  ],
+  "mismatch_triggers": 230,
+  "mismatch_with_gold_lost": 72,
+  "mismatch_with_gold_gained": 36,
+  "mismatch_admitted": 43,
+  "by_cohort": {
+   "101": {
+    "UNAMBIGUOUS_RECONSTRUCTION": 380,
+    "MISMATCH": 74,
+    "EXACT": 29
+   },
+   "102": {
+    "UNAMBIGUOUS_RECONSTRUCTION": 419,
+    "MISMATCH": 75,
+    "EXACT": 35
+   },
+   "103": {
+    "UNAMBIGUOUS_RECONSTRUCTION": 399,
+    "MISMATCH": 81,
+    "EXACT": 25
+   }
+  },
+  "seconds": 2405
+ },
+ "rows": [
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "14d4196408c711ebbd91ac1f6bf848b6",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Land of the Dead",
+     "backbone_idx": 1,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "24eb62980bde11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Emperor Daigo",
+     "backbone_idx": 1,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "38050e100bde11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Yangsu Tegin",
+     "backbone_idx": 1,
+     "repair_idx": 4,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "44e9813a0bdc11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Emperor Daigo",
+     "backbone_idx": 7,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "a1b59b780bdd11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Emperor Daigo",
+     "backbone_idx": 1,
+     "repair_idx": 2,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "2wiki",
+   "example_id": "aca606aa0bdb11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Emperor Daigo",
+     "backbone_idx": 7,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__14121_15463",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Dell",
+     "backbone_idx": 8,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__16581_16525",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Umayyad Caliphate",
+     "backbone_idx": 7,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__17854_17873",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Buckingham Palace",
+     "backbone_idx": 3,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__217011_80026",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Charlie and the Chocolate Factory (film)",
+     "backbone_idx": 9,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__25797_25855",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "USB",
+     "backbone_idx": 5,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__27650_27628",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__286621_84856",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__32441_178460",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__326140_9237",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Marshall Islands",
+     "backbone_idx": 3,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__329591_91104",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "BeiDou",
+     "backbone_idx": 8,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__35137_22932",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Muslim world",
+     "backbone_idx": 6,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__35173_17335",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__35209_17335",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Hellenistic period",
+     "backbone_idx": 6,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__37656_36240",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Protestantism",
+     "backbone_idx": 5,
+     "repair_idx": 11,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__48481_319887",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__519160_78303",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sheree J. Wilson",
+     "backbone_idx": 4,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__53433_59035",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__538735_3299",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "American Idol",
+     "backbone_idx": 3,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__544760_35739",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Windows 8",
+     "backbone_idx": 8,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__57638_72467",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__57638_90991",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "List of National Basketball Association annual scoring leaders",
+     "backbone_idx": 4,
+     "repair_idx": 16,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__58939_189318",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Barack Obama",
+     "backbone_idx": 3,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__58939_213732",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__603598_25719",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Middle Ages",
+     "backbone_idx": 0,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__61714_53995",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pam Beesly",
+     "backbone_idx": 0,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__6265_718451",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Hydrogen",
+     "backbone_idx": 1,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__63002_461854",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Gone with the Wind (film)",
+     "backbone_idx": 10,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Scarlett O'Hara",
+     "backbone_idx": 9,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__639445_567836",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Gerald T. Whelan",
+     "backbone_idx": 5,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__6744_6731",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Catalan language",
+     "backbone_idx": 3,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Dialect",
+     "backbone_idx": 10,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Hokkien",
+     "backbone_idx": 12,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__696442_51329",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Howl's Moving Castle (film)",
+     "backbone_idx": 9,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__701525_342810",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__71871_494136",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__75207_53316",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Muhammadu Buhari",
+     "backbone_idx": 4,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__813461_31270",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Land's End to John o' Groats",
+     "backbone_idx": 7,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__81379_84616",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__82270_177869",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__82713_84616",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "My Fair Lady",
+     "backbone_idx": 8,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__83405_158262",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Confederate States Army",
+     "backbone_idx": 8,
+     "repair_idx": 9,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__8347_8311",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__85455_158105",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__859431_18803",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__86458_20273",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Presbyterianism",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__89403_122023",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Planck constant",
+     "backbone_idx": 10,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__89460_75184",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Back to the Future Part II",
+     "backbone_idx": 10,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Back to the Future",
+     "backbone_idx": 1,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__9223_9237",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Marshall Islands",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__9512_36630",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Alps",
+     "backbone_idx": 9,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__96410_159054",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Bourne Legacy (film)",
+     "backbone_idx": 13,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "2hop__96414_47902",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Bourne Legacy (film)",
+     "backbone_idx": 6,
+     "repair_idx": 8,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__103751_24918_24991",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__108833_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 6,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__108881_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 16,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__109113_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 17,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__109185_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 10,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__109196_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 10,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__128865_30587_83479",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__157807_19788_15107",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__158139_19788_15107",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__19768_19788_15107",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__222497_309482_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 1,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__239036_15840_36014",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nintendo Entertainment System",
+     "backbone_idx": 1,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__312146_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 9,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__313670_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 7,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__462960_160545_34751",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__49236_89752_49923",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Handmaid's Tale",
+     "backbone_idx": 1,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "The Handmaid's Tale (TV series)",
+     "backbone_idx": 10,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__564628_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Korean War",
+     "backbone_idx": 5,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__593288_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 12,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__694534_160088_49779",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Who Wants to Be a Millionaire?",
+     "backbone_idx": 2,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__796649_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 1,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__801799_547811_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 7,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__850160_15840_36002",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7769",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nanjing",
+     "backbone_idx": 15,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 12,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7810",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nanjing",
+     "backbone_idx": 2,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7890",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__145209_20335_9331",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_330033_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 0,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_398767_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 0,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_423353_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_582839_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 12,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_602987_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_667199_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 0,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_692815_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 8,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_7861_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_846_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 5,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__36852_326964_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "3hop2__851134_326964_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Buckingham Palace",
+     "backbone_idx": 6,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__105401_17130_70784_61381",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Iran",
+     "backbone_idx": 1,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__152562_5274_458768_33677",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sony Music",
+     "backbone_idx": 5,
+     "repair_idx": 13,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__3496_5274_458768_33637",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sony Music",
+     "backbone_idx": 7,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__46196_497223_15840_36014",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Super Nintendo Entertainment System",
+     "backbone_idx": 4,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Nintendo Entertainment System",
+     "backbone_idx": 6,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__482815_624859_355213_203322",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Canada\u2013United States border",
+     "backbone_idx": 0,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop1__89530_624859_355213_203322",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop2__161602_426860_88460_63559",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Myanmar",
+     "backbone_idx": 9,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop3__310746_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 0,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop3__31333_29339_508306_70744",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Tennessee",
+     "backbone_idx": 4,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop3__405277_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Ottoman Empire",
+     "backbone_idx": 10,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop3__426860_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Thailand",
+     "backbone_idx": 5,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 101,
+   "dataset": "musique",
+   "example_id": "4hop3__857_846_326964_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nanjing",
+     "backbone_idx": 2,
+     "repair_idx": 4,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 7,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "2wiki",
+   "example_id": "3c3204c8084d11ebbd56ac1f6bf848b6",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "River Rascals",
+     "backbone_idx": 1,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "2wiki",
+   "example_id": "6786673a0bdc11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Aditayadornkitikhun",
+     "backbone_idx": 0,
+     "repair_idx": 7,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "2wiki",
+   "example_id": "cd791c8a0bdd11eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "H\u00fcseyin Avni Pasha",
+     "backbone_idx": 0,
+     "repair_idx": 1,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__126299_396277",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": true,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Shrek!",
+     "backbone_idx": 2,
+     "repair_idx": 6,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__131455_11960",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Empire State Building",
+     "backbone_idx": 3,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__13548_13529",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Lionel Messi",
+     "backbone_idx": 0,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "FC Barcelona",
+     "backbone_idx": 2,
+     "repair_idx": 10,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__147171_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__14_59409",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Beyonc\u00e9",
+     "backbone_idx": 6,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__15416_58040",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__160151_23241",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__23297_23366",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Molotov\u2013Ribbentrop Pact",
+     "backbone_idx": 4,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__23459_35123",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "History of science",
+     "backbone_idx": 4,
+     "repair_idx": 5,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Islamism",
+     "backbone_idx": 1,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__24697_634490",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__2683_577502",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__286_574195",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Beyonc\u00e9",
+     "backbone_idx": 7,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__315246_88622",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Smartphone",
+     "backbone_idx": 1,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__32441_274635",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__35136_35117",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__38828_89399",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Lori Alan",
+     "backbone_idx": 16,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__44815_494136",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__449673_91104",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "BeiDou",
+     "backbone_idx": 0,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__51760_122023",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mr. Peabody & Sherman",
+     "backbone_idx": 15,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__51760_602275",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mr. Peabody & Sherman",
+     "backbone_idx": 4,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__5658_161105",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Russian Soviet Federative Socialist Republic",
+     "backbone_idx": 2,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Dissolution of the Soviet Union",
+     "backbone_idx": 11,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__56851_343058",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__57638_88526",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "List of National Basketball Association annual scoring leaders",
+     "backbone_idx": 6,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__59048_827343",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__593866_80026",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Charlie and the Chocolate Factory (film)",
+     "backbone_idx": 8,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Willy Wonka & the Chocolate Factory",
+     "backbone_idx": 2,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__61714_42553",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pam Beesly",
+     "backbone_idx": 2,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__64537_482364",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nathan's Hot Dog Eating Contest",
+     "backbone_idx": 5,
+     "repair_idx": 9,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__646573_83769",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__657913_88628",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__66167_90991",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "2017\u201318 NBA season",
+     "backbone_idx": 1,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__67057_52871",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Guadalcanal campaign",
+     "backbone_idx": 5,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__6735_6733",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Catalan language",
+     "backbone_idx": 14,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__6736_6733",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Catalan language",
+     "backbone_idx": 11,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Laura G\u00f3mez (actress)",
+     "backbone_idx": 5,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__6745_6731",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Catalan language",
+     "backbone_idx": 4,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Dialect",
+     "backbone_idx": 3,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__6750_6733",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__6827_55848",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__691455_64006",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__695432_18803",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__708145_30351",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Friedrich Hayek",
+     "backbone_idx": 2,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__70930_7298",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Adult contemporary music",
+     "backbone_idx": 6,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__71900_712629",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Westminster Abbey",
+     "backbone_idx": 0,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__748182_78303",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__78756_198548",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Smokey Bear",
+     "backbone_idx": 5,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__78766_461854",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Gone with the Wind (film)",
+     "backbone_idx": 1,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__796221_18803",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__810884_22402",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__83257_19033",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Money in the Bank ladder match",
+     "backbone_idx": 0,
+     "repair_idx": 5,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__9174_9237",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__92716_319330",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "State of the Union",
+     "backbone_idx": 1,
+     "repair_idx": 9,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__96194_78303",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sheree J. Wilson",
+     "backbone_idx": 13,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "2hop__998_25855",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "USB",
+     "backbone_idx": 6,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__102461_24918_24991",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Dissolution of the Soviet Union",
+     "backbone_idx": 6,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__103180_214799_259594",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Republic of the Congo",
+     "backbone_idx": 7,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__108062_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 9,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__109185_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 3,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__109196_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__136129_87694_124169",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "St. Peter's Basilica",
+     "backbone_idx": 9,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__145194_160545_34754",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__169494_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 7,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 1,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__178435_547811_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 3,
+     "repair_idx": 16,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__208108_547811_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Storming of the Bastille",
+     "backbone_idx": 12,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__243276_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 13,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 1,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__251085_831637_91775",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__320697_547811_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 11,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__351696_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__36497_73181_68042",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Party leaders of the United States House of Representatives",
+     "backbone_idx": 10,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__465684_160545_34751",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__559908_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 12,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 8,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__617062_127905_89859",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "2017\u201318 NBA season",
+     "backbone_idx": 12,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__6379_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 2,
+     "repair_idx": 4,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 1,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__68981_91191_156667",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Southeast Asia",
+     "backbone_idx": 3,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__773338_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 8,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 5,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__79039_131926_89261",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Gulf of Mexico",
+     "backbone_idx": 0,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7791",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 3,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Nanjing",
+     "backbone_idx": 5,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__20335_82856_9331",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Szlachta",
+     "backbone_idx": 3,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "American Revolution",
+     "backbone_idx": 0,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__28476_14777_9331",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_238553_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_297619_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 13,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_466316_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_526346_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_590317_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 10,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_740784_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_7719_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nanjing",
+     "backbone_idx": 2,
+     "repair_idx": 8,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_7721_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "3hop2__43892_23308_28343",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__15607_59747_211319_557671",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Tennessee",
+     "backbone_idx": 10,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__17192_17130_70784_61381",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Israel",
+     "backbone_idx": 2,
+     "repair_idx": 9,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__17192_17130_70784_79935",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Israel",
+     "backbone_idx": 4,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__31333_59747_211319_557671",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__342858_131850_33952_34099",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Tucson, Arizona",
+     "backbone_idx": 9,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__3496_5274_458768_33633",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__58323_375563_161848_28750",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__726391_153080_33952_34053",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Tucson, Arizona",
+     "backbone_idx": 10,
+     "repair_idx": 13,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__860115_798482_131926_89261",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mississippi River",
+     "backbone_idx": 10,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Gulf of Mexico",
+     "backbone_idx": 2,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop1__94201_642284_131926_89261",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Gulf of Mexico",
+     "backbone_idx": 3,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Mississippi River",
+     "backbone_idx": 1,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop2__160585_14670_8987_8974",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Josip Broz Tito",
+     "backbone_idx": 2,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__257340_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 0,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__275416_24325_156850_10557",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__316459_41402_599212_13584",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "La Liga",
+     "backbone_idx": 2,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__474028_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 3,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__507819_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Thailand",
+     "backbone_idx": 0,
+     "repair_idx": 4,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__531933_836463_161616_77103",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Beyonc\u00e9",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__577443_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 1,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__630723_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 9,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Thailand",
+     "backbone_idx": 3,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__857_846_613770_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 6,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Nanjing",
+     "backbone_idx": 7,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__860588_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Thailand",
+     "backbone_idx": 7,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Somalis",
+     "backbone_idx": 14,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 102,
+   "dataset": "musique",
+   "example_id": "4hop3__862_846_326964_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 0,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Nanjing",
+     "backbone_idx": 5,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "2wiki",
+   "example_id": "3e6de09c0bd911eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Harald Greycloak",
+     "backbone_idx": 4,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "2wiki",
+   "example_id": "658f9a300bd911eba7f7acde48001122",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Ariobarzanes II of Cappadocia",
+     "backbone_idx": 1,
+     "repair_idx": 8,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "2wiki",
+   "example_id": "dbd9551d086b11ebbd60ac1f6bf848b6",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Locked Door",
+     "backbone_idx": 1,
+     "repair_idx": 9,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__13574_13498",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__141365_417697",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__160223_58067",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "A. P. J. Abdul Kalam",
+     "backbone_idx": 10,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__161151_42352",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Bison antiquus",
+     "backbone_idx": 5,
+     "repair_idx": 7,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "British Empire",
+     "backbone_idx": 2,
+     "repair_idx": 3,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__16581_16569",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Umayyad Caliphate",
+     "backbone_idx": 4,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__176_51164",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Beyonc\u00e9",
+     "backbone_idx": 5,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__19007_60935",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Tyndale Bible",
+     "backbone_idx": 8,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__203955_25719",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__223823_29905",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "CBC Television",
+     "backbone_idx": 14,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__23459_22946",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Avicenna",
+     "backbone_idx": 3,
+     "repair_idx": 10,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Muslim world",
+     "backbone_idx": 0,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__24976_25002",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__268084_78303",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__273020_57594",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__27650_27619",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "European Central Bank",
+     "backbone_idx": 3,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__29893_29905",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "CBC Television",
+     "backbone_idx": 2,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__30390_36634",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Friedrich Hayek",
+     "backbone_idx": 8,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__353836_80026",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Willy Wonka & the Chocolate Factory",
+     "backbone_idx": 5,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__36269_73244",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Namibia",
+     "backbone_idx": 14,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__3737_13529",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FC Barcelona",
+     "backbone_idx": 5,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__40697_46621",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Oxygen",
+     "backbone_idx": 0,
+     "repair_idx": 9,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__42464_718451",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Force",
+     "backbone_idx": 11,
+     "repair_idx": 13,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__431934_30351",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Friedrich Hayek",
+     "backbone_idx": 15,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__435184_84856",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Girlfriends' Guide to Divorce",
+     "backbone_idx": 7,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__50068_494136",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "I Can Only Imagine (MercyMe song)",
+     "backbone_idx": 7,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__51965_165532",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Breakfast at Tiffany's (film)",
+     "backbone_idx": 8,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__55032_786853",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Lego Movie (franchise)",
+     "backbone_idx": 13,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Batman v Superman: Dawn of Justice",
+     "backbone_idx": 1,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__576118_25719",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__63982_768138",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__64175_90973",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__66167_615257",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "List of National Basketball Association annual scoring leaders",
+     "backbone_idx": 3,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "backbone_idx": 8,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__68322_510545",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Widow (Natasha Romanova)",
+     "backbone_idx": 3,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__6870_16335",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Ashkenazi Jews",
+     "backbone_idx": 1,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Jews",
+     "backbone_idx": 2,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__71294_494136",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__74084_75184",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Back to the Future Part II",
+     "backbone_idx": 8,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Christopher Lloyd",
+     "backbone_idx": 13,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__77832_159673",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__818302_25719",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Middle Ages",
+     "backbone_idx": 0,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__82051_7298",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "I Can Only Imagine (MercyMe song)",
+     "backbone_idx": 0,
+     "repair_idx": 4,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__82669_768138",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Melissa & Joey",
+     "backbone_idx": 10,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__835710_7298",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "I Can Only Imagine (MercyMe song)",
+     "backbone_idx": 2,
+     "repair_idx": 5,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Adult contemporary music",
+     "backbone_idx": 8,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__84172_198548",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__87580_7298",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "I Can Only Imagine (MercyMe song)",
+     "backbone_idx": 10,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__88953_64006",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__89764_827343",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__96410_47902",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Bourne Legacy (film)",
+     "backbone_idx": 9,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "2hop__96411_159054",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Bourne Legacy (film)",
+     "backbone_idx": 4,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__109422_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 5,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__109422_720914_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 9,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__131783_131926_13165",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mexican Cession",
+     "backbone_idx": 13,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__131783_131926_90707",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__145194_160545_34751",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pacific War",
+     "backbone_idx": 12,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__241085_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Imperialism",
+     "backbone_idx": 2,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Korean War",
+     "backbone_idx": 3,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__28841_547811_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Black Death",
+     "backbone_idx": 15,
+     "repair_idx": 16,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__30240_740597_41132",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Ottoman Empire",
+     "backbone_idx": 4,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__446612_160545_34754",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__512574_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Korean War",
+     "backbone_idx": 9,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__593288_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Pope John XXIII",
+     "backbone_idx": 4,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__649930_15840_36002",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__662413_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Korean War",
+     "backbone_idx": 11,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__673934_831637_91775",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__691197_15840_36014",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nintendo Entertainment System",
+     "backbone_idx": 7,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__765388_42197_18397",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Korean War",
+     "backbone_idx": 2,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__791757_15840_36002",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Super Nintendo Entertainment System",
+     "backbone_idx": 5,
+     "repair_idx": 12,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__820301_720914_27537",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Crucifixion of Jesus",
+     "backbone_idx": 15,
+     "repair_idx": 17,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__837871_831637_91775",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7702",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nanjing",
+     "backbone_idx": 4,
+     "repair_idx": 14,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 10,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Nanjing",
+     "backbone_idx": 1,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7846",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 15,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7849",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 13,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7874",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 14,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__857_846_7887",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Sino-Tibetan relations during the Ming dynasty",
+     "backbone_idx": 6,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    },
+    {
+     "title": "Nanjing",
+     "backbone_idx": 0,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Athanasius of Alexandria",
+     "backbone_idx": 10,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop1__92251_34179_23375",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Russian Revolution",
+     "backbone_idx": 7,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    },
+    {
+     "title": "Modern history",
+     "backbone_idx": 1,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__131820_132454_61019",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__30152_101802_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__30152_105895_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 6,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_203717_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_689786_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 13,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__304722_781203_63959",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "FA Cup",
+     "backbone_idx": 0,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_7845_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__326964_851134_7713",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Buckingham Palace",
+     "backbone_idx": 1,
+     "repair_idx": 4,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "3hop2__79512_16214_84681",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Lord of the Rings (film series)",
+     "backbone_idx": 6,
+     "repair_idx": 15,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__152146_5274_458768_33637",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Nigeria",
+     "backbone_idx": 2,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__166471_49925_13759_736921",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__342858_131850_33952_34109",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__443274_17130_70784_61381",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Iran",
+     "backbone_idx": 10,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__463635_624859_355213_203322",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Canada\u2013United States border",
+     "backbone_idx": 6,
+     "repair_idx": 10,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__473563_309800_355213_203322",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [],
+   "resolved_class": "EXACT",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__58323_375563_161848_44231",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "The Book Thief (film)",
+     "backbone_idx": 16,
+     "repair_idx": 17,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__636860_49925_13759_736921",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mary, mother of Jesus",
+     "backbone_idx": 4,
+     "repair_idx": 19,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__638988_17130_70784_61381",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Iran",
+     "backbone_idx": 0,
+     "repair_idx": 3,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop1__83058_53706_795904_580996",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Mediterranean climate",
+     "backbone_idx": 1,
+     "repair_idx": 6,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop2__161602_426860_88460_20985",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "2017 FIFA Confederations Cup",
+     "backbone_idx": 18,
+     "repair_idx": 19,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__175072_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Ottoman Empire",
+     "backbone_idx": 0,
+     "repair_idx": 13,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": true
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": true,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__270458_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 0,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__316459_41402_146223_13584",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "El Cl\u00e1sico",
+     "backbone_idx": 14,
+     "repair_idx": 16,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__316459_41402_146281_13584",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "El Cl\u00e1sico",
+     "backbone_idx": 10,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__323121_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 17,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__372437_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 8,
+     "repair_idx": 14,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__373866_5189_31809_86687",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Muammar Gaddafi",
+     "backbone_idx": 9,
+     "repair_idx": 18,
+     "backbone_passage_gold": true,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": true,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__387712_132409_223216_35031",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Miami",
+     "backbone_idx": 3,
+     "repair_idx": 12,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": true
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__547073_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Thailand",
+     "backbone_idx": 6,
+     "repair_idx": 18,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__650050_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 12,
+     "repair_idx": 15,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__700962_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Somalis",
+     "backbone_idx": 4,
+     "repair_idx": 11,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  },
+  {
+   "cohort": 103,
+   "dataset": "musique",
+   "example_id": "4hop3__746868_88460_30152_20999",
+   "ledger_class": "AMBIGUOUS",
+   "exact_title_mismatch": false,
+   "replay_reproduces_recorded_selection": true,
+   "swaps": [
+    {
+     "title": "Thailand",
+     "backbone_idx": 2,
+     "repair_idx": 7,
+     "backbone_passage_gold": false,
+     "repair_passage_gold": false
+    }
+   ],
+   "resolved_class": "MISMATCH",
+   "gold_lost_by_swap": false,
+   "gold_gained_by_swap": false,
+   "admitted": false
+  }
+ ]
+}

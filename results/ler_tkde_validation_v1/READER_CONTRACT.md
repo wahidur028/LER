@@ -28,7 +28,10 @@ every raw model output is logged, so each trigger is classified post hoc as `raw
    * a yes/no answer (always grounded),
    * an answer equal to a named option of the question (grounded by construction),
    * an answer string occurring in the normalised text of the passed passages (**full, unclipped text**).
-6. The quote is checked (`quote_found`) and **logged, but not used for admission.**
+6. The quote is checked (`quote_found`) and **logged, but not used for admission.** The check runs on the
+   passages joined by single spaces (title, then text), after normalization, and also accepts a match of
+   the quote's first 60 characters; a quote that runs across two adjacent passages can therefore match.
+   P2 below uses the same joined form, clipped to the rendered text.
 7. No verification call.
 
 What P1 does **not** establish: that the quote supports the answer, that the answer is entailed by the

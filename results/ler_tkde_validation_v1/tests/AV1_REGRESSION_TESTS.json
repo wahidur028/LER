@@ -1,6 +1,6 @@
 {
- "passed": 21,
- "total": 21,
+ "passed": 22,
+ "total": 22,
  "results": [
   {
    "test": "same_title_passages_get_distinct_ids",
@@ -76,6 +76,11 @@
    "test": "P1_admits_named_option_without_evidence",
    "status": "PASS",
    "doc": "P1 permissive: an answer equal to a named option is grounded by construction, whatever the evidence says."
+  },
+  {
+   "test": "P1_admits_yes_no_without_support",
+   "status": "PASS",
+   "doc": "P1 permissive: a yes/no answer is grounded by construction, even when its quote matches nothing and the evidence contradicts it."
   },
   {
    "test": "P1_rejects_answer_absent_from_evidence",

@@ -1,18 +1,22 @@
 # TKDE validation campaign (branch `tkde-validation`)
 
-Response to the validation plan in `GPT_Feedback/editonal_experimnts.md`. Historical results and code are
-untouched; everything here is new and versioned. Method version for new runs: **LER-v2.0** (passage-faithful
-identity; historical readers and admission policy unchanged).
+Response to the validation plan in `GPT_Feedback/editonal_experimnts.md` and to the audit package that
+followed it (`GPT_Feedback/LER_TKDE_REPOSITORY_AUDIT.md`, `audit_*.json`, `source_evidence.md`). Historical
+results and code are untouched; everything here is new and versioned. Method version for new runs:
+**LER-v2.0** (passage-faithful identity; historical readers and admission policy unchanged).
 
 | Package | Status | Where |
 |---|---|---|
-| AV0 inputs + score reproduction | COMPLETE_VALID — 79/79 historical headlines reproduce; official-scorer re-score moves gains ≤ 0.0007 | `AV0/` |
-| AV1 identity, prompt and reader-contract audit | COMPLETE_VALID — all 10 audit observations CONFIRMED, 7 new findings; 21/21 regression tests | `AV1/`, `tests/`, `../../audit_reconciliation.csv` |
-| AV2 corrected main evaluation | RUNNING — cohorts 101, 102, 103 under one frozen configuration | `AV2_AV3/` (added when complete) |
-| AV3 matched conditional whole-pool comparator | RUNNING — same runs (LER_MATCHED vs POOL_MATCHED on every trigger) | `AV2_AV3/` |
-| AV4 corrected open retrieval | READY, queued after AV2/AV3 — corpus manifest + 6/6 fusion tests done | `AV4/` |
-| AV5 human audit | WAITING — rebuilt from LER-v2 logged inputs after AV3; the old 141-item package is withdrawn | `annotation/` |
-| AV6 claims reconciliation | PENDING | `AV6/` |
+| AV0 inputs + score reproduction | COMPLETE_VALID: 79/79 historical headlines reproduce; the official-scorer re-score moves gains by ≤ 0.0007 | `AV0/` |
+| AV1 identity, prompt and reader-contract audit | COMPLETE_VALID: all 10 plan observations and all 13 audit-package checks CONFIRMED from our own records, 8 new findings (N1–N8); the 319 ambiguous reconstructions resolved by deterministic replay (319/319 reproduce the recorded selection): 89 EXACT, 230 MISMATCH, i.e. the historical repair read a different same-title passage on 230 of 1,517 triggers; 22/22 regression tests | `AV1/`, `tests/`, `audit_reconciliation.csv` |
+| AV2 corrected main evaluation | RUNNING: cohorts 101, 102, 103 under one frozen configuration. The scorer was smoke-tested on a partial snapshot (values not read): every invariant holds, 0 request errors, 0 overflow risk | `AV2_AV3/` (added when complete) |
+| AV3 matched conditional whole-pool comparator | RUNNING: same runs (LER_MATCHED vs POOL_MATCHED on every trigger) | `AV2_AV3/` |
+| AV4 corrected open retrieval | READY, queued after AV2/AV3: corpus manifest + 6/6 fusion tests done | `AV4/` |
+| AV5 human audit | WAITING: built from the completed cohort-101 run (builder smoke-tested); the old 141-item package is withdrawn | `annotation/` |
+| AV6 claims reconciliation | IN PROGRESS: historical re-scores done (four-arm contrasts, cost accounting over one reference; `av6_historical_rescore.py` regenerates them byte for byte); claims register and final report follow AV2–AV5 | `AV6/` |
 
-Read first: `RERUN_SCOPE.md` (what is reused, rescored or rerun, and why), `READER_CONTRACT.md` (the admission
-policy actually run), `protocol_frozen.json` (fixed before any new inference), `MANUSCRIPT_PATCH_MAP.md`.
+Read first: `RERUN_SCOPE.md` (what is reused, rescored or rerun, and why), `READER_CONTRACT.md` (the
+admission policy actually run), `protocol_frozen.json` (fixed before any new inference),
+`MANUSCRIPT_PATCH_MAP.md` (rows 1–20: round 1; rows 21–32: round 2, after the audit package),
+`audit_reconciliation.csv` (rows A1–A10 and N1–N7: plan observations and new findings; F1–F13: audit
+package).

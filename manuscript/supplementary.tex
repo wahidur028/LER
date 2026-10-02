@@ -464,8 +464,10 @@ $k$ & Answ. & Exact & Partial & Zero & Trig.\ $F_1$ & Err. & Tokens & $\Delta$ v
 This sweep is a separate execution from the main cohort-2 run. With the identical $k=2$
 configuration and identical inputs (same incumbents, same appended passages on all 529
 triggers) the two executions admit 216 and 222 answers and disagree on 53 final
-answers: the reader is not deterministic across executions at temperature zero, so the
-$k$ comparison is made within this execution only.
+answers (and 337 of 529 stored raw responses differ). The historical records do not pin
+the model digest or the full serving configuration, so serving variation cannot be
+separated from configuration drift; the $k$ comparison is made within this execution
+only.
 Cross-encoder pairs (10.2) and generation calls (1.56--1.60) are identical across $k$;
 only prompt tokens grow. The direction of the cohort-1 observation is reproduced, the
 significance is not, and the headline stays at $k=2$.
@@ -661,12 +663,15 @@ Total & 157 (85.3\%) & 27 & 184 \\
 
 The judge also rated 158 (85.9\%) as supported by the cited evidence. The ten
 answers the benchmark scores zero but the judge calls correct are listed in full in
-Table~\ref{tab:judgefn}; each is an alias, granularity or formatting difference
-rather than a wrong answer. Disagreement runs in both directions --- 15 exact-match and
+Table~\ref{tab:judgefn}. Some look like granularity or format differences; others look
+like judge errors --- ``New York City'' for a question asking where an author's work
+appeared, or ``Occitan'' for a question asking for a country --- so they are not evidence
+that the benchmark under-credits the method. Disagreement runs in both directions --- 15 exact-match and
 2 partial-overlap answers are judged incorrect --- and only 10 answers are failed by
 both, so no corrected error rate is drawn from the judge. Its inputs were also
 defective: passages were looked up by title across the whole cohort, which on 31 of the
-184 items supplied a different passage text than the reader had read. The judgement is
+184 items supplied a different passage text than the reader had read; and the judge saw
+the first 1{,}200 characters of each passage, where the reader saw 1{,}800. The judgement is
 reported as historical and inconclusive; adjudication is the purpose of the pending
 human audit.
 
@@ -811,24 +816,27 @@ Rerank $K{=}10$ & 0.5690 & 0.4867 & 0.25 & 2211 & 1.24 & 13.3 & 6.5\,s \\
 
 \begin{table*}[t]
 \caption{Total cost to answer the same 300 questions under each policy, and the
-marginal token cost of each additional correct answer over the shipped $K{=}4$
-reference (133 correct, 484{,}402 tokens).}
+marginal token cost of each additional exact answer over ONE declared reference, the
+unconstrained $K{=}4$ arm (131 exact, 515{,}084 tokens); exact counts re-scored from raw
+labels. $\Sigma$ latency sums recorded per-question request latencies (not a measured job
+duration). ``---'': not a cost (no additional exact answers, or fewer tokens than the
+reference).}
 \label{tab:aggregate}
 \centering\small
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lrrrrrrrrr@{}}
 \toprule
-Policy & $F_1$ & EM & Correct & Tokens & Gen. & CE & Wall & Tok./correct & Tok./extra correct \\
+Policy & $F_1$ & EM & Exact & Tokens & Gen. & CE & $\Sigma$ latency & Tok./exact & Tok./extra exact \\
 \midrule
-\textbf{\LER{} $k{=}2$, unconstrained} & \textbf{0.6293} & 0.5433 & \textbf{163} & 761{,}493 & 542 & 4901 & 2752\,s & 4672 & 9{,}236 \\
-Rerank $K{=}16$, unconstrained & 0.6286 & 0.5333 & 160 & 885{,}511 & 357 & 3999 & 1834\,s & 5534 & 14{,}856 \\
-\LER{} $k{=}2$, shipped & 0.6269 & 0.5433 & 163 & 725{,}958 & 531 & 4880 & 2596\,s & 4454 & \textbf{8{,}052} \\
-Whole pool, unconstrained & 0.6267 & 0.5400 & 162 & 967{,}166 & 353 & 0 & 1921\,s & 5970 & 16{,}647 \\
-\LER{} $k{=}4$, unconstrained & 0.6248 & 0.5367 & 161 & 786{,}334 & 538 & 4901 & 2761\,s & 4884 & 10{,}783 \\
-Rerank $K{=}8$, unconstrained & 0.6015 & 0.5167 & 155 & 737{,}144 & 376 & 3999 & 1824\,s & 4756 & 11{,}488 \\
-Rerank $K{=}8$, shipped & 0.5690 & 0.4867 & 146 & 663{,}434 & 372 & 3999 & 1936\,s & 4544 & 13{,}772 \\
-Rerank $K{=}4$, shipped (reference) & 0.5220 & 0.4433 & 133 & 484{,}402 & 386 & 3999 & 1738\,s & 3642 & --- \\
-Rerank $K{=}4$, unconstrained & 0.5152 & 0.4367 & 131 & 515{,}084 & 395 & 3999 & 1733\,s & 3932 & --- \\
+\textbf{\LER{} $k{=}2$, unconstrained} & \textbf{0.6293} & 0.5433 & \textbf{163} & 761{,}493 & 542 & 4901 & 2752\,s & 4672 & 7{,}700 \\
+Rerank $K{=}16$, unconstrained & 0.6286 & 0.5333 & 160 & 885{,}511 & 357 & 3999 & 1834\,s & 5534 & 12{,}773 \\
+\LER{} $k{=}2$, shipped & 0.6269 & 0.5433 & 163 & 725{,}958 & 531 & 4880 & 2596\,s & 4454 & \textbf{6{,}590} \\
+Whole pool, unconstrained & 0.6267 & 0.5400 & 162 & 967{,}166 & 353 & 0 & 1921\,s & 5970 & 14{,}583 \\
+\LER{} $k{=}4$, unconstrained & 0.6248 & 0.5367 & 161 & 786{,}334 & 538 & 4901 & 2761\,s & 4884 & 9{,}042 \\
+Rerank $K{=}8$, unconstrained & 0.6015 & 0.5167 & 155 & 737{,}144 & 376 & 3999 & 1824\,s & 4756 & 9{,}252 \\
+Rerank $K{=}8$, shipped & 0.5690 & 0.4867 & 146 & 663{,}434 & 372 & 3999 & 1936\,s & 4544 & 9{,}890 \\
+Rerank $K{=}4$, shipped & 0.5220 & 0.4433 & 133 & 484{,}402 & 386 & 3999 & 1738\,s & 3642 & --- \\
+Rerank $K{=}4$, unconstrained (reference) & 0.5152 & 0.4367 & 131 & 515{,}084 & 395 & 3999 & 1733\,s & 3932 & --- \\
 Whole pool, shipped & 0.3348 & 0.2667 & 80 & 781{,}448 & 447 & 0 & 2783\,s & 9768 & --- \\
 \bottomrule
 \end{tabular}}
@@ -930,8 +938,12 @@ fixed and the $+0.112$ prediction was formed, and because it contains the only
 head-to-head measurement against the prior global-search system. The contamination
 disclosure of S\ref{sup:disclosure} applies to every row involving the prior system.
 The development configuration included an optional first stage (a grounded re-read of
-$\E_0$ before repair) that the held-out ablation later showed to add cost without
-significant accuracy; the final method is the repair stage alone.
+$\E_0$ before repair). It was dropped on development evidence before the held-out
+cohorts were drawn: removing it halved generation calls and latency (3.35 to 1.56 calls,
+17.3\,s to 8.6\,s per trigger on the live development triggers) at a cost of about
+0.004 end-to-end macro $F_1$ on the development cohorts, and the repair-only variant was
+never less precise. The held-out ablation later checked that choice
+(Table~\ref{tab:ablfull}). The final method is the repair stage alone.
 
 \subsection{Three development cohorts}
 
@@ -1022,8 +1034,10 @@ third of questions.
 \section{Artifact-to-table trace}\label{sup:trace}
 %==============================================================================
 
-Every runner writes a configuration manifest and a status file, is resumable, and
-never loads gold; every scorer opens gold only after predictions exist. The two
+Every runner writes a configuration manifest and a status file and is resumable. The
+loaders read benchmark files that contain gold fields, but no gold field is passed to
+selection or reading; gold is used by the scorers, after predictions exist, and by
+explicitly flagged diagnostics. The two
 oracle diagnostics that require gold are gated behind explicit flags and stamp
 \texttt{gold\_used} in their manifests. Numbers in this supplement that no scorer had
 written to disk --- the three-cohort taxonomy, open-domain class counts, per-dataset
