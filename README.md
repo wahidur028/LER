@@ -192,8 +192,9 @@ and studies E2, E3 and E5.)
   better retrieval.
 * With the inherited document cap removed, a plain 16-document context ties LER on accuracy (E10); the
   remaining advantages are token cost, marginal cost per recovery, and working under the shipped cap.
-* The human half of the answer audit (two annotators) is still to be collected; the automatic-judge
-  half is done.
+* No human answer audit is reported (author decision): admitted answers are checked by the benchmark
+  scorer and by a historical model judge whose inputs were defective on 31 of 184 items. A human audit
+  would be run only on reviewer request.
 * Title-link-first ordering exploits dataset structure: HotpotQA builds bridge questions along Wikipedia
   hyperlinks, and 2WikiMultihopQA (built from Wikidata triples, not hyperlinks) requires the bridge entity to be
   mentioned in the first passage. It is ablated ([docs/RESULTS_DEV300_THREE_SEEDS.md](docs/RESULTS_DEV300_THREE_SEEDS.md) §3)

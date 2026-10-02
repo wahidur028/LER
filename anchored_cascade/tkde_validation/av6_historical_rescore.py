@@ -7,6 +7,10 @@ Three outputs, all computed from historical raw records with the AV0 scorer; no 
                                        scorer), tokens, marginal tokens per extra exact answer over ONE
                                        reference (rerank K=4, unconstrained)
   cost_table_rescored_all_arms.json    the same accounting for all ten supplement cost rows
+  swap_inflation_bound.json            upper bound on how much of each cohort's historical gain the
+                                       same-title swap defect (AV1 replay) could have produced: repair
+                                       answers on triggers where the swap supplied a gold passage the
+                                       backbone never read are reverted to abstentions
 
     python tkde_validation/av6_historical_rescore.py --root /home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER [--out DIR]
 """
@@ -99,12 +103,42 @@ def cost_all_arms(root, out):
     json.dump(res, open(out / "cost_table_rescored_all_arms.json", "w"), indent=1)
 
 
+def swap_bound(root, out):
+    from av0_rescore import Gold, jl, nf, macro
+    U = root / "reports/recover_untouched_test_v1"
+    rep = json.load(open(root / "reports/ler_tkde_validation_v1/AV1/av1_replay.json"))["rows"]
+    res = {}
+    for s in (101, 102, 103):
+        g = Gold([(ds, str(U / f"cohorts/seed{s}/{ds}_test500_seed{s}.jsonl")) for ds in DATASETS])
+        bb = {(r["dataset"], r["example_id"]): r for r in jl(str(U / f"seed{s}/backbone/backbone_rows.jsonl"))}
+        cs = {(r["dataset"], r["example_id"]): r for r in jl(str(U / f"seed{s}/main_stage2/cascade_rows.jsonl"))}
+        gained = {(r["dataset"], r["example_id"]) for r in rep if r["cohort"] == s and r.get("gold_gained_by_swap")}
+        lost = {(r["dataset"], r["example_id"]) for r in rep if r["cohort"] == s and r.get("gold_lost_by_swap")}
+        def e2e(drop=frozenset()):
+            f = {}
+            for k, b in bb.items():
+                a = b["predicted_answer"]
+                if nf(a) and k in cs and k not in drop: a = cs[k]["final_answer"]
+                f[k] = g.score(k, a, "project")[1]
+            return macro(f)[1]
+        def counts(ks):
+            adm = [k for k in ks if not nf(cs[k]["final_answer"])]
+            return {"triggers": len(ks), "admitted": len(adm),
+                    "admitted_f1_pos": sum(g.score(k, cs[k]["final_answer"], "project")[1] > 0 for k in adm)}
+        fb = macro({k: g.score(k, b["predicted_answer"], "project")[1] for k, b in bb.items()})[1]
+        full, bound = e2e(), e2e(frozenset(gained))
+        res[str(s)] = {"gain": full - fb, "gain_with_gold_gained_swaps_abstaining": bound - fb,
+                       "max_inflation": full - bound, "gold_gained_swaps": counts(gained), "gold_lost_swaps": counts(lost)}
+        print(f"cohort {s}: gain {full - fb:+.4f} -> {bound - fb:+.4f} with gold-gained swaps abstaining ({bound - full:+.4f})")
+    json.dump(res, open(out / "swap_inflation_bound.json", "w"), indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--root", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=None); a = ap.parse_args()
     root = a.root.resolve(); sys.path.insert(0, str(root))
     out = a.out or root / "reports/ler_tkde_validation_v1/AV6"; out.mkdir(parents=True, exist_ok=True)
-    four_arm(root, out); cost_clean_reference(root, out); cost_all_arms(root, out)
+    four_arm(root, out); cost_clean_reference(root, out); cost_all_arms(root, out); swap_bound(root, out)
 
 
 if __name__ == "__main__":

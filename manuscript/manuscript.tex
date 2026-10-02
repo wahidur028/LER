@@ -246,7 +246,7 @@ Refusal-routed reading & emitted refusal & whole context \\
 Set-wise selection & every question & retrieved pool \\
 Bridge-conditioned retrieval & every question & new retrieval \\
 Budgeted evidence editing & heuristic & pool, with replacement \\
-\textbf{\LER{} (ours)} & \textbf{emitted refusal} & \textbf{discarded pool, add only} \\
+\textbf{\LER{} (ours)} & \textbf{pipeline abstention} & \textbf{discarded pool, add only} \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -325,8 +325,7 @@ a reranker from generator feedback to choose both the order and the number of do
 \cite{taguchi2025adaptivek}. Section~\ref{sec:bridge-gap} supplies the reason this
 family exists --- a modular objective cannot represent complementarity --- and our
 operator is its conditional, training-free special case: a single greedy step on a
-marginal-gain surrogate, taken only where an emitted refusal has already demonstrated
-that modular selection failed. The contrast in cost is the point: a trained set
+marginal-gain surrogate, taken only where the pipeline has already abstained. The contrast in cost is the point: a trained set
 selector runs on every query, whereas our step runs on the abstaining minority and
 reuses the cross-encoder the pipeline already contains.
 
@@ -811,8 +810,8 @@ prompt. If raising the context budget adds $\delta$ per question, the two polici
 cost $N\delta$ and $N p_{\abst} c_{\mathrm{rep}}$ respectively, so repair is cheaper
 whenever $p_{\abst} c_{\mathrm{rep}} < \delta$. The structural point is that the
 uniform policy pays on $100\%$ of traffic to fix a defect present in $p_{\abst}$ of
-it, and that the emitted refusal is a free, model-generated signal identifying
-precisely that subpopulation. Section~\ref{sec:res-cost} measures both sides of this
+it, and that the pipeline's abstention is a signal it already produces at no cost,
+marking the subpopulation on which repair acts. Section~\ref{sec:res-cost} measures both sides of this
 inequality against each other, and finds the comparison is a genuine trade-off rather
 than a win: the two policies reach the same accuracy, repair spends fewer tokens, and
 the uniform policy accumulates less request latency.
@@ -1005,7 +1004,7 @@ which is the policy Remark~\ref{rem:conditional} identifies as the true alternat
 
 We organize the evaluation around six questions: where abstentions come from
 (\ref{sec:res-taxonomy}); whether repair works out of sample (\ref{sec:res-main});
-which parts of it work and how close to the ceiling (\ref{sec:res-ablation}); how it
+which parts of it work and how far it is from a gold-prioritized reference (\ref{sec:res-ablation}); how it
 compares against published policies at matched conditions (\ref{sec:res-baselines});
 whether it generalizes across readers and retrieval regimes (\ref{sec:res-general});
 whether the admitted answers are genuinely correct (\ref{sec:res-audit}); and what it
@@ -1098,7 +1097,7 @@ which sets how much traffic is eligible, and the availability of the structural 
 which is strongest on 2WikiMultihopQA and weakest on MuSiQue. The macro average alone
 would conceal this, so we report the breakdown wherever we report the mean.
 
-\subsection{Ablation and distance to the ceiling}\label{sec:res-ablation}
+\subsection{Ablation and diagnostic references}\label{sec:res-ablation}
 
 Table~\ref{tab:ablation} isolates each design decision on the 483 triggers of
 cohort~1, scored on the trigger subpopulation. Deltas are paired bootstrap estimates
@@ -1522,11 +1521,13 @@ score cannot express the complementarity that makes a second document valuable o
 once the first has been chosen.
 
 Local Evidence Repair follows from that diagnosis rather than from a search over
-designs. It fires only on the emitted refusal, re-scores the discarded candidates
+designs. It fires only on the pipeline's abstention, re-scores the discarded candidates
 conditioned on the evidence already held, appends two documents, and re-reads, with no
 retrieval call and no component trained for the purpose. Its two guarantees hold by
-construction and were confirmed in the released predictions: no committed answer was
-changed on 4{,}500 held-out questions, and evidence coverage never decreased. Across
+construction. In the released predictions no committed answer changed on any of the
+4{,}500 held-out questions and title-level evidence coverage never decreased, although
+title-keyed bookkeeping in the evaluated code gave the repair a different same-title
+passage on 230 of 1{,}517 triggers. Across
 three disjoint cohorts the method adds $+0.118$ macro $F_1$, removes 41\% of
 abstentions, replicates a development estimate made before the cohorts were drawn,
 transfers to a second reader family, and under matched conditions exceeds
@@ -1536,7 +1537,7 @@ cost.
 Two results bound and qualify that one. The scope is governed by a measurable
 quantity: a pool-confined repair can reach only the share of abstentions whose
 evidence is already in the pool, and as first-stage recall degrades that share falls
-from 100\% to 17--26\%, with the realized gain tracking it. Local repair and better
+from 100\% to 17--26\%, and the realized gain falls with it. Local repair and better
 retrieval are therefore complements addressing disjoint classes of the same partition,
 and which to invest in is decidable in advance from a deployment's own abstentions.
 The second qualification is methodological. The alternative we set out to beat ---

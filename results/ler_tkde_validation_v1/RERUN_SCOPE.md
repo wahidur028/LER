@@ -40,3 +40,11 @@ Open domain, per P: backbone <= 3,000 + LER <= 2 x T_P (T_P ~ 750-780) -> **<= 4
 
 ## Order
 101 -> 102 -> 103 (one driver, no edits between cohorts) -> AV4 (P=20, then P=50) -> AV5 package -> AV6.
+
+## Amendment, 2026-10-02 (author decision)
+
+Human audit (AV5): **deferred**. The author decided that this manuscript will not include human
+annotation unless reviewers request it. The decision was made before any LER-v2 score was read and
+changes no inference. `av5_build_package.py` and `av5_score_human.py` stay in the repository for a
+reviewer request; no package is built or published. The order becomes:
+101 -> 102 -> 103 -> AV4 (P=20, then P=50) -> AV6.

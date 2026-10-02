@@ -1,0 +1,47 @@
+{
+ "101": {
+  "gain": 0.10358224738224742,
+  "gain_with_gold_gained_swaps_abstaining": 0.10008224738224736,
+  "max_inflation": 0.0035000000000000586,
+  "gold_gained_swaps": {
+   "triggers": 15,
+   "admitted": 7,
+   "admitted_f1_pos": 6
+  },
+  "gold_lost_swaps": {
+   "triggers": 24,
+   "admitted": 2,
+   "admitted_f1_pos": 1
+  }
+ },
+ "102": {
+  "gain": 0.12277167582819776,
+  "gain_with_gold_gained_swaps_abstaining": 0.12143834249486446,
+  "max_inflation": 0.0013333333333332975,
+  "gold_gained_swaps": {
+   "triggers": 6,
+   "admitted": 2,
+   "admitted_f1_pos": 2
+  },
+  "gold_lost_swaps": {
+   "triggers": 25,
+   "admitted": 5,
+   "admitted_f1_pos": 2
+  }
+ },
+ "103": {
+  "gain": 0.12622331002331005,
+  "gain_with_gold_gained_swaps_abstaining": 0.12355664335664346,
+  "max_inflation": 0.002666666666666595,
+  "gold_gained_swaps": {
+   "triggers": 15,
+   "admitted": 4,
+   "admitted_f1_pos": 4
+  },
+  "gold_lost_swaps": {
+   "triggers": 23,
+   "admitted": 0,
+   "admitted_f1_pos": 0
+  }
+ }
+}

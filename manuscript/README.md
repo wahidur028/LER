@@ -75,8 +75,9 @@ load-bearing for a claim made elsewhere in the paper.
 ## Still outstanding before submission
 
 1. **Author block, affiliations, acknowledgments, funding** — deliberately blank.
-2. **The two-annotator human audit.** §VI-F reports it as pending; when the sheets
-   come back, replace that sentence with the agreement statistics.
+2. **Human audit: dropped** (author decision, 2026-10-02). This manuscript includes no
+   human annotation unless reviewers ask for it. The passages that still describe it as
+   pending are listed in `../agent_handover_report.md` §7, with replacement text.
 3. **Figures.** Figure 1 (the block diagram, formerly F2) is **done**: drawn inline
    in TikZ at the head of §IV, so it needs no external file and scales with the
    class. F1, F3 and F4 exist as PDFs in `../figures/` but are not yet

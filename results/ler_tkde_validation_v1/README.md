@@ -12,7 +12,7 @@ results and code are untouched; everything here is new and versioned. Method ver
 | AV2 corrected main evaluation | RUNNING: cohorts 101, 102, 103 under one frozen configuration. The scorer was smoke-tested on a partial snapshot (values not read): every invariant holds, 0 request errors, 0 overflow risk | `AV2_AV3/` (added when complete) |
 | AV3 matched conditional whole-pool comparator | RUNNING: same runs (LER_MATCHED vs POOL_MATCHED on every trigger) | `AV2_AV3/` |
 | AV4 corrected open retrieval | READY, queued after AV2/AV3: corpus manifest + 6/6 fusion tests done | `AV4/` |
-| AV5 human audit | WAITING: built from the completed cohort-101 run (builder smoke-tested); the old 141-item package is withdrawn | `annotation/` |
+| AV5 human audit | DEFERRED (author decision, 2026-10-02): no human annotation in this manuscript unless reviewers request it; the builder is kept, smoke-tested and unused; the old 141-item package is withdrawn | `annotation/` (empty) |
 | AV6 claims reconciliation | IN PROGRESS: historical re-scores done (four-arm contrasts, cost accounting over one reference; `av6_historical_rescore.py` regenerates them byte for byte); claims register and final report follow AV2–AV5 | `AV6/` |
 
 Read first: `RERUN_SCOPE.md` (what is reused, rescored or rerun, and why), `READER_CONTRACT.md` (the

@@ -34,10 +34,14 @@ zero new retrieval, never changing a committed answer.
   tokens, +50% wall-clock) and resource profiling (E12).
 * Manuscript: not yet drafted. Title, abstract skeleton, figure list: report §0, §18, §19.
 
+**Current state (2026-10-02): read `agent_handover_report.md` first.** It supersedes the list below for
+the validation campaign on branch `tkde-validation` (running experiments, pending manuscript updates).
+
 **Outstanding work (the only open items):**
-1. Human half of the answer audit: two annotators must fill the blinded sheets in
-   `results/experiments/experiments/e5_judge/human_annotation/` (instructions inside; score with
-   `anchored_cascade/exp_e5_score_human.py`). The automatic-judge half is done (85.3% correct).
+1. Human answer audit: **not part of this manuscript** (author decision, 2026-10-02), to be run only if
+   reviewers request it, with `anchored_cascade/tkde_validation/av5_build_package.py` (blinded items drawn
+   from LER-v2 logged inputs). The earlier sheets in `results/experiments/experiments/e5_judge/
+   human_annotation/` are withdrawn: their passages were looked up by title (wrong text on 31 of 141).
 2. Optional completeness run: LER with the qwen3:30b reader in the open-domain setting.
 3. Manuscript draft itself.
 
