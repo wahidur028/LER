@@ -1,6 +1,6 @@
 # Agent handover report: LER manuscript for IEEE TKDE
 
-**State as of 2026-10-02, 05:00 UTC.** For the agent that finishes the validation campaign and brings the
+**State as of 2026-10-02, 05:00 UTC; update 08:30 UTC:** cohort 101 finished at 08:19 UTC and is scored: all gates pass. LER − corrected backbone +0.112 [+0.097, +0.128]; LER − whole-pool re-read −0.012 [−0.022, −0.002]. Full numbers and their manuscript consequences are in `results/ler_tkde_validation_v1/AV2_AV3/INTERIM_REPORT_COHORT101.md`. Cohort 102 started at 08:19 UTC. For the agent that finishes the validation campaign and brings the
 manuscript up to date. Read the whole file before editing anything.
 
 Canonical copy: `agent_handover_report.md` at the root of GitHub `wahidur028/LER`, branch `tkde-validation`.
