@@ -1,0 +1,20 @@
+{
+  "conditioning_on_top_of_link_raw_pairing": {
+    "n": 483,
+    "same_augmented_title_sequence": 103,
+    "different_answer_despite_same_augmented_title_sequence": 7,
+    "changed_augmented_title_sequence": 380
+  },
+  "oracle_budget": {
+    "n": 483,
+    "k_add_histogram": {
+      "2": 483
+    },
+    "added_count_histogram": {
+      "2": 483
+    },
+    "final_context_document_count_histogram": {
+      "6": 483
+    }
+  }
+}

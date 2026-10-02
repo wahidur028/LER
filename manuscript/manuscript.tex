@@ -64,7 +64,7 @@ evidence actually was, we find that in benchmark pools \emph{none} are retrieval
 failures: in a third of them (32.6\%) every gold document was already inside the
 reader's prompt, and in the remaining 67.4\% the missing document had already been
 fetched and was discarded by the reranker. We propose \emph{Local Evidence Repair} (\LER),
-a repair operator triggered only by the emitted refusal, which re-scores the
+a repair operator triggered only by the pipeline's abstention, which re-scores the
 discarded candidates conditioned on the question \emph{and} the evidence already
 selected, promotes candidates whose title occurs verbatim in that evidence, appends
 the top two, and re-reads. \LER{} issues zero retrieval calls and only ever adds
@@ -73,14 +73,15 @@ construction. On three disjoint held-out cohorts of 1{,}500 questions, \LER{} ra
 macro $F_1$ from 0.497 to 0.614 ($+0.118$; every 95\% CI excludes zero), eliminates
 41\% of abstentions, changes none of the 2{,}983 committed answers, and transfers to
 a second reader family. Under matched retriever and reader it exceeds
-re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$ macro $F_1$ at
-roughly half their token cost and latency. A second finding is reported with equal weight: the
+adapted re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$ macro
+$F_1$ at roughly half their token cost and latency. A second finding is reported with equal weight: the
 apparent failure of long-context prompting in this pipeline is an implementation
 artifact of the reading stage rather than a limitation of the model, and once
 removed, a 16-document context matches \LER{} on accuracy while costing 16\% more
 tokens. Finally, under open-domain retrieval the locally repairable share of
-abstentions falls from 100\% to 17--26\% and the gain scales with it, which bounds
-precisely where local repair, and where better retrieval, is the correct remedy.
+abstentions falls from 100\% to 17--26\% and the gain falls with it, which indicates
+where local repair, and where better retrieval, is the correct remedy.
+% PENDING-VALIDATION (AV4): historical open-domain figures (BM25-only pools, title-deduplicated corpus).
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -159,7 +160,7 @@ interval excluding zero, eliminates 41\% of abstentions, and changes none of the
 2{,}983 committed answers. The effect replicates out of sample: the estimate formed on
 development data before the cohorts were drawn was $+0.112$. It transfers to a second
 reader family of a different architecture, and under a matched retriever, reader and
-pool it exceeds re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$
+pool it exceeds adapted re-implementations of IRCoT by $+0.170$ and Adaptive-RAG by $+0.139$
 macro $F_1$ at roughly half their token cost and latency.
 
 A second finding emerged while testing the obvious alternative --- simply reading more
@@ -177,10 +178,12 @@ roughly 55--60\% of the price, while the uniform context budget is about 50\% fa
 Finally, we bound the claim. Repair confined to the retrieved pool can only help where
 the needed evidence is in that pool, and under open-domain retrieval it frequently is
 not: the locally repairable share of abstentions falls from 100\% to 17.4\% at a pool
-of 20 documents, rising to 26.4\% at 50, with the measured gain tracking it
-($+0.104 \rightarrow +0.032 \rightarrow +0.049$). This is a confirmed prediction of the
-formulation rather than a caveat appended to it, and it states precisely where local
-repair, and where better retrieval, is the correct investment.
+of 20 documents, rising to 26.4\% at 50, and the measured gain falls with it
+($+0.104 \rightarrow +0.032 \rightarrow +0.049$) in our open-domain protocol, whose
+BM25-only pools and title-deduplicated corpus Section~\ref{sec:res-general} discloses.
+The direction is what the formulation predicts, and it indicates where local repair,
+and where better retrieval, is the right investment.
+% PENDING-VALIDATION (AV4): magnitudes to be replaced by the corrected open-domain run.
 
 \smallskip\noindent\textbf{Contributions.}
 \begin{itemize}
@@ -208,7 +211,7 @@ We claim novelty for none of the individual components. Cross-encoder reranking,
 conditioning on a first-hop document, hyperlink priors and refusal-triggered routing
 all exist, and Section~\ref{sec:related} attributes each. What we offer is the
 measurement that reorders the problem, the operator that follows from it with
-guarantees instead of averages, and the scope law that says when it applies.
+guarantees instead of averages, and the scope condition that says when it applies.
 
 \smallskip\noindent\textbf{Organization.}
 Section~\ref{sec:related} positions the work. Section~\ref{sec:problem} formalizes the
@@ -225,7 +228,7 @@ extra work}, and \emph{where the extra evidence comes from}. Table~\ref{tab:rela
 summarizes the placement. Throughout, we describe mechanisms rather than quote
 benchmark numbers from these papers, because the settings, readers and corpora differ
 enough that cross-paper figures are not comparable; the one comparison we make is
-against re-implementations run on our own stack (Section~\ref{sec:res-baselines}).
+against adapted re-implementations run on our own stack (Section~\ref{sec:res-baselines}).
 
 \begin{table*}[t]
 \caption{Placement of the present work. ``Trigger'' is what causes extra work;
@@ -449,7 +452,11 @@ a \;=\; g\!\left(q, \E_0(q)\right) \;\in\; \mathcal{A} \cup \{\abst\},
 where $\abst$ denotes the \emph{abstention sentinel}: a distinguished output string
 the reader is instructed to emit when the provided evidence does not support an
 answer. Abstention is thus an observable, discrete event in the system's output, not
-a score that must be thresholded.
+a score that must be thresholded. In the evaluated pipeline $\abst$ is the backbone
+reader's \emph{final} output, which can come from the model's own refusal or from
+post-processing guardrails that reject an output the reader cannot parse or resolve;
+we therefore call it a \emph{pipeline abstention}.
+% PENDING-VALIDATION (AV2): share of raw refusals vs post-processing rejections, from logged raw outputs.
 
 For a question $q$ let $\Gold(q) \subseteq \mathcal{D}$ be its gold supporting set.
 Gold is used in this paper only for post-hoc analysis and scoring; no operator of the
@@ -620,7 +627,7 @@ the parts of it that are guaranteed rather than merely observed.
 \end{tikzpicture}
 \caption{The pipeline and the repair. Solid arrows are the ordinary data path; the two
 dashed arrows are the only things that cross from (a) into (b). Panel (b) runs
-\emph{only} when the reader emits the abstention sentinel $\abst$: a committed answer
+\emph{only} when the backbone returns the abstention sentinel $\abst$: a committed answer
 leaves along the top row and is never seen by the repair, which is
 Proposition~\ref{prop:preserve}. The repair draws its material from $C$, the
 candidates the retriever had already fetched and the reranker had discarded, so no
@@ -628,7 +635,8 @@ arrow returns to retrieval and $\E_1 \subseteq \Pool$ throughout
 (Proposition~\ref{prop:retrievalfree}). Evidence is only ever added --- $\E_0$ is
 carried into $\E_1$ unchanged --- so coverage cannot fall
 (Proposition~\ref{prop:monotone}). The re-read uses the \emph{same} reader under a
-stricter output contract, not a second model. The ranking key $(\lambda,s)$ places
+different output contract (a quotation is requested; admission is a lexical check),
+not a second model. The ranking key $(\lambda,s)$ places
 candidates whose title occurs verbatim in $\E_0$ ahead of the rest and orders within
 each group by the evidence-conditioned score of Eq.~(\ref{eq:condscore}); the full
 procedure is Algorithm~\ref{alg:ler}.}
@@ -766,13 +774,14 @@ Coverage and sufficiency are monotone under set inclusion.
 \end{proof}
 
 Proposition~\ref{prop:monotone} is the formal content of requirement R2, and it is
-what makes an imperfect trigger harmless. The abstention sentinel is a \emph{failure}
+what keeps an imperfect trigger from destroying evidence. The abstention sentinel is a \emph{failure}
 detector, not an evidence-deficiency detector: class A questions fire it even though
 their evidence is already sufficient. For an operator that may replace or compress
 evidence this is dangerous --- we measured a global evidence-set search on the same
 abstentions that \emph{destroyed} already-complete evidence in 25 of 30 class-A cases
---- whereas under Proposition~\ref{prop:monotone} the worst case of a spurious trigger
-is wasted computation, never lost evidence.
+--- whereas under Proposition~\ref{prop:monotone} a spurious trigger cannot lose evidence.
+It can still turn a refusal into a wrong answer, which is the risk the admitted-answer
+error rate of Corollary~\ref{cor:monotone-metric} is reported to measure.
 
 \begin{proposition}[Retrieval-freeness and pool closure]\label{prop:retrievalfree}
 $\Phi$ performs no evaluation of $R$, and $\E_1 \subseteq \Pool$.
@@ -853,16 +862,24 @@ the rule reduces to ranking by (\ref{eq:condscore}) alone.
 
 \subsection{The re-reading contract}\label{sec:grounded}
 
-$g'$ is not a new model. It is the same reader invoked a second time on $\E_1$ under
-a stricter output contract: the reader must return a verbatim supporting quotation
-alongside its answer, and an answer is admitted only if that quotation is found in
-$\E_1$ and the answer string is grounded in it. Formally, $g'$ composes the reader
-with an admissibility predicate that can only convert a proposed answer to $\abst$;
-it never rewrites answer content. We deliberately do \emph{not} add a second
+$g'$ is not a new model. It is the same reader invoked a second time on $\E_1$ under a
+different output contract: every passage in full up to 1{,}800 characters, the
+heuristic answer type, the named options of comparison questions, and an instruction
+to copy the supporting sentence before answering, with one retry after a refusal.
+Admission is a lexical check, and we state it exactly because it is weaker than the
+instruction suggests. A yes/no answer is always admitted; an answer equal to a named
+option of the question is admitted by construction (and a paraphrase of an option is
+snapped to it); any other answer is admitted when its normalized string occurs in the
+passed evidence. The requested quotation is checked and logged but does \emph{not} gate
+admission: in the historical runs 74 of 622 admitted answers carried a quotation not
+found in the evidence, and 221 were named-option answers, for which the check carries
+no evidential content. Admission therefore establishes lexical presence, not
+entailment or a correct reasoning chain; Section~\ref{sec:res-audit} reports what an
+independent audit of admitted answers adds. We deliberately do \emph{not} add a second
 model call to verify the answer: Section~\ref{sec:res-ablation} shows such a call to
 be severely harmful in this pipeline, buying a small precision gain at a large recall
-cost. Prompt wording, digest length and the retry policy are implementation choices
-and are specified in the supplementary material.
+cost. Prompt wording, digest length and the retry policy are specified in the
+supplementary material.
 
 \subsection{Complexity}\label{sec:complexity}
 
@@ -924,12 +941,18 @@ trained on any benchmark data --- every model is a frozen public checkpoint. The
 correct statement, which we make here and repeat in the supplementary material, is:
 the test questions are disjoint from everything used to develop, tune or evaluate the
 proposed method; they are \emph{not} disjoint from data used to train a component of
-the prior baseline, which therefore holds a contamination advantage on them.
+the prior baseline, which therefore holds a contamination advantage on them. The
+follow-up studies of Sections~\ref{sec:res-ablation}--\ref{sec:res-cost} (the $k$
+replication, the second reader, open-domain retrieval, the context and cost studies)
+reuse these cohorts after the main result was known: they are re-evaluations on
+frozen cohorts, not fresh held-out tests.
 
 \subsection{Models}
 
-All components are public and frozen: BGE-M3 \cite{chen2024bgem3} for hybrid sparse
-and dense retrieval, \texttt{bge-reranker-v2-m3} \cite{baai2024bgererankerv2m3} as the
+All components are public and frozen: BM25 and BGE-M3 \cite{chen2024bgem3} dense
+retrieval, whose top-20 lists are unioned into the candidate set with no score fusion
+(in the closed-pool setting that union is the whole pool; historically the backbone
+deduplicated it by title, see Section~\ref{sec:threats}), \texttt{bge-reranker-v2-m3} \cite{baai2024bgererankerv2m3} as the
 cross-encoder $\rho$, and Gemma~4~E4B \cite{gemmateam2026gemma4} (8.0\,B total
 parameters) as the reader $g$, served at temperature 0 with a fixed seed
 \cite{ollama2026software}. The second reader family is Qwen3-30B-A3B
@@ -938,7 +961,10 @@ parameters per token. \emph{No component is fine-tuned in this work.}
 
 \subsection{Metrics, statistics and pre-registration}
 
-We report exact match and token $F_1$ under the official SQuAD-style normalization,
+We report exact match and token $F_1$ under SQuAD-style answer normalization (the
+project's implementation, which replaces punctuation with spaces; re-scored with the
+official SQuAD/HotpotQA function, no reported gain moves by more than 0.0007,
+supplement S2),
 with MuSiQue scored best-over-aliases, and macro-average with equal dataset weight.
 Confidence intervals come from a paired stratified question bootstrap (resampling
 within dataset, averaging dataset means) with 20{,}000 replicates. All predictions are
@@ -952,7 +978,7 @@ where we declined to revise it.
 
 \subsection{Baselines}
 
-Besides the frozen backbone we compare against re-implementations of IRCoT
+Besides the frozen backbone we compare against adapted re-implementations of IRCoT
 \cite{trivedi2023ircot} and Adaptive-RAG \cite{jeong2024adaptiverag} run over the
 identical pool with the identical reader, so that differences are attributable to
 policy rather than to retriever or model. Two deviations are disclosed: our IRCoT
@@ -1026,9 +1052,14 @@ sample.
 
 Two audited invariants accompany the gain. No committed answer changed, on any of the
 2{,}983 non-abstaining questions, confirming Proposition~\ref{prop:preserve} in the
-released predictions. Evidence coverage never decreased on any of the 1{,}517 triggers,
-confirming Proposition~\ref{prop:monotone}; sufficient evidence sets more than doubled
-on every cohort (168 $\rightarrow$ 355, 181 $\rightarrow$ 408, 146 $\rightarrow$ 391).
+released predictions. Title-level evidence coverage never decreased on any of the
+1{,}517 triggers, and sufficient evidence sets more than doubled on every cohort
+(168 $\rightarrow$ 355, 181 $\rightarrow$ 408, 146 $\rightarrow$ 391). The historical runs
+identified passages by title: on 319 triggers whose pools hold several passages under
+one title, the repair rebuilt the incumbent set with a different same-title rule than
+the backbone used, so passage-level preservation of $\E_0$ is not verifiable for those
+triggers from the historical records (Section~\ref{sec:threats}).
+% PENDING-VALIDATION (AV2): passage-level check on the passage-faithful re-run.
 Per-cohort, per-dataset and cost tables are in supplement S3.
 
 Per dataset (Table~\ref{tab:perdataset}) the gain is strongly heterogeneous, and the
@@ -1075,7 +1106,7 @@ policies.}
 \toprule
 Configuration & Answ. & $F_1$ & Gen. & Err. \\
 \midrule
-\emph{oracle: gold added} & 222 & \emph{0.4428} & 1.57 & 0.126\\
+\emph{gold-prioritized, $k{=}2$} & 222 & \emph{0.4428} & 1.57 & 0.126\\
 $k=4$ & 208 & 0.4315 & 1.60 & 0.111\\
 $k=3$ & 203 & 0.4219 & 1.61 & 0.118\\
 \textbf{\LER{} ($k=2$, pre-registered)} & 184 & \textbf{0.3937} & 1.65 & 0.109\\
@@ -1102,11 +1133,14 @@ Section~\ref{sec:signals} predicts of a semantic and a symbolic view of the same
 relation. We state the sub-additivity explicitly rather than present the combination
 as two independent gains.
 
-\emph{Position relative to the bounds.} Between a behaving floor (random selection,
-0.189) and the oracle that inserts the gold documents directly (0.443), \LER{}
-attains 88.9\% of the ceiling at $k=2$ and 97.4\% at $k=4$. The residual gap to the
-oracle is not a ranking gap but a reading gap: even with gold inserted, the reader
-answers only 222 of 483 triggers.
+\emph{Diagnostic references.} Two non-deployable arms bracket the ranking rule: $k$
+random passages (0.189; seeded through Python's process-randomized string hash, so not
+reproducible bit for bit) and a gold-prioritized selection that appends the missing
+gold passages first and fills the rest of its $k=2$ budget with non-gold candidates
+(0.443). The latter is a fixed-budget reference, not a ceiling: it reaches full
+title-level gold coverage on 464 of 483 triggers, and 18 triggers miss more than two
+gold titles. \LER{} reaches 0.394. The remaining gap is mostly a reading gap: with
+gold passages appended, the reader still answers only 222 of 483 triggers.
 
 \emph{Negative results.} Three are worth recording. A yes/no verification call
 collapses performance ($0.394 \rightarrow 0.208$), trading a 2.5-point precision gain
@@ -1124,7 +1158,11 @@ underperforms every fixed $k$ (0.320) because it selects $k=1$ on 94\% of trigge
 $k=2$ by $+0.038$ with an interval excluding zero, at identical scorer and generation
 cost. Because the observation was made \emph{on held-out data}, we declined to promote
 it and instead re-ran $k \in \{2,3,4\}$ on cohort~2, where $k$ had never been
-selected: $k=4 - k=2 = +0.028$ [$-0.006$, $+0.063$], not significant. The direction
+selected: $k=4 - k=2 = +0.028$ [$-0.006$, $+0.063$], not significant. This was a
+separate execution from the main cohort-2 run, and the comparison is made within it:
+under the identical $k=2$ configuration and identical inputs the two executions admit
+216 and 222 answers and disagree on 53 of 529 final answers, which measures the
+reader's run-to-run non-determinism at temperature zero. The direction
 agrees; the significance does not replicate. The headline configuration therefore
 remains $k=2$ and the sweep is reported as suggestive only.
 
@@ -1192,15 +1230,21 @@ Open, $P{=}50$ & 0.3660 & 0.4149 & $+0.049$ [0.039, 0.060] & 10.9 & 15.5 & 73.6 
 \end{tabular}
 \end{table*}
 
-Under real retrieval the majority of abstentions become genuine retrieval failures and
+Two properties of this historical protocol limit what it shows. Its candidate pools
+were the BM25 top-$P$ alone: the code appended the dense list after the sparse list
+and truncated to $P$, and on all 1{,}500 questions at both pool sizes the dense list
+contributed nothing. And its union corpus kept one passage per title, dropping 1{,}658
+distinct MuSiQue passages, so 212 of 500 MuSiQue questions had a gold passage absent
+from the corpus by construction --- class C counts include those.
+% PENDING-VALIDATION (AV4): corrected corpus (passage identity) and documented hybrid fusion.
+Under this protocol most abstentions fall in class C and
 $\psi$ collapses to 17.4\%, with the gain falling to $+0.032$. Widening the pool from
 20 to 50 moves failures out of class C and into class B ($\psi$ rises to 26.4\%) and
 the gain rises correspondingly to $+0.049$. The gain is still significant, and the
 preservation guarantee still holds exactly. Per-dataset results, trigger-level outcomes and coverage under both pool sizes are in
-supplement S7. This is the paper's most important scope statement, and it is a
-confirmed prediction rather than a caveat: local repair
-recovers abstentions \emph{in proportion to how often the needed evidence has already
-been retrieved}.
+supplement S7. The direction --- less local repairability under weaker retrieval, and
+more as the pool widens --- is what Proposition~\ref{prop:ceiling} predicts; the
+magnitudes are specific to this protocol and subject to its two limitations.
 
 \emph{Question types.} Recovery concentrates where the mechanism predicts: 2Wiki
 bridge-comparison questions abstain at 69.5\% and 65 of 73 are recovered, all exactly
@@ -1212,16 +1256,20 @@ two-document gap (full table, supplement S3).
 
 Corollary~\ref{cor:monotone-metric} requires evidence that recovered answers are
 genuinely right rather than merely scored. All 184 admitted answers from cohort~1 were
-judged by an \emph{independent model family} shown the question, the answer and the
-evidence actually used, but never the gold answer. The benchmark scores 75.5\% of them
-exactly correct; the judge calls 85.3\% correct and 85.9\% supported by the cited
-evidence. Of the 20 answers the benchmark scores zero, the judge calls 10 correct, and
-inspection confirms these are alias and formatting artifacts (``1986 to 2013'' against
-``from 1986 to 2013''). The error rate among admitted answers is therefore
-approximately 5.4\% rather than the 10.9\% that exact match implies. The full verdict matrix and all ten disagreements are listed in supplement S8. A
-two-annotator human audit on a stratified sample is prepared and, at the time of
-writing, pending;
-we report it as such rather than substituting the model judgement for it.
+judged by an \emph{independent model family} shown the question, the answer and
+evidence, but never the gold answer. The benchmark scores 75.5\% of them exactly
+correct and 10.9\% with zero token overlap; the judge calls 85.3\% correct and 14.7\%
+incorrect. The two disagree in both directions: ten zero-overlap answers are judged
+correct (inspection shows alias and formatting differences such as ``1986 to 2013''
+against ``from 1986 to 2013''), while fifteen exact-match and two partial-overlap
+answers are judged incorrect; only ten answers are failed by both. We draw no
+corrected error rate from this. The judge's inputs were also defective: passages were
+looked up by title across the whole cohort, which on 31 of 184 items supplied a
+different passage text than the reader had read. The model judgement is therefore
+historical and inconclusive (verdict matrix in supplement S8). A two-annotator human
+audit, rebuilt from the reader's logged inputs, is pending; we report it as such
+rather than substituting the model judgement for it.
+% PENDING-VALIDATION (AV5): human labels.
 
 \subsection{What it costs, and the context ceiling}\label{sec:res-cost}
 
@@ -1292,7 +1340,8 @@ which is constant across prompt lengths and is instead reserved by the configure
 context window --- a distinction that matters for provisioning and is, in our
 experience, commonly assumed the other way around. The one resource on which the
 uniform policy is cheaper is the GPU: it needs no cross-encoder, and so holds
-8{,}595\,MiB against 10{,}941\,MiB for the reranking policies.
+8{,}595\,MiB against 10{,}941\,MiB for the reranking policies (60-question profiling
+runs).
 
 \emph{The deployment argument that survives.} \LER{}'s prompt contains $m + k = 6$
 documents, below the inherited cap of eight, so it reaches 0.627 inside the system
@@ -1303,13 +1352,14 @@ finds and removes an undocumented constant.
 \section{Discussion}\label{sec:discussion}
 %==============================================================================
 
-\subsection{A recall-dependence law for local repair}
+\subsection{Where local repair is the right instrument}
 
 The experiments support a quantitative rule for \emph{when} repair is the right
 instrument. By Proposition~\ref{prop:ceiling} a pool-confined operator can reach at
-most the $\psi$ fraction of abstentions, and Table~\ref{tab:opendomain} shows the
-realized gain tracking $\psi$ across a three-fold change in it ($\psi$ = 100\%, 26.4\%,
-17.4\% giving $+0.104$, $+0.049$, $+0.032$). The practical reading is a decision rule
+most the $\psi$ fraction of abstentions, and in the historical open-domain protocol of
+Table~\ref{tab:opendomain} the realized gain falls as $\psi$ falls ($\psi$ = 100\%,
+26.4\%, 17.4\% with $+0.104$, $+0.049$, $+0.032$; magnitudes subject to the limitations
+of Section~\ref{sec:res-general}). The practical reading is a decision rule
 rather than a universal claim: measure $\psi$ on a sample of a deployment's own
 abstentions --- which requires only the pool, the prompt and the gold set, no new
 model --- and invest in repair when it is high and in retrieval when it is low. This
@@ -1319,13 +1369,13 @@ required evidence is already present.
 
 We stress what this rule does \emph{not} say. It does not say that local repair
 replaces better retrieval; under open-domain retrieval it manifestly does not, and
-three quarters of those abstentions require retrieval we did not perform. The two
+most of those abstentions were not locally repairable. The two
 interventions address disjoint classes of the same partition, and the partition is
 measurable in advance.
 
 \subsection{Refusal as a control signal for conditional computation}
 
-A system that emits an explicit refusal is, at no extra cost, labelling the
+A pipeline that returns an explicit abstention is, at no extra cost, labelling the
 subpopulation on which its own policy failed. This is an unusually convenient control
 signal: it is discrete, requires no threshold or calibration, and cannot drift as a
 confidence distribution does. Adaptive-retrieval methods that gate on entropy, margin
@@ -1336,13 +1386,14 @@ The price is that the signal is a \emph{failure} detector, not a diagnosis: a th
 our triggers (class A) fire on evidence that was already sufficient, so the trigger is
 wrong about the cause a third of the time. The design response is architectural rather
 than statistical. Because repair only ever adds evidence
-(Proposition~\ref{prop:monotone}), a mis-diagnosed trigger costs computation and
-nothing else; because it never sees committed answers
-(Proposition~\ref{prop:preserve}), a false trigger cannot damage working traffic. We
-suggest this is a generally useful pattern for conditional computation in data
-systems: where a cheap signal is reliable about \emph{failure} but unreliable about
-\emph{cause}, prefer an operator whose worst case under a wrong diagnosis is wasted
-work, rather than one that must be right to be safe.
+(Proposition~\ref{prop:monotone}), a mis-diagnosed trigger cannot lose evidence,
+although it can still turn a refusal into a wrong answer; because it never sees
+committed answers (Proposition~\ref{prop:preserve}), a false trigger cannot change
+working traffic. We suggest this is a generally useful pattern for conditional
+computation in data systems: where a cheap signal is reliable about \emph{failure} but
+unreliable about \emph{cause}, prefer an operator whose worst case under a wrong
+diagnosis is bounded and measurable --- wasted work plus the admitted-answer error rate
+--- rather than one that must be right to be safe.
 
 \subsection{Engineering artifacts that imitate model limitations}
 
@@ -1380,7 +1431,7 @@ addressable by any amount of evidence engineering. The negative results of
 Section~\ref{sec:res-ablation} bound the easy fixes: re-prompting the same reader on
 the same evidence recovers little, and a verification call is actively harmful.
 
-\subsection{Threats to validity}
+\subsection{Threats to validity}\label{sec:threats}
 
 \emph{Closed-pool headline.} The main result is obtained in the benchmark pool
 setting, where $|C| = 0$ partly by construction. Section~\ref{sec:res-general} scopes
@@ -1397,7 +1448,7 @@ which abstains less often, is untested, though the one trend we can observe --- 
 larger reader abstaining less while the per-trigger gain persists --- suggests the
 mechanism is not confined to weak readers.
 
-\emph{Baselines are re-implementations.} Our IRCoT and Adaptive-RAG are matched
+\emph{Baselines are adapted re-implementations.} Our IRCoT and Adaptive-RAG are matched
 re-implementations with the two deviations disclosed in Section~\ref{sec:setup}; they
 should be read as controlled comparisons of \emph{policy}, not as reproductions of
 published numbers.
@@ -1412,12 +1463,24 @@ abstention-as-zero scoring; the admitted-answer error rate and the independent a
 are the measures that carry the actual risk information, and the human audit is still
 outstanding.
 
+\emph{Passage identity in the evaluated code.} The evaluated code identified passages by
+title in three places: candidate deduplication before reranking, which hid 1{,}328
+same-title passages in 440 trigger pools from the cross-encoder; reconstruction of the
+incumbent set for repair, with a different same-title rule than the backbone's, on 319
+of 1{,}517 triggers; and gold coverage. Every affected question is in 2WikiMultihopQA
+or MuSiQue.
+% PENDING-VALIDATION (AV2): passage-faithful re-evaluation.
+
+\emph{Reader non-determinism.} Re-executing an identical configuration on identical
+inputs at temperature zero changed 10\% of final answers (53 of 529); every comparison
+in this paper is made within a single execution.
+
 \subsection{Practical guidance}
 
 For a practitioner the results reduce to three statements. If the pipeline abstains
 and $\psi$ is high, repair locally: the operator is a dozen scorer calls and one
-re-read, requires no training and no index access, and cannot damage traffic that is
-already working. If $\psi$ is low, the budget belongs in retrieval instead. And if the
+re-read, requires no training and no index access, and cannot change answers the
+pipeline already commits to. If $\psi$ is low, the budget belongs in retrieval instead. And if the
 deployment can afford both a longer prompt and the wall-clock to read it, a uniform
 context budget reaches the same accuracy --- so the choice between them is a question
 of which resource is scarce: tokens and server memory, or latency and the GPU
@@ -1443,7 +1506,8 @@ changed on 4{,}500 held-out questions, and evidence coverage never decreased. Ac
 three disjoint cohorts the method adds $+0.118$ macro $F_1$, removes 41\% of
 abstentions, replicates a development estimate made before the cohorts were drawn,
 transfers to a second reader family, and under matched conditions exceeds
-re-implementations of two published adaptive policies at roughly half their cost.
+adapted re-implementations of two published adaptive policies at roughly half their
+cost.
 
 Two results bound and qualify that one. The scope is governed by a measurable
 quantity: a pool-confined repair can reach only the share of abstentions whose

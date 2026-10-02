@@ -1,0 +1,1389 @@
+{
+  "checksums": {
+    "matching": 612,
+    "mismatched": [],
+    "missing": [
+      "./results/supplement_recompute/run.log"
+    ],
+    "unlisted_files": [
+      "SHA256SUMS.txt"
+    ]
+  },
+  "python_syntax": {
+    "files": 96,
+    "failures": {}
+  },
+  "heldout_main": {
+    "101": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 184,
+      "unanswered": 299,
+      "generation_calls": 796,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 23,
+      "admitted_quote_found_true": 161,
+      "admitted_retry": 22,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 93
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 42
+        },
+        "musique": {
+          "n": 256,
+          "answered": 49
+        }
+      },
+      "backbone_rows": 1500,
+      "backbone_unique": 1500,
+      "base_triggers": 483,
+      "committed": 1017,
+      "repair_keys_equal_trigger_keys": true,
+      "manifest_keys_equal_trigger_keys": true,
+      "all_recorded_backbone_answers_are_sentinel": true,
+      "incumbent_id_mismatches": 0,
+      "lost_incumbent_ids": 0,
+      "out_of_pool_ids": 0,
+      "ranked_order_mismatch": 0,
+      "stored_score_key_order_inversions": 45,
+      "cohort_ids_match": true,
+      "exposure_overlap": 0,
+      "raw_data_overlap": 0,
+      "normalized_pool_title_collisions": 288
+    },
+    "102": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 216,
+      "unanswered": 313,
+      "generation_calls": 850,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 196,
+      "admitted_retry": 14,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 118
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 40
+        },
+        "musique": {
+          "n": 255,
+          "answered": 58
+        }
+      },
+      "backbone_rows": 1500,
+      "backbone_unique": 1500,
+      "base_triggers": 529,
+      "committed": 971,
+      "repair_keys_equal_trigger_keys": true,
+      "manifest_keys_equal_trigger_keys": true,
+      "all_recorded_backbone_answers_are_sentinel": true,
+      "incumbent_id_mismatches": 1,
+      "lost_incumbent_ids": 0,
+      "out_of_pool_ids": 0,
+      "ranked_order_mismatch": 0,
+      "stored_score_key_order_inversions": 59,
+      "cohort_ids_match": true,
+      "exposure_overlap": 0,
+      "raw_data_overlap": 0,
+      "normalized_pool_title_collisions": 313
+    },
+    "103": {
+      "rows": 505,
+      "unique_question_keys": 505,
+      "answered": 222,
+      "unanswered": 283,
+      "generation_calls": 801,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 31,
+      "admitted_quote_found_true": 191,
+      "admitted_retry": 20,
+      "per_dataset": {
+        "2wiki": {
+          "n": 185,
+          "answered": 138
+        },
+        "hotpotqa": {
+          "n": 55,
+          "answered": 28
+        },
+        "musique": {
+          "n": 265,
+          "answered": 56
+        }
+      },
+      "backbone_rows": 1500,
+      "backbone_unique": 1500,
+      "base_triggers": 505,
+      "committed": 995,
+      "repair_keys_equal_trigger_keys": true,
+      "manifest_keys_equal_trigger_keys": true,
+      "all_recorded_backbone_answers_are_sentinel": true,
+      "incumbent_id_mismatches": 0,
+      "lost_incumbent_ids": 0,
+      "out_of_pool_ids": 0,
+      "ranked_order_mismatch": 0,
+      "stored_score_key_order_inversions": 59,
+      "cohort_ids_match": true,
+      "exposure_overlap": 0,
+      "raw_data_overlap": 0,
+      "normalized_pool_title_collisions": 283
+    }
+  },
+  "cohort_pairwise_overlap": {
+    "101-102": 0,
+    "101-103": 0,
+    "102-103": 0
+  },
+  "all_main_triggers": 1517,
+  "all_main_admitted": 622,
+  "all_main_admitted_without_quote_match": 74,
+  "seed102_nominal_repeat": {
+    "same_keys": true,
+    "old": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 216,
+      "unanswered": 313,
+      "generation_calls": 850,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 196,
+      "admitted_retry": 14,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 118
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 40
+        },
+        "musique": {
+          "n": 255,
+          "answered": 58
+        }
+      }
+    },
+    "later": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 222,
+      "unanswered": 307,
+      "generation_calls": 845,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 22,
+      "admitted_quote_found_true": 200,
+      "admitted_retry": 14,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 124
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 41
+        },
+        "musique": {
+          "n": 255,
+          "answered": 57
+        }
+      }
+    },
+    "differences": {
+      "final_answer": 53,
+      "incumbent_doc_ids": 0,
+      "stage2.doc_ids": 0,
+      "stage2.added_doc_ids": 0,
+      "stage2.scores": 0,
+      "stage2.raw": 337,
+      "stage2.quote_found": 50
+    },
+    "abstained_to_answered": 21,
+    "answered_to_abstained": 15
+  },
+  "judge_matrix": {
+    "exact": {
+      "yes": 124,
+      "no": 15
+    },
+    "partial": {
+      "yes": 23,
+      "no": 2
+    },
+    "zero": {
+      "no": 10,
+      "yes": 10
+    }
+  },
+  "judge_summary": {
+    "n": 184,
+    "correct": {
+      "yes": 157,
+      "no": 27
+    },
+    "support": {
+      "yes": 158,
+      "no": 26
+    },
+    "keys_match_main_seed101_admitted": true
+  },
+  "seed101_delta_reconstructed_from_judge_recorded_scores": 0.10358224738224737,
+  "seed101_trigger_f1_reconstructed_from_judge_recorded_scores": 0.3936731235728325,
+  "repair_run_inventory": {
+    "results/live94_grounded": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 43,
+      "unanswered": 51,
+      "generation_calls": 315,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 1,
+      "admitted_quote_found_true": 33,
+      "admitted_retry": 1,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 23
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 7
+        },
+        "musique": {
+          "n": 48,
+          "answered": 13
+        }
+      }
+    },
+    "results/dev300_seed43_grounded": {
+      "rows": 280,
+      "unique_question_keys": 280,
+      "answered": 130,
+      "unanswered": 150,
+      "generation_calls": 910,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 11,
+      "admitted_quote_found_true": 80,
+      "admitted_retry": 9,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 73
+        },
+        "hotpotqa": {
+          "n": 32,
+          "answered": 21
+        },
+        "musique": {
+          "n": 134,
+          "answered": 36
+        }
+      }
+    },
+    "results/dev300_seed44_grounded": {
+      "rows": 306,
+      "unique_question_keys": 306,
+      "answered": 135,
+      "unanswered": 171,
+      "generation_calls": 1024,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 13,
+      "admitted_quote_found_true": 88,
+      "admitted_retry": 10,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 70
+        },
+        "hotpotqa": {
+          "n": 38,
+          "answered": 27
+        },
+        "musique": {
+          "n": 154,
+          "answered": 38
+        }
+      }
+    },
+    "results/live94_nolink": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 37,
+      "unanswered": 57,
+      "generation_calls": 320,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 0,
+      "admitted_quote_found_true": 28,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 18
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 7
+        },
+        "musique": {
+          "n": 48,
+          "answered": 12
+        }
+      }
+    },
+    "results/dev300_seed44_stage2only": {
+      "rows": 306,
+      "unique_question_keys": 306,
+      "answered": 125,
+      "unanswered": 181,
+      "generation_calls": 492,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 11,
+      "admitted_quote_found_true": 114,
+      "admitted_retry": 9,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 68
+        },
+        "hotpotqa": {
+          "n": 38,
+          "answered": 26
+        },
+        "musique": {
+          "n": 154,
+          "answered": 31
+        }
+      }
+    },
+    "results/dev300_seed43_stage2only": {
+      "rows": 280,
+      "unique_question_keys": 280,
+      "answered": 122,
+      "unanswered": 158,
+      "generation_calls": 441,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 13,
+      "admitted_quote_found_true": 109,
+      "admitted_retry": 9,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 69
+        },
+        "hotpotqa": {
+          "n": 32,
+          "answered": 21
+        },
+        "musique": {
+          "n": 134,
+          "answered": 32
+        }
+      }
+    },
+    "results/live94_stage2only": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 39,
+      "unanswered": 55,
+      "generation_calls": 147,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 2,
+      "admitted_quote_found_true": 37,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 22
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 6
+        },
+        "musique": {
+          "n": 48,
+          "answered": 11
+        }
+      }
+    },
+    "results/live94_verify": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 20,
+      "unanswered": 74,
+      "generation_calls": 372,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 2,
+      "admitted_quote_found_true": 16,
+      "admitted_retry": 1,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 6
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 5
+        },
+        "musique": {
+          "n": 48,
+          "answered": 9
+        }
+      }
+    },
+    "results/live94_k1": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 32,
+      "unanswered": 62,
+      "generation_calls": 325,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 1,
+      "admitted_quote_found_true": 22,
+      "admitted_retry": 2,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 17
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 7
+        },
+        "musique": {
+          "n": 48,
+          "answered": 8
+        }
+      }
+    },
+    "results/live94_legacy": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 45,
+      "unanswered": 49,
+      "generation_calls": 322,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 0,
+      "admitted_quote_found_true": 0,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 21
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 8
+        },
+        "musique": {
+          "n": 48,
+          "answered": 16
+        }
+      }
+    },
+    "results/hist302_stage2only": {
+      "rows": 302,
+      "unique_question_keys": 302,
+      "answered": 104,
+      "unanswered": 198,
+      "generation_calls": 507,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 14,
+      "admitted_quote_found_true": 90,
+      "admitted_retry": 11,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 58
+        },
+        "hotpotqa": {
+          "n": 33,
+          "answered": 21
+        },
+        "musique": {
+          "n": 155,
+          "answered": 25
+        }
+      }
+    },
+    "results/hist302_grounded": {
+      "rows": 302,
+      "unique_question_keys": 302,
+      "answered": 106,
+      "unanswered": 196,
+      "generation_calls": 1048,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 6,
+      "admitted_quote_found_true": 72,
+      "admitted_retry": 5,
+      "per_dataset": {
+        "2wiki": {
+          "n": 114,
+          "answered": 57
+        },
+        "hotpotqa": {
+          "n": 33,
+          "answered": 23
+        },
+        "musique": {
+          "n": 155,
+          "answered": 26
+        }
+      }
+    },
+    "results/live94_noretry": {
+      "rows": 94,
+      "unique_question_keys": 94,
+      "answered": 43,
+      "unanswered": 51,
+      "generation_calls": 177,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 1,
+      "admitted_quote_found_true": 31,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 34,
+          "answered": 24
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 6
+        },
+        "musique": {
+          "n": 48,
+          "answered": 13
+        }
+      }
+    },
+    "results/experiments/exp_e12_resources/r_ler": {
+      "rows": 21,
+      "unique_question_keys": 21,
+      "answered": 4,
+      "unanswered": 17,
+      "generation_calls": 39,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 0,
+      "admitted_quote_found_true": 4,
+      "admitted_retry": 2,
+      "per_dataset": {
+        "2wiki": {
+          "n": 11,
+          "answered": 3
+        },
+        "hotpotqa": {
+          "n": 1,
+          "answered": 0
+        },
+        "musique": {
+          "n": 9,
+          "answered": 1
+        }
+      }
+    },
+    "results/experiments/exp_e10_fair_comparison/ler_k4_unconstrained": {
+      "rows": 91,
+      "unique_question_keys": 91,
+      "answered": 39,
+      "unanswered": 52,
+      "generation_calls": 144,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 4,
+      "admitted_quote_found_true": 35,
+      "admitted_retry": 4,
+      "per_dataset": {
+        "2wiki": {
+          "n": 38,
+          "answered": 21
+        },
+        "hotpotqa": {
+          "n": 11,
+          "answered": 7
+        },
+        "musique": {
+          "n": 42,
+          "answered": 11
+        }
+      }
+    },
+    "results/experiments/exp_e10_fair_comparison/ler_k2_unconstrained": {
+      "rows": 91,
+      "unique_question_keys": 91,
+      "answered": 37,
+      "unanswered": 54,
+      "generation_calls": 148,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 2,
+      "admitted_quote_found_true": 35,
+      "admitted_retry": 5,
+      "per_dataset": {
+        "2wiki": {
+          "n": 38,
+          "answered": 19
+        },
+        "hotpotqa": {
+          "n": 11,
+          "answered": 6
+        },
+        "musique": {
+          "n": 42,
+          "answered": 12
+        }
+      }
+    },
+    "results/experiments/experiments/e6_k2_seed102": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 222,
+      "unanswered": 307,
+      "generation_calls": 845,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 22,
+      "admitted_quote_found_true": 200,
+      "admitted_retry": 14,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 124
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 41
+        },
+        "musique": {
+          "n": 255,
+          "answered": 57
+        }
+      }
+    },
+    "results/experiments/experiments/e7_adaptive_seed101": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 152,
+      "unanswered": 331,
+      "generation_calls": 824,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 132,
+      "admitted_retry": 18,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 70
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 39
+        },
+        "musique": {
+          "n": 256,
+          "answered": 43
+        }
+      }
+    },
+    "results/experiments/experiments/e6_k3_seed102": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 229,
+      "unanswered": 300,
+      "generation_calls": 842,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 209,
+      "admitted_retry": 21,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 121
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 40
+        },
+        "musique": {
+          "n": 255,
+          "answered": 68
+        }
+      }
+    },
+    "results/experiments/experiments/e3_ler_P20": {
+      "rows": 776,
+      "unique_question_keys": 776,
+      "answered": 73,
+      "unanswered": 703,
+      "generation_calls": 1482,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 16,
+      "admitted_quote_found_true": 57,
+      "admitted_retry": 15,
+      "per_dataset": {
+        "2wiki": {
+          "n": 287,
+          "answered": 23
+        },
+        "hotpotqa": {
+          "n": 108,
+          "answered": 32
+        },
+        "musique": {
+          "n": 381,
+          "answered": 18
+        }
+      }
+    },
+    "results/experiments/experiments/e3_ler_P50": {
+      "rows": 749,
+      "unique_question_keys": 749,
+      "answered": 102,
+      "unanswered": 647,
+      "generation_calls": 1397,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 14,
+      "admitted_quote_found_true": 88,
+      "admitted_retry": 15,
+      "per_dataset": {
+        "2wiki": {
+          "n": 286,
+          "answered": 37
+        },
+        "hotpotqa": {
+          "n": 94,
+          "answered": 44
+        },
+        "musique": {
+          "n": 369,
+          "answered": 21
+        }
+      }
+    },
+    "results/experiments/experiments/e4_ours_ler": {
+      "rows": 90,
+      "unique_question_keys": 90,
+      "answered": 36,
+      "unanswered": 54,
+      "generation_calls": 146,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 3,
+      "admitted_quote_found_true": 33,
+      "admitted_retry": 3,
+      "per_dataset": {
+        "2wiki": {
+          "n": 40,
+          "answered": 19
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 7
+        },
+        "musique": {
+          "n": 38,
+          "answered": 10
+        }
+      }
+    },
+    "results/experiments/experiments/e2_ler_qwen": {
+      "rows": 322,
+      "unique_question_keys": 322,
+      "answered": 187,
+      "unanswered": 135,
+      "generation_calls": 458,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 12,
+      "admitted_quote_found_true": 175,
+      "admitted_retry": 6,
+      "per_dataset": {
+        "2wiki": {
+          "n": 129,
+          "answered": 109
+        },
+        "hotpotqa": {
+          "n": 38,
+          "answered": 25
+        },
+        "musique": {
+          "n": 155,
+          "answered": 53
+        }
+      }
+    },
+    "results/experiments/experiments/e6_k4_seed102": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 240,
+      "unanswered": 289,
+      "generation_calls": 827,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 27,
+      "admitted_quote_found_true": 213,
+      "admitted_retry": 20,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 125
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 46
+        },
+        "musique": {
+          "n": 255,
+          "answered": 69
+        }
+      }
+    },
+    "results/experiments/exp_e1_efficiency/ler_k4": {
+      "rows": 90,
+      "unique_question_keys": 90,
+      "answered": 39,
+      "unanswered": 51,
+      "generation_calls": 141,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 5,
+      "admitted_quote_found_true": 34,
+      "admitted_retry": 3,
+      "per_dataset": {
+        "2wiki": {
+          "n": 39,
+          "answered": 21
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 7
+        },
+        "musique": {
+          "n": 39,
+          "answered": 11
+        }
+      }
+    },
+    "results/experiments/exp_e1_efficiency/ler_k2": {
+      "rows": 90,
+      "unique_question_keys": 90,
+      "answered": 36,
+      "unanswered": 54,
+      "generation_calls": 145,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 2,
+      "admitted_quote_found_true": 34,
+      "admitted_retry": 3,
+      "per_dataset": {
+        "2wiki": {
+          "n": 39,
+          "answered": 19
+        },
+        "hotpotqa": {
+          "n": 12,
+          "answered": 5
+        },
+        "musique": {
+          "n": 39,
+          "answered": 12
+        }
+      }
+    },
+    "results/heldout/seed103/main_stage2": {
+      "rows": 505,
+      "unique_question_keys": 505,
+      "answered": 222,
+      "unanswered": 283,
+      "generation_calls": 801,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 31,
+      "admitted_quote_found_true": 191,
+      "admitted_retry": 20,
+      "per_dataset": {
+        "2wiki": {
+          "n": 185,
+          "answered": 138
+        },
+        "hotpotqa": {
+          "n": 55,
+          "answered": 28
+        },
+        "musique": {
+          "n": 265,
+          "answered": 56
+        }
+      }
+    },
+    "results/heldout/seed101/main_stage2": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 184,
+      "unanswered": 299,
+      "generation_calls": 796,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 23,
+      "admitted_quote_found_true": 161,
+      "admitted_retry": 22,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 93
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 42
+        },
+        "musique": {
+          "n": 256,
+          "answered": 49
+        }
+      }
+    },
+    "results/heldout/seed102/main_stage2": {
+      "rows": 529,
+      "unique_question_keys": 529,
+      "answered": 216,
+      "unanswered": 313,
+      "generation_calls": 850,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 196,
+      "admitted_retry": 14,
+      "per_dataset": {
+        "2wiki": {
+          "n": 205,
+          "answered": 118
+        },
+        "hotpotqa": {
+          "n": 69,
+          "answered": 40
+        },
+        "musique": {
+          "n": 255,
+          "answered": 58
+        }
+      }
+    },
+    "results/heldout/ablations/reader_verify": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 83,
+      "unanswered": 400,
+      "generation_calls": 975,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 14,
+      "admitted_quote_found_true": 69,
+      "admitted_retry": 3,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 38
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 27
+        },
+        "musique": {
+          "n": 256,
+          "answered": 18
+        }
+      }
+    },
+    "results/heldout/ablations/reader_legacy": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 176,
+      "unanswered": 307,
+      "generation_calls": 807,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 0,
+      "admitted_quote_found_true": 0,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 94
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 23
+        },
+        "musique": {
+          "n": 256,
+          "answered": 59
+        }
+      }
+    },
+    "results/heldout/ablations/rank_random": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 85,
+      "unanswered": 398,
+      "generation_calls": 885,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 11,
+      "admitted_quote_found_true": 74,
+      "admitted_retry": 10,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 33
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 27
+        },
+        "musique": {
+          "n": 256,
+          "answered": 25
+        }
+      }
+    },
+    "results/heldout/ablations/reader_noretry": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 167,
+      "unanswered": 316,
+      "generation_calls": 483,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 13,
+      "admitted_quote_found_true": 154,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 91
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 37
+        },
+        "musique": {
+          "n": 256,
+          "answered": 39
+        }
+      }
+    },
+    "results/heldout/ablations/stages_1and2": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 193,
+      "unanswered": 290,
+      "generation_calls": 1635,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 17,
+      "admitted_quote_found_true": 119,
+      "admitted_retry": 12,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 95
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 40
+        },
+        "musique": {
+          "n": 256,
+          "answered": 58
+        }
+      }
+    },
+    "results/heldout/ablations/rank_ce_question_link": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 183,
+      "unanswered": 300,
+      "generation_calls": 792,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 28,
+      "admitted_quote_found_true": 155,
+      "admitted_retry": 19,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 94
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 37
+        },
+        "musique": {
+          "n": 256,
+          "answered": 52
+        }
+      }
+    },
+    "results/heldout/ablations/rank_ce_evidence_nolink": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 160,
+      "unanswered": 323,
+      "generation_calls": 816,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 140,
+      "admitted_retry": 17,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 76
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 40
+        },
+        "musique": {
+          "n": 256,
+          "answered": 44
+        }
+      }
+    },
+    "results/heldout/ablations/k4_noretry": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 186,
+      "unanswered": 297,
+      "generation_calls": 483,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 12,
+      "admitted_quote_found_true": 174,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 99
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 34
+        },
+        "musique": {
+          "n": 256,
+          "answered": 53
+        }
+      }
+    },
+    "results/heldout/ablations/rank_ce_question": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 135,
+      "unanswered": 348,
+      "generation_calls": 840,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 22,
+      "admitted_quote_found_true": 113,
+      "admitted_retry": 19,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 59
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 32
+        },
+        "musique": {
+          "n": 256,
+          "answered": 44
+        }
+      }
+    },
+    "results/heldout/ablations/k1": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 150,
+      "unanswered": 333,
+      "generation_calls": 824,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 20,
+      "admitted_quote_found_true": 130,
+      "admitted_retry": 16,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 74
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 35
+        },
+        "musique": {
+          "n": 256,
+          "answered": 41
+        }
+      }
+    },
+    "results/heldout/ablations/stage1_only": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 53,
+      "unanswered": 430,
+      "generation_calls": 909,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 0,
+      "admitted_quote_found_true": 0,
+      "admitted_retry": 0,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 5
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 28
+        },
+        "musique": {
+          "n": 256,
+          "answered": 20
+        }
+      }
+    },
+    "results/heldout/ablations/rank_link_only": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 168,
+      "unanswered": 315,
+      "generation_calls": 814,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 17,
+      "admitted_quote_found_true": 151,
+      "admitted_retry": 25,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 90
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 31
+        },
+        "musique": {
+          "n": 256,
+          "answered": 47
+        }
+      }
+    },
+    "results/heldout/ablations/rank_oracle": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 222,
+      "unanswered": 261,
+      "generation_calls": 758,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 23,
+      "admitted_quote_found_true": 199,
+      "admitted_retry": 20,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 105
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 41
+        },
+        "musique": {
+          "n": 256,
+          "answered": 76
+        }
+      }
+    },
+    "results/heldout/ablations/k4": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 208,
+      "unanswered": 275,
+      "generation_calls": 771,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 18,
+      "admitted_quote_found_true": 190,
+      "admitted_retry": 27,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 101
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 43
+        },
+        "musique": {
+          "n": 256,
+          "answered": 64
+        }
+      }
+    },
+    "results/heldout/ablations/k3": {
+      "rows": 483,
+      "unique_question_keys": 483,
+      "answered": 203,
+      "unanswered": 280,
+      "generation_calls": 776,
+      "retrieval_calls": 0,
+      "admitted_quote_found_false": 23,
+      "admitted_quote_found_true": 180,
+      "admitted_retry": 26,
+      "per_dataset": {
+        "2wiki": {
+          "n": 166,
+          "answered": 97
+        },
+        "hotpotqa": {
+          "n": 61,
+          "answered": 43
+        },
+        "musique": {
+          "n": 256,
+          "answered": 63
+        }
+      }
+    }
+  },
+  "open_P20": {
+    "n": 1500,
+    "pool_sizes": {
+      "20": 1500
+    },
+    "triggers": 776,
+    "selected_ids_within_pool": true
+  },
+  "open_P50": {
+    "n": 1500,
+    "pool_sizes": {
+      "50": 1500
+    },
+    "triggers": 749,
+    "selected_ids_within_pool": true
+  },
+  "grounding_unit_probes": {
+    "missing_quote_but_answer_in_evidence": {
+      "answer": "Paris",
+      "quote_found": false,
+      "grounded": true,
+      "reason": "answered_grounded",
+      "answer_visible_in_rendered_evidence": true
+    },
+    "yes_without_support": {
+      "answer": "yes",
+      "quote_found": false,
+      "grounded": true,
+      "reason": "answered_grounded",
+      "answer_visible_in_rendered_evidence": false
+    },
+    "option_without_support": {
+      "answer": "Alpha",
+      "quote_found": false,
+      "grounded": true,
+      "reason": "answered_grounded",
+      "answer_visible_in_rendered_evidence": false
+    },
+    "answer_only_in_truncated_tail": {
+      "answer": "Paris",
+      "quote_found": false,
+      "grounded": true,
+      "reason": "answered_grounded",
+      "answer_visible_in_rendered_evidence": false
+    }
+  }
+}

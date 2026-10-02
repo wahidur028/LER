@@ -1,0 +1,33 @@
+{
+  "schema": "ler_tkde_validation_v1.protocol_frozen",
+  "frozen_at": "2026-10-02, before any LER-v2 inference",
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model": {"name": "gemma4:latest", "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+            "runtime": "Ollama 0.34.2", "serving": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_KEEP_ALIVE": -1},
+            "options": {"temperature": 0.0, "top_p": 1.0, "top_k": 1, "seed": 42, "num_ctx": 32768},
+            "num_predict": "unset (server default), done_reason logged", "concurrency": "one job at a time on the GPU"},
+  "reranker": {"path": "models/hf/bge-reranker-v2-m3-complete", "max_length": 512,
+               "batch": {"backbone": 8, "repair": 16}},
+  "backbone": {"selection": "cross-encoder over every pool passage, top m=4, tie-break pool index; no title dedup",
+               "reader": "AnswerAgent (historical, unchanged)", "trigger": "final answer exactly NOT_FOUND"},
+  "arms": {
+    "LER_MATCHED": "E0 kept; candidates = pool minus E0 by pid; key (linked first, CE(q + 220-char E0 snippets), pool index); append k=2",
+    "POOL_MATCHED": "E0 kept; append every remaining pool passage in backbone CE order; no extra ranking or retrieval"},
+  "reader": {"class": "GroundedReader (historical, unchanged)", "policy": "P1 permissive (READER_CONTRACT.md)",
+             "per_passage_clip_chars": 1800, "total_document_cap": "none", "retry": 1, "verify": false,
+             "shared_instance_both_arms": true},
+  "execution": {"arm_order": "LER first on even trigger index, POOL first on odd", 
+                "duplicate_probe": "first 20 triggers repeat the LER request once; reported as a determinism measure, never used for scoring"},
+  "populations": {"AV2_AV3_reference": "cohort 101, all 1500 questions; trigger set = whatever the corrected backbone produces",
+                  "replication": "cohorts 102 and 103, same runner, same frozen configuration, run after 101 without modification"},
+  "analysis": {
+    "primary_AV3": "end-to-end macro F1 (equal dataset weight), LER_MATCHED minus POOL_MATCHED, cohort 101, all 1500 questions",
+    "primary_AV2": "end-to-end macro F1, LER_MATCHED minus corrected backbone, cohort 101",
+    "uncertainty": "paired stratified question bootstrap, resample within dataset, 20000 replicates, seed 20261002",
+    "equivalence": "NO equivalence or non-inferiority claim will be made; estimates and 95% intervals only",
+    "secondary": ["EM", "trigger-conditional F1", "admissions and exact/partial/zero split", "P2 retrospective filter",
+                  "tokens (prompt/output), generation calls, CE pairs, summed request latency, job wall time",
+                  "evidence transitions by passage-level class"],
+    "multiplicity": "secondary contrasts reported as exploratory, no adjustment claimed"},
+  "gold_use": {"runner": "none", "scorer": "scoring and labelled diagnostics only"}
+}

@@ -1,0 +1,111 @@
+{
+ "passed": 21,
+ "total": 21,
+ "results": [
+  {
+   "test": "same_title_passages_get_distinct_ids",
+   "status": "PASS",
+   "doc": "Distinct passages sharing a title keep distinct identities and their own text."
+  },
+  {
+   "test": "punctuation_collision_kept_distinct",
+   "status": "PASS",
+   "doc": "'St. Louis' and 'St Louis' normalize to the same tnorm title but remain two passages."
+  },
+  {
+   "test": "same_title_passage_is_a_legitimate_candidate",
+   "status": "PASS",
+   "doc": "A passage whose title matches an incumbent is still a repair candidate if it is a different passage."
+  },
+  {
+   "test": "NEGATIVE_historical_excludes_same_title_candidate",
+   "status": "PASS",
+   "doc": "Historical LocalHopCompleter drops the same-title passage from the candidate set (the defect)."
+  },
+  {
+   "test": "NEGATIVE_historical_bymap_rebuilds_wrong_incumbent",
+   "status": "PASS",
+   "doc": "cascade_runner's title map keeps the LAST same-title passage, so E0 = first 'Paris' is rebuilt as the second."
+  },
+  {
+   "test": "NEGATIVE_historical_backbone_dedup_drops_passage",
+   "status": "PASS",
+   "doc": "The backbone's _dedup keys on lower-cased title: two 'Paris' passages collapse to one before reranking."
+  },
+  {
+   "test": "incumbents_preserved_byte_for_byte_both_arms",
+   "status": "PASS",
+   "doc": "E0 passages appear first, in order, with identical content hashes, in both arms."
+  },
+  {
+   "test": "appended_passages_belong_to_frozen_pool_and_never_duplicate",
+   "status": "PASS",
+   "doc": "Closure: every appended passage is from the pool, none repeats an incumbent; POOL covers the pool exactly once."
+  },
+  {
+   "test": "deterministic_tie_break_on_pool_index",
+   "status": "PASS",
+   "doc": "Equal cross-encoder scores are ordered by pool index, never by hash() or dict order."
+  },
+  {
+   "test": "link_first_then_score",
+   "status": "PASS",
+   "doc": "Linked candidates (title verbatim in E0 text) precede unlinked ones; score orders within groups."
+  },
+  {
+   "test": "ranking_matches_historical_on_unique_title_pools",
+   "status": "PASS",
+   "doc": "On a pool without duplicate titles, LER-v2 selects exactly what the historical completer selected."
+  },
+  {
+   "test": "NEGATIVE_historical_random_arm_uses_process_hash",
+   "status": "PASS",
+   "doc": "The historical 'random' arm seeds from hash(question), which differs across interpreter processes."
+  },
+  {
+   "test": "historical_oracle_is_fixed_budget",
+   "status": "PASS",
+   "doc": "The historical oracle always appends exactly k (gold first, then non-gold filler): a k-budgeted reference, not a ceiling."
+  },
+  {
+   "test": "P1_admits_answer_without_quote_match",
+   "status": "PASS",
+   "doc": "P1 permissive: the quote is requested but not enforced; an answer present in the evidence is admitted."
+  },
+  {
+   "test": "P1_admits_named_option_without_evidence",
+   "status": "PASS",
+   "doc": "P1 permissive: an answer equal to a named option is grounded by construction, whatever the evidence says."
+  },
+  {
+   "test": "P1_rejects_answer_absent_from_evidence",
+   "status": "PASS",
+   "doc": "P1 still rejects a span answer that occurs nowhere in the evidence and is not a named option."
+  },
+  {
+   "test": "P1_retry_once_on_refusal",
+   "status": "PASS",
+   "doc": "One retry is made after a NOT_FOUND; the second answer is used if it is not NOT_FOUND."
+  },
+  {
+   "test": "clipping_boundary_P1_vs_strict_visible",
+   "status": "PASS",
+   "doc": "P1 grounds against the full passage; the strict-visible filter grounds against the rendered (clipped) text."
+  },
+  {
+   "test": "recorder_pins_options_and_logs_everything",
+   "status": "PASS",
+   "doc": "The recording patch sends temperature 0 / top-k 1 / seed / explicit num_ctx and logs done_reason and tokens."
+  },
+  {
+   "test": "runner_never_reads_gold",
+   "status": "PASS",
+   "doc": "Static information-flow check: the inference runner never touches gold or answer fields of the benchmark."
+  },
+  {
+   "test": "runner_refuses_incompatible_resume",
+   "status": "PASS",
+   "doc": "A run directory whose manifest fingerprint differs is refused (exit 4) instead of being silently extended."
+  }
+ ]
+}

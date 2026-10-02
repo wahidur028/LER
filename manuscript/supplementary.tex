@@ -82,7 +82,7 @@ checkpoint is public.}
 Role & Checkpoint & Params \\
 \midrule
 Sparse retrieval & BM25 over the pool & --- \\
-Dense retrieval & \texttt{BAAI/bge-m3}, hybrid $\alpha = 0.5$ & 568\,M \\
+Dense retrieval & \texttt{BAAI/bge-m3}; top-20 unioned with BM25's, no fusion & 568\,M \\
 Relevance $\rho$ & \texttt{BAAI/bge-reranker-v2-m3}, max len 512 & 568\,M \\
 Reader $g, g'$ & \texttt{gemma4:latest} = Gemma~4~E4B, Q4\_K\_M & 8.0\,B \\
 Second reader & \texttt{qwen3:30b} = Qwen3-30B-A3B (MoE) & 30.5\,B / 3.3\,B act. \\
@@ -110,13 +110,19 @@ development data (S\ref{sup:dev}) before the held-out cohorts were drawn.
 \subsection{The re-reading contract}
 
 $g'$ differs from $g$ in the output contract, not the model or its weights. It (i)
-presents full paragraphs rather than sentence-filtered excerpts, (ii) supplies the
-heuristically determined answer type, (iii) for comparison questions enumerates the
-entities named in the question as admissible answers, and (iv) requires a verbatim
-supporting quotation. An answer is admitted only if the quotation is located in
-$\E_1$ and the answer string is grounded in that quotation; otherwise the output is
-$\abst$. The grounding predicate can only convert an answer to $\abst$: it never
-rewrites answer content.
+presents full paragraphs (each clipped to 1{,}800 characters) rather than
+sentence-filtered excerpts, (ii) supplies the heuristically determined answer type,
+(iii) for comparison questions enumerates the entities named in the question as
+admissible answers, and (iv) asks for a verbatim supporting quotation before the
+answer. After one retry on a refusal, the answer is cleaned and canonicalized with the
+backbone's own helpers and, if it paraphrases a named option, snapped to that option.
+\emph{Admission} (policy P1): a yes/no answer is always admitted; an answer equal to a
+named option is admitted by construction; any other answer is admitted when its
+normalized string occurs in the normalized text of the passed passages (unclipped).
+The quotation is checked and logged but does not gate admission. Historical counts:
+74 of 622 admitted answers had a quotation not found in the evidence (56 span, 18
+named-option); 221 of 622 admissions were named-option answers; 56 admitted answers
+involved a passage longer than the clip, none of them grounded only beyond it.
 
 \subsection{What was inherited unchanged}
 
@@ -167,7 +173,14 @@ do not infer, that these questions are untouched by any part of the project.
 
 For each dataset we pool every paragraph of every cohort question into a union corpus
 (4{,}932 / 3{,}334 / 5{,}836 documents for HotpotQA / 2Wiki / MuSiQue), retrieve the
-top $P$ with the same hybrid retriever, rerank to $m=4$, and read. The abstention
+top $P$, rerank to $m=4$, and read. Two properties of the historical implementation
+matter. The corpus kept the first passage per title, dropping 38 / 1{,}666 / 4{,}162
+passages, of which 1 / 7 / 1{,}658 carried text distinct from the kept passage; 1 / 4 /
+212 questions thereby lost a gold passage from the corpus. And the pool concatenated
+the BM25 top-$P$ before the dense top-$P$, deduplicated, and truncated to $P$: a CPU
+re-run of the pipeline's BM25 reproduces every stored pool in order (1{,}500 of 1{,}500
+questions at both $P$), so the dense retriever contributed nothing to any pool.
+% PENDING-VALIDATION (AV4). The abstention
 taxonomy is then recomputed against the retrieved pool rather than the benchmark pool,
 which is what allows $\psi$ to fall below 1.
 
@@ -175,8 +188,15 @@ which is what allows $\psi$ to fall below 1.
 
 All intervals are paired stratified question bootstraps: resample questions within
 each dataset, average the three dataset means to form the macro statistic, 20{,}000
-replicates, fixed seeds. Scoring uses the official SQuAD-style normalization, with
-MuSiQue scored best-over-aliases. Trigger-subset macro $F_1$ is the mean over
+replicates, fixed seeds. Scoring uses SQuAD-style normalization as implemented in the
+project's scorer, which lower-cases, removes articles, \emph{replaces} every character
+outside [a-z0-9] with a space and collapses whitespace; the official SQuAD/HotpotQA
+function instead \emph{deletes} punctuation (keeping non-ASCII letters), and the
+HotpotQA/2Wiki F1 gives yes/no answers no partial credit. Every historical headline was
+re-scored under both: absolute macro $F_1$ falls by up to 0.009 under the official
+function, and no reported gain changes by more than 0.0007 (cohort gains $+0.1030$,
+$+0.1221$, $+0.1258$ against $+0.1036$, $+0.1228$, $+0.1262$). MuSiQue is scored
+best-over-aliases. Trigger-subset macro $F_1$ is the mean over
 triggers within each dataset, averaged over datasets; an abstention scores zero.
 
 \subsection{Independent-judge protocol}
@@ -188,13 +208,13 @@ Full results in S\ref{sup:audit}.
 
 \subsection{Human audit (pending)}
 
-A stratified sample of 141 items was prepared as blinded sheets for two independent
-annotators, each carrying the question, the proposed answer, and the full text of
-every evidence passage, with system identity and gold answer removed. Annotators
-assign correctness (correct / partial / incorrect) and support (full / partial /
-none) independently, and inter-annotator agreement is scored by a released script.
-This audit is outstanding at the time of writing and is reported as pending rather
-than substituted for by the model judgement.
+A first package of 141 blinded items was prepared and then withdrawn before any
+labels were collected: its evidence passages were looked up by title across the whole
+cohort, which on 31 items displayed a different passage than the reader had read, and
+on 8 items made the reader's own recorded quotation unfindable. The audit is being
+rebuilt from the reader's logged inputs; it is outstanding and reported as pending
+rather than substituted for by the model judgement.
+% PENDING-VALIDATION (AV5).
 
 %==============================================================================
 \section{The held-out campaign in full}\label{sup:heldout}
@@ -322,7 +342,7 @@ zero-$F_1$ rate among admitted answers.}
 \toprule
 Arm & Answ. & Exact & Partial & Zero & Trig.\ $F_1$ & Trig.\ EM & CE pairs & Gen. & Lat. & Err. \\
 \midrule
-\emph{oracle: gold documents added} & 222 & 168 & 26 & 28 & \emph{0.4428} & 0.3808 & 0.0 & 1.57 & 9.7\,s & 0.126 \\
+\emph{gold-prioritized, $k{=}2$ (diagnostic)} & 222 & 168 & 26 & 28 & \emph{0.4428} & 0.3808 & 0.0 & 1.57 & 9.7\,s & 0.126 \\
 $k=4$ & 208 & 157 & 28 & 23 & 0.4315 & 0.3595 & 10.7 & 1.60 & 10.3\,s & 0.111 \\
 $k=3$ & 203 & 154 & 25 & 24 & 0.4219 & 0.3535 & 10.7 & 1.61 & 10.1\,s & 0.118 \\
 \textbf{\LER{} ($k=2$, pre-registered)} & 184 & 139 & 25 & 20 & \textbf{0.3937} & 0.3242 & 10.7 & 1.65 & 10.2\,s & 0.109 \\
@@ -366,7 +386,7 @@ re-read then repair & $+0.0058$ & [$-0.021$, $+0.033$] & n.s. \\
 $q$-only $+$ link & $+0.0048$ & [$-0.037$, $+0.047$] & n.s. \\
 $k=3$ & $-0.0282$ & [$-0.064$, $+0.007$] & n.s. \\
 $k=4$ & $-0.0378$ & [$-0.070$, $-0.006$] & arm better \\
-oracle & $-0.0491$ & [$-0.092$, $-0.008$] & arm better \\
+gold-prioritized & $-0.0491$ & [$-0.092$, $-0.008$] & arm better \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -441,6 +461,11 @@ $k$ & Answ. & Exact & Partial & Zero & Trig.\ $F_1$ & Err. & Tokens & $\Delta$ v
 \end{tabular}
 \end{table*}
 
+This sweep is a separate execution from the main cohort-2 run. With the identical $k=2$
+configuration and identical inputs (same incumbents, same appended passages on all 529
+triggers) the two executions admit 216 and 222 answers and disagree on 53 final
+answers: the reader is not deterministic across executions at temperature zero, so the
+$k$ comparison is made within this execution only.
 Cross-encoder pairs (10.2) and generation calls (1.56--1.60) are identical across $k$;
 only prompt tokens grow. The direction of the cohort-1 observation is reproduced, the
 significance is not, and the headline stays at $k=2$.
@@ -637,12 +662,13 @@ Total & 157 (85.3\%) & 27 & 184 \\
 The judge also rated 158 (85.9\%) as supported by the cited evidence. The ten
 answers the benchmark scores zero but the judge calls correct are listed in full in
 Table~\ref{tab:judgefn}; each is an alias, granularity or formatting difference
-rather than a wrong answer. The ten the judge also calls wrong are the method's
-genuine errors on this cohort --- an error rate of 5.4\% among admitted answers, against
-the 10.9\% that exact match implies. The 15 answers the benchmark scores exact but the
-judge calls incorrect are cases where the judge, shown only six passages, could not
-confirm an answer that happens to match the gold string; we report them without
-adjudicating, since adjudication is the purpose of the pending human audit.
+rather than a wrong answer. Disagreement runs in both directions --- 15 exact-match and
+2 partial-overlap answers are judged incorrect --- and only 10 answers are failed by
+both, so no corrected error rate is drawn from the judge. Its inputs were also
+defective: passages were looked up by title across the whole cohort, which on 31 of the
+184 items supplied a different passage text than the reader had read. The judgement is
+reported as historical and inconclusive; adjudication is the purpose of the pending
+human audit.
 
 \begin{table*}[t]
 \caption{The ten admitted answers scored zero by the benchmark and correct by the
@@ -865,7 +891,8 @@ each window.
 %==============================================================================
 
 \begin{table*}[t]
-\caption{Peak resources sampled every 2\,s during matched 300-question runs. Runner
+\caption{Peak resources sampled every 2\,s during matched 60-question profiling runs
+(20 per dataset; the repair step on that subset's 21 triggers). Runner
 RSS is the Python process holding retriever and reranker; Ollama RSS is the serving
 process holding the reader.}
 \label{tab:resources}

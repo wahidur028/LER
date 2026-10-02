@@ -1,0 +1,13 @@
+{
+  "questions": 1500,
+  "no_dup_titles": {
+    "n": 1214,
+    "ordered_equal": 1214,
+    "set_equal": 1214
+  },
+  "dup_titles": {
+    "n": 286,
+    "ordered_equal": 128,
+    "set_equal": 133
+  }
+}

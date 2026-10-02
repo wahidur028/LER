@@ -1,0 +1,326 @@
+{
+  "live_cohort_raw_gold_rescoring": {
+    "live94_grounded": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 43,
+      "exact": 32,
+      "partial": 9,
+      "zero": 2,
+      "trigger_macro_f1": 0.43755835667600373
+    },
+    "live94_k1": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 32,
+      "exact": 21,
+      "zero": 3,
+      "partial": 8,
+      "trigger_macro_f1": 0.3381769374416433
+    },
+    "live94_legacy": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 45,
+      "exact": 32,
+      "zero": 2,
+      "partial": 11,
+      "trigger_macro_f1": 0.4655389681124975
+    },
+    "live94_nolink": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 37,
+      "exact": 26,
+      "partial": 9,
+      "zero": 2,
+      "trigger_macro_f1": 0.381594304388422
+    },
+    "live94_noretry": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 43,
+      "exact": 31,
+      "partial": 9,
+      "zero": 3,
+      "trigger_macro_f1": 0.4306139122315593
+    },
+    "live94_stage2only": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 39,
+      "exact": 33,
+      "partial": 6,
+      "trigger_macro_f1": 0.4366830065359477
+    },
+    "live94_verify": {
+      "n": 94,
+      "missing_gold": 0,
+      "answered": 20,
+      "exact": 14,
+      "partial": 5,
+      "zero": 1,
+      "trigger_macro_f1": 0.214344070961718
+    }
+  },
+  "included_live_context_identity": {
+    "hotpotqa": {
+      "questions": 100,
+      "question_with_duplicate_titles": 1,
+      "question_with_same_title_distinct_text": 1
+    },
+    "2wiki": {
+      "questions": 100,
+      "question_with_duplicate_titles": 2,
+      "question_with_same_title_distinct_text": 0
+    },
+    "musique": {
+      "questions": 100,
+      "question_with_duplicate_titles": 26,
+      "question_with_same_title_distinct_text": 26,
+      "question_supporting_paragraph_lost_by_last_title_lookup": 2
+    }
+  },
+  "live_context_identity_examples": [
+    {
+      "dataset": "musique",
+      "example_id": "2hop__32254_84601",
+      "question": "When did the spacecraft that detected storms on Neptune leave our solar system?",
+      "affected_titles": [
+        "neptune"
+      ]
+    },
+    {
+      "dataset": "musique",
+      "example_id": "2hop__13731_801817",
+      "question": "Where was Mary's betrothed born?",
+      "affected_titles": [
+        "mary mother of jesus"
+      ]
+    }
+  ],
+  "main_trigger_identity_ambiguities": {
+    "101": {
+      "n": 483,
+      "triggers_with_ambiguous_pool_titles": 139,
+      "triggers_with_ambiguous_incumbent_titles": 103,
+      "incumbent_spelling_mismatch": []
+    },
+    "102": {
+      "n": 529,
+      "triggers_with_ambiguous_pool_titles": 160,
+      "triggers_with_ambiguous_incumbent_titles": 110,
+      "incumbent_spelling_mismatch": [
+        {
+          "dataset": "musique",
+          "example_id": "2hop__126299_396277",
+          "backbone_selected": [
+            "Shrek!",
+            "Shrek (franchise)",
+            "William Blake's illustrations of Paradise Lost",
+            "Christopher Knights"
+          ],
+          "repair_incumbent": [
+            "Shrek",
+            "Shrek (franchise)",
+            "William Blake's illustrations of Paradise Lost",
+            "Christopher Knights"
+          ]
+        }
+      ]
+    },
+    "103": {
+      "n": 505,
+      "triggers_with_ambiguous_pool_titles": 143,
+      "triggers_with_ambiguous_incumbent_titles": 106,
+      "incumbent_spelling_mismatch": []
+    }
+  },
+  "rank_reconstruction_limits": {
+    "101": {
+      "candidate_order_with_duplicate_exact_titles": 72,
+      "stored_key_inversions_with_duplicate_titles": 45,
+      "stored_key_inversions_without_duplicate_titles": 0
+    },
+    "102": {
+      "candidate_order_with_duplicate_exact_titles": 87,
+      "stored_key_inversions_with_duplicate_titles": 59,
+      "stored_key_inversions_without_duplicate_titles": 0
+    },
+    "103": {
+      "candidate_order_with_duplicate_exact_titles": 84,
+      "stored_key_inversions_with_duplicate_titles": 59,
+      "stored_key_inversions_without_duplicate_titles": 0
+    }
+  },
+  "title_identity_counterexample": {
+    "original_text": "This is the original selected passage with required evidence.",
+    "reconstructed_text": "This is a different passage with no required evidence.",
+    "same_id_different_text": true,
+    "candidate_paragraph_with_incumbent_title_excluded": true
+  },
+  "open_retrieval_merge_probe": {
+    "sparse": [
+      "S1",
+      "S2"
+    ],
+    "dense": [
+      "D1",
+      "D2"
+    ],
+    "P": 2,
+    "merged": [
+      "S1",
+      "S2"
+    ],
+    "description": "When sparse fills P, no dense-only candidate survives. This is a source-level counterexample, not a count of affected historical questions."
+  },
+  "human_evidence_quote_mismatch": {
+    "n_items": 141,
+    "logged_quote_true_but_fails_on_human_full_text": 8,
+    "examples": [
+      {
+        "item_id": "IT0033",
+        "dataset": "musique",
+        "example_id": "4hop1__152562_5274_458768_33677",
+        "answer": "2013",
+        "logged_quote_prefix": "Santa Monica has received the Bicycle Friendly Community Award (Bronze in 2009, Silver in 2013) by the League of American Bicyclists."
+      },
+      {
+        "item_id": "IT0038",
+        "dataset": "musique",
+        "example_id": "4hop2__161602_426860_88460_63559",
+        "answer": "1989",
+        "logged_quote_prefix": "SLORC changed the country's official English name from the \"Socialist Republic of the Union of Burma\" to the \"Union of Myanmar\" in 1989."
+      },
+      {
+        "item_id": "IT0049",
+        "dataset": "musique",
+        "example_id": "3hop1__239036_15840_36014",
+        "answer": "5",
+        "logged_quote_prefix": "During the NES era, Nintendo maintained exclusive control over titles released for the system—the company had to approve every game, each third-party "
+      },
+      {
+        "item_id": "IT0061",
+        "dataset": "musique",
+        "example_id": "2hop__14121_15463",
+        "answer": "Hewlett Packard",
+        "logged_quote_prefix": "In 2002, when Compaq merged with Hewlett Packard (the fourth-place PC maker), the newly combined Hewlett Packard took the top spot but struggled and D"
+      },
+      {
+        "item_id": "IT0078",
+        "dataset": "musique",
+        "example_id": "3hop1__564628_42197_18397",
+        "answer": "Politburo",
+        "logged_quote_prefix": "Mao Zedong once argued that the Soviet Union had itself become an imperialist power while maintaining a socialist façade. On 4 August 1950, with the P"
+      },
+      {
+        "item_id": "IT0091",
+        "dataset": "musique",
+        "example_id": "2hop__857493_17335",
+        "answer": "323 BC",
+        "logged_quote_prefix": "The Hellenistic period covers the period of ancient Greek (Hellenic) history and Mediterranean history between the death of Alexander the Great in 323"
+      },
+      {
+        "item_id": "IT0101",
+        "dataset": "musique",
+        "example_id": "2hop__35137_22932",
+        "answer": "theological interpretation",
+        "logged_quote_prefix": "It was the theological interpretation championed by those such as al-Razi which eventually came to predominate in the madrasahs."
+      },
+      {
+        "item_id": "IT0123",
+        "dataset": "musique",
+        "example_id": "2hop__35209_17335",
+        "answer": "323 BC",
+        "logged_quote_prefix": "In 334 BC, Alexander the Great invaded the Achaemenid Empire, defeating the last Achaemenid emperor, Darius III, at the Battle of Issus. The Hellenist"
+      }
+    ]
+  },
+  "human_annotations": {
+    "sheet_annotator_B.csv": {
+      "rows": 141,
+      "completed_correctness": 0
+    },
+    "sheet_annotator_A.csv": {
+      "rows": 141,
+      "completed_correctness": 0
+    }
+  },
+  "heldout_backbone_answer_methods": {
+    "101": {
+      "ollama": 1500
+    },
+    "102": {
+      "ollama": 1500
+    },
+    "103": {
+      "ollama": 1500
+    }
+  },
+  "heldout_direct_shortcuts": {
+    "101": 25,
+    "102": 48,
+    "103": 37
+  },
+  "cost_recomputation": {
+    "identical_question_sets": true,
+    "policies": {
+      "LER_clean": {
+        "n": 300,
+        "repair_rows": 91,
+        "tokens_recomputed": 761493,
+        "summed_recorded_call_latency_s": 2752.0171553948894,
+        "generation_calls": 542,
+        "archived_exact_correct_count": 163,
+        "marginal_tokens_using_clean_reference": 7700.28125
+      },
+      "K16_clean": {
+        "n": 300,
+        "repair_rows": 0,
+        "tokens_recomputed": 885511,
+        "summed_recorded_call_latency_s": 1834.0964878192171,
+        "generation_calls": 357,
+        "archived_exact_correct_count": 160,
+        "marginal_tokens_using_clean_reference": 12773.344827586207
+      },
+      "whole_pool_clean": {
+        "n": 300,
+        "repair_rows": 0,
+        "tokens_recomputed": 967166,
+        "summed_recorded_call_latency_s": 1921.136780009605,
+        "generation_calls": 353,
+        "archived_exact_correct_count": 162,
+        "marginal_tokens_using_clean_reference": 14583.290322580646
+      },
+      "K4_clean_reference": {
+        "n": 300,
+        "repair_rows": 0,
+        "tokens_recomputed": 515084,
+        "summed_recorded_call_latency_s": 1733.0227037565783,
+        "generation_calls": 395,
+        "archived_exact_correct_count": 131
+      }
+    },
+    "LER_tokens_fraction_K16": 0.859947533119295,
+    "LER_recorded_time_fraction_K16": 1.5004756694491581
+  },
+  "resource_workload_counts": {
+    "r_k4": 60,
+    "r_k16": 60,
+    "r_all": 60,
+    "r_ler": 21
+  },
+  "citation_key_consistency": {
+    "manuscript.tex": {
+      "used_keys": 71,
+      "bib_keys": 117,
+      "missing_keys": []
+    },
+    "LER_V1(1).tex": {
+      "used_keys": 71,
+      "bib_keys": 117,
+      "missing_keys": []
+    }
+  }
+}

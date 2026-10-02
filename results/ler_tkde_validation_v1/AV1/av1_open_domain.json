@@ -1,0 +1,92 @@
+{
+ "bm25_params": {
+  "k1": 1.5,
+  "b": 0.75
+ },
+ "datasets": {
+  "hotpotqa": {
+   "questions": 500,
+   "passages_total": 4970,
+   "corpus_size": 4932,
+   "dropped_by_title_dedup": 38,
+   "dropped_with_distinct_text": 1,
+   "stored_corpus_identical_to_rebuild": true,
+   "questions_with_gold_passage_absent_from_corpus": 1,
+   "bm25_topP_equals_stored_pool": {
+    "P20": "500/500",
+    "P50": "500/500"
+   },
+   "queries_with_fewer_than_P_positive_bm25_hits": {
+    "P20": 0,
+    "P50": 0
+   },
+   "class_C_split": {
+    "P20": {
+     "C_gold_absent_from_corpus": 0,
+     "C_gold_in_corpus_not_retrieved": 64
+    },
+    "P50": {
+     "C_gold_absent_from_corpus": 0,
+     "C_gold_in_corpus_not_retrieved": 34
+    }
+   },
+   "bm25_seconds": 12.4
+  },
+  "2wiki": {
+   "questions": 500,
+   "passages_total": 5000,
+   "corpus_size": 3334,
+   "dropped_by_title_dedup": 1666,
+   "dropped_with_distinct_text": 7,
+   "stored_corpus_identical_to_rebuild": true,
+   "questions_with_gold_passage_absent_from_corpus": 4,
+   "bm25_topP_equals_stored_pool": {
+    "P20": "500/500",
+    "P50": "500/500"
+   },
+   "queries_with_fewer_than_P_positive_bm25_hits": {
+    "P20": 0,
+    "P50": 0
+   },
+   "class_C_split": {
+    "P20": {
+     "C_gold_absent_from_corpus": 4,
+     "C_gold_in_corpus_not_retrieved": 230
+    },
+    "P50": {
+     "C_gold_absent_from_corpus": 4,
+     "C_gold_in_corpus_not_retrieved": 202
+    }
+   },
+   "bm25_seconds": 7.1
+  },
+  "musique": {
+   "questions": 500,
+   "passages_total": 9998,
+   "corpus_size": 5836,
+   "dropped_by_title_dedup": 4162,
+   "dropped_with_distinct_text": 1658,
+   "stored_corpus_identical_to_rebuild": true,
+   "questions_with_gold_passage_absent_from_corpus": 212,
+   "bm25_topP_equals_stored_pool": {
+    "P20": "500/500",
+    "P50": "500/500"
+   },
+   "queries_with_fewer_than_P_positive_bm25_hits": {
+    "P20": 0,
+    "P50": 0
+   },
+   "class_C_split": {
+    "P20": {
+     "C_gold_absent_from_corpus": 158,
+     "C_gold_in_corpus_not_retrieved": 185
+    },
+    "P50": {
+     "C_gold_absent_from_corpus": 150,
+     "C_gold_in_corpus_not_retrieved": 161
+    }
+   },
+   "bm25_seconds": 22.9
+  }
+ }
+}
