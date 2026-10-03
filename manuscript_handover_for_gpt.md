@@ -1,6 +1,6 @@
 # Handover for the manuscript revision: Local Evidence Repair (LER), IEEE TKDE
 
-Prepared 2 October 2026, 22:00 UTC, for the agent that will revise the manuscript. This report is
+Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes)**. For the agent that will revise the manuscript. This report is
 self-contained: every number you need is written here, and nothing in it asks you to look a number up
 elsewhere. Where the manuscript must change, the current wording to search for is quoted.
 
@@ -856,11 +856,8 @@ Per dataset, historical → corrected:
   reader configuration as Part 4.
 - Pool sizes: P = 20 and P = 50.
 
-**7.2 Status at 21:42 UTC on 2 October 2026.**
-- P = 20 is running: 408 of 1,500 questions done, expected to finish around 01:30–02:30 UTC on
-  3 October.
-- P = 50 runs afterwards and is expected to finish around 07:30–08:30 UTC.
-- Its scorer is still to be written, and it must be committed before it is run on these outputs.
+**7.2 Status: superseded by Part 12.** The run described here finished on 3 October but is invalid (Part 12.1).
+A corrected rerun started at 21:31 UTC on 3 October.
 
 **7.3 What to do now.**
 - Keep §VI-E's open-domain table and text as historical, clearly labelled, with the disclosure of
@@ -1207,3 +1204,86 @@ Keep the metric threat (rewritten per Part 8) and the contamination disclosure.
    1,462; 27.8 / 72.2; +0.112 / +0.125 / +0.133; 45%; 3,038; and −0.012 to −0.018.
 6. **Labels:** every number from the historical implementation is labelled as such wherever it sits
    next to rerun numbers.
+
+---
+
+## Part 12. Update of 3 October 2026: the dense retriever never worked (read before Parts 7 and 9)
+
+**12.1 The defect.**
+- The model directory used by every historical run for BGE-M3 dense retrieval contains the model weights
+  but no tokenizer files.
+- The tokenizer loader did not fail. It silently built a vocabulary of 5 special tokens, so every word
+  became an unknown token, and every text reached the model as "start, unknown, unknown, …, end".
+- The dense "embeddings" therefore encoded only text length. Dense scores were uninformative everywhere:
+  a question and an unrelated passage of similar length scored a cosine of 1.0000.
+- Example: for "What was the population of the city where Penobscot Marine Museum is located?" the broken
+  retriever scored two unrelated passages 1.0 and the answer-bearing passage (Searsport, Maine) last
+  (0.988). With the real tokenizer it ranks the museum passage (0.79) and the Searsport passage (0.70)
+  first.
+
+**12.2 What it affected.**
+- **Closed-pool results**, historical and the passage-faithful rerun (Parts 5 and 6): **no effect.** The
+  candidate set is the whole pool (the union of the BM25 and dense top-20 lists covers all 10 or 20
+  passages), the rerun scores every pool passage with the cross-encoder, and no same-title choice was
+  decided by a dense score.
+- **Historical open-domain results** (Part 7.4): **no effect in practice.** Their pools were the BM25
+  top-P, because the dense list was appended after BM25's and cut off. The dense list was also
+  meaningless in itself.
+- **Published-policy baselines** (IRCoT, Adaptive-RAG; historical): **no effect in practice.** Each of
+  their retrieval steps took BM25's top-k within the question's pool, with dense hits appended after and
+  cut off. Any statement that they used "the identical retriever" must say this.
+- **The first corrected open-domain run** (2–3 October): **invalid.**
+  - The fused pools were 95% random dense-only passages.
+  - The backbone abstained on 1,156 and 1,151 of 1,500 questions (77%), against 52% in the historical
+    BM25-only protocol; that implausible rate exposed the defect.
+  - The run is archived and was never scored. Do not cite it.
+
+**12.3 The fix.**
+- The official BGE-M3 tokenizer (vocabulary 250,002 entries; its sentencepiece model is byte-identical to
+  the reranker's) was placed beside the same weights.
+- The open-domain runner now refuses any tokenizer with fewer than 1,000 entries and refuses degenerate
+  dense scores. Eight of eight regression tests pass, including one that reproduces the defect on the
+  historical directory.
+- In the smoke run of the fixed pipeline:
+  - every query's dense scores are spread out (a median of 20 distinct values among the top 20, against 1
+    before);
+  - pools mix BM25 and dense hits;
+  - the example question above is now answered.
+
+**12.4 The corrected open-domain rerun is running.**
+- Design: unchanged from Part 7.1, apart from the tokenizer.
+- P = 20 started at 21:31 UTC on 3 October and should take about 6 hours (until about 03:30 UTC on
+  4 October).
+- P = 50 follows, about 6.5 hours (until about 10:00 UTC on 4 October).
+- Its scorer was written, tested only on the smoke run, and committed before it touches the results.
+- Until the results arrive, **Part 7.3 still governs** the open-domain text: keep the historical figures,
+  labelled, or state the direction without numbers.
+- A final handover with the corrected open-domain numbers will follow.
+
+**12.5 Wording changes to apply now** (historical facts):
+1. **§V-C (Models).** The paragraph beginning "All components are public and frozen: BM25 and BGE-M3 dense
+   retrieval, whose top-20 lists are unioned…" must add a sentence such as: "In the historical runs the
+   dense retriever was loaded without its tokenizer and returned uninformative scores. This did not change
+   any closed-pool candidate set, which is the whole pool, nor the historical open-domain pools, which were
+   BM25-only (Section VI-E). The corrected open-domain rerun uses the official tokenizer."
+2. **§VI-E**, historical open-domain paragraph. After "…on all 1,500 questions at both pool sizes the
+   dense list contributed nothing", add "; its scores were in any case uninformative, because the dense
+   retriever's tokenizer was missing".
+3. **Supplement S1, model table**, "Dense retrieval & BAAI/bge-m3; top-20 unioned with BM25's, no
+   fusion": add "historical runs: tokenizer missing, scores uninformative".
+4. **Supplement S2 / S7**, the open-domain protocol sentences about sparse-first truncation: add the same
+   tokenizer fact. Describe the corrected rerun's retrieval as BM25 plus BGE-M3 with the official
+   tokenizer, min-max fused (α = 0.5) before truncation.
+5. **Supplement S5.** "run over the identical 300-question cohort, pool, retriever and reader" becomes
+   "run over the identical 300-question cohort, pool and reader; each retrieval step took BM25's top-k
+   within the question's pool (the dense list was appended after it and never entered)".
+6. **Supplement S12, development table.** Optionally footnote that the near-equality of "BM25 + BGE-M3
+   union + rerank" (0.505) and "BM25 + rerank" (0.502) is what a non-functional dense retriever predicts.
+7. **§VII-C** (engineering artifacts that imitate model limitations). If space allows, add this as a second
+   instance of the paper's methodological point: a silently missing tokenizer made a component look
+   merely unhelpful ("the dense list contributed nothing") when it was not running at all. It was found
+   only by auditing an implausible downstream rate.
+8. **Claims register (Part 10), additions:**
+   - never describe BM25 plus BGE-M3 hybrid retrieval as a functioning component of the historical
+     system;
+   - never say the published-policy baselines used dense retrieval.

@@ -76,7 +76,9 @@ def main() -> int:
     ap.add_argument("--expected-digest", default="c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb")
     ap.add_argument("--ollama-base-url", default="http://localhost:11434"); ap.add_argument("--num-ctx", type=int, default=32768)
     ap.add_argument("--reranker-model", default="models/hf/bge-reranker-v2-m3-complete")
-    ap.add_argument("--dense-model", default="models/hf/bge-m3-safetensors-complete")
+    # bge-m3-safetensors-complete has no tokenizer files (every word became <unk>); tokfix = same weights +
+    # the official BGE-M3 tokenizer. See reports/ler_tkde_validation_v1/AV4_invalid_missing_tokenizer/README.md
+    ap.add_argument("--dense-model", default="models/hf/bge-m3-safetensors-tokfix")
     ap.add_argument("--m", type=int, default=4); ap.add_argument("--k", type=int, default=2)
     ap.add_argument("--clip", type=int, default=1800); ap.add_argument("--alpha", type=float, default=0.5)
     a = ap.parse_args()
@@ -96,12 +98,20 @@ def main() -> int:
 
     U = root / "reports/recover_untouched_test_v1"
     files = {ds: U / f"cohorts/seed{a.cohort_seed}/{ds}_test500_seed{a.cohort_seed}.jsonl" for ds in DATASETS}
+    # guard 1: the dense tokenizer must be a real vocabulary, not the 5-token fallback
+    from transformers import AutoTokenizer
+    dtok = AutoTokenizer.from_pretrained(str(root / a.dense_model))
+    if dtok.vocab_size < 1000:
+        print(f"REFUSING: dense tokenizer vocabulary {dtok.vocab_size} (< 1000) in {a.dense_model}", file=sys.stderr); return 5
+    dense_tok = {"vocab_size": dtok.vocab_size, "files": {f.name: sha_file(f) for f in sorted((root / a.dense_model).iterdir())
+                 if f.name.startswith(("tokenizer", "sentencepiece", "special_tokens"))}}
     code = [HERE / "opendomain_v2_runner.py", HERE / "v2_common.py", HERE.parent / "reader.py",
             root / "cessa_phase1/agents/answer_agent.py", root / "cessa_phase1/retrieval/bm25_retriever.py",
             root / "cessa_phase1/retrieval/hf_dense_retriever.py", root / "cessa_phase1/evaluation/direct_and_rerank_baselines.py"]
     config = {k: (str(v) if isinstance(v, Path) else v) for k, v in vars(a).items() if k not in ("root", "out")}
     src = {"config": config, "code": {str(p.relative_to(root)): sha_file(p) for p in code},
-           "inputs": {ds: sha_file(f) for ds, f in files.items()}, "method_version": METHOD_VERSION, "fusion_version": FUSION_VERSION}
+           "inputs": {ds: sha_file(f) for ds, f in files.items()}, "method_version": METHOD_VERSION, "fusion_version": FUSION_VERSION,
+           "dense_tokenizer": dense_tok}
     fp = sha_text(json.dumps(src, sort_keys=True)); mp = out / "run_manifest.json"
     if mp.exists() and json.loads(mp.read_text()).get("fingerprint") != fp:
         print("REFUSING TO RESUME: fingerprint differs", file=sys.stderr); return 4
@@ -138,6 +148,9 @@ def main() -> int:
             bm = BM25Retriever(idx, name="bm25", k1=k1, b=b_, verbose=False)
             dn = HFDenseRetriever(idx, model_name=str(root / a.dense_model), name="semantic", device="cuda",
                                   batch_size=64, normalize_embeddings=True, max_length=512, verbose=False)
+            probe = [float(h.score_semantic) for h in dn.search(str(ex[0].question), top_k=a.pool_size)]
+            if len({round(s, 4) for s in probe}) < max(3, a.pool_size // 4) or max(probe) - min(probe) < 0.01:
+                print(f"REFUSING: degenerate dense scores for {ds}: {probe[:5]}", file=sys.stderr); return 5
             if a.limit_per_dataset: ex = ex[: a.limit_per_dataset]
             for e in ex:
                 key = (ds, str(e.example_id)); q = str(e.question)

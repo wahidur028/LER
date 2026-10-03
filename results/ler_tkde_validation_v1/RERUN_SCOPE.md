@@ -48,3 +48,14 @@ annotation unless reviewers request it. The decision was made before any LER-v2 
 changes no inference. `av5_build_package.py` and `av5_score_human.py` stay in the repository for a
 reviewer request; no package is built or published. The order becomes:
 101 -> 102 -> 103 -> AV4 (P=20, then P=50) -> AV6.
+
+## Amendment 2, 2026-10-03 (defect found after the first AV4 run)
+
+The first corrected open-domain run (2 Oct 20:13 to 3 Oct 08:40 UTC) is **invalid**: the BGE-M3 model
+directory has no tokenizer files, so every word became `<unk>` and the dense retriever returned
+length-only scores (reconciliation row N9). The defect was found from the implausible abstention rate
+(77% against 52% historically). No accuracy was computed on that run, and it is archived unscored in
+`AV4_invalid_missing_tokenizer/`. AV4 is rerun with the identical design, adding only the official BGE-M3
+tokenizer (`models/hf/bge-m3-safetensors-tokfix`, same weights) and fail-fast guards. Closed-pool results
+(AV2/AV3) are unaffected, because their candidate set is the whole pool and the cross-encoder scores every
+passage.

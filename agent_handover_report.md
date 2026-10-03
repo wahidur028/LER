@@ -1,6 +1,6 @@
 # Agent handover report: LER manuscript for IEEE TKDE
 
-**State as of 2026-10-02, 05:00 UTC; updated 21:45 UTC:** AV2/AV3 are complete on all three cohorts and scored; all gates pass. LER − corrected backbone: +0.112 / +0.125 / +0.133. LER − same-reader whole-pool re-read: −0.012 / −0.018 / −0.012, all significant. LER's robust advantage is cost (half the prompt tokens), not precision. Details and manuscript consequences: `results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md`. AV4 P=20 has been running since 20:13 UTC; P=50 follows. `score_av4.py` is still to be written (§5.2).
+**State as of 2026-10-03, 21:45 UTC:** AV2/AV3 are complete and scored on all three cohorts (`results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md`). The first AV4 run is invalid: the BGE-M3 tokenizer was missing, so dense retrieval returned length-only scores (reconciliation row N9; archived unscored in `AV4_invalid_missing_tokenizer/`). AV4 was rerun with the official tokenizer (`models/hf/bge-m3-safetensors-tokfix`, rebuilt by `tkde_validation/make_bge_m3_tokfix.sh`) and fail-fast guards: P=20 has been running since 21:31 UTC on 3 October, with P=50 next. `score_av4.py` was written and tested on the smoke run only. The manuscript brief is `manuscript_handover_for_gpt.md` (see its Part 12).
 manuscript up to date. Read the whole file before editing anything.
 
 **For the manuscript revision itself, use `manuscript_handover_for_gpt.md` (repository root).** It is self-contained, with every result written out, and supersedes §6–§7 of this file where they differ.

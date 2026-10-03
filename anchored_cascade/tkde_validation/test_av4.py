@@ -48,8 +48,23 @@ def main():
         ex = [X("q1", [D("Paris", "capital of France")]), X("q2", [D("Paris", "city in Texas")])]
         corpus, pm, _ = build_corpus("toy", ex); by = {p.pid: p for p in corpus}
         assert by[pm["q2"][0]].text == "city in Texas" and pm["q2"][0] == cpid_of("toy", "Paris", "city in Texas")
+    def NEGATIVE_historical_dense_model_has_no_tokenizer():
+        """The historical BGE-M3 directory has no tokenizer files: the loader falls back to 5 tokens, every word is <unk>."""
+        from transformers import AutoTokenizer
+        tok = AutoTokenizer.from_pretrained(str(root / "models/hf/bge-m3-safetensors-complete"))
+        ids = tok("Penobscot Marine Museum")["input_ids"][1:-1]
+        assert tok.vocab_size < 10 and ids and set(ids) == {tok.unk_token_id}
+
+    def dense_model_tokenizer_is_real():
+        """The directory the runner uses has the official BGE-M3 tokenizer (250,002 entries) and splits words into subwords."""
+        from transformers import AutoTokenizer
+        tok = AutoTokenizer.from_pretrained(str(root / "models/hf/bge-m3-safetensors-tokfix"))
+        ids = tok("Penobscot Marine Museum")["input_ids"][1:-1]
+        assert tok.vocab_size == 250002 and tok.unk_token_id not in ids and len(set(ids)) == len(ids)
+
     for f in (fusion_before_truncation_admits_dense_only, NEGATIVE_sparse_first_truncation_drops_dense_only,
-              fusion_matches_documented_formula, deterministic_tie_break, corpus_keeps_distinct_same_title_passages, gold_mapping_is_exact):
+              fusion_matches_documented_formula, deterministic_tie_break, corpus_keeps_distinct_same_title_passages, gold_mapping_is_exact,
+              NEGATIVE_historical_dense_model_has_no_tokenizer, dense_model_tokenizer_is_real):
         t(f)
     n = sum(r["status"] == "PASS" for r in R)
     for r in R: print(r["status"], r["test"], r.get("error", ""))
