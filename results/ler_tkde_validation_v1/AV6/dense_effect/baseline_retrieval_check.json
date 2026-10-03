@@ -1,0 +1,28 @@
+{
+ "e4_ircot": {
+  "rows": 300,
+  "rows_iterative": 300,
+  "question_calls": 300,
+  "rows_no_cot_retrieval": 56,
+  "cot_calls_unverifiable": 96,
+  "cot_calls_checked_exact": 429,
+  "rows_unverifiable": 28,
+  "cot_calls_checked_assumes_one_sentence_per_step": 104,
+  "calls_where_dense_could_enter": 0,
+  "cases": []
+ },
+ "e4_adaptive_rag": {
+  "rows": 300,
+  "rows_iterative": 185,
+  "question_calls": 185,
+  "cot_calls_unverifiable": 66,
+  "cot_calls_checked_exact": 246,
+  "route_B_not_iterative": 108,
+  "rows_no_cot_retrieval": 37,
+  "rows_unverifiable": 17,
+  "cot_calls_checked_assumes_one_sentence_per_step": 78,
+  "route_A_not_iterative": 7,
+  "calls_where_dense_could_enter": 0,
+  "cases": []
+ }
+}
