@@ -30,13 +30,14 @@ in this campaign started, and it fixes the design.
 | # | Stage | What it reproduces | Design |
 |---|---|---|---|
 | 0 | AV4 scoring | open-domain table | `score_av4.py` (committed before scoring) on the fixed-tokenizer rerun |
-| 1 | `k4_c102` | k=4 replication (historical E6) | LER k=2 and k=4 interleaved on cohort 2's 496 abstentions |
+| 1 | `ksweep_c102` | budget sweep on cohort 2 (historical E6) | LER k=2, 3 and 4 interleaved on cohort 2's 496 abstentions |
 | 2 | `e4_*` | IRCoT / Adaptive-RAG comparison (E4) | 300-question set; our policy = cross-encoder top-4 backbone + LER k=2; baselines use the **same cross-encoder over the same pool as their retriever** (stronger than the original BM25, so the comparison favours the baselines), historical prompts, the same final reader |
 | 3 | `judge_c101` | independent-model audit (E5) | Qwen3-30B-A3B judge on every admitted LER answer of cohort 1 (as in the paper's audit), shown the verbatim evidence block of the reader's own request, never gold |
 | 4 | `ablations_c101` | 16-arm ablation + adaptive k (E7) | 17 arms interleaved on cohort 1's 473 abstentions, including a within-execution rerun of LER k=2 as the reference |
 | 5 | `ctx_*`, `ler_on_*` | context-ceiling and cost study (E1, E8–E11) | 300-question set: inherited-reader K sweep (2, 4, 6, 8, 10, whole pool); window 4K/32K/131K; constraint lifting one at a time; position (gold first, gold last, random; diagnostic); clean K sweep (4, 8, 16, whole pool); K=10 at cap 25; LER k=2 and k=4 on the inherited and the unconstrained K=4 backbones |
 | 6 | `qwen_c103_*` | second reader family (E2) | cohort 3 end to end with Qwen3-30B-A3B as both readers |
-| 7 | `prof_*` | resource profiling (E12) | 60-question runs (20 per dataset), sampled by `profile_resources.py`; no dense model is loaded |
+| 7 | `prof_*` | resource profiling (E12) | 60-question runs (20 per dataset), sampled by `profile_resources.py`; no dense model is loaded; Qwen unloaded first |
+| 8 | `microbench` | prompt-length and context-window micro-benchmark (E11a) | `exp_e11_cost_profile.py --require-idle` on the idle GPU with only the pinned Gemma loaded; Ollama tags (digests) recorded |
 
 Kept from earlier passage-faithful runs, because they already used this code:
 - the main three-cohort evaluation and the same-reader whole-pool comparison (`AV2_AV3/`, run 2 October);
@@ -45,10 +46,12 @@ Kept from earlier passage-faithful runs, because they already used this code:
 Not rerun:
 - the development-phase evidence (seeds 42–44 and the prior system). It documents how the design was
   chosen, not a held-out claim.
-- the prompt-length micro-benchmark (E11a). It measures the reader and the server, not the pipeline.
 
 ## Outputs
 - One directory per stage under `FULL_V2/`.
 - Scores are written beside each run by `score_full_v2.py` (`scores_<kind>.json`).
 - Logs are in `FULL_V2/logs/`.
 - Status markers are `FULL_V2/<stage>.done` and `.failed`; `FULL_V2/all.done` marks the end of the queue.
+
+Qwen3-30B-A3B is unloaded from the GPU after the judge stage and after the second-reader stage, so that every later
+latency and memory measurement runs with only the pinned Gemma resident, as in the main runs.

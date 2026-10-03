@@ -39,6 +39,8 @@ stage() {
   done
   log "$name FAILED"; touch "$OUT/$name.failed"; return 1
 }
+unload_qwen() { curl -s -X POST http://localhost:11434/api/generate -d '{"model":"qwen3:30b","keep_alive":0}' > /dev/null; sleep 20
+                log "qwen3:30b unloaded; GPU now $(nvidia-smi --query-gpu=memory.used --format=csv,noheader 2>/dev/null)"; }
 bg_score() { ( eval "$1" >> "$LOG/scoring.log" 2>&1 && echo "$(date -Is) scored: $2" >> "$LOG/scoring.log" || echo "$(date -Is) SCORING FAILED: $2" >> "$LOG/scoring.log" ) & }
 
 log "full campaign driver start pid $$ - waiting for $V/AV4/all.done"
@@ -48,10 +50,10 @@ log "AV4 finished"
 # ---- 0. score the corrected open-domain rerun --------------------------------------------------------
 for P in 20 50; do bg_score "$PY $TV/score_av4.py --root . --run $V/AV4/P$P --cohort-seed 101" "AV4 P$P"; done
 
-# ---- 1. k=4 replication on cohort 2 (within one execution with k=2) ----------------------------------
-stage k4_c102 "$ARM $(cohort 102) --backbone-run $V/AV2_AV3/cohort102 --arms LER_k2,LER_k4 --out $OUT/k4_c102" \
-  "$ARM $(cohort 102) --backbone-run $V/AV2_AV3/cohort102 --arms LER_k2,LER_k4 --limit-triggers 1 --out $OUT/_smoke/k4_c102"
-[ -f "$OUT/k4_c102.done" ] && bg_score "$SC --kind arms --run $OUT/k4_c102 --backbone-run $V/AV2_AV3/cohort102 $(cohort 102)" k4_c102
+# ---- 1. budget sweep on cohort 2: k = 2, 3, 4 in one execution (the paper's cohort-2 sweep) -----------
+stage ksweep_c102 "$ARM $(cohort 102) --backbone-run $V/AV2_AV3/cohort102 --arms LER_k2,LER_k3,LER_k4 --out $OUT/ksweep_c102" \
+  "$ARM $(cohort 102) --backbone-run $V/AV2_AV3/cohort102 --arms LER_k2,LER_k3,LER_k4 --limit-triggers 1 --out $OUT/_smoke/ksweep_c102"
+[ -f "$OUT/ksweep_c102.done" ] && bg_score "$SC --kind arms --run $OUT/ksweep_c102 --backbone-run $V/AV2_AV3/cohort102 $(cohort 102)" ksweep_c102
 
 # ---- 2. published adaptive policies on the 300-question set (and our policy on the same set) ---------
 stage e4_ours_bb "$UNI $E4 --select topk --K 4 --out $OUT/e4/ours_backbone" "$UNI $E4 --select topk --K 4 --limit-per-dataset 1 --out $OUT/_smoke/e4_ours_bb"
@@ -68,6 +70,7 @@ for s in 101; do      # cohort 1 only, as in the paper's audit (Qwen writes ~3,3
     "$PY $TV/judge_v2.py --root . --run $V/AV2_AV3/cohort$s --limit 2 --out $OUT/_smoke/judge_c$s"
   [ -f "$OUT/judge_c$s.done" ] && bg_score "$SC --kind judge --run $OUT/judge/c$s $(cohort $s)" judge_c$s
 done
+unload_qwen
 
 # ---- 4. ablations: 17 arms on cohort 1's abstentions, one execution ----------------------------------
 stage ablations_c101 "$ARM $(cohort 101) --backbone-run $V/AV2_AV3/cohort101 --arms $ALL_ARMS --allow-gold-diagnostic --out $OUT/ablations_c101" \
@@ -108,6 +111,7 @@ if [ -f "$OUT/qwen_c103_bb.done" ]; then
   stage qwen_c103_ler "$ARM $(cohort 103) $QWEN --backbone-run $OUT/qwen_c103/backbone --arms LER_k2 --out $OUT/qwen_c103/ler" ""
   [ -f "$OUT/qwen_c103_ler.done" ] && bg_score "$SC --kind compose --run $OUT/qwen_c103/ler --arm LER_k2 --backbone-run $OUT/qwen_c103/backbone $(cohort 103)" qwen_c103
 fi
+unload_qwen
 
 # ---- 7. resource profiling (no dense model anywhere in the closed-pool pipeline) ----------------------
 PR="$PY RECOVER_ANCHORED_CASCADE_V1/profile_resources.py"
@@ -117,5 +121,9 @@ prof top16_unconstrained "$UNI $E1 --select topk --K 16 $UNC --limit-per-dataset
 prof all_unconstrained "$UNI $E1 --select all $UNC --limit-per-dataset 20 --out $OUT/profiling/runs/all_unconstrained"
 [ -f "$OUT/prof_top4_shipped.done" ] && prof ler_repair "$ARM $E1 --backbone-run $OUT/profiling/runs/top4_shipped --arms LER_k2 --out $OUT/profiling/runs/ler_repair"
 
+# ---- 8. prompt-length and context-window micro-benchmark (historical E11a), idle GPU, gemma only ------
 wait
+mkdir -p "$OUT/microbench"; curl -s http://localhost:11434/api/tags > "$OUT/microbench/ollama_tags.json"
+stage microbench "$PY RECOVER_ANCHORED_CASCADE_V1/exp_e11_cost_profile.py --out $OUT/microbench --model gemma4:latest --require-idle" ""
+
 touch "$OUT/all.done"; log "full campaign driver done"
