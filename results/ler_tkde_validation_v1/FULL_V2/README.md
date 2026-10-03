@@ -32,7 +32,7 @@ in this campaign started, and it fixes the design.
 | 0 | AV4 scoring | open-domain table | `score_av4.py` (committed before scoring) on the fixed-tokenizer rerun |
 | 1 | `k4_c102` | k=4 replication (historical E6) | LER k=2 and k=4 interleaved on cohort 2's 496 abstentions |
 | 2 | `e4_*` | IRCoT / Adaptive-RAG comparison (E4) | 300-question set; our policy = cross-encoder top-4 backbone + LER k=2; baselines use the **same cross-encoder over the same pool as their retriever** (stronger than the original BM25, so the comparison favours the baselines), historical prompts, the same final reader |
-| 3 | `judge_c101..103` | independent-model audit (E5) | Qwen3-30B-A3B judge on every admitted LER answer, shown the verbatim evidence block of the reader's own request, never gold |
+| 3 | `judge_c101` | independent-model audit (E5) | Qwen3-30B-A3B judge on every admitted LER answer of cohort 1 (as in the paper's audit), shown the verbatim evidence block of the reader's own request, never gold |
 | 4 | `ablations_c101` | 16-arm ablation + adaptive k (E7) | 17 arms interleaved on cohort 1's 473 abstentions, including a within-execution rerun of LER k=2 as the reference |
 | 5 | `ctx_*`, `ler_on_*` | context-ceiling and cost study (E1, E8–E11) | 300-question set: inherited-reader K sweep (2, 4, 6, 8, 10, whole pool); window 4K/32K/131K; constraint lifting one at a time; position (gold first, gold last, random; diagnostic); clean K sweep (4, 8, 16, whole pool); K=10 at cap 25; LER k=2 and k=4 on the inherited and the unconstrained K=4 backbones |
 | 6 | `qwen_c103_*` | second reader family (E2) | cohort 3 end to end with Qwen3-30B-A3B as both readers |

@@ -63,7 +63,7 @@ if [ -f "$OUT/e4_ours_ler.done" ] && [ -f "$OUT/e4_ircot.done" ] && [ -f "$OUT/e
 fi
 
 # ---- 3. independent-model audit of admitted LER answers (evidence exactly as the reader saw it) -------
-for s in 101 102 103; do
+for s in 101; do      # cohort 1 only, as in the paper's audit (Qwen writes ~3,300 tokens per verdict)
   stage judge_c$s "$PY $TV/judge_v2.py --root . --run $V/AV2_AV3/cohort$s --out $OUT/judge/c$s" \
     "$PY $TV/judge_v2.py --root . --run $V/AV2_AV3/cohort$s --limit 2 --out $OUT/_smoke/judge_c$s"
   [ -f "$OUT/judge_c$s.done" ] && bg_score "$SC --kind judge --run $OUT/judge/c$s $(cohort $s)" judge_c$s
