@@ -232,11 +232,12 @@ def main():
                      "zero": v.get("zero", 0), "tf1": v["trigger_macro_f1"], "zr": v["zero_f1_share_of_admitted"],
                      "tok": g(v, "cost_per_trigger", "total_tokens"), "d": g(v, "trigger_f1_vs_reference", "delta"),
                      "ci": g(v, "trigger_f1_vs_reference", "ci95"), "e2e": g(v, "end_to_end", "project", "macro_f1"),
-                     "e2e_d": g(v, "e2e_f1_vs_backbone", "delta"), "e2e_ci": g(v, "e2e_f1_vs_backbone", "ci95")})
+                     "e2e_d": g(v, "e2e_f1_vs_backbone", "delta"), "e2e_ci": g(v, "e2e_f1_vs_backbone", "ci95"),
+                     "e2e_r": g(v, "e2e_f1_vs_reference", "delta"), "e2e_rci": g(v, "e2e_f1_vs_reference", "ci95")})
     doc.table("Budget sweep", [("k", "k", txt), ("Triggers", "triggers", n0), ("Answ.", "answered", n0), ("Exact", "exact", n0),
                                ("Partial", "partial", n0), ("Zero", "zero", n0), ("Trig. F1", "tf1", f4), ("Zero rate", "zr", n3),
-                               ("Tokens/trigger", "tok", n0), ("Δ vs k=2", "d", sg), ("95% CI", "ci", ci), ("E2E F1", "e2e", f4),
-                               ("E2E − backbone", "e2e_d", sg), ("95% CI", "e2e_ci", ci)], rows)
+                               ("Tokens/trigger", "tok", n0), ("Trig. Δ vs k=2", "d", sg), ("95% CI", "ci", ci), ("E2E F1", "e2e", f4),
+                               ("E2E Δ vs k=2", "e2e_r", sg), ("95% CI", "e2e_rci", ci), ("E2E − backbone", "e2e_d", sg), ("95% CI", "e2e_ci", ci)], rows)
     if s: doc.p(f"Backbone end-to-end macro F1 on cohort 2: {f4(g(s, 'backbone_end_to_end', 'project', 'macro_f1'))}.")
 
     # ---- matched comparison with published adaptive systems ----------------------------------------------------
@@ -445,6 +446,26 @@ def main():
                                                 ("Device MiB", "device_mb", n0), ("Δ MiB vs smallest", "delta_mb", n0)], mb.get("ctx_sweep", []))
         doc.p(f"Model {mb.get('model')}; baseline device memory {n0(mb.get('baseline_device_mb'))} MiB.")
     if tags: doc.p("Served models at benchmark time: " + "; ".join(f"{m.get('name')} digest {m.get('digest')}" for m in tags.get("models", [])) + ".")
+
+    # ---- serving variation (exploratory) -----------------------------------------------------------------------------
+    doc.section("rerun_variability", "Serving variation of one configuration (EXPLORATORY, no gold)", [],
+                "The same LER k=2 configuration executed twice on the same cohort (the AV2 run and the FULL_V2 run's "
+                "within-execution reference), and the AV2 duplicate-prompt probes re-sent within one execution. "
+                "Counts only; the macro F1 values are copied from the two runs' score files.")
+    rv = doc.load(V / "AV6/post_queue/rerun_variability.json")
+    if rv:
+        doc.table("Across executions", [("Cohort", "c", txt), ("Triggers", "triggers", n0), ("Identical added passages", "identical_added_passages", n0),
+                                        ("Identical first prompt", "identical_first_prompt_sha256", n0),
+                                        ("Identical raw output", "identical_first_raw_output_given_identical_prompt", n0),
+                                        ("Final answer differs", "final_answer_differs", n0), ("Answered → abstained", "answered_then_abstained", n0),
+                                        ("Abstained → answered", "abstained_then_answered", n0), ("Both answered, differently", "both_answered_differently", n0),
+                                        ("E2E F1 first", "e2e_macro_f1_first", f4), ("E2E F1 second", "e2e_macro_f1_second", f4)],
+                  [{"c": c, **v} for c, v in rv["across_executions"].items() if isinstance(v, dict)])
+        doc.table("Within one execution (duplicate-prompt probes)", [("Cohort", "c", txt), ("Probe requests", "probe_requests", n0),
+                                                                    ("Identical raw output", "identical_raw_output", n0),
+                                                                    ("Probe questions", "pq", n0), ("Same final answer", "sa", n0)],
+                  [{"c": c, **v, "pq": g(v, "probe_questions_same_final_answer", "n"), "sa": g(v, "probe_questions_same_final_answer", "same_answer")}
+                   for c, v in rv["within_execution_probes"].items()])
 
     # ---- sources -------------------------------------------------------------------------------------------------------
     doc.md += ["", "## Sources (sha256)", ""]

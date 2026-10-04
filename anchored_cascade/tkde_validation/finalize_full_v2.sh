@@ -63,5 +63,6 @@ done
 if [ -f $OUT/ablations_c101.done ]; then
   log "four-arm contrasts"; $PY $TV/post_queue_analysis.py --root . --part four_arm >> "$LOG" 2>&1 || log "FAILED: four-arm contrasts"
 fi
+log "rerun variability (exploratory)"; $PY $TV/post_queue_analysis.py --root . --part rerun_variability >> "$LOG" 2>&1 || log "FAILED: rerun variability"
 log "results summary"; $PY $TV/full_v2_summary.py --root . 2>&1 | tee -a "$LOG"
 log "finalize end"

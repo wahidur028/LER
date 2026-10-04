@@ -10,8 +10,12 @@
   per_dataset     AV2/AV3 cohorts: LER minus whole-pool end-to-end F1 per dataset, paired bootstrap within dataset.
   four_arm        FULL_V2/ablations_c101: the five ranking-signal contrasts on trigger-level F1 (paired stratified
                   bootstrap, 20,000 replicates, seed 20261002).
+  rerun_variability  EXPLORATORY, no gold: the same LER k=2 configuration executed twice (AV2 cohort run vs the
+                  within-execution LER_k2 reference of a FULL_V2 run on the same cohort): identical added passages,
+                  identical first reader prompts (sha256), identical raw outputs, differing final answers; and,
+                  for contrast, the AV2 duplicate-prompt probes re-sent within one execution.
 
-    python tkde_validation/post_queue_analysis.py --root . --part visibility question_types per_dataset four_arm
+    python tkde_validation/post_queue_analysis.py --root . --part visibility question_types per_dataset four_arm rerun_variability
 """
 from __future__ import annotations
 import argparse, csv, json, sys
@@ -23,6 +27,13 @@ DATASETS = ("hotpotqa", "2wiki", "musique")
 COHORTS = (101, 102, 103)
 
 
+def g2(d, *path):
+    for p in path:
+        if not isinstance(d, dict) or p not in d: return None
+        d = d[p]
+    return d
+
+
 def cohort_files(root, s):
     d = root / f"reports/recover_untouched_test_v1/cohorts/seed{s}"
     return [(ds, d / f"{ds}_test500_seed{s}.jsonl") for ds in DATASETS]
@@ -30,7 +41,7 @@ def cohort_files(root, s):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--root", type=Path, required=True)
-    ap.add_argument("--part", nargs="+", default=["visibility", "question_types", "per_dataset", "four_arm"])
+    ap.add_argument("--part", nargs="+", default=["visibility", "question_types", "per_dataset", "four_arm", "rerun_variability"])
     a = ap.parse_args(); root = a.root.resolve(); sys.path.insert(0, str(root))
     from common import stratified_bootstrap_delta as boot
     from score_v2 import GoldV2, jl, nf, macro
@@ -110,6 +121,41 @@ def main():
                 bt = boot(F[x], F[y], replicates=20000, seed=20261002)
                 res[name] = {"delta": bt["delta_right_minus_left"], "ci95": bt["ci95"], "n": bt["n"]}
             (OUT / "four_arm_contrasts_v2.json").write_text(json.dumps(res, indent=1)); print("four-arm done")
+
+    if "rerun_variability" in a.part:
+        res = {"label": "EXPLORATORY (no gold): serving variation of the same configuration", "across_executions": {}, "within_execution_probes": {}}
+        for s, run in ((102, "ksweep_c102"), (101, "ablations_c101")):
+            A_dir, K_dir = V / f"AV2_AV3/cohort{s}", V / f"FULL_V2/{run}"
+            if not (K_dir / "repair.jsonl").exists() or not (V / f"FULL_V2/{run}.done").exists():
+                res["across_executions"][f"cohort{s}"] = "not available: FULL_V2 run not finished"; continue
+            A = {(r["dataset"], r["example_id"]): r["arms"]["LER_MATCHED"] for r in jl(A_dir / "repair.jsonl")}
+            K = {(r["dataset"], r["example_id"]): r["arms"]["LER_k2"] for r in jl(K_dir / "repair.jsonl")}
+            first = lambda path, role: {k: q for q in reversed(jl(path)) if q.get("role") == role for k in [tuple(q["key"])]}
+            QA, QK = first(A_dir / "requests.jsonl", "LER_MATCHED"), first(K_dir / "requests.jsonl", "LER_k2")
+            common = sorted(set(A) & set(K)); diff = [k for k in common if A[k]["answer"] != K[k]["answer"]]
+            same_prompt = [k for k in common if k in QA and k in QK and QA[k]["prompt_sha256"] == QK[k]["prompt_sha256"]]
+            sa = json.loads((A_dir / "scores/scores.json").read_text()); sk = V / f"FULL_V2/{run}/scores_arms.json"
+            res["across_executions"][f"cohort{s}"] = {
+                "first_execution": f"AV2_AV3/cohort{s} LER_MATCHED", "second_execution": f"FULL_V2/{run} LER_k2", "triggers": len(common),
+                "identical_added_passages": sum(1 for k in common if A[k]["added"] == K[k]["added"]),
+                "identical_first_prompt_sha256": len(same_prompt),
+                "identical_first_raw_output_given_identical_prompt": sum(1 for k in same_prompt if QA[k]["raw"] == QK[k]["raw"]),
+                "final_answer_differs": len(diff),
+                "answered_then_abstained": sum(1 for k in diff if not nf(A[k]["answer"]) and nf(K[k]["answer"])),
+                "abstained_then_answered": sum(1 for k in diff if nf(A[k]["answer"]) and not nf(K[k]["answer"])),
+                "both_answered_differently": sum(1 for k in diff if not nf(A[k]["answer"]) and not nf(K[k]["answer"])),
+                "e2e_macro_f1_first": g2(sa, "end_to_end", "LER/project", "macro_f1"),
+                "e2e_macro_f1_second": g2(json.loads(sk.read_text()), "arms", "LER_k2", "end_to_end", "project", "macro_f1") if sk.exists() else None}
+        for s in COHORTS:
+            rows = jl(V / f"AV2_AV3/cohort{s}/requests.jsonl"); seen, same, n = {}, 0, 0
+            for q in rows:                  # a probe re-sends an earlier prompt in the same execution; compare with that original
+                if q.get("role") == "duplicate_probe":
+                    o = seen.get(q["prompt_sha256"])
+                    if o is not None: n += 1; same += int(o["raw"] == q["raw"])
+                else: seen[q["prompt_sha256"]] = q
+            dp = json.loads((V / f"AV2_AV3/cohort{s}/scores/scores.json").read_text()).get("determinism_probe")
+            res["within_execution_probes"][f"cohort{s}"] = {"probe_requests": n, "identical_raw_output": same, "probe_questions_same_final_answer": dp}
+        (OUT / "rerun_variability.json").write_text(json.dumps(res, indent=1)); print("rerun variability done")
 
 
 if __name__ == "__main__":
