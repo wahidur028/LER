@@ -1,6 +1,6 @@
 # Handover for the manuscript revision: Local Evidence Repair (LER), IEEE TKDE
 
-Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes)**. For the agent that will revise the manuscript. This report is
+Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes) and 4 October 2026, 09:00 UTC (Part 13: the corrected open-domain results, which replace Part 7's pending status)**. For the agent that will revise the manuscript. This report is
 self-contained: every number you need is written here, and nothing in it asks you to look a number up
 elsewhere. Where the manuscript must change, the current wording to search for is quoted.
 
@@ -23,7 +23,7 @@ elsewhere. Where the manuscript must change, the current wording to search for i
 3. the new comparison against a whole-pool re-read (Part 5.8) is reported, and the paper's
    cost–accuracy framing follows from it;
 4. all human-annotation text is removed (Part 8);
-5. the open-domain results stay historical until their corrected run reports (Part 7).
+5. the corrected open-domain results (Part 13) are the paper's open-domain evidence; the historical open-domain results stay, labelled historical (Parts 7.4 and 13.6).
 
 **0.3 Five rules that override everything else.**
 1. Never present a historical number as a corrected one, or a corrected number as historical.
@@ -856,10 +856,10 @@ Per dataset, historical → corrected:
   reader configuration as Part 4.
 - Pool sizes: P = 20 and P = 50.
 
-**7.2 Status: superseded by Part 12.** The run described here finished on 3 October but is invalid (Part 12.1).
+**7.2 Status: superseded by Parts 12 and 13.** The run described here finished on 3 October but is invalid (Part 12.1).
 A corrected rerun started at 21:31 UTC on 3 October.
 
-**7.3 What to do now.**
+**7.3 What to do now (superseded by Part 13 on 4 October: the corrected results are in).**
 - Keep §VI-E's open-domain table and text as historical, clearly labelled, with the disclosure of
   Part 2.8. Keep the LaTeX comment markers `% PENDING-VALIDATION (AV4)` where they are.
 - In the abstract and the introduction, either keep the historical figures explicitly labelled as
@@ -1250,7 +1250,7 @@ Keep the metric threat (rewritten per Part 8) and the contamination disclosure.
   - pools mix BM25 and dense hits;
   - the example question above is now answered.
 
-**12.4 The corrected open-domain rerun is running.**
+**12.4 The corrected open-domain rerun (finished 4 October, 08:08 UTC; results in Part 13).**
 - Design: unchanged from Part 7.1, apart from the tokenizer.
 - P = 20 started at 21:31 UTC on 3 October and should take about 6 hours (until about 03:30 UTC on
   4 October).
@@ -1287,3 +1287,271 @@ Keep the metric threat (rewritten per Part 8) and the contamination disclosure.
    - never describe BM25 plus BGE-M3 hybrid retrieval as a functioning component of the historical
      system;
    - never say the published-policy baselines used dense retrieval.
+
+---
+
+## Part 13. Update of 4 October 2026: the corrected open-domain results (supersedes Parts 7.2, 7.3 and 12.4)
+
+**13.0 What changes.**
+- The corrected open-domain rerun finished on 4 October 2026, 08:08 UTC, and is valid at both pool
+  sizes.
+- Its results replace the historical open-domain results as the paper's open-domain evidence.
+- The historical results stay in the supplement, labelled historical, with the disclosures of Parts 2.8
+  and 12.
+- You may now remove every `% PENDING-VALIDATION (AV4)` comment, once you have put the corrected
+  statement in its place (13.8).
+- Everything else in this report is unchanged.
+
+**13.1 What was run.**
+- **Questions:** cohort 1, 1,500 questions (500 per dataset). These are the same questions as the
+  closed-pool cohort-1 rows of Part 5.
+- **Corpus:** one per dataset, built from every passage of every cohort-1 question.
+  - Two passages are merged only if title and text are byte-identical.
+  - Sizes: 4,933 (HotpotQA), 3,341 (2WikiMultihopQA) and 6,897 (MuSiQue) passages.
+  - Every gold passage of every question is in the corpus: 0 of the 1,000, 1,210 and 1,325 gold passage
+    groups is missing.
+  - **Consequence:** in this protocol, a class-C abstention always means that retrieval missed a gold
+    passage that the corpus contains.
+- **Retrieval:**
+  - BM25 top-P and BGE-M3 dense top-P over passage text. The dense model now uses its official tokenizer
+    (vocabulary 250,002).
+  - The union is min–max normalized per backend, with a missing score counted as 0, and fused at equal
+    weight (0.5 dense + 0.5 sparse). The pool is the top P by fused score, so fusion happens before
+    truncation.
+  - Pools mix both retrievers but are mostly dense. At P = 20, of 30,000 pool slots, 8,438 passages came
+    from both lists, 20,905 from the dense list only and 657 from BM25 only. At P = 50, of 75,000 slots:
+    17,790, 56,615 and 595.
+  - Dense scores are informative: a median of 20 distinct dense scores per query at P = 20 and 46 at
+    P = 50.
+- **Pipeline:**
+  - As in the closed-pool rerun: the cross-encoder ranks the pool, E0 = the top 4, the same backbone
+    reader answers.
+  - On a backbone abstention, LER adds k = 2 passages from the same pool, read by the same grounded
+    reader with the same admission policy P1.
+  - The repair makes no retrieval call.
+- **Pool sizes:** P = 20 and P = 50.
+
+**13.2 Validity checks (all pass at both pool sizes).**
+- Repair rows exist exactly for the abstentions: 711 at P = 20, 707 at P = 50.
+- E0 is preserved byte for byte on every abstention. Every appended passage comes from the question's
+  own pool, and no passage is duplicated.
+- No committed backbone answer changes, because repair runs only on abstentions.
+- Reader requests: 3,566 at P = 20 and 3,513 at P = 50. All finished normally, with 0 errors, 0
+  context-overflow risk, and a longest prompt of 1,686 and 1,683 tokens.
+- The scorer was written and committed before it saw these runs. It is the same scorer for both pool
+  sizes.
+
+**13.3 Main result: closed versus corrected open pools** (cohort 1; project scorer; end-to-end macro F1;
+classes and ψ are passage level).
+
+| Setting | Backbone | LER | Δ [95% CI] | A | B | C | ψ |
+|---|---|---|---|---|---|---|---|
+| Closed pool (passage-faithful rerun) | 0.5098 | 0.6219 | +0.1121 [+0.0971, +0.1277] | 29.4% | 70.6% | 0.0% | 100% |
+| Open, P = 20 (corrected) | 0.3782 | 0.4129 | +0.0347 [+0.0262, +0.0439] | 8.4% | 11.7% | 79.9% | 20.1% |
+| Open, P = 50 (corrected) | 0.3802 | 0.4331 | +0.0529 [+0.0423, +0.0639] | 9.6% | 22.8% | 67.6% | 32.4% |
+
+- **Class definitions (passage level, among abstentions):**
+  - A: every gold passage is already in E0;
+  - B: some gold passage is missing from E0 but present in the pool;
+  - C: some gold passage is absent from the pool.
+- **ψ** = the share of abstentions whose pool contains every gold passage (A or B).
+- **ψ₂** = the share that a two-passage addition can complete. It equals ψ at both open pool sizes (0.201
+  and 0.324): whenever the pool held every gold passage, at most two were missing from E0. In the closed
+  pool, ψ₂ = 0.964.
+- **Counts behind the percentages:** closed pool 139 / 334 / 0 of 473 abstentions; P = 20, 60 / 83 / 568
+  of 711; P = 50, 68 / 161 / 478 of 707.
+- **Official scorer, Δ [95% CI]:** closed +0.1110 [+0.0961, +0.1267]; P = 20 +0.0345 [+0.0260, +0.0437];
+  P = 50 +0.0523 [+0.0418, +0.0634].
+- **Macro EM, backbone → LER:** P = 20 0.3133 → 0.3407; P = 50 0.3147 → 0.3547.
+- **Abstentions, backbone → after repair:** P = 20 711 → 632; P = 50 707 → 591.
+- **Gold in the pool and in E0** (all 500 questions per dataset):
+
+  | Pool size | Dataset | Pool contains every gold passage | E0 contains every gold passage |
+  |---|---|---|---|
+  | P = 20 | HotpotQA | 83.8% | 76.8% |
+  | P = 20 | 2WikiMultihopQA | 39.4% | 33.6% |
+  | P = 20 | MuSiQue | 32.6% | 21.4% |
+  | P = 50 | HotpotQA | 90.0% | 80.6% |
+  | P = 50 | 2WikiMultihopQA | 45.6% | 34.0% |
+  | P = 50 | MuSiQue | 46.6% | 23.8% |
+
+**13.4 Per dataset** (macro F1, 500 questions per row; abstentions before → after repair; only the macro
+rows have intervals, so give none for the dataset rows).
+
+| P | Dataset | Backbone | LER | Δ | Abstentions |
+|---|---|---|---|---|---|
+| 20 | HotpotQA | 0.6082 | 0.6600 | +0.0518 | 108 → 76 |
+| 20 | 2WikiMultihopQA | 0.2995 | 0.3295 | +0.0300 | 298 → 275 |
+| 20 | MuSiQue | 0.2270 | 0.2493 | +0.0223 | 305 → 281 |
+| 20 | Macro | 0.3782 | 0.4129 | +0.0347 [+0.0262, +0.0439] | 711 → 632 |
+| 50 | HotpotQA | 0.6233 | 0.6822 | +0.0589 | 96 → 57 |
+| 50 | 2WikiMultihopQA | 0.2927 | 0.3513 | +0.0587 | 302 → 259 |
+| 50 | MuSiQue | 0.2246 | 0.2658 | +0.0411 | 309 → 275 |
+| 50 | Macro | 0.3802 | 0.4331 | +0.0529 [+0.0423, +0.0639] | 707 → 591 |
+
+Classes per dataset (A / B / C):
+
+| P | HotpotQA | 2WikiMultihopQA | MuSiQue |
+|---|---|---|---|
+| 20 | 31 / 20 / 57 | 11 / 24 / 263 | 18 / 39 / 248 |
+| 50 | 31 / 29 / 36 | 15 / 52 / 235 | 22 / 80 / 207 |
+
+Corpus sizes are the same at both pool sizes: 4,933 / 3,341 / 6,897.
+
+**13.5 What the repair did on the abstentions.**
+
+| | P = 20 (711 abstentions) | P = 50 (707 abstentions) |
+|---|---|---|
+| Answered (admitted) | 79 (11.1%) | 116 (16.4%) |
+| Exact / partial / zero-F1 | 41 / 17 / 21 | 60 / 31 / 25 |
+| Zero-F1 share of answered | 26.6% | 21.6% |
+| Model abstained again | 590 | 547 |
+| Answer rejected as ungrounded | 42 | 44 |
+| Trigger-subset macro F1 / EM | 0.1089 / 0.0850 | 0.1568 / 0.1179 |
+| Strict-visible P2 would keep | 69 (trigger F1 0.1009) | 98 (trigger F1 0.1394) |
+
+- **Answered (exact) by class:**
+  - P = 20: A 23 (12) of 60; B 42 (28) of 83; C 14 (1) of 568.
+  - P = 50: A 25 (11) of 68; B 78 (48) of 161; C 13 (1) of 478.
+- **Closed-pool cohort 1, for comparison:** 192 of 473 abstentions answered (40.6%): 152 exact, 25
+  partial, 15 zero-F1 (7.8% of answered); trigger-subset macro F1 0.4081.
+- **Repair cost per abstention:**
+
+  | | P = 20 | P = 50 |
+  |---|---|---|
+  | Generation calls | 1.89 | 1.84 |
+  | Cross-encoder pairs (the P − 4 pool passages outside E0) | 16 | 46 |
+  | Summed request time | 11.1 s | 11.4 s |
+  | Prompt tokens | 1,767 | 1,794 |
+  | Total tokens | 2,995 | 3,009 |
+  | Retrieval calls | 0 | 0 |
+
+**13.6 Historical versus corrected open-domain results** (keep both, each labelled with its protocol).
+- **Historical protocol** (Parts 2.8 and 12): BM25-only final pools, a title-deduplicated corpus,
+  title-proxy classes.
+  - P = 20: +0.032 [0.024, 0.041], 776 abstentions, ψ̂ = 17.4%.
+  - P = 50: +0.049 [0.039, 0.060], 749 abstentions, ψ̂ = 26.4%.
+- **Corrected protocol:** +0.0347 and +0.0529, 711 and 707 abstentions, ψ = 20.1% and 32.4%
+  (passage level).
+- **How to describe the relation:**
+  - The two protocols differ in corpus, retrieval, class definition and abstention sets.
+  - Do not say the corrected run "confirms", "matches" or "is equivalent to" the historical one.
+  - You may say that both protocols give small positive gains that grow with the pool size.
+  - Do not compare the historical title-proxy percentages with the passage-level percentages as if they
+    measured the same thing.
+
+**13.7 What the results mean (claims).**
+
+Allowed:
+1. On the same 1,500 cohort-1 questions, LER improves end-to-end macro F1 under corrected open-domain
+   retrieval at both pool sizes, and both intervals exclude zero.
+2. The open-domain gains are less than half the closed-pool gain on the same questions: +0.0347
+   (P = 20) and +0.0529 (P = 50), against +0.1121.
+3. The class split shows the limit, which follows from the paper's completeness bound (§IV):
+   - most open-domain abstentions are class C (79.9% at P = 20, 67.6% at P = 50);
+   - their pool lacks a gold passage that the corpus contains, and a pool-confined repair cannot add it;
+   - LER answered only 14 and 13 class-C abstentions, one of them exactly in each setting.
+4. The larger pool makes more abstentions completable (ψ from 20.1% to 32.4%; class B from 83 to 161),
+   and the gain is larger at P = 50. The difference between the two gains was not tested. Do not call it
+   significant, and do not state a proportional law.
+5. Among admitted repairs, the zero-F1 share is higher in open pools (26.6% and 21.6%) than in the
+   closed pool (7.8% on cohort 1). This is an observation; no test was run.
+6. The backbone itself is much weaker in open pools (0.3782 and 0.3802 against 0.5098). This is consistent
+   with the pool often lacking gold support (13.3), but that attribution was not tested; do not state it
+   as the cause.
+7. Local repair and further retrieval are complementary. When a gold passage is outside the pool, only
+   retrieval can supply it. This supports the paper's framing of ψ as an upper bound on what
+   pool-confined repair can complete.
+
+Not allowed:
+- that LER's closed-pool effect size carries over to open-domain retrieval;
+- that P = 50 is significantly better than P = 20;
+- that the corrected open-domain pools are BM25-only (that was the historical protocol), or that the
+  dense retriever was non-functional in this run (it works; 13.1);
+- any use of the invalid first run of 2–3 October (Part 12.2).
+
+**13.8 Edits to the working revision.** The working revision is the 4 October draft,
+`LER_manuscript.tex` and `LER_supplementary.tex`. Search for the quoted text.
+
+**Main paper**
+
+1. **File-header comment**, "Corrected AV4 results and final AV6 reconciliation are not supplied": keep
+   only the AV6 part.
+2. **Abstract**, "Historical ablations and context audits are retained separately; corrected
+   open-retrieval results remain pending."
+   - Replace the second clause with a sentence such as: "Under corrected open-domain retrieval on the
+     first cohort, the gain falls to +0.035 (P = 20) and +0.053 (P = 50), because most abstentions then
+     lack a gold passage in the retrieved pool."
+   - Use three decimals in the abstract, four in tables.
+3. **"Working-draft evidence status" paragraph**, "Corrected open retrieval and final claim
+   reconciliation remain pending": keep only the reconciliation (AV6) part.
+4. **Introduction**, from "The historical open-retrieval study also used a title-deduplicated corpus…"
+   to "…while the corrected open-domain evaluation is pending."
+   - Replace with the corrected scope, for example: "A corrected open-domain evaluation on the first
+     cohort keeps every passage of a union corpus, fuses BM25 and dense retrieval before truncation, and
+     finds smaller gains (+0.035 and +0.053 at pool sizes 20 and 50), because most abstentions then lack
+     a gold passage in the retrieved pool. The historical open-domain study (BM25-only pools,
+     title-deduplicated corpus) is reported separately."
+5. **§IV, after "The passage-level rerun measures ψ₂ = 0.964, 0.964 and 0.951 across cohorts…"**: add
+   "Under corrected open-domain retrieval, ψ = ψ₂ = 0.201 at P = 20 and 0.324 at P = 50." Then remove
+   the AV4 comment.
+6. **§VI-E**, the paragraph "Historical open retrieval. Table … replaces each benchmark-provided pool…",
+   the open-domain table and the paragraph after it ("The historical title-proxy pool-completeness
+   fractions are 17.4% and 26.4%…").
+   - Rename the paragraph "Open retrieval".
+   - Describe the corrected protocol in two sentences (13.1).
+   - Replace the table with the three rows of 13.3, with this caption: "Closed-pool and corrected
+     open-domain settings on cohort 1 (1,500 questions). Classes and ψ are passage level. Open pools fuse
+     BM25 and BGE-M3 scores before truncation, over a passage-preserving corpus that contains every gold
+     passage."
+   - Replace the paragraph after the table with claims 2 to 5 of 13.7.
+   - Then add one sentence pointing to the historical open-domain study in the supplement, labelled with
+     its protocol defects (13.6).
+   - Move the historical table rows to the supplement (item 13 below).
+7. **§VII discussion**, "The historical open-retrieval gains are smaller, but the BM25-only pools and
+   corpus-construction losses limit their interpretation. Corrected open-domain results remain
+   pending."
+   - Replace with the corrected result (claims 2, 3 and 7 of 13.7).
+   - Keep the following sentences on complementarity with acquisition.
+8. **Conclusion**, "The corrected open-retrieval experiment and final reconciliation must complete the
+   scope assessment; their pending outcomes are not assumed here."
+   - Replace the open-retrieval part with one sentence giving the corrected open-domain gains and the
+     class-C explanation.
+   - Keep the reconciliation (AV6) part.
+
+**Supplement**
+
+9. **File-header comment**, "AV4/AV6 remain pending": keep only AV6.
+10. **S2**, "Its results are not available in this revision; no corrected open-domain accuracy, class
+    fraction or interval is inserted.": replace with "Its results are reported in Section S7."
+11. **S7, subsection "Corrected design: results pending"**:
+    - Rename it "Corrected protocol and results".
+    - Keep the design paragraph, and add the pool composition and dense-score check of 13.1 and the
+      validity checks of 13.2.
+    - Replace "These are protocol details only. Corrected scores, intervals, class fractions, request
+      health and passage-preservation summaries have not been supplied." with two tables and a
+      paragraph:
+      - the class table (rows: P = 20 with 711 / 60 / 83 / 568 / 20.1% / 4,933 / 3,341 / 6,897; P = 50
+        with 707 / 68 / 161 / 478 / 32.4% / same corpus);
+      - the per-dataset table of 13.4;
+      - the repair-outcome paragraph of 13.5, including costs.
+12. **S7, the two AV4 comments**: delete them. Keep any AV6 comment that is still open.
+13. **S7, "Historical protocol and outcomes"**: keep it, with its tables and paragraphs, as the
+    historical record.
+    - Add the historical rows moved from the main table (closed historical 0.5068 → 0.6104, open P = 20,
+      open P = 50; Part 7.4) as a small historical table.
+    - Give the historical tables labels distinct from the new ones, for example `tab:e3tax-hist` and
+      `tab:e3ds-hist`, and update references.
+14. **Artifact/trace table**, the row "Corrected open retrieval … scores pending": change "scores
+    pending" to "scored; all validity checks pass".
+15. **S14**, the paragraph "AV4 pending. Retain the historical open-domain table until…":
+    - replace it with "AV4 complete." and the validity facts of 13.2;
+    - delete its AV4 comment.
+
+**13.9 Claims register additions (Part 10).**
+- **Allowed:** "Under corrected open-domain retrieval (cohort 1), LER adds +0.0347 [+0.0262, +0.0439]
+  macro F1 at P = 20 and +0.0529 [+0.0423, +0.0639] at P = 50."
+- **Allowed:** "Most open-domain abstentions (79.9% and 67.6%) lack a gold passage in the retrieved pool;
+  the corpus itself contains every gold passage."
+- **Not allowed:** open-domain gains described as comparable to closed-pool gains; any significance
+  claim for P = 50 versus P = 20; any number from the invalid first open-domain run.

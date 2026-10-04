@@ -1,0 +1,53 @@
+{
+  "bm25": {
+    "b": 0.75,
+    "k1": 1.5
+  },
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/retrieval/bm25_retriever.py": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+    "cessa_phase1/retrieval/hf_dense_retriever.py": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d"
+  },
+  "config": {
+    "alpha": 0.5,
+    "clip": 1800,
+    "cohort_seed": 101,
+    "dense_model": "models/hf/bge-m3-safetensors-tokfix",
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "k": 2,
+    "limit_per_dataset": 0,
+    "m": 4,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "pool_size": 20,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete"
+  },
+  "dense_tokenizer": {
+    "files": {
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+    },
+    "vocab_size": 250002
+  },
+  "fingerprint": "da6053ebfb5c6821ec8a36678ec1e18c8a97c6795e3b57a1ebfd7903788ccc0f",
+  "fusion_version": "fusion-v2: project hybrid, alpha=0.5 min-max over union of sparse top-P and dense top-P, then top-P",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+    "hotpotqa": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+    "musique": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.av4_manifest.v1",
+  "started": "2026-10-03T21:31:15+0000"
+}
