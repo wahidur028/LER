@@ -1,0 +1,93 @@
+{
+ "definition": "AV2/AV3 cohorts: support visibility (L3) x final outcome, per arm, pooled and per dataset.\n                  L3 definition (score_v2.py): every gold supporting text appears, after normalization, in the\n                  rendered prompt(s) of the arm. HotpotQA / 2WikiMultihopQA: each supporting-fact SENTENCE;\n                  MuSiQue: each supporting PARAGRAPH in full (so a paragraph longer than the 1,800-character display\n                  clip fails L3 even when its passage is present).",
+ "pooled": {
+  "LER_MATCHED": {
+   "visible|exact": 486,
+   "class_A|visible|exact": 82,
+   "visible|unanswered": 400,
+   "class_A|visible|unanswered": 252,
+   "class_B|visible|exact": 404,
+   "visible|answered_not_exact": 145,
+   "class_A|visible|answered_not_exact": 59,
+   "class_B|visible|answered_not_exact": 86,
+   "not_visible|unanswered": 404,
+   "class_B|not_visible|unanswered": 393,
+   "not_visible|answered_not_exact": 17,
+   "class_B|not_visible|answered_not_exact": 16,
+   "class_B|visible|unanswered": 148,
+   "class_A|not_visible|answered_not_exact": 1,
+   "class_A|not_visible|unanswered": 11,
+   "not_visible|exact": 10,
+   "class_B|not_visible|exact": 9,
+   "class_A|not_visible|exact": 1
+  },
+  "POOL_MATCHED": {
+   "visible|answered_not_exact": 193,
+   "class_A|visible|answered_not_exact": 68,
+   "visible|unanswered": 696,
+   "class_A|visible|unanswered": 255,
+   "visible|exact": 549,
+   "class_B|visible|exact": 479,
+   "class_A|visible|exact": 70,
+   "class_B|visible|answered_not_exact": 125,
+   "class_B|visible|unanswered": 441,
+   "not_visible|answered_not_exact": 2,
+   "class_A|not_visible|answered_not_exact": 1,
+   "not_visible|unanswered": 19,
+   "class_B|not_visible|unanswered": 8,
+   "class_A|not_visible|unanswered": 11,
+   "class_B|not_visible|answered_not_exact": 1,
+   "not_visible|exact": 3,
+   "class_B|not_visible|exact": 2,
+   "class_A|not_visible|exact": 1
+  }
+ },
+ "by_dataset": {
+  "LER_MATCHED": {
+   "hotpotqa": {
+    "visible|exact": 65,
+    "visible|unanswered": 63,
+    "visible|answered_not_exact": 49,
+    "not_visible|unanswered": 10,
+    "not_visible|answered_not_exact": 2
+   },
+   "2wiki": {
+    "visible|exact": 314,
+    "visible|unanswered": 161,
+    "not_visible|unanswered": 39,
+    "not_visible|answered_not_exact": 2,
+    "visible|answered_not_exact": 39,
+    "not_visible|exact": 1
+   },
+   "musique": {
+    "not_visible|unanswered": 355,
+    "visible|unanswered": 176,
+    "visible|exact": 107,
+    "visible|answered_not_exact": 57,
+    "not_visible|exact": 9,
+    "not_visible|answered_not_exact": 13
+   }
+  },
+  "POOL_MATCHED": {
+   "hotpotqa": {
+    "visible|answered_not_exact": 60,
+    "visible|unanswered": 66,
+    "visible|exact": 63
+   },
+   "2wiki": {
+    "visible|exact": 330,
+    "visible|unanswered": 168,
+    "not_visible|answered_not_exact": 2,
+    "not_visible|unanswered": 16,
+    "visible|answered_not_exact": 40
+   },
+   "musique": {
+    "visible|exact": 156,
+    "visible|unanswered": 462,
+    "visible|answered_not_exact": 93,
+    "not_visible|exact": 3,
+    "not_visible|unanswered": 3
+   }
+  }
+ }
+}
