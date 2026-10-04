@@ -14,6 +14,8 @@ stratified question bootstrap (20,000 replicates, seed 20261002).
   --kind judge    --run JUDGE_DIR                   verdicts joined with benchmark scores (both directions)
 
 All kinds take --dataset-file DATASET=PATH (x3) for gold, and write --out (default: <run>/scores_<kind>.json).
+Extended 2026-10-04 before any campaign scoring (definitions unchanged): per-dataset abstention counts, costs per
+question, the backbone's own scores in compose, the reference-minus-arm interval, and the judge's disagreement items.
 """
 from __future__ import annotations
 import argparse, json, sys
@@ -52,6 +54,8 @@ def main():
             pf, mf = macro(f1); pe, me = macro(em)
             res[scorer] = {"macro_f1": mf, "macro_em": me, "per_dataset_f1": pf, "per_dataset_em": pe, "_f1": f1, "_em": em}
         res["abstentions"] = sum(1 for x in answers.values() if nf(x)); res["n"] = len(answers)
+        res["per_dataset_abstentions"] = {ds: sum(1 for k, x in answers.items() if k[0] == ds and nf(x)) for ds in DATASETS}
+        res["per_dataset_n"] = {ds: sum(1 for k in answers if k[0] == ds) for ds in DATASETS}
         res["exact_answers"] = sum(1 for v in res["project"]["_em"].values() if v == 1)
         return res
 
@@ -78,7 +82,9 @@ def main():
     if a.kind == "uniform":
         B = load(runs[0] / "backbone.jsonl")
         sc = e2e({(b["dataset"], b["example_id"]): b["answer"] for b in B})
-        res.update({"questions": len(B), "end_to_end": strip(sc), "costs": cost_sum([b["cost"] for b in B]),
+        cs = cost_sum([b["cost"] for b in B])
+        res.update({"questions": len(B), "end_to_end": strip(sc), "costs": cs,
+                    "cost_per_question": {k: v / max(1, len(B)) for k, v in cs.items()},
                     "request_health": health(load(runs[0] / "requests.jsonl"))})
 
     elif a.kind in ("arms", "compose"):
@@ -107,6 +113,9 @@ def main():
             for arm, v in per.items():
                 if ref is not None and arm != a.reference_arm:
                     v["trigger_f1_vs_reference"] = contrast(ref["_tf1"], v["_tf1"])
+                    # the reference-minus-arm direction, bootstrapped as such: the percentile interval is taken by
+                    # sample index, so negating the arm-minus-reference interval is not exactly this interval
+                    v["reference_minus_arm_trigger_f1"] = contrast(v["_tf1"], ref["_tf1"])
                     v["e2e_f1_vs_reference"] = contrast(ref["_full"]["project"]["_f1"], v["_full"]["project"]["_f1"])
                 v["e2e_f1_vs_backbone"] = contrast(base["project"]["_f1"], v["_full"]["project"]["_f1"])
             res.update({"backbone_end_to_end": strip(base), "reference_arm": a.reference_arm,
@@ -114,13 +123,17 @@ def main():
                         "request_health": health(load(runs[0] / "requests.jsonl"))})
         else:
             v = per[a.arm]; pol = Counter(bbcost); pol.update(v["cost_total"]); pol["total_tokens"] = pol["prompt_tokens"] + pol["completion_tokens"]
-            out = {"policy": f"backbone + {a.arm}", "end_to_end": v["end_to_end"], "costs": dict(pol), "backbone_costs": bbcost,
+            out = {"policy": f"backbone + {a.arm}", "end_to_end": v["end_to_end"], "costs": dict(pol),
+                   "cost_per_question": {k: x / max(1, len(B)) for k, x in pol.items()}, "backbone_costs": bbcost,
+                   "backbone_end_to_end": strip(base),
                    "e2e_f1_vs_backbone": contrast(base["project"]["_f1"], v["_full"]["project"]["_f1"])}
             if a.reference_run:
                 RB = load(R(a.reference_run) / "backbone.jsonl"); ref = e2e({(b["dataset"], b["example_id"]): b["answer"] for b in RB})
                 rc = cost_sum([b["cost"] for b in RB]); dx = v["_full"]["exact_answers"] - ref["exact_answers"]
-                out["reference"] = {"run": str(R(a.reference_run)), "exact_answers": ref["exact_answers"], "total_tokens": rc["total_tokens"]}
-                out["marginal_tokens_per_extra_exact"] = (pol["total_tokens"] - rc["total_tokens"]) / dx if dx > 0 else None
+                same = {(b["dataset"], b["example_id"]) for b in RB} == set(B)     # marginal cost only on identical question keys
+                out["reference"] = {"run": str(R(a.reference_run)), "questions": len(RB), "same_question_keys": same,
+                                    "exact_answers": ref["exact_answers"], "total_tokens": rc["total_tokens"]}
+                out["marginal_tokens_per_extra_exact"] = (pol["total_tokens"] - rc["total_tokens"]) / dx if (dx > 0 and same) else None
             res.update(out)
 
     elif a.kind == "e4":
@@ -139,10 +152,15 @@ def main():
 
     elif a.kind == "judge":
         J = load(runs[0] / "judgements.jsonl"); m = Counter(); supp = Counter(); corr = Counter()
+        listed = {"zero|yes": [], "exact|no": []}          # the disagreement cells, item by item (the paper lists them)
         for j in J:
-            em, f1 = gold.score((j["dataset"], j["example_id"]), j["answer"])
+            k = (j["dataset"], j["example_id"]); em, f1 = gold.score(k, j["answer"])
             bench = "exact" if em == 1 else "partial" if f1 > 0 else "zero"
-            m[f"{bench}|{j['judge_correct']}"] += 1; supp[j["judge_supported"]] += 1; corr[j["judge_correct"]] += 1
+            cell = f"{bench}|{j['judge_correct']}"; m[cell] += 1; supp[j["judge_supported"]] += 1; corr[j["judge_correct"]] += 1
+            if cell in listed:
+                listed[cell].append({"dataset": k[0], "example_id": k[1], "question": j.get("question"), "answer": j["answer"],
+                                     "gold_answers": gold.refs[k], "judge_supported": j["judge_supported"], "judge_why": j.get("judge_why")})
+        res.update({"items_zero_overlap_judged_correct": listed["zero|yes"], "items_exact_judged_incorrect": listed["exact|no"]})
         n = max(1, len(J))
         res.update({"items": len(J), "matrix_benchmark_by_judge": dict(m), "judge_correct": dict(corr), "judge_supported": dict(supp),
                     "judge_correct_rate": corr["yes"] / n, "judge_supported_rate": supp["yes"] / n,

@@ -55,3 +55,17 @@ Not rerun:
 
 Qwen3-30B-A3B is unloaded from the GPU after the judge stage and after the second-reader stage, so that every later
 latency and memory measurement runs with only the pinned Gemma resident, as in the main runs.
+
+## Finalization (added 2026-10-04, before any campaign scoring; no change to the design)
+- `tkde_validation/finalize_full_v2.sh` runs after `all.done` and is CPU only. It runs:
+  - the scoring the driver does not do: the comparison's backbone alone and repair step alone, and the Qwen run's
+    trigger-level statistics;
+  - any missing scoring;
+  - the four-arm contrasts;
+  - `tkde_validation/full_v2_summary.py`.
+- The summary builder writes `RESULTS_SUMMARY.md` and `results_summary.json` from the score files only.
+  - Each section names the draft tables it replaces and lists its sources with sha256.
+  - A failed stage appears as missing, never filled in.
+- The scorer gained extra outputs before any scoring: per-dataset abstentions, per-question costs, the backbone's own
+  scores in compose, the reference-minus-arm interval, and the judge's disagreement items. Every pre-existing output
+  is unchanged on the mock runs (`logs/fixes.log`).
