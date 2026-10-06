@@ -89,3 +89,15 @@ dropped because of its outcome.
   test of two questions per dataset, checking only that the protocol executes (queries are emitted and
   parsed). Accuracy is not read at that point. The choice is recorded here.
 - **Order:** after `FULL_V2/all.done`, one GPU job at a time.
+- **Gate rule for the live choice** (recorded 2026-10-06 07:05 UTC, before any live Search-o1 request; applied
+  unattended by `tkde_validation/after_full_v2.sh`). Both continuations are smoke-tested with `--think default`.
+  A continuation passes when all of the following hold:
+  - all 6 smoke questions produce a row;
+  - there are 0 request errors;
+  - at least 4 of 6 rows have one or more searches and every query is non-empty;
+  - at least 3 of 6 rows end in a boxed answer. This is a format check only; correctness is not read.
+
+  Prefill is preferred, because it is closest to the official continuous generation. Turns is the fallback.
+  If neither passes, there is no full run. The verdict is written to `FULL_V2/logs/search_o1_gate.json`.
+  The full run is marked done (`FULL_V2/e4_search_o1.done`) only after the smoke outputs and the run have been
+  reviewed.
