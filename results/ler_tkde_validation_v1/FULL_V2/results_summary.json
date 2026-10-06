@@ -1,0 +1,3644 @@
+{
+ "generated": "2026-10-06T14:32:12+00:00",
+ "complete": true,
+ "stages": {
+  "ksweep_c102": "done",
+  "e4_ours_bb": "done",
+  "e4_ours_ler": "done",
+  "e4_ircot": "done",
+  "e4_arag": "done",
+  "judge_c101": "done",
+  "ablations_c101": "done",
+  "ctx_top2_shipped": "done",
+  "ctx_top4_shipped": "done",
+  "ctx_top6_shipped": "done",
+  "ctx_top8_shipped": "done",
+  "ctx_top10_shipped": "done",
+  "ctx_all_shipped": "done",
+  "ctx_top4_ctx4096": "done",
+  "ctx_top4_ctx131072": "done",
+  "ctx_all_cap25": "done",
+  "ctx_all_cap25_nofilter": "done",
+  "ctx_all_cap25_spans200": "done",
+  "ctx_all_cap25_simpleprompt": "done",
+  "ctx_all_unconstrained": "done",
+  "ctx_all_cap25_gold_first": "done",
+  "ctx_all_cap25_gold_last": "done",
+  "ctx_all_cap25_random": "done",
+  "ctx_top10_cap25": "done",
+  "ctx_top4_unconstrained": "done",
+  "ctx_top8_unconstrained": "done",
+  "ctx_top16_unconstrained": "done",
+  "ler_on_top4_shipped": "done",
+  "ler_on_top4_unconstrained": "done",
+  "qwen_c103_bb": "done",
+  "qwen_c103_ler": "done",
+  "prof_top4_shipped": "done",
+  "prof_top16_unconstrained": "done",
+  "prof_all_unconstrained": "done",
+  "prof_ler_repair": "done",
+  "microbench": "done",
+  "e4_search_o1": "not run"
+ },
+ "code": {
+  "tkde_validation/full_v2_summary.py": "065b62f96c945e1b1a5e52247187b4990e6fc0c49489581b9130922185799121",
+  "tkde_validation/score_full_v2.py": "467f20a0be664aa7eeff207b19f41065f83a1994b43621579655d88879ac8ad5"
+ },
+ "sections": {
+  "status": {
+   "title": "Stage status",
+   "replaces": [],
+   "sources": {},
+   "tables": {
+    "Stages": [
+     {
+      "stage": "ksweep_c102",
+      "status": "done"
+     },
+     {
+      "stage": "e4_ours_bb",
+      "status": "done"
+     },
+     {
+      "stage": "e4_ours_ler",
+      "status": "done"
+     },
+     {
+      "stage": "e4_ircot",
+      "status": "done"
+     },
+     {
+      "stage": "e4_arag",
+      "status": "done"
+     },
+     {
+      "stage": "judge_c101",
+      "status": "done"
+     },
+     {
+      "stage": "ablations_c101",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top2_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top4_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top6_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top8_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top10_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top4_ctx4096",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top4_ctx131072",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_nofilter",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_spans200",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_simpleprompt",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_gold_first",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_gold_last",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_all_cap25_random",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top10_cap25",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top4_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top8_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "ctx_top16_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "ler_on_top4_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "ler_on_top4_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "qwen_c103_bb",
+      "status": "done"
+     },
+     {
+      "stage": "qwen_c103_ler",
+      "status": "done"
+     },
+     {
+      "stage": "prof_top4_shipped",
+      "status": "done"
+     },
+     {
+      "stage": "prof_top16_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "prof_all_unconstrained",
+      "status": "done"
+     },
+     {
+      "stage": "prof_ler_repair",
+      "status": "done"
+     },
+     {
+      "stage": "microbench",
+      "status": "done"
+     },
+     {
+      "stage": "e4_search_o1",
+      "status": "not run"
+     }
+    ]
+   },
+   "missing": []
+  },
+  "main": {
+   "title": "Main evaluation, three cohorts (AV2/AV3, already final)",
+   "replaces": [
+    "tab:main",
+    "tab:perdataset",
+    "tab:v2-*"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/scores/scores.json": "d1939d325453df705c375d8422fa44eeb8f806a22de7e84ae7087f9b18bcd173",
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/scores/scores.json": "34386e8c4e0d5d72d053838c793735ca359828162adaac33d02ee81143894730",
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/scores/scores.json": "1c68d099127893db9c51a4d1dcef6ff714e2f5d382ce0d3b5cb28fa729ad8ebe"
+   },
+   "tables": {
+    "Main": [
+     {
+      "cohort": 101,
+      "triggers": 473,
+      "bb": 0.5098414958188205,
+      "ler": 0.6219240318013565,
+      "pool": 0.6342426429393224,
+      "d_bb": 0.11208253598253598,
+      "ci_bb": [
+       0.09706267066267066,
+       0.12772563362563363
+      ],
+      "d_pool": -0.012318611137965974,
+      "ci_pool": [
+       -0.022334461953816793,
+       -0.0023407407407407405
+      ]
+     },
+     {
+      "cohort": 102,
+      "triggers": 496,
+      "bb": 0.49355895031679764,
+      "ler": 0.6188926795505272,
+      "pool": 0.636374588244777,
+      "d_bb": 0.12533372923372924,
+      "ci_bb": [
+       0.10992924482924483,
+       0.14131468161468164
+      ],
+      "d_pool": -0.01748190869424989,
+      "ci_pool": [
+       -0.027352904365245564,
+       -0.007637718965849638
+      ]
+     },
+     {
+      "cohort": 103,
+      "triggers": 493,
+      "bb": 0.506493681166901,
+      "ler": 0.6394442158174357,
+      "pool": 0.6513242315132409,
+      "d_bb": 0.13295053465053466,
+      "ci_bb": [
+       0.11692982202982201,
+       0.14939653679653678
+      ],
+      "d_pool": -0.011880015695805171,
+      "ci_pool": [
+       -0.021218976734766207,
+       -0.002818110933900409
+      ]
+     }
+    ]
+   },
+   "missing": []
+  },
+  "open_domain": {
+   "title": "Open-domain candidate pools (AV4, fixed tokenizer)",
+   "replaces": [
+    "tab:opendomain",
+    "tab:e3tax",
+    "tab:e3ds"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/scores/scores.json": "d1939d325453df705c375d8422fa44eeb8f806a22de7e84ae7087f9b18bcd173",
+    "reports/ler_tkde_validation_v1/AV4/P20/scores/scores.json": "bd6bac7076dffd86cbc7c06738d5eff9f2970f3266995e8200f2e8d559bb7d95",
+    "reports/ler_tkde_validation_v1/AV4/P20/backbone.jsonl": "2359d97958729cdddac0e4338de196e7eb125a5b8804807e6330fc683b8ec9a8",
+    "reports/ler_tkde_validation_v1/AV4/P20/repair.jsonl": "566927f2709ce40bcf9a074c2df4b778e426a8e6857594f7845e80a1332290a2",
+    "reports/ler_tkde_validation_v1/AV4/P50/scores/scores.json": "ef6f7558dea63ac606b664421989ca6db724c251e7d22ecc28ef53accf7ff616",
+    "reports/ler_tkde_validation_v1/AV4/P50/backbone.jsonl": "276553364b9b36736d3bb0585ca862ac7783fdf0f2e7d95686d6f198029423f4",
+    "reports/ler_tkde_validation_v1/AV4/P50/repair.jsonl": "0e56a096acdf3627c86b2e94e4ee08281c61f551e1b6af501951bb41e27c0b4f"
+   },
+   "tables": {
+    "Closed vs open pools": [
+     {
+      "setting": "Closed pool, cohort 1 (AV2)",
+      "base": 0.5098414958188205,
+      "ler": 0.6219240318013565,
+      "d": 0.11208253598253598,
+      "ci": [
+       0.09706267066267066,
+       0.12772563362563363
+      ],
+      "A": 0.2938689217758985,
+      "B": 0.7061310782241015,
+      "C": 0.0,
+      "psi": 1.0,
+      "psi_k2": 0.9640591966173362,
+      "official_d": 0.11101149591149591,
+      "official_ci": [
+       0.09608730158730157,
+       0.12667070707070704
+      ]
+     },
+     {
+      "setting": "Open, P=20",
+      "base": 0.37823459855822944,
+      "ler": 0.4129485956722266,
+      "d": 0.034713997113997114,
+      "ci": [
+       0.026212698412698413,
+       0.04390793650793651
+      ],
+      "A": 0.08438818565400844,
+      "B": 0.11673699015471167,
+      "C": 0.7988748241912799,
+      "psi": 0.2011251758087201,
+      "psi_k2": 0.2011251758087201,
+      "official_d": 0.0345005291005291,
+      "official_ci": [
+       0.02603280423280423,
+       0.04367619047619048
+      ]
+     },
+     {
+      "setting": "Open, P=50",
+      "base": 0.38020580410874544,
+      "ler": 0.4331016115692588,
+      "d": 0.052895807460513346,
+      "ci": [
+       0.04225937025937026,
+       0.06392188552188553
+      ],
+      "A": 0.09618104667609619,
+      "B": 0.22772277227722773,
+      "C": 0.6760961810466761,
+      "psi": 0.32390381895332393,
+      "psi_k2": 0.32390381895332393,
+      "official_d": 0.052349006113711995,
+      "official_ci": [
+       0.041776600741306624,
+       0.06335227735227734
+      ]
+     }
+    ],
+    "Open-domain classes": [
+     {
+      "P": 20,
+      "triggers": 711,
+      "A": 60,
+      "B": 83,
+      "C": 568,
+      "psi": 0.2011251758087201,
+      "psi_k2": 0.2011251758087201,
+      "corpus": "4,933 / 3,341 / 6,897"
+     },
+     {
+      "P": 50,
+      "triggers": 707,
+      "A": 68,
+      "B": 161,
+      "C": 478,
+      "psi": 0.32390381895332393,
+      "psi_k2": 0.32390381895332393,
+      "corpus": "4,933 / 3,341 / 6,897"
+     }
+    ],
+    "Open-domain per dataset": [
+     {
+      "P": 20,
+      "dataset": "HotpotQA",
+      "bb": 0.6082316183816185,
+      "ler": 0.6600316183816187,
+      "d": 0.05180000000000018,
+      "abst": "108 \u2192 76",
+      "pool_all_gold": 0.838
+     },
+     {
+      "P": 20,
+      "dataset": "2WikiMultihopQA",
+      "bb": 0.2995069264069264,
+      "ler": 0.3295155844155844,
+      "d": 0.030008658008657985,
+      "abst": "298 \u2192 275",
+      "pool_all_gold": 0.394
+     },
+     {
+      "P": 20,
+      "dataset": "MuSiQue",
+      "bb": 0.2269652508861434,
+      "ler": 0.24929858421947676,
+      "d": 0.02233333333333337,
+      "abst": "305 \u2192 281",
+      "pool_all_gold": 0.326
+     },
+     {
+      "P": 20,
+      "dataset": "Macro",
+      "bb": 0.37823459855822944,
+      "ler": 0.4129485956722266,
+      "d": 0.034713997113997114,
+      "abst": "711 \u2192 632"
+     },
+     {
+      "P": 50,
+      "dataset": "HotpotQA",
+      "bb": 0.6233280108780113,
+      "ler": 0.682194677544678,
+      "d": 0.058866666666666734,
+      "abst": "96 \u2192 57",
+      "pool_all_gold": 0.9
+     },
+     {
+      "P": 50,
+      "dataset": "2WikiMultihopQA",
+      "bb": 0.29265772005772006,
+      "ler": 0.35133846023257786,
+      "d": 0.058680740174857804,
+      "abst": "302 \u2192 259",
+      "pool_all_gold": 0.456
+     },
+     {
+      "P": 50,
+      "dataset": "MuSiQue",
+      "bb": 0.22463168139050493,
+      "ler": 0.26577169693052055,
+      "d": 0.04114001554001562,
+      "abst": "309 \u2192 275",
+      "pool_all_gold": 0.466
+     },
+     {
+      "P": 50,
+      "dataset": "Macro",
+      "bb": 0.38020580410874544,
+      "ler": 0.4331016115692588,
+      "d": 0.052895807460513346,
+      "abst": "707 \u2192 591"
+     }
+    ],
+    "Open-domain repair outcomes": [
+     {
+      "P": 20,
+      "admitted": 79,
+      "exact": 41,
+      "partial": 17,
+      "zero": 21,
+      "err": 0.26582278481012656,
+      "trig_f1": 0.10892564466756714,
+      "p2": 69,
+      "requests": 3566,
+      "errors": 0,
+      "overflow": 0,
+      "max_prompt": 1686
+     },
+     {
+      "P": 50,
+      "admitted": 116,
+      "exact": 60,
+      "partial": 31,
+      "zero": 25,
+      "err": 0.21551724137931033,
+      "trig_f1": 0.15677345666392054,
+      "p2": 98,
+      "requests": 3513,
+      "errors": 0,
+      "overflow": 0,
+      "max_prompt": 1683
+     }
+    ]
+   },
+   "missing": []
+  },
+  "ksweep": {
+   "title": "Budget sweep on cohort 2 (ksweep_c102)",
+   "replaces": [
+    "tab:ksweep"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/scores_arms.json": "613ce56e6914c6887b710ca8e983b49881deb203250bb461d39b3593df0d1171"
+   },
+   "tables": {
+    "Budget sweep": [
+     {
+      "k": "2",
+      "triggers": 496,
+      "answered": 214,
+      "exact": 164,
+      "partial": 37,
+      "zero": 13,
+      "tf1": 0.4033237684690467,
+      "zr": 0.06074766355140187,
+      "tok": 2759.969758064516,
+      "d": null,
+      "ci": null,
+      "e2e": 0.6169601921145915,
+      "e2e_d": 0.1234012417977935,
+      "e2e_ci": [
+       0.10785565175565176,
+       0.13920239619894792
+      ],
+      "e2e_r": null,
+      "e2e_rci": null
+     },
+     {
+      "k": "3",
+      "triggers": 496,
+      "answered": 233,
+      "exact": 172,
+      "partial": 36,
+      "zero": 25,
+      "tf1": 0.4117086477565575,
+      "zr": 0.1072961373390558,
+      "tok": 2850.0745967741937,
+      "d": 0.008384879287510789,
+      "ci": [
+       -0.02383899427231545,
+       0.040905820851035134
+      ],
+      "e2e": 0.6220361940070851,
+      "e2e_d": 0.12847724369028715,
+      "e2e_ci": [
+       0.11270413097369619,
+       0.14456022672979194
+      ],
+      "e2e_r": 0.005076001892493648,
+      "e2e_rci": [
+       -0.0019039138439438292,
+       0.012318024604081575
+      ]
+     },
+     {
+      "k": "4",
+      "triggers": 496,
+      "answered": 235,
+      "exact": 176,
+      "partial": 37,
+      "zero": 22,
+      "tf1": 0.428753390063513,
+      "zr": 0.09361702127659574,
+      "tok": 2992.0846774193546,
+      "d": 0.02542962159446632,
+      "ci": [
+       -0.005938404147736751,
+       0.05820834665798565
+      ],
+      "e2e": 0.6252800181378658,
+      "e2e_d": 0.13172106782106782,
+      "e2e_ci": [
+       0.1158089466089466,
+       0.14795930735930737
+      ],
+      "e2e_r": 0.0083198260232743,
+      "e2e_rci": [
+       0.0006389018389018397,
+       0.01618187508532336
+      ]
+     }
+    ]
+   },
+   "missing": []
+  },
+  "e4": {
+   "title": "Matched comparison with IRCoT and Adaptive-RAG (e4_*)",
+   "replaces": [
+    "tab:baselines",
+    "tab:e4ds",
+    "tab:e4cost"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json": "05679543c22047b5f97a73be9b4310aec2615ddefcf3ebe4dd6c3fe87cbcb822",
+    "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/scores_uniform.json": "65d59e853acdbc2b737a3c181a61258711735babfd000935f498d18cfaf22c29",
+    "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_ler/scores_arms.json": "262e6a38fbb11efbd1ca1a5c927ca28f6e9a49d33ab489d275a5accf655995f2"
+   },
+   "tables": {
+    "Matched comparison": [
+     {
+      "sys": "IRCoT (pool adaptation)",
+      "f1": 0.5942539312539313,
+      "em": 0.5033333333333333,
+      "ab": 0.21666666666666667,
+      "tok": 4589.62,
+      "gen": 3.796666666666667,
+      "ret": 2.8033333333333332,
+      "ce": 39.06333333333333,
+      "lat": 17.16683927478269,
+      "off": 0.5900732785732785,
+      "d": 0.011577215377215377,
+      "ci": [
+       -0.017725518925518925,
+       0.041010989010989006
+      ]
+     },
+     {
+      "sys": "Adaptive-RAG-style (zero-shot)",
+      "f1": 0.5735444555444554,
+      "em": 0.48,
+      "ab": 0.25333333333333335,
+      "tok": 3970.31,
+      "gen": 3.8733333333333335,
+      "ret": 2.13,
+      "ce": 30.263333333333332,
+      "lat": 16.34140827546517,
+      "off": 0.5693638028638027,
+      "d": 0.032286691086691084,
+      "ci": [
+       0.0030962148962148973,
+       0.06268986568986569
+      ]
+     },
+     {
+      "sys": "Backbone (ours)",
+      "f1": 0.51613542013542,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "tok": 1618.02,
+      "gen": 1.2866666666666666,
+      "ret": 0.0,
+      "ce": 13.33,
+      "lat": 5.845922308585917,
+      "off": 0.5124070929070929,
+      "d": null,
+      "ci": null
+     },
+     {
+      "sys": "Backbone + LER",
+      "f1": 0.6058311466311466,
+      "em": 0.5,
+      "ab": 0.19333333333333333,
+      "tok": 2474.3333333333335,
+      "gen": 1.7833333333333334,
+      "ret": 0.0,
+      "ce": 16.516666666666666,
+      "lat": 8.79625139802384,
+      "off": 0.5988805971805972,
+      "d": null,
+      "ci": null
+     }
+    ],
+    "Matched comparison per dataset: F1 (abstention rate)": [
+     {
+      "sys": "IRCoT (pool adaptation)",
+      "hotpotqa": [
+       0.720979686979687,
+       0.1
+      ],
+      "2wiki": [
+       0.6227489177489178,
+       0.23
+      ],
+      "musique": [
+       0.439033189033189,
+       0.32
+      ]
+     },
+     {
+      "sys": "Adaptive-RAG-style (zero-shot)",
+      "hotpotqa": [
+       0.6914558774558773,
+       0.15
+      ],
+      "2wiki": [
+       0.5998917748917748,
+       0.26
+      ],
+      "musique": [
+       0.42928571428571416,
+       0.35
+      ]
+     },
+     {
+      "sys": "Backbone (ours)",
+      "hotpotqa": [
+       0.6909796869796868,
+       0.1
+      ],
+      "2wiki": [
+       0.46989177489177486,
+       0.4
+      ],
+      "musique": [
+       0.38753479853479844,
+       0.41
+      ]
+     },
+     {
+      "sys": "Backbone + LER",
+      "hotpotqa": [
+       0.7243130203130203,
+       0.06
+      ],
+      "2wiki": [
+       0.6398917748917748,
+       0.23
+      ],
+      "musique": [
+       0.4532886446886446,
+       0.29
+      ]
+     }
+    ],
+    "Matched comparison costs per question": [
+     {
+      "sys": "IRCoT (pool adaptation)",
+      "pt": 2634.5233333333335,
+      "ct": 1955.0966666666666,
+      "tok": 4589.62,
+      "gen": 3.796666666666667,
+      "ret": 2.8033333333333332,
+      "ce": 39.06333333333333,
+      "lat": 17.16683927478269
+     },
+     {
+      "sys": "Adaptive-RAG-style (zero-shot)",
+      "pt": 2061.443333333333,
+      "ct": 1908.8666666666666,
+      "tok": 3970.31,
+      "gen": 3.8733333333333335,
+      "ret": 2.13,
+      "ce": 30.263333333333332,
+      "lat": 16.34140827546517
+     },
+     {
+      "sys": "Backbone (ours)",
+      "pt": 960.1466666666666,
+      "ct": 657.8733333333333,
+      "tok": 1618.02,
+      "gen": 1.2866666666666666,
+      "ret": 0.0,
+      "ce": 13.33,
+      "lat": 5.845922308585917
+     },
+     {
+      "sys": "Backbone + LER",
+      "pt": 1475.4166666666667,
+      "ct": 998.9166666666666,
+      "tok": 2474.3333333333335,
+      "gen": 1.7833333333333334,
+      "ret": 0.0,
+      "ce": 16.516666666666666,
+      "lat": 8.79625139802384
+     },
+     {
+      "sys": "repair step alone, per trigger (91 triggers)",
+      "pt": 1698.6923076923076,
+      "ct": 1124.3186813186812,
+      "tok": 2823.010989010989,
+      "gen": 1.6373626373626373,
+      "ret": 0.0,
+      "ce": 10.505494505494505,
+      "lat": 9.726359635509633
+     }
+    ]
+   },
+   "missing": []
+  },
+  "judge": {
+   "title": "Independent-model audit of admitted LER answers, cohort 1 (judge_c101)",
+   "replaces": [
+    "tab:judgematrix",
+    "tab:judgefn"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/judge/c101/scores_judge.json": "fcbaaeae7fb2a184563e25b6e331a06b0ca14b32cdf8672edf201db04f8a27b3"
+   },
+   "tables": {
+    "Benchmark category \u00d7 judge 'correct' verdict": [
+     {
+      "bench": "exact",
+      "yes": 145,
+      "no": 7,
+      "unclear": 0,
+      "total": 152
+     },
+     {
+      "bench": "partial",
+      "yes": 23,
+      "no": 2,
+      "unclear": 0,
+      "total": 25
+     },
+     {
+      "bench": "zero",
+      "yes": 9,
+      "no": 5,
+      "unclear": 1,
+      "total": 15
+     },
+     {
+      "bench": "total",
+      "yes": 177,
+      "no": 14,
+      "unclear": 1,
+      "total": 192
+     }
+    ],
+    "Zero-overlap answers judged correct": [
+     {
+      "dataset": "hotpotqa",
+      "example_id": "5a8318955542990548d0b177",
+      "question": "How many Grammy awards were won by an album named after the Joni Mitchell song from Love Actually?",
+      "answer": "2",
+      "gold_answers": [
+       "two Grammy awards"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence [1] states the album won two Grammy awards.",
+      "gold": "two Grammy awards"
+     },
+     {
+      "dataset": "hotpotqa",
+      "example_id": "5a88f9555542995153361214",
+      "question": "The Jeep Cherokee was originally sold as a variant of a Jeep model produced during what years?",
+      "answer": "1974 through 1983",
+      "gold_answers": [
+       "1963 to 1991"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence [3] explicitly states the SJ series Cherokee was produced 1974 through 1983.",
+      "gold": "1963 to 1991"
+     },
+     {
+      "dataset": "hotpotqa",
+      "example_id": "5a8c4c5f554299585d9e3651",
+      "question": "Luisa Miller is an opera with three acts, whereas Don Quichotte is an opera with how many acts?",
+      "answer": "5",
+      "gold_answers": [
+       "five"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence [2] explicitly states Don Quichotte is in five acts.",
+      "gold": "five"
+     },
+     {
+      "dataset": "hotpotqa",
+      "example_id": "5ab8c3c65542991b5579effd",
+      "question": "How many albums did the company who released Tift Merritt's debut album release for Tif Merritt?",
+      "answer": "2",
+      "gold_answers": [
+       "two"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence explicitly states two albums for Lost Highway Records.",
+      "gold": "two"
+     },
+     {
+      "dataset": "musique",
+      "example_id": "2hop__263638_69048",
+      "question": "Who is the Chief Judge of the Tebesa Nemine's birthplace?",
+      "answer": "Rosaline Patricia Irorefe Bozimo",
+      "gold_answers": [
+       "Honorable Justice Abiodun Smith"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence [5] states Bozimo was Chief Justice of Delta State, the birthplace.",
+      "gold": "Honorable Justice Abiodun Smith"
+     },
+     {
+      "dataset": "musique",
+      "example_id": "2hop__35137_22932",
+      "question": "Which interpretation of the work of the writer of The Canon of Medicine was taught more in Islamic schools?",
+      "answer": "Theological interpretation",
+      "gold_answers": [
+       "al-Razi",
+       "Razi"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence explicitly states theological interpretation predominated in madrasahs.",
+      "gold": "al-Razi / Razi"
+     },
+     {
+      "dataset": "musique",
+      "example_id": "3hop1__131783_131926_89261",
+      "question": "Where does the body of water by the city where The Minikahda Club empty into the Gulf of Mexico?",
+      "answer": "Gulf of Mexico",
+      "gold_answers": [
+       "the Mississippi River Delta",
+       "Mississippi River Delta"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence states the Mississippi River empties into the Gulf of Mexico.",
+      "gold": "the Mississippi River Delta / Mississippi River Delta"
+     },
+     {
+      "dataset": "musique",
+      "example_id": "3hop1__142044_538202_84283",
+      "question": "Who is the owner of the record label of the performer responsible for the album Just Got Started Lovin' You?",
+      "answer": "James Conkling",
+      "gold_answers": [
+       "Warner Music Group",
+       "Warner Music"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Evidence [5] states James Conkling founded Warner Bros. Records.",
+      "gold": "Warner Music Group / Warner Music"
+     },
+     {
+      "dataset": "musique",
+      "example_id": "3hop1__49236_89752_49923",
+      "question": "How many counties does the largest state in the region where the fictional Gilead in the Handmaid's Tale takes place have?",
+      "answer": "16",
+      "gold_answers": [
+       "sixteen"
+      ],
+      "judge_supported": "yes",
+      "judge_why": "Maine has 16 counties as stated in evidence [6].",
+      "gold": "sixteen"
+     }
+    ],
+    "Exact answers judged incorrect": [
+     {
+      "dataset": "musique",
+      "example_id": "2hop__130508_32379",
+      "question": "What is the oldest college in the state that contains Borough House Plantation?",
+      "answer": "College of Charles Towne",
+      "gold_answers": [
+       "College of Charles Towne",
+       "Charles Towne"
+      ],
+      "judge_supported": "no",
+      "judge_why": "The college does not contain the plantation."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "2hop__158010_58067",
+      "question": "Who was honoured with the highest award a citizen without military experience in India before becoming a president?",
+      "answer": "A.P.J. Abdul Kalam",
+      "gold_answers": [
+       "A.P.J. Abdul Kalam",
+       "A. P. J. Abdul Kalam",
+       "Abdul Kalam",
+       "Kalam",
+       "Avul Pakir Jainulabdeen Abdul Kalam"
+      ],
+      "judge_supported": "no",
+      "judge_why": "Evidence does not confirm no military experience."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "2hop__203437_152093",
+      "question": "What label was responsible for the performer of Live Life Loud?",
+      "answer": "Fair Trade Services",
+      "gold_answers": [
+       "Fair Trade Services"
+      ],
+      "judge_supported": "no",
+      "judge_why": "The album was released in 2009, but Fair Trade Services was signed in 2012."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "2hop__57638_72467",
+      "question": "What team picked the highest point average holder in NBA history in the NBA draft?",
+      "answer": "Seattle SuperSonics",
+      "gold_answers": [
+       "Seattle SuperSonics",
+       "Sonics"
+      ],
+      "judge_supported": "no",
+      "judge_why": "Chamberlain holds the record, not Durant."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "3hop1__139773_88110_77129",
+      "question": "What was the first OS to support the Hyper-V protocol, developed by the company that the letters MS stand for, in the network where The Rachel Maddow Show is found?",
+      "answer": "Windows 8",
+      "gold_answers": [
+       "Windows 8"
+      ],
+      "judge_supported": "no",
+      "judge_why": "Hyper-V was first supported in Windows Server 2008, not Windows 8."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "3hop2__326964_846_7713",
+      "question": "How long had the city where the Yongle Emperor greeted the Karmapa been the capitol city of Yaxing Coach's headquarters location?",
+      "answer": "about 400 years",
+      "gold_answers": [
+       "about 400 years"
+      ],
+      "judge_supported": "no",
+      "judge_why": "Nanjing is not Yaxing Coach's headquarters location."
+     },
+     {
+      "dataset": "musique",
+      "example_id": "4hop2__161602_474028_88460_21074",
+      "question": "Who runs the school system in the country on the natural boundary between the country that hosted the tournament and the country where A Don is from?",
+      "answer": "Ministry of Education",
+      "gold_answers": [
+       "the Ministry of Education"
+      ],
+      "judge_supported": "no",
+      "judge_why": "Evidence about Myanmar, not China."
+     }
+    ]
+   },
+   "missing": []
+  },
+  "ablations": {
+   "title": "Ablations on cohort 1 (ablations_c101)",
+   "replaces": [
+    "tab:ablation",
+    "tab:ablfull",
+    "tab:abldeltas",
+    "tab:historical-factorial"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/scores_arms.json": "862259407221b109a9ab2cedf0405696f5bf143de552a3e98e415a65044f6c1f",
+    "reports/ler_tkde_validation_v1/AV6/post_queue/four_arm_contrasts_v2.json": "243d20fb85b90b442b5278b40808cc897cc9e7bc84233846910591c17f6a9a97"
+   },
+   "tables": {
+    "All arms": [
+     {
+      "arm": "ORACLE: gold-prioritized k=2 (DIAGNOSTIC, reads gold)",
+      "answered": 238,
+      "exact": 183,
+      "partial": 34,
+      "zero": 21,
+      "tf1": 0.47114960259476263,
+      "tem": 0.4042089513400988,
+      "ce": 0.0,
+      "gen": 1.5454545454545454,
+      "lat": 9.600973458385713,
+      "zr": 0.08823529411764706,
+      "p2": 220,
+      "e2e": 0.6454834834608083,
+      "triggers": 473
+     },
+     {
+      "arm": "LER_k4: LER, k=4",
+      "answered": 212,
+      "exact": 169,
+      "partial": 27,
+      "zero": 16,
+      "tf1": 0.4452916658615332,
+      "tem": 0.37278818631277644,
+      "ce": 11.154334038054968,
+      "gen": 1.5792811839323466,
+      "lat": 9.782571806735803,
+      "zr": 0.07547169811320754,
+      "p2": 197,
+      "e2e": 0.6345705926479173,
+      "triggers": 473
+     },
+     {
+      "arm": "LER_k3: LER, k=3",
+      "answered": 201,
+      "exact": 161,
+      "partial": 26,
+      "zero": 14,
+      "tf1": 0.4274226214702405,
+      "tem": 0.3606232110330471,
+      "ce": 11.154334038054968,
+      "gen": 1.5898520084566596,
+      "lat": 9.771707510961571,
+      "zr": 0.06965174129353234,
+      "p2": 188,
+      "e2e": 0.6282461356234604,
+      "triggers": 473
+     },
+     {
+      "arm": "STAGES12: re-read E0 first, then LER k=2 if still unanswered",
+      "answered": 207,
+      "exact": 150,
+      "partial": 31,
+      "zero": 26,
+      "tf1": 0.4180241954246638,
+      "tem": 0.34065183450429354,
+      "ce": 9.883720930232558,
+      "gen": 3.3298097251585626,
+      "lat": 18.83791437323735,
+      "zr": 0.12560386473429952,
+      "p2": 181,
+      "e2e": 0.6233250900024148,
+      "triggers": 473
+     },
+     {
+      "arm": "LER_k2: LER, k=2 (reference)",
+      "answered": 194,
+      "exact": 150,
+      "partial": 29,
+      "zero": 15,
+      "tf1": 0.41468804311310165,
+      "tem": 0.3359354670830081,
+      "ce": 11.154334038054968,
+      "gen": 1.6236786469344608,
+      "lat": 9.78040473674666,
+      "zr": 0.07731958762886598,
+      "p2": 176,
+      "e2e": 0.6224478413251661,
+      "triggers": 473
+     },
+     {
+      "arm": "NORETRY: LER k=2, reader without retry",
+      "answered": 174,
+      "exact": 143,
+      "partial": 23,
+      "zero": 8,
+      "tf1": 0.387653455198342,
+      "tem": 0.3292349726775956,
+      "ce": 11.154334038054968,
+      "gen": 1.0,
+      "lat": 5.9214395793926675,
+      "zr": 0.04597701149425287,
+      "p2": 164,
+      "e2e": 0.6149740558513805,
+      "triggers": 473
+     },
+     {
+      "arm": "LER_k4_noretry: LER, k=4, reader without retry",
+      "answered": 189,
+      "exact": 149,
+      "partial": 25,
+      "zero": 15,
+      "tf1": 0.3859253664483953,
+      "tem": 0.3165495706479313,
+      "ce": 11.154334038054968,
+      "gen": 1.0,
+      "lat": 6.060931584033839,
+      "zr": 0.07936507936507936,
+      "p2": 176,
+      "e2e": 0.6204433236206484,
+      "triggers": 473
+     },
+     {
+      "arm": "LINK_ONLY: link first, then pool order; no cross-encoder",
+      "answered": 178,
+      "exact": 136,
+      "partial": 27,
+      "zero": 15,
+      "tf1": 0.37792514753873063,
+      "tem": 0.3149557637262555,
+      "ce": 0.0,
+      "gen": 1.657505285412262,
+      "lat": 9.924185220756613,
+      "zr": 0.08426966292134831,
+      "p2": 165,
+      "e2e": 0.6122845934619182,
+      "triggers": 473
+     },
+     {
+      "arm": "Q_LINK: link first, then question-only CE order",
+      "answered": 178,
+      "exact": 142,
+      "partial": 21,
+      "zero": 15,
+      "tf1": 0.37450334165790844,
+      "tem": 0.31804579755399426,
+      "ce": 0.0,
+      "gen": 1.6405919661733614,
+      "lat": 9.882905959978652,
+      "zr": 0.08426966292134831,
+      "p2": 157,
+      "e2e": 0.6138925299698547,
+      "triggers": 473
+     },
+     {
+      "arm": "COND_NOLINK: conditioned CE order, no link prior",
+      "answered": 162,
+      "exact": 120,
+      "partial": 25,
+      "zero": 17,
+      "tf1": 0.35359040733748,
+      "tem": 0.28916211293260474,
+      "ce": 11.154334038054968,
+      "gen": 1.6786469344608879,
+      "lat": 10.180016163848814,
+      "zr": 0.10493827160493827,
+      "p2": 148,
+      "e2e": 0.600284349261674,
+      "triggers": 473
+     },
+     {
+      "arm": "K_ADAPTIVE: LER with k from the historical requirement-counting rule (1..4)",
+      "answered": 151,
+      "exact": 114,
+      "partial": 22,
+      "zero": 15,
+      "tf1": 0.33393348815870283,
+      "tem": 0.2795016913869373,
+      "ce": 11.154334038054968,
+      "gen": 1.6997885835095137,
+      "lat": 10.126211277551823,
+      "zr": 0.09933774834437085,
+      "p2": 135,
+      "e2e": 0.5951682357455604,
+      "triggers": 473
+     },
+     {
+      "arm": "LER_k1: LER, k=1",
+      "answered": 148,
+      "exact": 110,
+      "partial": 22,
+      "zero": 16,
+      "tf1": 0.31862375741181365,
+      "tem": 0.2629781420765027,
+      "ce": 11.154334038054968,
+      "gen": 1.7103594080338267,
+      "lat": 10.09954091326686,
+      "zr": 0.10810810810810811,
+      "p2": 128,
+      "e2e": 0.593019103396428,
+      "triggers": 473
+     },
+     {
+      "arm": "LEGACY: LER k=2 read by the prior reader (AnswerAgent)",
+      "answered": 177,
+      "exact": 127,
+      "partial": 29,
+      "zero": 21,
+      "tf1": 0.30842657537622403,
+      "tem": 0.26044106167056985,
+      "ce": 11.154334038054968,
+      "gen": 1.657505285412262,
+      "lat": 8.625211632521095,
+      "zr": 0.11864406779661017,
+      "p2": 0,
+      "e2e": 0.6061883378656625,
+      "triggers": 473
+     },
+     {
+      "arm": "Q_NOLINK: plain reranker (question-only CE order)",
+      "answered": 131,
+      "exact": 97,
+      "partial": 18,
+      "zero": 16,
+      "tf1": 0.275087150828759,
+      "tem": 0.2232630757220921,
+      "ce": 0.0,
+      "gen": 1.73784355179704,
+      "lat": 10.440013509080302,
+      "zr": 0.12213740458015267,
+      "p2": 117,
+      "e2e": 0.5822298556071803,
+      "triggers": 473
+     },
+     {
+      "arm": "VERIFY: LER k=2 plus a yes/no verification call",
+      "answered": 91,
+      "exact": 69,
+      "partial": 17,
+      "zero": 5,
+      "tf1": 0.21968413991247718,
+      "tem": 0.1736599011189175,
+      "ce": 11.154334038054968,
+      "gen": 2.0274841437632136,
+      "lat": 10.98430637037677,
+      "zr": 0.054945054945054944,
+      "p2": 85,
+      "e2e": 0.5636446667219914,
+      "triggers": 473
+     },
+     {
+      "arm": "RANDOM: seeded random k=2",
+      "answered": 95,
+      "exact": 60,
+      "partial": 14,
+      "zero": 21,
+      "tf1": 0.20623072824477975,
+      "tem": 0.16074681238615665,
+      "ce": 0.0,
+      "gen": 1.8181818181818181,
+      "lat": 10.702543206268777,
+      "zr": 0.22105263157894736,
+      "p2": 80,
+      "e2e": 0.5568374517147764,
+      "triggers": 473
+     },
+     {
+      "arm": "STAGE1: re-read E0 only (no evidence added)",
+      "answered": 59,
+      "exact": 32,
+      "partial": 13,
+      "zero": 14,
+      "tf1": 0.12989960100615838,
+      "tem": 0.09722222222222221,
+      "ce": 0.0,
+      "gen": 1.8752642706131077,
+      "lat": 10.298457495584675,
+      "zr": 0.23728813559322035,
+      "p2": 53,
+      "e2e": 0.5369928185701434,
+      "triggers": 473
+     }
+    ],
+    "LER k=2 minus each arm (trigger F1)": [
+     {
+      "arm": "STAGE1: re-read E0 only (no evidence added)",
+      "d": 0.28478844210694326,
+      "ci": [
+       0.23741555738042852,
+       0.3320356014442665
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "RANDOM: seeded random k=2",
+      "d": 0.20845731486832186,
+      "ci": [
+       0.160480473858694,
+       0.25763912122225935
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "VERIFY: LER k=2 plus a yes/no verification call",
+      "d": 0.19500390320062452,
+      "ci": [
+       0.15463179807442104,
+       0.23654046317980745
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "Q_NOLINK: plain reranker (question-only CE order)",
+      "d": 0.13960089228434272,
+      "ci": [
+       0.09744632553961202,
+       0.18283367361236214
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "LEGACY: LER k=2 read by the prior reader (AnswerAgent)",
+      "d": 0.10626146773687756,
+      "ci": [
+       0.06569136692087509,
+       0.14768727022825384
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "LER_k1: LER, k=1",
+      "d": 0.09606428570128804,
+      "ci": [
+       0.06244377532433739,
+       0.13118410668176475
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "K_ADAPTIVE: LER with k from the historical requirement-counting rule (1..4)",
+      "d": 0.08075455495439882,
+      "ci": [
+       0.04969208083962182,
+       0.11291042276600433
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "COND_NOLINK: conditioned CE order, no link prior",
+      "d": 0.061097635775621724,
+      "ci": [
+       0.03113778298204527,
+       0.0917935206869633
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "Q_LINK: link first, then question-only CE order",
+      "d": 0.04018470145519326,
+      "ci": [
+       0.00863583138173302,
+       0.07408925318761385
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "LINK_ONLY: link first, then pool order; no cross-encoder",
+      "d": 0.036762895574370985,
+      "ci": [
+       -0.0016154863149398697,
+       0.07576651237853423
+      ],
+      "sig": "includes 0"
+     },
+     {
+      "arm": "LER_k4_noretry: LER, k=4, reader without retry",
+      "d": 0.02876267666470633,
+      "ci": [
+       0.0005505903729947463,
+       0.05864436218651675
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "NORETRY: LER k=2, reader without retry",
+      "d": 0.027034587914759656,
+      "ci": [
+       0.0019712054938440583,
+       0.05294691647150663
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "STAGES12: re-read E0 first, then LER k=2 if still unanswered",
+      "d": -0.003336152311562148,
+      "ci": [
+       -0.029444227599965307,
+       0.02263097406540029
+      ],
+      "sig": "includes 0"
+     },
+     {
+      "arm": "LER_k3: LER, k=3",
+      "d": -0.012734578357138857,
+      "ci": [
+       -0.044429426357607466,
+       0.019902322790691252
+      ],
+      "sig": "includes 0"
+     },
+     {
+      "arm": "LER_k4: LER, k=4",
+      "d": -0.030603622748431494,
+      "ci": [
+       -0.059171437245207736,
+       -0.002272530141382604
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "arm": "ORACLE: gold-prioritized k=2 (DIAGNOSTIC, reads gold)",
+      "d": -0.05646155948166096,
+      "ci": [
+       -0.0908077325427052,
+       -0.02299233694140017
+      ],
+      "sig": "excludes 0"
+     }
+    ],
+    "Ranking-signal contrasts (trigger F1)": [
+     {
+      "name": "link alone (Q_LINK - Q_NOLINK)",
+      "d": 0.09941619082914947,
+      "ci": [
+       0.06476989702985018,
+       0.1346040983043325
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "name": "conditioning alone (COND_NOLINK - Q_NOLINK)",
+      "d": 0.07850325650872099,
+      "ci": [
+       0.03302758261774655,
+       0.12517364238675716
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "name": "conditioning given link (LER_k2 - Q_LINK)",
+      "d": 0.04018470145519326,
+      "ci": [
+       0.00863583138173302,
+       0.07408925318761385
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "name": "link given conditioning (LER_k2 - COND_NOLINK)",
+      "d": 0.061097635775621724,
+      "ci": [
+       0.03113778298204527,
+       0.0917935206869633
+      ],
+      "sig": "excludes 0"
+     },
+     {
+      "name": "both (LER_k2 - Q_NOLINK)",
+      "d": 0.13960089228434272,
+      "ci": [
+       0.09744632553961202,
+       0.18283367361236214
+      ],
+      "sig": "excludes 0"
+     }
+    ]
+   },
+   "missing": []
+  },
+  "context": {
+   "title": "Context-ceiling and cost study on the 300-question set (ctx_*, ler_on_*)",
+   "replaces": [
+    "tab:e1",
+    "tab:window",
+    "tab:constraints",
+    "tab:position",
+    "tab:ksweepclean",
+    "tab:aggregate"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top2_shipped/scores_uniform.json": "f74cee225db1a0efcdbd66fcf97748064067326ab2887e7383b56dbe5c10c352",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top4_shipped/scores_uniform.json": "9490ce9442db068ce70be5051d7d89b72116daf44739b538567382d0bbfac92b",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top6_shipped/scores_uniform.json": "461bac423fda086c7cef75c28eef3e9a133877175ad61a28c27a18d56532908a",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top8_shipped/scores_uniform.json": "2674a51326bc6315ce87fa4bf12f662ab1587d9c79f8d7c325982e310e22038e",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top10_shipped/scores_uniform.json": "54d219d98156938f364149f554bbc2350055e6a0f306242d81b3d6a151f8c1cf",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_shipped/scores_uniform.json": "02c67c1a758cfe29bd486934c78eb2da5f78db545c7fa7f570a78bb0c8af5f29",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top4_ctx4096/scores_uniform.json": "e56e4309537e289c51d0013e912db0d59758c867480294a0d9e24245c7dd084b",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top4_ctx131072/scores_uniform.json": "1216cb344de501e9d2d85359433e2e191260c6f5e74784a07afe1bc89b9f927f",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25/scores_uniform.json": "d7cd38f627a3246c09f81c6eeaeec64db16ffc75d569f0dce5f51ffe01cecaa3",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_nofilter/scores_uniform.json": "c6bbe9743e6c50d96cc42e1890583f8984203836fec8b4198728952fcb90b48e",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_spans200/scores_uniform.json": "51a506d8a9c5c635718173671075816e6d6069de84c9a5b494805f919b887745",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_simpleprompt/scores_uniform.json": "1eaf8f70753143bb0f6d5bb799155485c5b294b6c921d8cbe6864e3af74d77a1",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_unconstrained/scores_uniform.json": "1c9ed8dec257e644d9f7648a9fbd9202692f55f76f174ffc0e362348adaf42fb",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_gold_first/scores_uniform.json": "24ca62ec970ce034994290bf1f9e8b8434b96479e5033f826c92d7e4c4819fdc",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_gold_last/scores_uniform.json": "d21c51add3f2578bea9a66d550fb497788ee2b7640ed94edbe2ab3750d98168d",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_random/scores_uniform.json": "2ac30c3d768e6655616a8b8ba9012645b8b634ed69faaa979d2c6fcd6cc7c6f4",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top10_cap25/scores_uniform.json": "3e63266addd3349472b7e6bff77746b03042190523398c793a3a6e574dcb4f5e",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top4_unconstrained/scores_uniform.json": "40e8bf5ce8485457ad94d712817ff2dd4de34e8168e23b6d030fa945e1759af3",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top8_unconstrained/scores_uniform.json": "5e1169f1fe305d581043f4a49b665bb286d45570dad4525977c51c53f290b8de",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top16_unconstrained/scores_uniform.json": "3b563365c0fba7645121410bfabadbe97b38d2a741aff776889e8084748ab820",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_shipped/scores_compose_LER_k2.json": "042e8f0e84335c8783a0b96c7f0e859b093ad78006ead3f59a71a2e7005f9522",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_shipped/scores_compose_LER_k4.json": "a78491969ea0d33ac1435f64744a22a4ca76243d8fed886bde95f43eadc75911",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_unconstrained/scores_compose_LER_k2.json": "76d3432b46efd9dca5c651e7541ad5b9c5ce3a970a392028eaee99e0f1b619a5",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_unconstrained/scores_compose_LER_k4.json": "2c944bbd3d40db7d9263fe1028d29d225b556f333adb30e15ff50f296cf70dc9",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top6_shipped/backbone.jsonl": "fc3a0d3a3b0ba7585b46cd81fe854b5c9153681ab5a60e9896beb93e6dd1fd66",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top4_unconstrained/backbone.jsonl": "54b1281ccee666bccdc84012b44011e9c3c00575ce757717cb8179b9c9e5b9f4",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top8_shipped/backbone.jsonl": "9f10f9e62795839bb905cf00a5df2981a90f5bbd82e4b6026087e508ed706760",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top10_shipped/backbone.jsonl": "c13240d8dbe84f40ed12c755d1587f8504aa7ba8e096013011c74e41df3ab330",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25/backbone.jsonl": "890dfb3c32731f626b20eab7f077ff07266043d0f6f97c64a1eaa7cf68b2d2bc",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_nofilter/backbone.jsonl": "27a595d44175a3ff2487ca6049183609384d5d74e88c1a0be5578ff755d8460d",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_spans200/backbone.jsonl": "4bd77fd421b5867945de7c4f2e25bf95658db30d86becf319e71897bd6adab45",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_simpleprompt/backbone.jsonl": "a826ff34b06acfa67cf4b10a6627d94efb87afb0d42c5219152e9dea6f74dd75",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_unconstrained/backbone.jsonl": "e9db680d18720c4fe0bf7dc5925ae4e6935f3111582cf3a3fc928dd862ffdd69",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/all_cap25_random/backbone.jsonl": "21580d80966d5873759339220e600c4f972c15199b9aeb070e72893710ab8c02",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top10_cap25/backbone.jsonl": "e9018ce6b3b59254a24785dddc176d33d3f5096b7f2b97dbf4d976d49439f312",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top8_unconstrained/backbone.jsonl": "5bfd98441e6f61b4b1086aafd58bffb58cf8a6f2537087ddf1fd881d5d48058e",
+    "reports/ler_tkde_validation_v1/FULL_V2/context/top16_unconstrained/backbone.jsonl": "478a3225a68774bad70d31506fc42ac1a53ed96f83d359953ebc13768d5eaf0d"
+   },
+   "tables": {
+    "All uniform runs": [
+     {
+      "run": "top2_shipped",
+      "desc": "CE top-2, reader as shipped",
+      "f1": 0.4101108521108521,
+      "em": 0.3466666666666667,
+      "ab": 0.43666666666666665,
+      "pt": 674.98,
+      "tok": 1285.73,
+      "gen": 1.43,
+      "ce": 13.33,
+      "lat": 5.2806107131826385,
+      "maxp": 1068,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.4088478188478188,
+      "exact": 104,
+      "T": 385719,
+      "G": 429,
+      "CE": 3999,
+      "L": 1584.1832139547914,
+      "n": 300
+     },
+     {
+      "run": "top4_shipped",
+      "desc": "CE top-4, reader as shipped (the backbone)",
+      "f1": 0.5162941502941503,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "pt": 960.1466666666666,
+      "tok": 1618.0466666666666,
+      "gen": 1.2866666666666666,
+      "ce": 13.33,
+      "lat": 5.73979457391426,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5125658230658231,
+      "exact": 126,
+      "T": 485414,
+      "G": 386,
+      "CE": 3999,
+      "L": 1721.938372174278,
+      "n": 300
+     },
+     {
+      "run": "top6_shipped",
+      "desc": "CE top-6, reader as shipped",
+      "f1": 0.5515109335109335,
+      "em": 0.4733333333333334,
+      "ab": 0.2833333333333333,
+      "pt": 1264.81,
+      "tok": 1965.4666666666667,
+      "gen": 1.2666666666666666,
+      "ce": 13.33,
+      "lat": 6.182564276695873,
+      "maxp": 2174,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5503327228327227,
+      "exact": 142,
+      "T": 589640,
+      "G": 380,
+      "CE": 3999,
+      "L": 1854.7692830087617,
+      "n": 300
+     },
+     {
+      "run": "top8_shipped",
+      "desc": "CE top-8, reader as shipped",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.047130295420065,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.1390886260197,
+      "n": 300
+     },
+     {
+      "run": "top10_shipped",
+      "desc": "CE top-10, reader as shipped (document cap 8)",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.049303473367666,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.7910420102999,
+      "n": 300
+     },
+     {
+      "run": "all_shipped",
+      "desc": "whole pool, pool order, no CE, reader as shipped (document cap 8)",
+      "f1": 0.3602128982128981,
+      "em": 0.29333333333333333,
+      "ab": 0.4766666666666667,
+      "pt": 1722.49,
+      "tok": 2656.29,
+      "gen": 1.47,
+      "ce": 0.0,
+      "lat": 8.082481242685269,
+      "maxp": 2248,
+      "ovf": 1,
+      "nonstop": 1,
+      "err": 0,
+      "off": 0.35674838124838115,
+      "exact": 88,
+      "T": 796887,
+      "G": 441,
+      "CE": 0,
+      "L": 2424.7443728055805,
+      "n": 300
+     },
+     {
+      "run": "top4_ctx4096",
+      "desc": "CE top-4, as shipped, served window 4,096",
+      "f1": 0.515110186110186,
+      "em": 0.42333333333333334,
+      "ab": 0.29333333333333333,
+      "pt": 955.26,
+      "tok": 1609.13,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.748440311647331,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5116149591149591,
+      "exact": 127,
+      "T": 482739,
+      "G": 385,
+      "CE": 3999,
+      "L": 1724.5320934941992,
+      "n": 300
+     },
+     {
+      "run": "top4_ctx131072",
+      "desc": "CE top-4, as shipped, served window 131,072",
+      "f1": 0.5136318126318126,
+      "em": 0.4266666666666667,
+      "ab": 0.2966666666666667,
+      "pt": 956.8533333333334,
+      "tok": 1618.25,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.806904021020358,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5100860805860805,
+      "exact": 128,
+      "T": 485475,
+      "G": 385,
+      "CE": 3999,
+      "L": 1742.0712063061073,
+      "n": 300
+     },
+     {
+      "run": "all_cap25",
+      "desc": "whole pool, pool order, document cap 25",
+      "f1": 0.6093392533392533,
+      "em": 0.5133333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 2146.1766666666667,
+      "tok": 2909.95,
+      "gen": 1.18,
+      "ce": 0.0,
+      "lat": 6.7536631745720905,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6077989232989233,
+      "exact": 154,
+      "T": 872985,
+      "G": 354,
+      "CE": 0,
+      "L": 2026.098952371627,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_nofilter",
+      "desc": "whole pool, cap 25, no sentence filter",
+      "f1": 0.5995000971250971,
+      "em": 0.5166666666666666,
+      "ab": 0.21333333333333335,
+      "pt": 2284.4266666666667,
+      "tok": 3068.266666666667,
+      "gen": 1.1933333333333334,
+      "ce": 0.0,
+      "lat": 6.9436691750089325,
+      "maxp": 4943,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.597714945335635,
+      "exact": 155,
+      "T": 920480,
+      "G": 358,
+      "CE": 0,
+      "L": 2083.10075250268,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_spans200",
+      "desc": "whole pool, cap 25, candidate spans 200",
+      "f1": 0.6094188464791913,
+      "em": 0.49666666666666676,
+      "ab": 0.17333333333333334,
+      "pt": 2444.3233333333333,
+      "tok": 3220.92,
+      "gen": 1.1733333333333333,
+      "ce": 0.0,
+      "lat": 6.900681657974298,
+      "maxp": 5512,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6084523870127319,
+      "exact": 149,
+      "T": 966276,
+      "G": 352,
+      "CE": 0,
+      "L": 2070.2044973922893,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_simpleprompt",
+      "desc": "whole pool, cap 25, simple prompt (no span list)",
+      "f1": 0.6013853183853183,
+      "em": 0.5166666666666666,
+      "ab": 0.22,
+      "pt": 2178.8,
+      "tok": 2854.84,
+      "gen": 1.2,
+      "ce": 0.0,
+      "lat": 6.030824952799206,
+      "maxp": 4785,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6006053391053391,
+      "exact": 155,
+      "T": 856452,
+      "G": 360,
+      "CE": 0,
+      "L": 1809.2474858397618,
+      "n": 300
+     },
+     {
+      "run": "all_unconstrained",
+      "desc": "whole pool, pool order, reader unconstrained",
+      "f1": 0.6267279910383358,
+      "em": 0.54,
+      "ab": 0.18,
+      "pt": 2528.66,
+      "tok": 3224.2066666666665,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.258958787191659,
+      "maxp": 5506,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6257615315718764,
+      "exact": 162,
+      "T": 967262,
+      "G": 353,
+      "CE": 0,
+      "L": 1877.6876361574978,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_gold_first",
+      "desc": "whole pool, cap 25, gold passages first (DIAGNOSTIC, reads gold)",
+      "f1": 0.6068572223098537,
+      "em": 0.5133333333333333,
+      "ab": 0.2,
+      "pt": 2131.0866666666666,
+      "tok": 2850.6233333333334,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.384037440437823,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6043827153353468,
+      "exact": 154,
+      "T": 855187,
+      "G": 353,
+      "CE": 0,
+      "L": 1915.211232131347,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_gold_last",
+      "desc": "whole pool, cap 25, gold passages last (DIAGNOSTIC, reads gold)",
+      "f1": 0.599417425167425,
+      "em": 0.51,
+      "ab": 0.2,
+      "pt": 2142.4466666666667,
+      "tok": 2910.79,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.783261916305249,
+      "maxp": 4789,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.599298026048026,
+      "exact": 153,
+      "T": 873237,
+      "G": 353,
+      "CE": 0,
+      "L": 2034.9785748915747,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_random",
+      "desc": "whole pool, cap 25, seeded random order",
+      "f1": 0.598550616050616,
+      "em": 0.5066666666666667,
+      "ab": 0.20666666666666667,
+      "pt": 2148.8033333333333,
+      "tok": 2914.39,
+      "gen": 1.1866666666666668,
+      "ce": 0.0,
+      "lat": 6.739419113742188,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5967246642246642,
+      "exact": 152,
+      "T": 874317,
+      "G": 356,
+      "CE": 0,
+      "L": 2021.8257341226563,
+      "n": 300
+     },
+     {
+      "run": "top10_cap25",
+      "desc": "CE top-10, document cap 25",
+      "f1": 0.5827027324527324,
+      "em": 0.5,
+      "ab": 0.21,
+      "pt": 1696.66,
+      "tok": 2400.326666666667,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.325539395650849,
+      "maxp": 2725,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5824347781847782,
+      "exact": 150,
+      "T": 720098,
+      "G": 358,
+      "CE": 3999,
+      "L": 1897.6618186952546,
+      "n": 300
+     },
+     {
+      "run": "top4_unconstrained",
+      "desc": "CE top-4, reader unconstrained (marginal-cost reference)",
+      "f1": 0.5115422318422317,
+      "em": 0.43,
+      "ab": 0.30666666666666664,
+      "pt": 1082.23,
+      "tok": 1698.49,
+      "gen": 1.31,
+      "ce": 13.33,
+      "lat": 5.457037752127896,
+      "maxp": 3161,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5095792688792687,
+      "exact": 129,
+      "T": 509547,
+      "G": 393,
+      "CE": 3999,
+      "L": 1637.1113256383687,
+      "n": 300
+     },
+     {
+      "run": "top8_unconstrained",
+      "desc": "CE top-8, reader unconstrained",
+      "f1": 0.6216482891310477,
+      "em": 0.5333333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 1760.0766666666666,
+      "tok": 2406.46,
+      "gen": 1.2233333333333334,
+      "ce": 13.33,
+      "lat": 5.844540787053605,
+      "maxp": 4269,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6178943208770795,
+      "exact": 160,
+      "T": 721938,
+      "G": 367,
+      "CE": 3999,
+      "L": 1753.3622361160815,
+      "n": 300
+     },
+     {
+      "run": "top16_unconstrained",
+      "desc": "CE top-16, reader unconstrained",
+      "f1": 0.6267258297258298,
+      "em": 0.5399999999999999,
+      "ab": 0.18333333333333332,
+      "pt": 2381.9466666666667,
+      "tok": 3029.1766666666667,
+      "gen": 1.1833333333333333,
+      "ce": 13.33,
+      "lat": 5.983267407047872,
+      "maxp": 4949,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6241560846560846,
+      "exact": 162,
+      "T": 908753,
+      "G": 355,
+      "CE": 3999,
+      "L": 1794.9802221143618,
+      "n": 300
+     }
+    ],
+    "LER on the K=4 backbones": [
+     {
+      "run": "ler_on_top4_shipped + LER_k2",
+      "desc": "LER k=2 on the CE top-4 backbone, reader shipped",
+      "f1": 0.603936186418945,
+      "em": 0.5,
+      "ab": 0.19,
+      "pt": 1470.2433333333333,
+      "tok": 2466.943333333333,
+      "gen": 1.78,
+      "ce": 16.516666666666666,
+      "lat": 8.620442839547371,
+      "off": 0.5992078591906177,
+      "d": 0.08764203612479475,
+      "ci": [
+       0.05806349206349206,
+       0.11913409961685822
+      ],
+      "exact": 150,
+      "T": 740083,
+      "G": 534,
+      "CE": 4955,
+      "L": 2586.1328518642113,
+      "n": 300,
+      "marg": 10977.904761904761,
+      "same": true
+     },
+     {
+      "run": "ler_on_top4_shipped + LER_k4",
+      "desc": "LER k=4 on the CE top-4 backbone, reader shipped",
+      "f1": 0.6221354201354201,
+      "em": 0.52,
+      "ab": 0.17666666666666667,
+      "pt": 1530.1733333333334,
+      "tok": 2516.89,
+      "gen": 1.7566666666666666,
+      "ce": 16.516666666666666,
+      "lat": 8.55621266151468,
+      "off": 0.6174070929070928,
+      "d": 0.10584126984126985,
+      "ci": [
+       0.07295238095238095,
+       0.13984126984126985
+      ],
+      "exact": 156,
+      "T": 755067,
+      "G": 527,
+      "CE": 4955,
+      "L": 2566.863798454404,
+      "n": 300,
+      "marg": 9093.333333333334,
+      "same": true
+     },
+     {
+      "run": "ler_on_top4_unconstrained + LER_k2",
+      "desc": "LER k=2 on the CE top-4 backbone, reader unconstrained",
+      "f1": 0.6118279461279461,
+      "em": 0.5233333333333333,
+      "ab": 0.19,
+      "pt": 1604.0633333333333,
+      "tok": 2560.46,
+      "gen": 1.8133333333333332,
+      "ce": 16.60333333333333,
+      "lat": 8.347019492185986,
+      "off": 0.6088649831649832,
+      "d": 0.1002857142857143,
+      "ci": [
+       0.06873015873015874,
+       0.13428571428571429
+      ],
+      "exact": 157,
+      "T": 768138,
+      "G": 544,
+      "CE": 4981,
+      "L": 2504.1058476557955,
+      "n": 300,
+      "marg": 9235.392857142857,
+      "same": true
+     },
+     {
+      "run": "ler_on_top4_unconstrained + LER_k4",
+      "desc": "LER k=4 on the CE top-4 backbone, reader unconstrained",
+      "f1": 0.6219289562289562,
+      "em": 0.5333333333333333,
+      "ab": 0.17333333333333334,
+      "pt": 1669.3433333333332,
+      "tok": 2629.81,
+      "gen": 1.7933333333333332,
+      "ce": 16.60333333333333,
+      "lat": 8.405121080341438,
+      "off": 0.6184556264398369,
+      "d": 0.11038672438672441,
+      "ci": [
+       0.07689466089466089,
+       0.1457835497835498
+      ],
+      "exact": 160,
+      "T": 788943,
+      "G": 538,
+      "CE": 4981,
+      "L": 2521.5363241024315,
+      "n": 300,
+      "marg": 9012.774193548386,
+      "same": true
+     }
+    ],
+    "Uniform budget, reader as shipped (tab:e1 view)": [
+     {
+      "run": "all_shipped",
+      "desc": "whole pool, pool order, no CE, reader as shipped (document cap 8)",
+      "f1": 0.3602128982128981,
+      "em": 0.29333333333333333,
+      "ab": 0.4766666666666667,
+      "pt": 1722.49,
+      "tok": 2656.29,
+      "gen": 1.47,
+      "ce": 0.0,
+      "lat": 8.082481242685269,
+      "maxp": 2248,
+      "ovf": 1,
+      "nonstop": 1,
+      "err": 0,
+      "off": 0.35674838124838115,
+      "exact": 88,
+      "T": 796887,
+      "G": 441,
+      "CE": 0,
+      "L": 2424.7443728055805,
+      "n": 300
+     },
+     {
+      "run": "top2_shipped",
+      "desc": "CE top-2, reader as shipped",
+      "f1": 0.4101108521108521,
+      "em": 0.3466666666666667,
+      "ab": 0.43666666666666665,
+      "pt": 674.98,
+      "tok": 1285.73,
+      "gen": 1.43,
+      "ce": 13.33,
+      "lat": 5.2806107131826385,
+      "maxp": 1068,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.4088478188478188,
+      "exact": 104,
+      "T": 385719,
+      "G": 429,
+      "CE": 3999,
+      "L": 1584.1832139547914,
+      "n": 300
+     },
+     {
+      "run": "top4_shipped",
+      "desc": "CE top-4, reader as shipped (the backbone)",
+      "f1": 0.5162941502941503,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "pt": 960.1466666666666,
+      "tok": 1618.0466666666666,
+      "gen": 1.2866666666666666,
+      "ce": 13.33,
+      "lat": 5.73979457391426,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5125658230658231,
+      "exact": 126,
+      "T": 485414,
+      "G": 386,
+      "CE": 3999,
+      "L": 1721.938372174278,
+      "n": 300
+     },
+     {
+      "run": "top6_shipped",
+      "desc": "CE top-6, reader as shipped",
+      "f1": 0.5515109335109335,
+      "em": 0.4733333333333334,
+      "ab": 0.2833333333333333,
+      "pt": 1264.81,
+      "tok": 1965.4666666666667,
+      "gen": 1.2666666666666666,
+      "ce": 13.33,
+      "lat": 6.182564276695873,
+      "maxp": 2174,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5503327228327227,
+      "exact": 142,
+      "T": 589640,
+      "G": 380,
+      "CE": 3999,
+      "L": 1854.7692830087617,
+      "n": 300
+     },
+     {
+      "run": "top8_shipped",
+      "desc": "CE top-8, reader as shipped",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.047130295420065,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.1390886260197,
+      "n": 300
+     },
+     {
+      "run": "top10_shipped",
+      "desc": "CE top-10, reader as shipped (document cap 8)",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.049303473367666,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.7910420102999,
+      "n": 300
+     },
+     {
+      "run": "ler_on_top4_shipped + LER_k2",
+      "desc": "LER k=2 on the CE top-4 backbone, reader shipped",
+      "f1": 0.603936186418945,
+      "em": 0.5,
+      "ab": 0.19,
+      "pt": 1470.2433333333333,
+      "tok": 2466.943333333333,
+      "gen": 1.78,
+      "ce": 16.516666666666666,
+      "lat": 8.620442839547371,
+      "off": 0.5992078591906177,
+      "d": 0.08764203612479475,
+      "ci": [
+       0.05806349206349206,
+       0.11913409961685822
+      ],
+      "exact": 150,
+      "T": 740083,
+      "G": 534,
+      "CE": 4955,
+      "L": 2586.1328518642113,
+      "n": 300,
+      "marg": 10977.904761904761,
+      "same": true
+     },
+     {
+      "run": "ler_on_top4_shipped + LER_k4",
+      "desc": "LER k=4 on the CE top-4 backbone, reader shipped",
+      "f1": 0.6221354201354201,
+      "em": 0.52,
+      "ab": 0.17666666666666667,
+      "pt": 1530.1733333333334,
+      "tok": 2516.89,
+      "gen": 1.7566666666666666,
+      "ce": 16.516666666666666,
+      "lat": 8.55621266151468,
+      "off": 0.6174070929070928,
+      "d": 0.10584126984126985,
+      "ci": [
+       0.07295238095238095,
+       0.13984126984126985
+      ],
+      "exact": 156,
+      "T": 755067,
+      "G": 527,
+      "CE": 4955,
+      "L": 2566.863798454404,
+      "n": 300,
+      "marg": 9093.333333333334,
+      "same": true
+     }
+    ],
+    "Served window at K=4, as shipped (tab:window view)": [
+     {
+      "run": "top4_ctx4096",
+      "desc": "CE top-4, as shipped, served window 4,096",
+      "f1": 0.515110186110186,
+      "em": 0.42333333333333334,
+      "ab": 0.29333333333333333,
+      "pt": 955.26,
+      "tok": 1609.13,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.748440311647331,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5116149591149591,
+      "exact": 127,
+      "T": 482739,
+      "G": 385,
+      "CE": 3999,
+      "L": 1724.5320934941992,
+      "n": 300
+     },
+     {
+      "run": "top4_shipped",
+      "desc": "CE top-4, reader as shipped (the backbone)",
+      "f1": 0.5162941502941503,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "pt": 960.1466666666666,
+      "tok": 1618.0466666666666,
+      "gen": 1.2866666666666666,
+      "ce": 13.33,
+      "lat": 5.73979457391426,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5125658230658231,
+      "exact": 126,
+      "T": 485414,
+      "G": 386,
+      "CE": 3999,
+      "L": 1721.938372174278,
+      "n": 300
+     },
+     {
+      "run": "top4_ctx131072",
+      "desc": "CE top-4, as shipped, served window 131,072",
+      "f1": 0.5136318126318126,
+      "em": 0.4266666666666667,
+      "ab": 0.2966666666666667,
+      "pt": 956.8533333333334,
+      "tok": 1618.25,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.806904021020358,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5100860805860805,
+      "exact": 128,
+      "T": 485475,
+      "G": 385,
+      "CE": 3999,
+      "L": 1742.0712063061073,
+      "n": 300
+     }
+    ],
+    "Whole pool, constraints lifted one at a time (tab:constraints view)": [
+     {
+      "run": "all_shipped",
+      "desc": "whole pool, pool order, no CE, reader as shipped (document cap 8)",
+      "f1": 0.3602128982128981,
+      "em": 0.29333333333333333,
+      "ab": 0.4766666666666667,
+      "pt": 1722.49,
+      "tok": 2656.29,
+      "gen": 1.47,
+      "ce": 0.0,
+      "lat": 8.082481242685269,
+      "maxp": 2248,
+      "ovf": 1,
+      "nonstop": 1,
+      "err": 0,
+      "off": 0.35674838124838115,
+      "exact": 88,
+      "T": 796887,
+      "G": 441,
+      "CE": 0,
+      "L": 2424.7443728055805,
+      "n": 300
+     },
+     {
+      "run": "all_cap25",
+      "desc": "whole pool, pool order, document cap 25",
+      "f1": 0.6093392533392533,
+      "em": 0.5133333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 2146.1766666666667,
+      "tok": 2909.95,
+      "gen": 1.18,
+      "ce": 0.0,
+      "lat": 6.7536631745720905,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6077989232989233,
+      "exact": 154,
+      "T": 872985,
+      "G": 354,
+      "CE": 0,
+      "L": 2026.098952371627,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_nofilter",
+      "desc": "whole pool, cap 25, no sentence filter",
+      "f1": 0.5995000971250971,
+      "em": 0.5166666666666666,
+      "ab": 0.21333333333333335,
+      "pt": 2284.4266666666667,
+      "tok": 3068.266666666667,
+      "gen": 1.1933333333333334,
+      "ce": 0.0,
+      "lat": 6.9436691750089325,
+      "maxp": 4943,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.597714945335635,
+      "exact": 155,
+      "T": 920480,
+      "G": 358,
+      "CE": 0,
+      "L": 2083.10075250268,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_spans200",
+      "desc": "whole pool, cap 25, candidate spans 200",
+      "f1": 0.6094188464791913,
+      "em": 0.49666666666666676,
+      "ab": 0.17333333333333334,
+      "pt": 2444.3233333333333,
+      "tok": 3220.92,
+      "gen": 1.1733333333333333,
+      "ce": 0.0,
+      "lat": 6.900681657974298,
+      "maxp": 5512,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6084523870127319,
+      "exact": 149,
+      "T": 966276,
+      "G": 352,
+      "CE": 0,
+      "L": 2070.2044973922893,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_simpleprompt",
+      "desc": "whole pool, cap 25, simple prompt (no span list)",
+      "f1": 0.6013853183853183,
+      "em": 0.5166666666666666,
+      "ab": 0.22,
+      "pt": 2178.8,
+      "tok": 2854.84,
+      "gen": 1.2,
+      "ce": 0.0,
+      "lat": 6.030824952799206,
+      "maxp": 4785,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6006053391053391,
+      "exact": 155,
+      "T": 856452,
+      "G": 360,
+      "CE": 0,
+      "L": 1809.2474858397618,
+      "n": 300
+     },
+     {
+      "run": "all_unconstrained",
+      "desc": "whole pool, pool order, reader unconstrained",
+      "f1": 0.6267279910383358,
+      "em": 0.54,
+      "ab": 0.18,
+      "pt": 2528.66,
+      "tok": 3224.2066666666665,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.258958787191659,
+      "maxp": 5506,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6257615315718764,
+      "exact": 162,
+      "T": 967262,
+      "G": 353,
+      "CE": 0,
+      "L": 1877.6876361574978,
+      "n": 300
+     }
+    ],
+    "Position test, whole pool, cap 25 (tab:position view)": [
+     {
+      "run": "all_cap25",
+      "desc": "whole pool, pool order, document cap 25",
+      "f1": 0.6093392533392533,
+      "em": 0.5133333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 2146.1766666666667,
+      "tok": 2909.95,
+      "gen": 1.18,
+      "ce": 0.0,
+      "lat": 6.7536631745720905,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6077989232989233,
+      "exact": 154,
+      "T": 872985,
+      "G": 354,
+      "CE": 0,
+      "L": 2026.098952371627,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_gold_first",
+      "desc": "whole pool, cap 25, gold passages first (DIAGNOSTIC, reads gold)",
+      "f1": 0.6068572223098537,
+      "em": 0.5133333333333333,
+      "ab": 0.2,
+      "pt": 2131.0866666666666,
+      "tok": 2850.6233333333334,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.384037440437823,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6043827153353468,
+      "exact": 154,
+      "T": 855187,
+      "G": 353,
+      "CE": 0,
+      "L": 1915.211232131347,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_gold_last",
+      "desc": "whole pool, cap 25, gold passages last (DIAGNOSTIC, reads gold)",
+      "f1": 0.599417425167425,
+      "em": 0.51,
+      "ab": 0.2,
+      "pt": 2142.4466666666667,
+      "tok": 2910.79,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.783261916305249,
+      "maxp": 4789,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.599298026048026,
+      "exact": 153,
+      "T": 873237,
+      "G": 353,
+      "CE": 0,
+      "L": 2034.9785748915747,
+      "n": 300
+     },
+     {
+      "run": "all_cap25_random",
+      "desc": "whole pool, cap 25, seeded random order",
+      "f1": 0.598550616050616,
+      "em": 0.5066666666666667,
+      "ab": 0.20666666666666667,
+      "pt": 2148.8033333333333,
+      "tok": 2914.39,
+      "gen": 1.1866666666666668,
+      "ce": 0.0,
+      "lat": 6.739419113742188,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5967246642246642,
+      "exact": 152,
+      "T": 874317,
+      "G": 356,
+      "CE": 0,
+      "L": 2021.8257341226563,
+      "n": 300
+     }
+    ],
+    "Reranked K with the reader unconstrained (tab:ksweepclean view)": [
+     {
+      "run": "top4_unconstrained",
+      "desc": "CE top-4, reader unconstrained (marginal-cost reference)",
+      "f1": 0.5115422318422317,
+      "em": 0.43,
+      "ab": 0.30666666666666664,
+      "pt": 1082.23,
+      "tok": 1698.49,
+      "gen": 1.31,
+      "ce": 13.33,
+      "lat": 5.457037752127896,
+      "maxp": 3161,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5095792688792687,
+      "exact": 129,
+      "T": 509547,
+      "G": 393,
+      "CE": 3999,
+      "L": 1637.1113256383687,
+      "n": 300
+     },
+     {
+      "run": "top8_unconstrained",
+      "desc": "CE top-8, reader unconstrained",
+      "f1": 0.6216482891310477,
+      "em": 0.5333333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 1760.0766666666666,
+      "tok": 2406.46,
+      "gen": 1.2233333333333334,
+      "ce": 13.33,
+      "lat": 5.844540787053605,
+      "maxp": 4269,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6178943208770795,
+      "exact": 160,
+      "T": 721938,
+      "G": 367,
+      "CE": 3999,
+      "L": 1753.3622361160815,
+      "n": 300
+     },
+     {
+      "run": "top16_unconstrained",
+      "desc": "CE top-16, reader unconstrained",
+      "f1": 0.6267258297258298,
+      "em": 0.5399999999999999,
+      "ab": 0.18333333333333332,
+      "pt": 2381.9466666666667,
+      "tok": 3029.1766666666667,
+      "gen": 1.1833333333333333,
+      "ce": 13.33,
+      "lat": 5.983267407047872,
+      "maxp": 4949,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6241560846560846,
+      "exact": 162,
+      "T": 908753,
+      "G": 355,
+      "CE": 3999,
+      "L": 1794.9802221143618,
+      "n": 300
+     },
+     {
+      "run": "all_unconstrained",
+      "desc": "whole pool, pool order, reader unconstrained",
+      "f1": 0.6267279910383358,
+      "em": 0.54,
+      "ab": 0.18,
+      "pt": 2528.66,
+      "tok": 3224.2066666666665,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.258958787191659,
+      "maxp": 5506,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6257615315718764,
+      "exact": 162,
+      "T": 967262,
+      "G": 353,
+      "CE": 0,
+      "L": 1877.6876361574978,
+      "n": 300
+     },
+     {
+      "run": "top4_shipped",
+      "desc": "CE top-4, reader as shipped (the backbone)",
+      "f1": 0.5162941502941503,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "pt": 960.1466666666666,
+      "tok": 1618.0466666666666,
+      "gen": 1.2866666666666666,
+      "ce": 13.33,
+      "lat": 5.73979457391426,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5125658230658231,
+      "exact": 126,
+      "T": 485414,
+      "G": 386,
+      "CE": 3999,
+      "L": 1721.938372174278,
+      "n": 300
+     },
+     {
+      "run": "top8_shipped",
+      "desc": "CE top-8, reader as shipped",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.047130295420065,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.1390886260197,
+      "n": 300
+     },
+     {
+      "run": "top10_cap25",
+      "desc": "CE top-10, document cap 25",
+      "f1": 0.5827027324527324,
+      "em": 0.5,
+      "ab": 0.21,
+      "pt": 1696.66,
+      "tok": 2400.326666666667,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.325539395650849,
+      "maxp": 2725,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5824347781847782,
+      "exact": 150,
+      "T": 720098,
+      "G": 358,
+      "CE": 3999,
+      "L": 1897.6618186952546,
+      "n": 300
+     }
+    ],
+    "Policy totals on the same 300 questions (tab:aggregate view)": [
+     {
+      "run": "all_unconstrained",
+      "desc": "whole pool, pool order, reader unconstrained",
+      "f1": 0.6267279910383358,
+      "em": 0.54,
+      "ab": 0.18,
+      "pt": 2528.66,
+      "tok": 3224.2066666666665,
+      "gen": 1.1766666666666667,
+      "ce": 0.0,
+      "lat": 6.258958787191659,
+      "maxp": 5506,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6257615315718764,
+      "exact": 162,
+      "T": 967262,
+      "G": 353,
+      "CE": 0,
+      "L": 1877.6876361574978,
+      "n": 300,
+      "tpe": 5970.753086419753,
+      "mtpe": 13870.151515151516
+     },
+     {
+      "run": "top16_unconstrained",
+      "desc": "CE top-16, reader unconstrained",
+      "f1": 0.6267258297258298,
+      "em": 0.5399999999999999,
+      "ab": 0.18333333333333332,
+      "pt": 2381.9466666666667,
+      "tok": 3029.1766666666667,
+      "gen": 1.1833333333333333,
+      "ce": 13.33,
+      "lat": 5.983267407047872,
+      "maxp": 4949,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6241560846560846,
+      "exact": 162,
+      "T": 908753,
+      "G": 355,
+      "CE": 3999,
+      "L": 1794.9802221143618,
+      "n": 300,
+      "tpe": 5609.586419753086,
+      "mtpe": 12097.151515151516
+     },
+     {
+      "run": "ler_on_top4_shipped + LER_k4",
+      "desc": "LER k=4 on the CE top-4 backbone, reader shipped",
+      "f1": 0.6221354201354201,
+      "em": 0.52,
+      "ab": 0.17666666666666667,
+      "pt": 1530.1733333333334,
+      "tok": 2516.89,
+      "gen": 1.7566666666666666,
+      "ce": 16.516666666666666,
+      "lat": 8.55621266151468,
+      "off": 0.6174070929070928,
+      "d": 0.10584126984126985,
+      "ci": [
+       0.07295238095238095,
+       0.13984126984126985
+      ],
+      "exact": 156,
+      "T": 755067,
+      "G": 527,
+      "CE": 4955,
+      "L": 2566.863798454404,
+      "n": 300,
+      "marg": 9093.333333333334,
+      "same": true,
+      "tpe": 4840.173076923077,
+      "mtpe": 9093.333333333334
+     },
+     {
+      "run": "ler_on_top4_unconstrained + LER_k4",
+      "desc": "LER k=4 on the CE top-4 backbone, reader unconstrained",
+      "f1": 0.6219289562289562,
+      "em": 0.5333333333333333,
+      "ab": 0.17333333333333334,
+      "pt": 1669.3433333333332,
+      "tok": 2629.81,
+      "gen": 1.7933333333333332,
+      "ce": 16.60333333333333,
+      "lat": 8.405121080341438,
+      "off": 0.6184556264398369,
+      "d": 0.11038672438672441,
+      "ci": [
+       0.07689466089466089,
+       0.1457835497835498
+      ],
+      "exact": 160,
+      "T": 788943,
+      "G": 538,
+      "CE": 4981,
+      "L": 2521.5363241024315,
+      "n": 300,
+      "marg": 9012.774193548386,
+      "same": true,
+      "tpe": 4930.89375,
+      "mtpe": 9012.774193548386
+     },
+     {
+      "run": "top8_unconstrained",
+      "desc": "CE top-8, reader unconstrained",
+      "f1": 0.6216482891310477,
+      "em": 0.5333333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 1760.0766666666666,
+      "tok": 2406.46,
+      "gen": 1.2233333333333334,
+      "ce": 13.33,
+      "lat": 5.844540787053605,
+      "maxp": 4269,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6178943208770795,
+      "exact": 160,
+      "T": 721938,
+      "G": 367,
+      "CE": 3999,
+      "L": 1753.3622361160815,
+      "n": 300,
+      "tpe": 4512.1125,
+      "mtpe": 6851.322580645161
+     },
+     {
+      "run": "ler_on_top4_unconstrained + LER_k2",
+      "desc": "LER k=2 on the CE top-4 backbone, reader unconstrained",
+      "f1": 0.6118279461279461,
+      "em": 0.5233333333333333,
+      "ab": 0.19,
+      "pt": 1604.0633333333333,
+      "tok": 2560.46,
+      "gen": 1.8133333333333332,
+      "ce": 16.60333333333333,
+      "lat": 8.347019492185986,
+      "off": 0.6088649831649832,
+      "d": 0.1002857142857143,
+      "ci": [
+       0.06873015873015874,
+       0.13428571428571429
+      ],
+      "exact": 157,
+      "T": 768138,
+      "G": 544,
+      "CE": 4981,
+      "L": 2504.1058476557955,
+      "n": 300,
+      "marg": 9235.392857142857,
+      "same": true,
+      "tpe": 4892.598726114649,
+      "mtpe": 9235.392857142857
+     },
+     {
+      "run": "all_cap25_spans200",
+      "desc": "whole pool, cap 25, candidate spans 200",
+      "f1": 0.6094188464791913,
+      "em": 0.49666666666666676,
+      "ab": 0.17333333333333334,
+      "pt": 2444.3233333333333,
+      "tok": 3220.92,
+      "gen": 1.1733333333333333,
+      "ce": 0.0,
+      "lat": 6.900681657974298,
+      "maxp": 5512,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6084523870127319,
+      "exact": 149,
+      "T": 966276,
+      "G": 352,
+      "CE": 0,
+      "L": 2070.2044973922893,
+      "n": 300,
+      "tpe": 6485.073825503356,
+      "mtpe": 22836.45
+     },
+     {
+      "run": "all_cap25",
+      "desc": "whole pool, pool order, document cap 25",
+      "f1": 0.6093392533392533,
+      "em": 0.5133333333333333,
+      "ab": 0.20333333333333334,
+      "pt": 2146.1766666666667,
+      "tok": 2909.95,
+      "gen": 1.18,
+      "ce": 0.0,
+      "lat": 6.7536631745720905,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6077989232989233,
+      "exact": 154,
+      "T": 872985,
+      "G": 354,
+      "CE": 0,
+      "L": 2026.098952371627,
+      "n": 300,
+      "tpe": 5668.733766233766,
+      "mtpe": 14537.52
+     },
+     {
+      "run": "ler_on_top4_shipped + LER_k2",
+      "desc": "LER k=2 on the CE top-4 backbone, reader shipped",
+      "f1": 0.603936186418945,
+      "em": 0.5,
+      "ab": 0.19,
+      "pt": 1470.2433333333333,
+      "tok": 2466.943333333333,
+      "gen": 1.78,
+      "ce": 16.516666666666666,
+      "lat": 8.620442839547371,
+      "off": 0.5992078591906177,
+      "d": 0.08764203612479475,
+      "ci": [
+       0.05806349206349206,
+       0.11913409961685822
+      ],
+      "exact": 150,
+      "T": 740083,
+      "G": 534,
+      "CE": 4955,
+      "L": 2586.1328518642113,
+      "n": 300,
+      "marg": 10977.904761904761,
+      "same": true,
+      "tpe": 4933.886666666666,
+      "mtpe": 10977.904761904761
+     },
+     {
+      "run": "all_cap25_simpleprompt",
+      "desc": "whole pool, cap 25, simple prompt (no span list)",
+      "f1": 0.6013853183853183,
+      "em": 0.5166666666666666,
+      "ab": 0.22,
+      "pt": 2178.8,
+      "tok": 2854.84,
+      "gen": 1.2,
+      "ce": 0.0,
+      "lat": 6.030824952799206,
+      "maxp": 4785,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.6006053391053391,
+      "exact": 155,
+      "T": 856452,
+      "G": 360,
+      "CE": 0,
+      "L": 1809.2474858397618,
+      "n": 300,
+      "tpe": 5525.496774193548,
+      "mtpe": 13342.5
+     },
+     {
+      "run": "all_cap25_nofilter",
+      "desc": "whole pool, cap 25, no sentence filter",
+      "f1": 0.5995000971250971,
+      "em": 0.5166666666666666,
+      "ab": 0.21333333333333335,
+      "pt": 2284.4266666666667,
+      "tok": 3068.266666666667,
+      "gen": 1.1933333333333334,
+      "ce": 0.0,
+      "lat": 6.9436691750089325,
+      "maxp": 4943,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.597714945335635,
+      "exact": 155,
+      "T": 920480,
+      "G": 358,
+      "CE": 0,
+      "L": 2083.10075250268,
+      "n": 300,
+      "tpe": 5938.580645161291,
+      "mtpe": 15805.115384615385
+     },
+     {
+      "run": "all_cap25_random",
+      "desc": "whole pool, cap 25, seeded random order",
+      "f1": 0.598550616050616,
+      "em": 0.5066666666666667,
+      "ab": 0.20666666666666667,
+      "pt": 2148.8033333333333,
+      "tok": 2914.39,
+      "gen": 1.1866666666666668,
+      "ce": 0.0,
+      "lat": 6.739419113742188,
+      "maxp": 4433,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5967246642246642,
+      "exact": 152,
+      "T": 874317,
+      "G": 356,
+      "CE": 0,
+      "L": 2021.8257341226563,
+      "n": 300,
+      "tpe": 5752.085526315789,
+      "mtpe": 15859.565217391304
+     },
+     {
+      "run": "top8_shipped",
+      "desc": "CE top-8, reader as shipped",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.047130295420065,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.1390886260197,
+      "n": 300,
+      "tpe": 4198.602649006622,
+      "mtpe": 5656.454545454545
+     },
+     {
+      "run": "top10_shipped",
+      "desc": "CE top-10, reader as shipped (document cap 8)",
+      "f1": 0.5845144115144114,
+      "em": 0.5033333333333333,
+      "ab": 0.21333333333333335,
+      "pt": 1433.99,
+      "tok": 2113.2966666666666,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.049303473367666,
+      "maxp": 2191,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5826538646538646,
+      "exact": 151,
+      "T": 633989,
+      "G": 358,
+      "CE": 3999,
+      "L": 1814.7910420102999,
+      "n": 300,
+      "tpe": 4198.602649006622,
+      "mtpe": 5656.454545454545
+     },
+     {
+      "run": "top10_cap25",
+      "desc": "CE top-10, document cap 25",
+      "f1": 0.5827027324527324,
+      "em": 0.5,
+      "ab": 0.21,
+      "pt": 1696.66,
+      "tok": 2400.326666666667,
+      "gen": 1.1933333333333334,
+      "ce": 13.33,
+      "lat": 6.325539395650849,
+      "maxp": 2725,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5824347781847782,
+      "exact": 150,
+      "T": 720098,
+      "G": 358,
+      "CE": 3999,
+      "L": 1897.6618186952546,
+      "n": 300,
+      "tpe": 4800.653333333334,
+      "mtpe": 10026.238095238095
+     },
+     {
+      "run": "top6_shipped",
+      "desc": "CE top-6, reader as shipped",
+      "f1": 0.5515109335109335,
+      "em": 0.4733333333333334,
+      "ab": 0.2833333333333333,
+      "pt": 1264.81,
+      "tok": 1965.4666666666667,
+      "gen": 1.2666666666666666,
+      "ce": 13.33,
+      "lat": 6.182564276695873,
+      "maxp": 2174,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5503327228327227,
+      "exact": 142,
+      "T": 589640,
+      "G": 380,
+      "CE": 3999,
+      "L": 1854.7692830087617,
+      "n": 300,
+      "tpe": 4152.394366197183,
+      "mtpe": 6161.0
+     },
+     {
+      "run": "top4_shipped",
+      "desc": "CE top-4, reader as shipped (the backbone)",
+      "f1": 0.5162941502941503,
+      "em": 0.42,
+      "ab": 0.30333333333333334,
+      "pt": 960.1466666666666,
+      "tok": 1618.0466666666666,
+      "gen": 1.2866666666666666,
+      "ce": 13.33,
+      "lat": 5.73979457391426,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5125658230658231,
+      "exact": 126,
+      "T": 485414,
+      "G": 386,
+      "CE": 3999,
+      "L": 1721.938372174278,
+      "n": 300,
+      "tpe": 3852.4920634920636,
+      "mtpe": null
+     },
+     {
+      "run": "top4_ctx4096",
+      "desc": "CE top-4, as shipped, served window 4,096",
+      "f1": 0.515110186110186,
+      "em": 0.42333333333333334,
+      "ab": 0.29333333333333333,
+      "pt": 955.26,
+      "tok": 1609.13,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.748440311647331,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5116149591149591,
+      "exact": 127,
+      "T": 482739,
+      "G": 385,
+      "CE": 3999,
+      "L": 1724.5320934941992,
+      "n": 300,
+      "tpe": 3801.0944881889764,
+      "mtpe": null
+     },
+     {
+      "run": "top4_ctx131072",
+      "desc": "CE top-4, as shipped, served window 131,072",
+      "f1": 0.5136318126318126,
+      "em": 0.4266666666666667,
+      "ab": 0.2966666666666667,
+      "pt": 956.8533333333334,
+      "tok": 1618.25,
+      "gen": 1.2833333333333334,
+      "ce": 13.33,
+      "lat": 5.806904021020358,
+      "maxp": 1484,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5100860805860805,
+      "exact": 128,
+      "T": 485475,
+      "G": 385,
+      "CE": 3999,
+      "L": 1742.0712063061073,
+      "n": 300,
+      "tpe": 3792.7734375,
+      "mtpe": null
+     },
+     {
+      "run": "top4_unconstrained",
+      "desc": "CE top-4, reader unconstrained (marginal-cost reference)",
+      "f1": 0.5115422318422317,
+      "em": 0.43,
+      "ab": 0.30666666666666664,
+      "pt": 1082.23,
+      "tok": 1698.49,
+      "gen": 1.31,
+      "ce": 13.33,
+      "lat": 5.457037752127896,
+      "maxp": 3161,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.5095792688792687,
+      "exact": 129,
+      "T": 509547,
+      "G": 393,
+      "CE": 3999,
+      "L": 1637.1113256383687,
+      "n": 300,
+      "tpe": 3949.9767441860463,
+      "mtpe": null
+     },
+     {
+      "run": "top2_shipped",
+      "desc": "CE top-2, reader as shipped",
+      "f1": 0.4101108521108521,
+      "em": 0.3466666666666667,
+      "ab": 0.43666666666666665,
+      "pt": 674.98,
+      "tok": 1285.73,
+      "gen": 1.43,
+      "ce": 13.33,
+      "lat": 5.2806107131826385,
+      "maxp": 1068,
+      "ovf": 0,
+      "nonstop": 0,
+      "err": 0,
+      "off": 0.4088478188478188,
+      "exact": 104,
+      "T": 385719,
+      "G": 429,
+      "CE": 3999,
+      "L": 1584.1832139547914,
+      "n": 300,
+      "tpe": 3708.8365384615386,
+      "mtpe": null
+     },
+     {
+      "run": "all_shipped",
+      "desc": "whole pool, pool order, no CE, reader as shipped (document cap 8)",
+      "f1": 0.3602128982128981,
+      "em": 0.29333333333333333,
+      "ab": 0.4766666666666667,
+      "pt": 1722.49,
+      "tok": 2656.29,
+      "gen": 1.47,
+      "ce": 0.0,
+      "lat": 8.082481242685269,
+      "maxp": 2248,
+      "ovf": 1,
+      "nonstop": 1,
+      "err": 0,
+      "off": 0.35674838124838115,
+      "exact": 88,
+      "T": 796887,
+      "G": 441,
+      "CE": 0,
+      "L": 2424.7443728055805,
+      "n": 300,
+      "tpe": 9055.53409090909,
+      "mtpe": null
+     }
+    ]
+   },
+   "missing": []
+  },
+  "qwen": {
+   "title": "Second reader family on cohort 3 (qwen_c103_*)",
+   "replaces": [
+    "tab:qwends"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/qwen_c103/ler/scores_compose_LER_k2.json": "10324a52fec9dc35b4f0d9823fb3f06caa8f8ae062679b064282e2737470291b",
+    "reports/ler_tkde_validation_v1/FULL_V2/qwen_c103/ler/scores_arms.json": "5cd26788453b57632e8d9e00e80a6862a3e160b244325b2e4ae6f9b01f12c0aa",
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/scores/scores.json": "1c68d099127893db9c51a4d1dcef6ff714e2f5d382ce0d3b5cb28fa729ad8ebe"
+   },
+   "tables": {
+    "Qwen3-30B-A3B, cohort 3": [
+     {
+      "ds": "HotpotQA",
+      "bb": 0.7093998445998445,
+      "ler": 0.7535776223776225,
+      "d": 0.04417777777777798,
+      "abst": "36 \u2192 10",
+      "gem_bb": 0.7027720212536002,
+      "gem_ler": 0.755864084745664
+     },
+     {
+      "ds": "2WikiMultihopQA",
+      "bb": 0.5833005772005775,
+      "ler": 0.7960445332445333,
+      "d": 0.2127439560439558,
+      "abst": "128 \u2192 17",
+      "gem_bb": 0.4925186147186148,
+      "gem_ler": 0.7465331335331337
+     },
+     {
+      "ds": "MuSiQue",
+      "bb": 0.4349168850757086,
+      "ler": 0.5079047638635873,
+      "d": 0.07298787878787871,
+      "abst": "147 \u2192 97",
+      "gem_bb": 0.32419040752848804,
+      "gem_ler": 0.4159354291735095
+     },
+     {
+      "ds": "Macro",
+      "bb": 0.5758724356253769,
+      "ler": 0.6858423064952478,
+      "d": 0.10996987086987087,
+      "ci": [
+       0.09518629148629149,
+       0.12498359788359788
+      ],
+      "abst": "311 \u2192 124",
+      "gem_bb": 0.506493681166901,
+      "gem_ler": 0.6394442158174357
+     }
+    ]
+   },
+   "missing": []
+  },
+  "resources": {
+   "title": "Resource profile (prof_*)",
+   "replaces": [
+    "tab:resources"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/top4_shipped/top4_shipped_resources.json": "0a1a3b2cb848b312003618555f29c3f259d0ed6040bd15e8bead8c5dc81b0517",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/top4_shipped/backbone.jsonl": "2346a8844d4905b123ae6ada1c54e060fd62edb431f0474b971f8639d362438d",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/top16_unconstrained/top16_unconstrained_resources.json": "a35e3905135546ff61619bc861018d18fc9cfa1829e26554c741a606eae00273",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/top16_unconstrained/backbone.jsonl": "e374c0097dc72449798053c68f3d5fdcd8b73a5f037fa9493eff8b5963fc1409",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/all_unconstrained/all_unconstrained_resources.json": "d3eaeb8eb2035b77b99cd9059a8eaae379bf7025de4a5e4f29b1d7d6e63044a1",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/all_unconstrained/backbone.jsonl": "bdea4b6d320b2a3996a4226a1a6168b9935a2e101514197760f7fb0043f8e266",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/ler_repair/ler_repair_resources.json": "087c09ffb03931a5557db3f6ae52e99da53879bac2c0f137f51cfdd982b37f12",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/ler_repair/repair.jsonl": "2751cbdbff853395779bee5e2e4d1e43e9372041b8e038d4161fae69dab50607"
+   },
+   "tables": {
+    "Resources": [
+     {
+      "p": "top4_shipped",
+      "desc": "CE top-4, as shipped; cross-encoder only",
+      "units": 60,
+      "peak": 8579.0,
+      "above": 3246.0,
+      "base": 5333.0,
+      "runner": 1.4524993896484375,
+      "ollama": 11.186046600341797,
+      "el": 362.98756215162575,
+      "rc": 0,
+      "samples": 137
+     },
+     {
+      "p": "top16_unconstrained",
+      "desc": "CE top-16, unconstrained; cross-encoder only",
+      "units": 60,
+      "peak": 8579.0,
+      "above": 3246.0,
+      "base": 5333.0,
+      "runner": 1.4528465270996094,
+      "ollama": 11.661357879638672,
+      "el": 388.2544344095513,
+      "rc": 0,
+      "samples": 147
+     },
+     {
+      "p": "all_unconstrained",
+      "desc": "whole pool, unconstrained; no scorer model",
+      "units": 60,
+      "peak": 5333.0,
+      "above": 0.0,
+      "base": 5333.0,
+      "runner": 0.038055419921875,
+      "ollama": 11.771568298339844,
+      "el": 354.3838105397299,
+      "rc": 0,
+      "samples": 135
+     },
+     {
+      "p": "ler_repair",
+      "desc": "LER k=2 repair on the top-4 run's abstentions; cross-encoder only",
+      "units": 22,
+      "peak": 8683.0,
+      "above": 3350.0,
+      "base": 5333.0,
+      "runner": 1.4436454772949219,
+      "ollama": 11.552204132080078,
+      "el": 247.11658916343004,
+      "rc": 0,
+      "samples": 94
+     }
+    ]
+   },
+   "missing": []
+  },
+  "microbench": {
+   "title": "Prompt-length and context-window micro-benchmark (microbench)",
+   "replaces": [
+    "tab:microlen",
+    "tab:microctx"
+   ],
+   "sources": {
+    "reports/ler_tkde_validation_v1/FULL_V2/microbench/e11a_micro_benchmark.json": "5e446fdef7cdec682162320f701237356314ba10b41377f0d0d00fc46234e796",
+    "reports/ler_tkde_validation_v1/FULL_V2/microbench/ollama_tags.json": "2c50327147f9d3dccc96ceb4f84ce7be85881370c2958ab170e34c93f7d2e771"
+   },
+   "tables": {
+    "Prompt length": [
+     {
+      "target_words": 100,
+      "prompt_tokens": 159,
+      "prefill_s": 0.054154,
+      "decode_s": 0.126161,
+      "wall_s": 0.20171282719820738,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 340.59119496855345
+     },
+     {
+      "target_words": 400,
+      "prompt_tokens": 526,
+      "prefill_s": 0.110719,
+      "decode_s": 0.124017,
+      "wall_s": 0.28417367581278086,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 210.49239543726236
+     },
+     {
+      "target_words": 1000,
+      "prompt_tokens": 1267,
+      "prefill_s": 0.233092,
+      "decode_s": 0.126738,
+      "wall_s": 0.4604131290689111,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 183.9715864246251
+     },
+     {
+      "target_words": 2000,
+      "prompt_tokens": 2489,
+      "prefill_s": 0.410577,
+      "decode_s": 0.128055,
+      "wall_s": 0.6759196240454912,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 164.9566090799518
+     },
+     {
+      "target_words": 4000,
+      "prompt_tokens": 4927,
+      "prefill_s": 0.749144,
+      "decode_s": 0.130699999,
+      "wall_s": 1.141665074042976,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 152.04871118327583
+     },
+     {
+      "target_words": 8000,
+      "prompt_tokens": 9808,
+      "prefill_s": 1.450349,
+      "decode_s": 0.131113,
+      "wall_s": 2.034970066510141,
+      "device_mb": 5333.0,
+      "ms_per_1k_prompt_tokens": 147.8740823817292
+     }
+    ],
+    "Configured context window": [
+     {
+      "num_ctx": 4096,
+      "prompt_tokens": 1204,
+      "prefill_s": 0.229163,
+      "wall_s": 0.49194904789328575,
+      "device_mb": 4695.0,
+      "delta_mb": 0.0
+     },
+     {
+      "num_ctx": 8192,
+      "prompt_tokens": 1203,
+      "prefill_s": 0.21864,
+      "wall_s": 0.4874144596979022,
+      "device_mb": 4897.0,
+      "delta_mb": 202.0
+     },
+     {
+      "num_ctx": 32768,
+      "prompt_tokens": 1210,
+      "prefill_s": 0.219418,
+      "wall_s": 0.46360707748681307,
+      "device_mb": 5329.0,
+      "delta_mb": 634.0
+     },
+     {
+      "num_ctx": 131072,
+      "prompt_tokens": 1194,
+      "prefill_s": 0.210343,
+      "wall_s": 0.4571089977398515,
+      "device_mb": 7559.0,
+      "delta_mb": 2864.0
+     }
+    ]
+   },
+   "missing": []
+  },
+  "rerun_variability": {
+   "title": "Serving variation of one configuration (EXPLORATORY, no gold)",
+   "replaces": [],
+   "sources": {
+    "reports/ler_tkde_validation_v1/AV6/post_queue/rerun_variability.json": "4cebd31d328c61e234f1937f19ff6e7318806c113c800a49dfa18ffe814cc6a8"
+   },
+   "tables": {
+    "Across executions": [
+     {
+      "c": "cohort102",
+      "first_execution": "AV2_AV3/cohort102 LER_MATCHED",
+      "second_execution": "FULL_V2/ksweep_c102 LER_k2",
+      "triggers": 496,
+      "identical_added_passages": 496,
+      "identical_first_prompt_sha256": 496,
+      "identical_first_raw_output_given_identical_prompt": 196,
+      "final_answer_differs": 46,
+      "answered_then_abstained": 22,
+      "abstained_then_answered": 9,
+      "both_answered_differently": 15,
+      "e2e_macro_f1_first": 0.6188926795505272,
+      "e2e_macro_f1_second": 0.6169601921145915
+     },
+     {
+      "c": "cohort101",
+      "first_execution": "AV2_AV3/cohort101 LER_MATCHED",
+      "second_execution": "FULL_V2/ablations_c101 LER_k2",
+      "triggers": 473,
+      "identical_added_passages": 473,
+      "identical_first_prompt_sha256": 473,
+      "identical_first_raw_output_given_identical_prompt": 215,
+      "final_answer_differs": 31,
+      "answered_then_abstained": 10,
+      "abstained_then_answered": 12,
+      "both_answered_differently": 9,
+      "e2e_macro_f1_first": 0.6219240318013565,
+      "e2e_macro_f1_second": 0.6224478413251661
+     }
+    ],
+    "Within one execution (duplicate-prompt probes)": [
+     {
+      "c": "cohort101",
+      "probe_requests": 27,
+      "identical_raw_output": 17,
+      "probe_questions_same_final_answer": {
+       "n": 20,
+       "same_answer": 19
+      },
+      "pq": 20,
+      "sa": 19
+     },
+     {
+      "c": "cohort102",
+      "probe_requests": 29,
+      "identical_raw_output": 19,
+      "probe_questions_same_final_answer": {
+       "n": 20,
+       "same_answer": 20
+      },
+      "pq": 20,
+      "sa": 20
+     },
+     {
+      "c": "cohort103",
+      "probe_requests": 28,
+      "identical_raw_output": 15,
+      "probe_questions_same_final_answer": {
+       "n": 20,
+       "same_answer": 18
+      },
+      "pq": 20,
+      "sa": 18
+     }
+    ]
+   },
+   "missing": []
+  }
+ }
+}

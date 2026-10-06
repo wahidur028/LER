@@ -101,3 +101,22 @@ dropped because of its outcome.
   If neither passes, there is no full run. The verdict is written to `FULL_V2/logs/search_o1_gate.json`.
   The full run is marked done (`FULL_V2/e4_search_o1.done`) only after the smoke outputs and the run have been
   reviewed.
+- **Smoke result with `--think default`** (2026-10-06 14:35 UTC, `FULL_V2/logs/search_o1_gate.json`): neither
+  continuation passed. Only 2 of 6 rows had a parsed query and 2 of 6 a boxed answer.
+  - The cause is in the request records. With thinking on, Gemma writes its plan ("I need to … I will use a web
+    search") in the separate `thinking` field.
+  - The content then either is empty (2/6) or ends at a leaked `<channel|>` marker before any search tag (2/6).
+  - The official Search-o1 keeps the whole reasoning chain in the generated text, which the search tags must
+    interrupt; thinking off puts it there.
+- **Second smoke** (recorded 2026-10-06T22:47Z, before it ran): the same gate rule and the same two
+  continuations, with `--think false`. Prefill is preferred and turns is the fallback.
+  - If neither passes, there is no full run, and Search-o1 is reported as not executable on this reader under its
+    official prompts.
+  - The thinking setting is part of the one live choice named above; nothing else changes.
+- **Second smoke result** (`FULL_V2/logs/search_o1_gate_nothink.json`): both continuations passed with
+  `--think false`.
+  - prefill: 6/6 rows with parsed queries, 5/6 with a boxed answer.
+  - turns: 6/6 and 6/6.
+  - Queries were real searches and the reasoning resumed after each search result.
+- **Choice: `--continuation prefill --think false`**, as the rule specifies. The full run started
+  2026-10-06T22:51Z into `FULL_V2/e4/search_o1`.

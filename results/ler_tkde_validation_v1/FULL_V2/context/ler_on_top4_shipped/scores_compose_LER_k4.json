@@ -1,0 +1,136 @@
+{
+ "kind": "compose",
+ "runs": [
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_shipped"
+ ],
+ "policy": "backbone + LER_k4",
+ "end_to_end": {
+  "project": {
+   "macro_f1": 0.6221354201354201,
+   "macro_em": 0.52,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7281225441225441,
+    "2wiki": 0.6727489177489179,
+    "musique": 0.4655347985347984
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.57,
+    "2wiki": 0.62,
+    "musique": 0.37
+   }
+  },
+  "official": {
+   "macro_f1": 0.6174070929070928,
+   "macro_em": 0.5166666666666667,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7232977577977577,
+    "2wiki": 0.6684761904761904,
+    "musique": 0.4604473304473304
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.56,
+    "2wiki": 0.62,
+    "musique": 0.37
+   }
+  },
+  "abstentions": 53,
+  "n": 300,
+  "per_dataset_abstentions": {
+   "hotpotqa": 5,
+   "2wiki": 19,
+   "musique": 29
+  },
+  "per_dataset_n": {
+   "hotpotqa": 100,
+   "2wiki": 100,
+   "musique": 100
+  },
+  "exact_answers": 156
+ },
+ "costs": {
+  "prompt_tokens": 459052,
+  "completion_tokens": 296015,
+  "generation_calls": 527,
+  "ce_pairs": 4955,
+  "retrieval_calls": 0,
+  "summed_request_latency_s": 2566.863798454404,
+  "total_tokens": 755067
+ },
+ "cost_per_question": {
+  "prompt_tokens": 1530.1733333333334,
+  "completion_tokens": 986.7166666666667,
+  "generation_calls": 1.7566666666666666,
+  "ce_pairs": 16.516666666666666,
+  "retrieval_calls": 0.0,
+  "summed_request_latency_s": 8.55621266151468,
+  "total_tokens": 2516.89
+ },
+ "backbone_costs": {
+  "prompt_tokens": 288044,
+  "completion_tokens": 197370,
+  "generation_calls": 386,
+  "ce_pairs": 3999,
+  "retrieval_calls": 0,
+  "summed_request_latency_s": 1721.938372174278,
+  "total_tokens": 485414
+ },
+ "backbone_end_to_end": {
+  "project": {
+   "macro_f1": 0.5162941502941503,
+   "macro_em": 0.42,
+   "per_dataset_f1": {
+    "hotpotqa": 0.6914558774558773,
+    "2wiki": 0.46989177489177486,
+    "musique": 0.38753479853479844
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.54,
+    "2wiki": 0.42,
+    "musique": 0.3
+   }
+  },
+  "official": {
+   "macro_f1": 0.5125658230658231,
+   "macro_em": 0.4166666666666667,
+   "per_dataset_f1": {
+    "hotpotqa": 0.686631091131091,
+    "2wiki": 0.46561904761904765,
+    "musique": 0.3854473304473304
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.53,
+    "2wiki": 0.42,
+    "musique": 0.3
+   }
+  },
+  "abstentions": 91,
+  "n": 300,
+  "per_dataset_abstentions": {
+   "hotpotqa": 10,
+   "2wiki": 40,
+   "musique": 41
+  },
+  "per_dataset_n": {
+   "hotpotqa": 100,
+   "2wiki": 100,
+   "musique": 100
+  },
+  "exact_answers": 126
+ },
+ "e2e_f1_vs_backbone": {
+  "delta": 0.10584126984126985,
+  "ci95": [
+   0.07295238095238095,
+   0.13984126984126985
+  ],
+  "n": 300
+ },
+ "reference": {
+  "run": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top4_unconstrained",
+  "questions": 300,
+  "same_question_keys": true,
+  "exact_answers": 129,
+  "total_tokens": 509547
+ },
+ "marginal_tokens_per_extra_exact": 9093.333333333334
+}

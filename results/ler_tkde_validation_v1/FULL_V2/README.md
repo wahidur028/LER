@@ -69,3 +69,16 @@ latency and memory measurement runs with only the pinned Gemma resident, as in t
 - The scorer gained extra outputs before any scoring: per-dataset abstentions, per-question costs, the backbone's own
   scores in compose, the reference-minus-arm interval, and the judge's disagreement items. Every pre-existing output
   is unchanged on the mock runs (`logs/fixes.log`).
+
+## Completion (2026-10-06)
+- The driver finished at 14:27 UTC: 36 stages, 0 failed, 0 scoring failures.
+- Request health across all FULL_V2 reader runs (Search-o1 excluded): 29,732 requests, 0 errors. Exactly one
+  request ended at the length limit, in `context/all_shipped` (2WikiMultihopQA 08ef7412…). Its prompt had 2,150
+  tokens, and it generated 30,618 tokens until the 32,768-token window filled. This is the summary's single
+  "overflow risk" and "non-stop finish".
+- `finalize_full_v2.sh` ran at 14:32 UTC (started by `tkde_validation/after_full_v2.sh`). `RESULTS_SUMMARY.md`
+  has no MISSING line.
+- Recent baseline Search-o1 (RERUN_SCOPE amendment 3): the record is in `logs/after_full_v2.log`,
+  `logs/search_o1_gate*.json` and `logs/fixes.log`.
+  - The smoke test with thinking on failed the gate; the one with thinking off passed.
+  - The full run uses prefill with thinking off and writes to `e4/search_o1`.

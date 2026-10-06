@@ -1,0 +1,38 @@
+{
+  "label": "top4_shipped",
+  "returncode": 0,
+  "elapsed_s": 362.98756215162575,
+  "samples": 137,
+  "interval_s": 2.0,
+  "baseline_device_gpu_mb": 5333.0,
+  "baseline_ollama_gpu_mb": 0,
+  "peak": {
+    "device_gpu_mb": 8579.0,
+    "runner_gpu_mb": 0.0,
+    "ollama_gpu_mb": 0.0,
+    "runner_rss_mb": 1487.359375,
+    "ollama_rss_mb": 11454.51171875,
+    "system_used_gb": 266.41711807250977
+  },
+  "peak_gpu_above_baseline_mb": 3246.0,
+  "command": [
+    "/home/jovyan/anaconda3/envs/care/bin/python",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py",
+    "--root",
+    ".",
+    "--dataset-file",
+    "hotpotqa=reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+    "--dataset-file",
+    "2wiki=reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+    "--dataset-file",
+    "musique=reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+    "--select",
+    "topk",
+    "--K",
+    "4",
+    "--limit-per-dataset",
+    "20",
+    "--out",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/top4_shipped"
+  ]
+}

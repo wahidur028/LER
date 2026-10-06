@@ -1,0 +1,19 @@
+{
+  "prefill": {
+    "rows": 6,
+    "request_errors": 0,
+    "rows_with_parsed_queries": 6,
+    "rows_with_boxed_answer": 5,
+    "passes": true
+  },
+  "turns": {
+    "rows": 6,
+    "request_errors": 0,
+    "rows_with_parsed_queries": 6,
+    "rows_with_boxed_answer": 6,
+    "passes": true
+  },
+  "choice": "prefill",
+  "think": "false",
+  "rule": "same as search_o1_gate.json (RERUN_SCOPE amendment 3, second smoke)"
+}

@@ -1,0 +1,128 @@
+{
+ "kind": "compose",
+ "runs": [
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/qwen_c103/ler"
+ ],
+ "policy": "backbone + LER_k2",
+ "end_to_end": {
+  "project": {
+   "macro_f1": 0.6858423064952478,
+   "macro_em": 0.5846666666666666,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7535776223776225,
+    "2wiki": 0.7960445332445333,
+    "musique": 0.5079047638635873
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.612,
+    "2wiki": 0.716,
+    "musique": 0.426
+   }
+  },
+  "official": {
+   "macro_f1": 0.6827145972307264,
+   "macro_em": 0.584,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7532579442063313,
+    "2wiki": 0.7892380397380397,
+    "musique": 0.5056478077478078
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.612,
+    "2wiki": 0.714,
+    "musique": 0.426
+   }
+  },
+  "abstentions": 124,
+  "n": 1500,
+  "per_dataset_abstentions": {
+   "hotpotqa": 10,
+   "2wiki": 17,
+   "musique": 97
+  },
+  "per_dataset_n": {
+   "hotpotqa": 500,
+   "2wiki": 500,
+   "musique": 500
+  },
+  "exact_answers": 877
+ },
+ "costs": {
+  "prompt_tokens": 1838720,
+  "completion_tokens": 6121902,
+  "generation_calls": 2321,
+  "ce_pairs": 23317,
+  "retrieval_calls": 0,
+  "summed_request_latency_s": 39467.63908693753,
+  "total_tokens": 7960622
+ },
+ "cost_per_question": {
+  "prompt_tokens": 1225.8133333333333,
+  "completion_tokens": 4081.268,
+  "generation_calls": 1.5473333333333332,
+  "ce_pairs": 15.544666666666666,
+  "retrieval_calls": 0.0,
+  "summed_request_latency_s": 26.311759391291687,
+  "total_tokens": 5307.0813333333335
+ },
+ "backbone_costs": {
+  "prompt_tokens": 1402193,
+  "completion_tokens": 4908816,
+  "generation_calls": 1885,
+  "ce_pairs": 19984,
+  "retrieval_calls": 0,
+  "summed_request_latency_s": 31669.722341847606,
+  "total_tokens": 6311009
+ },
+ "backbone_end_to_end": {
+  "project": {
+   "macro_f1": 0.5758724356253769,
+   "macro_em": 0.4846666666666666,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7093998445998445,
+    "2wiki": 0.5833005772005775,
+    "musique": 0.4349168850757086
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.578,
+    "2wiki": 0.516,
+    "musique": 0.36
+   }
+  },
+  "official": {
+   "macro_f1": 0.5736605993767284,
+   "macro_em": 0.484,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7088801664285533,
+    "2wiki": 0.5781083694083696,
+    "musique": 0.4339932622932624
+   },
+   "per_dataset_em": {
+    "hotpotqa": 0.578,
+    "2wiki": 0.514,
+    "musique": 0.36
+   }
+  },
+  "abstentions": 311,
+  "n": 1500,
+  "per_dataset_abstentions": {
+   "hotpotqa": 36,
+   "2wiki": 128,
+   "musique": 147
+  },
+  "per_dataset_n": {
+   "hotpotqa": 500,
+   "2wiki": 500,
+   "musique": 500
+  },
+  "exact_answers": 727
+ },
+ "e2e_f1_vs_backbone": {
+  "delta": 0.10996987086987087,
+  "ci95": [
+   0.09518629148629149,
+   0.12498359788359788
+  ],
+  "n": 1500
+ }
+}

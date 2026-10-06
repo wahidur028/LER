@@ -1,0 +1,236 @@
+{
+ "kind": "e4",
+ "runs": [
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/ircot",
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag"
+ ],
+ "ours": {
+  "end_to_end": {
+   "project": {
+    "macro_f1": 0.6058311466311466,
+    "macro_em": 0.5,
+    "per_dataset_f1": {
+     "hotpotqa": 0.7243130203130203,
+     "2wiki": 0.6398917748917748,
+     "musique": 0.4532886446886446
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.56,
+     "2wiki": 0.59,
+     "musique": 0.35
+    }
+   },
+   "official": {
+    "macro_f1": 0.5988805971805972,
+    "macro_em": 0.49666666666666676,
+    "per_dataset_f1": {
+     "hotpotqa": 0.7128215673215672,
+     "2wiki": 0.6356190476190476,
+     "musique": 0.4482011766011766
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.55,
+     "2wiki": 0.59,
+     "musique": 0.35
+    }
+   },
+   "abstentions": 58,
+   "n": 300,
+   "per_dataset_abstentions": {
+    "hotpotqa": 6,
+    "2wiki": 23,
+    "musique": 29
+   },
+   "per_dataset_n": {
+    "hotpotqa": 100,
+    "2wiki": 100,
+    "musique": 100
+   },
+   "exact_answers": 150
+  },
+  "costs": {
+   "prompt_tokens": 442625,
+   "completion_tokens": 299675,
+   "generation_calls": 535,
+   "ce_pairs": 4955,
+   "retrieval_calls": 0,
+   "summed_request_latency_s": 2638.8754194071516,
+   "total_tokens": 742300
+  },
+  "per_question": {
+   "prompt_tokens": 1475.4166666666667,
+   "completion_tokens": 998.9166666666666,
+   "generation_calls": 1.7833333333333334,
+   "ce_pairs": 16.516666666666666,
+   "retrieval_calls": 0.0,
+   "summed_request_latency_s": 8.79625139802384,
+   "total_tokens": 2474.3333333333335
+  }
+ },
+ "ircot": {
+  "end_to_end": {
+   "project": {
+    "macro_f1": 0.5942539312539313,
+    "macro_em": 0.5033333333333333,
+    "per_dataset_f1": {
+     "hotpotqa": 0.720979686979687,
+     "2wiki": 0.6227489177489178,
+     "musique": 0.439033189033189
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.57,
+     "2wiki": 0.57,
+     "musique": 0.37
+    }
+   },
+   "official": {
+    "macro_f1": 0.5900732785732785,
+    "macro_em": 0.4966666666666666,
+    "per_dataset_f1": {
+     "hotpotqa": 0.7161549006549005,
+     "2wiki": 0.6184761904761905,
+     "musique": 0.4355887445887446
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.56,
+     "2wiki": 0.57,
+     "musique": 0.36
+    }
+   },
+   "abstentions": 65,
+   "n": 300,
+   "per_dataset_abstentions": {
+    "hotpotqa": 10,
+    "2wiki": 23,
+    "musique": 32
+   },
+   "per_dataset_n": {
+    "hotpotqa": 100,
+    "2wiki": 100,
+    "musique": 100
+   },
+   "exact_answers": 151
+  },
+  "costs": {
+   "prompt_tokens": 790357,
+   "completion_tokens": 586529,
+   "generation_calls": 1139,
+   "ce_pairs": 11719,
+   "retrieval_calls": 841,
+   "summed_request_latency_s": 5150.051782434806,
+   "total_tokens": 1376886
+  },
+  "per_question": {
+   "prompt_tokens": 2634.5233333333335,
+   "completion_tokens": 1955.0966666666666,
+   "generation_calls": 3.796666666666667,
+   "ce_pairs": 39.06333333333333,
+   "retrieval_calls": 2.8033333333333332,
+   "summed_request_latency_s": 17.16683927478269,
+   "total_tokens": 4589.62
+  },
+  "ours_minus_this_f1": {
+   "delta": 0.011577215377215377,
+   "ci95": [
+    -0.017725518925518925,
+    0.041010989010989006
+   ],
+   "n": 300
+  },
+  "routes": {},
+  "request_health": {
+   "requests": 1139,
+   "done_reasons": {
+    "stop": 1139
+   },
+   "errors": 0,
+   "overflow_risk": 0,
+   "max_prompt_tokens": 1814
+  }
+ },
+ "adaptive_rag": {
+  "end_to_end": {
+   "project": {
+    "macro_f1": 0.5735444555444554,
+    "macro_em": 0.48,
+    "per_dataset_f1": {
+     "hotpotqa": 0.6914558774558773,
+     "2wiki": 0.5998917748917748,
+     "musique": 0.42928571428571416
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.54,
+     "2wiki": 0.55,
+     "musique": 0.35
+    }
+   },
+   "official": {
+    "macro_f1": 0.5693638028638027,
+    "macro_em": 0.4733333333333334,
+    "per_dataset_f1": {
+     "hotpotqa": 0.686631091131091,
+     "2wiki": 0.5956190476190476,
+     "musique": 0.42584126984126974
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.53,
+     "2wiki": 0.55,
+     "musique": 0.34
+    }
+   },
+   "abstentions": 76,
+   "n": 300,
+   "per_dataset_abstentions": {
+    "hotpotqa": 15,
+    "2wiki": 26,
+    "musique": 35
+   },
+   "per_dataset_n": {
+    "hotpotqa": 100,
+    "2wiki": 100,
+    "musique": 100
+   },
+   "exact_answers": 144
+  },
+  "costs": {
+   "prompt_tokens": 618433,
+   "completion_tokens": 572660,
+   "generation_calls": 1162,
+   "ce_pairs": 9079,
+   "retrieval_calls": 639,
+   "summed_request_latency_s": 4902.422482639551,
+   "total_tokens": 1191093
+  },
+  "per_question": {
+   "prompt_tokens": 2061.443333333333,
+   "completion_tokens": 1908.8666666666666,
+   "generation_calls": 3.8733333333333335,
+   "ce_pairs": 30.263333333333332,
+   "retrieval_calls": 2.13,
+   "summed_request_latency_s": 16.34140827546517,
+   "total_tokens": 3970.31
+  },
+  "ours_minus_this_f1": {
+   "delta": 0.032286691086691084,
+   "ci95": [
+    0.0030962148962148973,
+    0.06268986568986569
+   ],
+   "n": 300
+  },
+  "routes": {
+   "B": 107,
+   "C": 184,
+   "A": 9
+  },
+  "request_health": {
+   "requests": 1162,
+   "done_reasons": {
+    "stop": 1162
+   },
+   "errors": 0,
+   "overflow_risk": 0,
+   "max_prompt_tokens": 1814
+  }
+ }
+}

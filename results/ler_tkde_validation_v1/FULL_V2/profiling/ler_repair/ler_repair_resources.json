@@ -1,0 +1,36 @@
+{
+  "label": "ler_repair",
+  "returncode": 0,
+  "elapsed_s": 247.11658916343004,
+  "samples": 94,
+  "interval_s": 2.0,
+  "baseline_device_gpu_mb": 5333.0,
+  "baseline_ollama_gpu_mb": 0,
+  "peak": {
+    "device_gpu_mb": 8683.0,
+    "runner_gpu_mb": 0.0,
+    "ollama_gpu_mb": 0.0,
+    "runner_rss_mb": 1478.29296875,
+    "ollama_rss_mb": 11829.45703125,
+    "system_used_gb": 267.05306243896484
+  },
+  "peak_gpu_above_baseline_mb": 3350.0,
+  "command": [
+    "/home/jovyan/anaconda3/envs/care/bin/python",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py",
+    "--root",
+    ".",
+    "--dataset-file",
+    "hotpotqa=reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+    "--dataset-file",
+    "2wiki=reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+    "--dataset-file",
+    "musique=reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+    "--backbone-run",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/top4_shipped",
+    "--arms",
+    "LER_k2",
+    "--out",
+    "reports/ler_tkde_validation_v1/FULL_V2/profiling/runs/ler_repair"
+  ]
+}

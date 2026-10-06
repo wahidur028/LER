@@ -1,0 +1,59 @@
+{
+ "label": "EXPLORATORY (no gold): serving variation of the same configuration",
+ "across_executions": {
+  "cohort102": {
+   "first_execution": "AV2_AV3/cohort102 LER_MATCHED",
+   "second_execution": "FULL_V2/ksweep_c102 LER_k2",
+   "triggers": 496,
+   "identical_added_passages": 496,
+   "identical_first_prompt_sha256": 496,
+   "identical_first_raw_output_given_identical_prompt": 196,
+   "final_answer_differs": 46,
+   "answered_then_abstained": 22,
+   "abstained_then_answered": 9,
+   "both_answered_differently": 15,
+   "e2e_macro_f1_first": 0.6188926795505272,
+   "e2e_macro_f1_second": 0.6169601921145915
+  },
+  "cohort101": {
+   "first_execution": "AV2_AV3/cohort101 LER_MATCHED",
+   "second_execution": "FULL_V2/ablations_c101 LER_k2",
+   "triggers": 473,
+   "identical_added_passages": 473,
+   "identical_first_prompt_sha256": 473,
+   "identical_first_raw_output_given_identical_prompt": 215,
+   "final_answer_differs": 31,
+   "answered_then_abstained": 10,
+   "abstained_then_answered": 12,
+   "both_answered_differently": 9,
+   "e2e_macro_f1_first": 0.6219240318013565,
+   "e2e_macro_f1_second": 0.6224478413251661
+  }
+ },
+ "within_execution_probes": {
+  "cohort101": {
+   "probe_requests": 27,
+   "identical_raw_output": 17,
+   "probe_questions_same_final_answer": {
+    "n": 20,
+    "same_answer": 19
+   }
+  },
+  "cohort102": {
+   "probe_requests": 29,
+   "identical_raw_output": 19,
+   "probe_questions_same_final_answer": {
+    "n": 20,
+    "same_answer": 20
+   }
+  },
+  "cohort103": {
+   "probe_requests": 28,
+   "identical_raw_output": 15,
+   "probe_questions_same_final_answer": {
+    "n": 20,
+    "same_answer": 18
+   }
+  }
+ }
+}

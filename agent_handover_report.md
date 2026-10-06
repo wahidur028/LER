@@ -1,5 +1,14 @@
 # Agent handover report: LER manuscript for IEEE TKDE
 
+**State as of 2026-10-06, 23:30 UTC:**
+- The FULL_V2 full rerun is complete: 36 stages, 0 failed. Finalized results are in
+  `results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md`, built from score files only.
+- Part 14 of `manuscript_handover_for_gpt.md` maps every rerun result onto the tables and sentences of the
+  4 October draft (`Draft/`).
+- The Search-o1 baseline is running (RERUN_SCOPE amendment 3); its numbers will be added to Part 14.13.
+- The 2026 baseline is not chosen yet: the FutureMind paper is needed to check its setup.
+- Earlier state follows.
+
 **State as of 2026-10-04, 09:00 UTC:** AV2/AV3 are complete and scored on all three cohorts (`results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md`). AV4 is complete and valid: it was rerun with the official BGE-M3 tokenizer (`models/hf/bge-m3-safetensors-tokfix`, rebuilt by `tkde_validation/make_bge_m3_tokfix.sh`) after the first run proved invalid (missing tokenizer; reconciliation row N9; archived unscored in `AV4_invalid_missing_tokenizer/`). Every gate passes at both pool sizes: LER minus backbone is +0.0347 [+0.0262, +0.0439] at P=20 and +0.0529 [+0.0423, +0.0639] at P=50 (`results/ler_tkde_validation_v1/AV4/P*/scores/scores.json`). The full rerun of every other reported experiment (`results/ler_tkde_validation_v1/FULL_V2/README.md`) has been running since 08:13 UTC on 4 October and should end around 7 October. The manuscript brief is `manuscript_handover_for_gpt.md`; its Part 13 gives the corrected open-domain results and edits.
 manuscript up to date. Read the whole file before editing anything.
 

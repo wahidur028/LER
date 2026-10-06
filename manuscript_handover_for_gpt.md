@@ -1,6 +1,6 @@
 # Handover for the manuscript revision: Local Evidence Repair (LER), IEEE TKDE
 
-Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes) and 4 October 2026, 09:00 UTC (Part 13: the corrected open-domain results, which replace Part 7's pending status)**. For the agent that will revise the manuscript. This report is
+Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes) 4 October 2026, 09:00 UTC (Part 13: the corrected open-domain results, which replace Part 7's pending status) and 6 October 2026, 23:30 UTC (Part 14: the rerun of every other experiment, which replaces the historical ablations, budget sweep, baselines, judge, context and cost studies, second reader, resource profile and micro-benchmark as the paper's evidence)**. For the agent that will revise the manuscript. This report is
 self-contained: every number you need is written here, and nothing in it asks you to look a number up
 elsewhere. Where the manuscript must change, the current wording to search for is quoted.
 
@@ -24,6 +24,9 @@ elsewhere. Where the manuscript must change, the current wording to search for i
    cost–accuracy framing follows from it;
 4. all human-annotation text is removed (Part 8);
 5. the corrected open-domain results (Part 13) are the paper's open-domain evidence; the historical open-domain results stay, labelled historical (Parts 7.4 and 13.6).
+6. the full rerun (Part 14) supplies every other experiment's results; item 2 now applies only to the
+   development-phase studies (supplement S12), and each historical table stays in the supplement, labelled
+   historical, beside its rerun replacement.
 
 **0.3 Five rules that override everything else.**
 1. Never present a historical number as a corrected one, or a corrected number as historical.
@@ -1555,3 +1558,910 @@ Not allowed:
   the corpus itself contains every gold passage."
 - **Not allowed:** open-domain gains described as comparable to closed-pool gains; any significance
   claim for P = 50 versus P = 20; any number from the invalid first open-domain run.
+
+## Part 14. Update of 6 October 2026: the full rerun of every other experiment
+
+**14.0 What changes.**
+- The rerun of every experiment the paper reports, other than the main evaluation (Part 5) and the
+  open-domain study (Part 13), finished on 6 October 2026, 14:27 UTC. It was run on the passage-faithful
+  pipeline (LER-v2.0).
+- Its results replace these historical results as the paper's evidence:
+  - ablations;
+  - the budget sweep;
+  - the IRCoT / Adaptive-RAG comparison;
+  - the model-judge audit;
+  - the context-ceiling and cost studies;
+  - the second reader;
+  - the resource profile;
+  - the micro-benchmark.
+- Part 0.2 item 2 ("historical results that were not rerun remain") now applies only to the
+  development-phase studies (supplement S12). They were not rerun because they document how the design was
+  chosen.
+- **How to present each study.**
+  - The rerun table is the study's table.
+  - The historical table stays in the supplement, under a "Historical" subsection with a distinct label,
+    for example `tab:ablfull-hist`.
+  - Never compare a historical and a rerun number as if one execution validated the other (Part 0.3
+    rule 1).
+- Every number below comes from score files and is collected in
+  `results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md`. Use them as given:
+  - four decimals in tables, three in the abstract;
+  - a difference counts as established only when its 95% interval excludes zero.
+- Line numbers ("M L…", "S L…") refer to the 4 October working revision: `LER_manuscript.tex` (M) and
+  `LER_supplementary.tex` (S). Always find the place by the quoted text, because earlier edits shift the
+  lines.
+- One study is still running: the Search-o1 baseline (14.13). Do not add a Search-o1 row until the update
+  of 14.13 gives its numbers.
+
+**14.1 What was run (common to every study).**
+- **Pipeline.** The same LER-v2.0 pipeline as Part 5.
+  - Passages are identified by position and text hash (`ds:qid:index` + sha).
+  - The cross-encoder (bge-reranker-v2-m3) ranks the question's own closed pool. The backbone reads the
+    top 4.
+  - On an abstention, LER appends k = 2 passages, and the grounded reader reads them under admission
+    policy P1.
+  - No dense model is loaded anywhere in the closed-pool pipeline.
+- **Readers.**
+  - Gemma (gemma4:latest, digest c6eb396d…) for every study except the second reader and the judge.
+  - Qwen3-30B-A3B (qwen3:30b, digest ad815644…) for the second reader (14.8) and the judge (14.6).
+  - Serving: Ollama 0.34.2, greedy (temperature 0, top-k 1, seed 42), 32,768-token window, one request
+    at a time.
+- **Statistics.** As in Part 5: paired stratified bootstrap with 20,000 replicates and seed 20261002, and
+  macro scores weight the three datasets equally.
+  - Each contrast is bootstrapped directly in the direction named, for example "LER minus arm".
+  - Never negate an interval to reverse a contrast: the percentiles are taken by index, so the negated
+    interval is not exact.
+- **Design.**
+  - All arms of an ablation or sweep are interleaved in one execution, and each reports its own
+    within-run LER k = 2 reference.
+  - Compare arms only with that within-run reference. The reference differs slightly from the Part 5
+    value because the two are different executions (14.11).
+- **Validity.**
+  - Across all rerun reader runs (Search-o1 excluded): 29,732 requests and 0 errors.
+  - Exactly one request did not finish normally. It is in the whole-pool "as shipped" context run
+    (2WikiMultihopQA question 08ef7412…). Its prompt had 2,150 tokens; it generated 30,618 tokens until the
+    window filled, and was scored as given.
+  - 36 stages completed, with 0 failed stages and 0 scoring failures.
+- **Pre-registration.** `k = 2` stays the method's configuration. No setting was changed after seeing these
+  results.
+
+**14.2 General edits (statements that call these studies "historical" or "not rerun").**
+1. **M L44–45, file-header comments.** Say that the FULL_V2 rerun results (6 October 2026) are incorporated.
+2. **M L72–73, abstract.** Replace "Historical ablations and context audits are retained separately" with a
+   sentence such as: "Ablations, a second reader, matched baselines and context audits were rerun on the
+   corrected pipeline."
+   - You may add the baseline result in one clause (claim B1 of 14.14). Keep the abstract within the
+     venue's length limit.
+3. **M L81–84, "Working-draft evidence status".** Replace "Unrerun studies are explicitly historical"
+   with: "Every reported experiment except the development-phase studies was rerun on the
+   passage-faithful pipeline; historical results are retained in the supplement under explicit labels."
+4. **M L154–157, introduction.**
+   - Replace "Historical experiments provide complementary evidence without being relabelled as corrected
+     runs. These include the component ablations, transfer to a second reader family, adapted IRCoT and
+     Adaptive-RAG comparisons, and a context audit that exposed an inherited eight-document formatter cap"
+     with a sentence saying that these studies were rerun on the corrected pipeline.
+   - Keep the clause on the eight-document formatter cap: it is reproduced (14.7).
+5. **M L969–972, Results introduction.** Replace "Historical component, adapted-system, second-reader,
+   open-retrieval, judge and context studies are labelled individually and retained for comparison, not
+   merged with the new outputs" with: "Each study reports the passage-faithful rerun; the historical
+   version is kept in the supplement for comparison and is not merged with it."
+6. **M L922–924, §V-C Models.** Replace "appears only in the historical transfer study" with "is the second
+   reader (Section VI-E) and the judge (Section VI-F)".
+7. **M §VI-C heading**, "Ranking analysis and historical ablations": change it to "Ranking analysis and
+   ablations".
+8. **M L1386–1388, threats.** Replace "Unrerun ablations, adapted baselines, second-reader results and the
+   model judge retain their historical limitations (supplement S14)" with: "Ablations, baselines, the
+   second reader and the judge were rerun; their historical versions keep the limitations listed in
+   supplement S14. The judge is itself an unvalidated model."
+9. **M L1436, conclusion.** Replace "Historical ablations, transfer and context audits remain explicitly
+   distinct" with the conclusion sentences of 14.14 (C1–C3).
+10. **Supplement front matter.**
+    - **S L48–53.** Replace "retains unrerun studies under explicit historical labels" with "reports the
+      rerun of every study and keeps the historical versions under explicit labels". Delete "Corrected
+      open-retrieval results and final claim reconciliation remain pending; their outcomes are not
+      assumed", which Part 13 already resolves; keep only an AV6 reference if one is still open (14.15).
+    - **S L55–64, reading guide.** Relabel S3–S11 as rerun first, historical second.
+11. **Supplement section titles.** Drop "Historical" from the titles of S4, S5, S6, S8, S9, S10.2–S10.4 and
+    S11.
+    - In each section, put the rerun subsection first, then a subsection titled "Historical
+      implementation" holding the old table(s) with relabelled `-hist` labels.
+    - S12 (development) keeps its title.
+12. **S L1669–1671, S14.2.** Replace "The original second-reader, adapted baselines, context studies and
+    answer-level ablations are not rerun and remain historical" with "These studies were rerun (Sections
+    S3–S11); their historical versions remain for comparison."
+13. **Hard-coded cross-file numbers.** These will break: S L542 ("Table~3"), S L654 ("Table~5"), and
+    S L1530, L1533, L1535 ("Tab.~5/6/7"). The same applies to the "supplement S#" pointers in M (L84, 542,
+    623, 837, 884, 933, 972, 986, 1023, 1057, 1068, 1073–1074, 1079, 1114, 1168, 1214, 1230, 1239, 1277,
+    1296, 1301, 1388). Check each one after restructuring.
+14. **S13 trace table `tab:v2-trace`.** Add one row per rerun study.
+    - Code (relative to `anchored_cascade/tkde_validation/`): `uniform_v2_runner.py`,
+      `arms_v2_runner.py`, `e4_v2_runner.py`, `judge_v2.py`, `score_full_v2.py`, `run_full_v2.sh`,
+      `finalize_full_v2.sh` and `full_v2_summary.py`.
+    - Evidence: `FULL_V2/<study>/scores_*.json` and `FULL_V2/RESULTS_SUMMARY.md`.
+    - Keep `tab:trace` as the historical trace.
+
+**14.3 Ablations (replaces tab:ablation, tab:ablfull, tab:abldeltas, tab:historical-factorial).**
+- **What was run.** Cohort 1's 473 backbone abstentions (Part 5 has the same 473), 17 arms in one
+  execution.
+  - The 16 historical arms are all present.
+  - The adaptive budget (K_ADAPTIVE: k from the historical requirement-counting rule, 1–4) is now an arm.
+  - The random arm is seeded and reproducible; the historical one used a process-dependent hash.
+  - The gold-prioritized arm (ORACLE) reads gold labels and is a diagnostic only.
+  - 13,798 requests, all finished normally, 0 errors, largest prompt 3,039 tokens.
+- **Main-paper table `tab:ablation`.** Rows (Admitted, F1, Gen., Zero):
+
+  | Configuration | Admitted | F1 | Gen. | Zero |
+  |---|---|---|---|---|
+  | LER (k = 2) | 194 | 0.4147 | 1.62 | 0.077 |
+  | Question-only + link | 178 | 0.3745 | 1.64 | 0.084 |
+  | Conditioned, no link | 162 | 0.3536 | 1.68 | 0.105 |
+  | Plain question-only | 131 | 0.2751 | 1.74 | 0.122 |
+  | Legacy reader contract | 177 | 0.3084 | 1.66 | 0.119 |
+  | With yes/no verification | 91 | 0.2197 | 2.03 | 0.055 |
+  | Re-read only | 59 | 0.1299 | 1.88 | 0.237 |
+
+  - Caption: "Selected ablations on cohort 1's 473 triggers (passage-faithful rerun; all arms interleaved in
+    one execution with the same reader and admission policy). ``Zero'' is the zero-F1 share among
+    admissions, not a semantic error rate. All 17 arms with intervals are in supplement S3."
+  - The text (M L1071–1072) mentions paired deltas, but the table has none. Add a column "LER − arm [95%
+    CI]" from the next table.
+- **Supplement `tab:ablfull`, all arms** (answered / exact / partial / zero / trigger F1 / trigger EM / CE
+  pairs per trigger / generations per trigger / summed latency per trigger / zero rate / end-to-end F1):
+
+  | Arm | Answ. | Exact | Partial | Zero | Trig. F1 | Trig. EM | CE | Gen. | Lat. | Zero rate | E2E F1 |
+  |---|---|---|---|---|---|---|---|---|---|---|---|
+  | *gold-prioritized k = 2 (diagnostic)* | 238 | 183 | 34 | 21 | 0.4711 | 0.4042 | 0.0 | 1.55 | 9.6 s | 0.088 | 0.6455 |
+  | k = 4 | 212 | 169 | 27 | 16 | 0.4453 | 0.3728 | 11.2 | 1.58 | 9.8 s | 0.075 | 0.6346 |
+  | k = 3 | 201 | 161 | 26 | 14 | 0.4274 | 0.3606 | 11.2 | 1.59 | 9.8 s | 0.070 | 0.6282 |
+  | re-read E0 first, then repair | 207 | 150 | 31 | 26 | 0.4180 | 0.3407 | 9.9 | 3.33 | 18.8 s | 0.126 | 0.6233 |
+  | **LER (k = 2, reference)** | 194 | 150 | 29 | 15 | 0.4147 | 0.3359 | 11.2 | 1.62 | 9.8 s | 0.077 | 0.6224 |
+  | k = 2, no reader retry | 174 | 143 | 23 | 8 | 0.3877 | 0.3292 | 11.2 | 1.00 | 5.9 s | 0.046 | 0.6150 |
+  | k = 4, no reader retry | 189 | 149 | 25 | 15 | 0.3859 | 0.3165 | 11.2 | 1.00 | 6.1 s | 0.079 | 0.6204 |
+  | link only, no scorer | 178 | 136 | 27 | 15 | 0.3779 | 0.3150 | 0.0 | 1.66 | 9.9 s | 0.084 | 0.6123 |
+  | question-only + link | 178 | 142 | 21 | 15 | 0.3745 | 0.3180 | 0.0 | 1.64 | 9.9 s | 0.084 | 0.6139 |
+  | conditioned, no link | 162 | 120 | 25 | 17 | 0.3536 | 0.2892 | 11.2 | 1.68 | 10.2 s | 0.105 | 0.6003 |
+  | adaptive k (1–4) | 151 | 114 | 22 | 15 | 0.3339 | 0.2795 | 11.2 | 1.70 | 10.1 s | 0.099 | 0.5952 |
+  | k = 1 | 148 | 110 | 22 | 16 | 0.3186 | 0.2630 | 11.2 | 1.71 | 10.1 s | 0.108 | 0.5930 |
+  | legacy reader contract | 177 | 127 | 29 | 21 | 0.3084 | 0.2604 | 11.2 | 1.66 | 8.6 s | 0.119 | 0.6062 |
+  | plain reranker, ρ(q,·) | 131 | 97 | 18 | 16 | 0.2751 | 0.2233 | 0.0 | 1.74 | 10.4 s | 0.122 | 0.5822 |
+  | + yes/no verification call | 91 | 69 | 17 | 5 | 0.2197 | 0.1737 | 11.2 | 2.03 | 11.0 s | 0.055 | 0.5636 |
+  | *random k = 2 (seeded)* | 95 | 60 | 14 | 21 | 0.2062 | 0.1607 | 0.0 | 1.82 | 10.7 s | 0.221 | 0.5568 |
+  | re-read only, no repair | 59 | 32 | 13 | 14 | 0.1299 | 0.0972 | 0.0 | 1.88 | 10.3 s | 0.237 | 0.5370 |
+
+  - The CE column is 0.0 for arms that order candidates without the conditioned scorer: question-only CE
+    scores are reused from the backbone's ranking, so they cost no new pairs.
+  - Backbone end-to-end macro F1 on cohort 1: 0.5098.
+- **Supplement `tab:abldeltas`, LER k = 2 minus each arm** (trigger F1; "excl. 0" means the interval
+  excludes zero):
+
+  | LER minus | Δ | 95% CI | |
+  |---|---|---|---|
+  | re-read only | +0.2848 | [+0.2374, +0.3320] | excl. 0 |
+  | random k = 2 | +0.2085 | [+0.1605, +0.2576] | excl. 0 |
+  | verification call | +0.1950 | [+0.1546, +0.2365] | excl. 0 |
+  | plain reranker | +0.1396 | [+0.0974, +0.1828] | excl. 0 |
+  | legacy reader contract | +0.1063 | [+0.0657, +0.1477] | excl. 0 |
+  | k = 1 | +0.0961 | [+0.0624, +0.1312] | excl. 0 |
+  | adaptive k | +0.0808 | [+0.0497, +0.1129] | excl. 0 |
+  | conditioned, no link | +0.0611 | [+0.0311, +0.0918] | excl. 0 |
+  | question-only + link | +0.0402 | [+0.0086, +0.0741] | excl. 0 |
+  | link only, no scorer | +0.0368 | [−0.0016, +0.0758] | includes 0 |
+  | k = 4, no retry | +0.0288 | [+0.0006, +0.0586] | excl. 0 |
+  | no reader retry | +0.0270 | [+0.0020, +0.0529] | excl. 0 |
+  | re-read then repair | −0.0033 | [−0.0294, +0.0226] | includes 0 |
+  | k = 3 | −0.0127 | [−0.0444, +0.0199] | includes 0 |
+  | k = 4 | −0.0306 | [−0.0592, −0.0023] | excl. 0 (arm higher) |
+  | gold-prioritized (diagnostic) | −0.0565 | [−0.0908, −0.0230] | excl. 0 (arm higher) |
+
+- **Supplement `tab:historical-factorial` → rerun four-arm contrasts** (trigger F1). Rename it, for
+  example `tab:factorial`, and keep the historical one as `tab:factorial-hist`.
+
+  | Contrast | Estimate | 95% interval |
+  |---|---|---|
+  | Link alone (question-only + link − plain) | +0.0994 | [+0.0648, +0.1346] |
+  | Conditioning alone (conditioned, no link − plain) | +0.0785 | [+0.0330, +0.1252] |
+  | Conditioning given link (LER − question-only + link) | +0.0402 | [+0.0086, +0.0741] |
+  | Link given conditioning (LER − conditioned, no link) | +0.0611 | [+0.0311, +0.0918] |
+  | Both (LER − plain) | +0.1396 | [+0.0974, +0.1828] |
+
+- **What the results mean (claims; see also 14.14).**
+  1. Both ranking signals contribute. Each signal alone improves on question-only ranking, and each adds
+     to the other: all four intervals exclude zero.
+     - Historically, conditioning given the link was +0.0048 [−0.0366, +0.0464], which was inconclusive.
+       In the rerun, the interval excludes zero.
+     - Report both, each labelled with its version. Do not say the rerun "confirms" or "overturns" the
+       historical value: the versions differ in passage identity and execution.
+  2. The joint gain (+0.1396) is smaller than the sum of the two single-signal gains (+0.0994 + 0.0785 =
+     +0.1779). This is consistent with partly overlapping signals; no interaction test was run.
+  3. Link-first ordering with no cross-encoder at all ("link only") is 0.0368 below LER, with an interval
+     that includes zero [−0.0016, +0.0758]. Do not claim LER beats it, and do not claim the two are equal.
+     The historical contrast was +0.0629 [+0.017, +0.110].
+  4. The reader retry helps: no retry is +0.0270 [+0.0020, +0.0529] below LER (historical +0.0225,
+     interval included zero). Without retry, the zero-F1 share of admissions is lower (0.046 against
+     0.077), and each trigger costs 1.00 generation call and 5.9 s instead of 1.62 calls and 9.8 s.
+  5. Re-reading E0 before the repair adds nothing measurable: −0.0033 [−0.0294, +0.0226]. It doubles the
+     generation calls (3.33 against 1.62 per trigger) and raises the zero-F1 share to 0.126. This supports
+     the stage-2-only design on cost; the design was chosen on development data (supplement S12).
+  6. Verification call, legacy reader, random selection and re-read-only are all below LER, with intervals
+     excluding zero (table above).
+  7. **Budget.** k = 4 scores higher than k = 2 on cohort 1 (LER − k4 = −0.0306 [−0.0592, −0.0023]). k = 3
+     is not distinguishable (−0.0127 [−0.0444, +0.0199]). The adaptive rule scores below fixed k = 2
+     (+0.0808 [+0.0497, +0.1129]). k = 2 stays the pre-registered setting (14.4).
+  8. The gold-prioritized diagnostic scores 0.4711. It reads gold labels and is not a deployable policy or
+     a full-gold ceiling.
+- **Edits.**
+  - **M §VI-C, L1070–1074.** Replace "Table~\ref{tab:ablation} instead retains the historical
+    implementation with 483 cohort-1 triggers…" with the rerun description (473 triggers, 17 arms, one
+    execution).
+  - **M L1098–1107.** Replace the archived point estimates (0.2683 / 0.3560 / 0.3889 / 0.3937) and the
+    +0.0877 / +0.0377 / +0.0048 sentences with the rerun estimates and claims 1–2.
+    - The rerun point estimates are question-only 0.2751, conditioned without link 0.3536, question-only
+      with link 0.3745, and both 0.4147.
+    - Keep one sentence that gives the historical four-arm result, labelled historical, pointing to the
+      supplement.
+  - **M L1109–1123.** Rewrite with claims 3–8. Replace the retry sentence (+0.0225 …) with claim 4, and
+    the adaptive sentence ("scores 0.3197 after choosing k=1 on 93.8%") with "The adaptive budget scores
+    0.3339, below fixed k = 2 (+0.0808 [+0.0497, +0.1129])".
+    - The share of triggers on which the adaptive rule chose each k is not in the rerun score files. Do
+      not give one for the rerun; the 93.8% stays only in the historical supplement text.
+    - Replace the gold-prioritized sentence ("0.4428; 464/483 contexts…") with claim 8. The rerun has no
+      title-coverage count; do not carry 464/483 over.
+    - Delete "The random control uses a process-dependent hash and is not bit-reproducible" for the rerun.
+      Keep it in the historical subsection.
+  - **M L1397–1401, threats.**
+    - Replace "The new selection diagnostic favors the combined rule descriptively, but does not replace
+      answer-level ablations under the corrected implementation" with "Answer-level ablations under the
+      corrected implementation agree with the selection diagnostic: the combined rule scores above each
+      single-signal arm (claim 1)."
+    - Replace "Historically, conditioning without the link helps, while its incremental gain with the link
+      is inconclusive" with claim 1.
+  - **M L311–312 and L373–374.** Keep them; they remain true.
+  - **S S3.6 (L651–748).** Put the rerun tables first. Keep the historical tables after them under
+    "Historical implementation" (labels `tab:ablfull-hist`, `tab:abldeltas-hist`, `tab:factorial-hist`),
+    with their text (L740–748).
+  - **S S4.2 (L827–837), the failed adaptive budget.** Add the rerun result (0.3339; +0.0808 [+0.0497,
+    +0.1129]) before the historical paragraph.
+
+**14.4 Budget sweep on cohort 2 (replaces tab:ksweep; supplement S4.1).**
+- **What was run.** Cohort 2's 496 abstentions, with k = 2, 3 and 4 interleaved in one execution. There
+  were 2,305 requests, all of which finished normally, with 0 errors.
+
+  | k | Answ. | Exact | Partial | Zero | Trig. F1 | Zero rate | Tokens/trigger | Δ vs k = 2 [95% CI] |
+  |---|---|---|---|---|---|---|---|---|
+  | 2 | 214 | 164 | 37 | 13 | 0.4033 | 0.061 | 2,760 | — |
+  | 3 | 233 | 172 | 36 | 25 | 0.4117 | 0.107 | 2,850 | +0.0084 [−0.0238, +0.0409] |
+  | 4 | 235 | 176 | 37 | 22 | 0.4288 | 0.094 | 2,992 | +0.0254 [−0.0059, +0.0582] |
+
+  - Caption: "Budget sweep on cohort 2's 496 triggers (passage-faithful rerun; k = 2, 3, 4 interleaved in
+    one execution). Δ is arm minus k = 2 on trigger F1; intervals compare arms within this execution."
+  - End-to-end macro F1 (backbone 0.4936):
+    - k = 2: 0.6170;
+    - k = 3: 0.6220, +0.0051 [−0.0019, +0.0123] over k = 2;
+    - k = 4: 0.6253, +0.0083 [+0.0006, +0.0162] over k = 2.
+- **Claims.**
+  1. A larger budget scores higher. On cohort 2, the trigger-level difference k = 4 − k = 2 has an interval
+     that includes zero; the end-to-end difference (+0.0083) has an interval that excludes zero. On cohort
+     1, the trigger-level difference excludes zero (14.3, claim 7).
+     - State this as a measured accuracy–cost option: k = 4 costs 232 more tokens per trigger on cohort 2
+       (2,992 against 2,760), and its zero-F1 share is higher (0.094 against 0.061).
+  2. k = 2 remains the pre-registered configuration. Nothing is re-selected from these results.
+- **Edits.**
+  - **S S4.1 (L795–825).**
+    - Replace the table with the one above.
+    - Replace "On cohort~1, the archived k=4 arm exceeds the development-fixed k=2 by +0.0378 with a
+      reported interval excluding zero" with the rerun cohort-1 result: LER − k4 = −0.0306 [−0.0592,
+      −0.0023].
+    - Replace L796–801 (the "53 final answer strings" provenance paragraph) with 14.11.
+    - Keep the historical sweep under "Historical implementation" (`tab:ksweep-hist`).
+  - **M L1118–1121.** Replace "The historical k=4 advantage is positive but inconclusive in the separate
+    cohort-2 replication. That sweep's k=2 run admits 222 rather than the original 216 answers; 53 final
+    answers differ despite matching recorded ranking inputs. The executions remain separate" with claim 1
+    and one sentence from 14.11.
+
+**14.5 Matched comparison with IRCoT and Adaptive-RAG (replaces tab:baselines, tab:e4ds, tab:e4cost).**
+- **What was run.** The same 300 questions (100 per dataset) and pools as the historical comparison.
+  - **One search tool for every system:** the backbone cross-encoder ranks the question's own pool. The
+    historical adaptations searched with BM25 inside the pool (Part 12).
+  - **Shared reader:** the same Gemma reader at the pinned digest.
+  - **Baseline prompts and output contracts:** each baseline keeps its historical prompts and output
+    contract.
+  - **Ours** = the CE top-4 backbone, plus LER k = 2 on its 91 abstentions.
+  - **Request health:** IRCoT 1,139 requests and Adaptive-RAG-style 1,162, all finished normally, with 0
+    errors and a largest prompt of 1,814 tokens.
+- **Main-paper `tab:baselines`.** "Retr./q" counts calls to the search tool. Our closed-pool backbone makes
+  none: it ranks the pool once, which is counted under CE pairs. The historical table counted 2.00 BM25 and
+  dense calls for the backbone. Add a CE pairs/q column.
+
+  | System | F1 | EM | Abst. | Tok./q | Gen./q | Retr./q | CE pairs/q | Lat. |
+  |---|---|---|---|---|---|---|---|---|
+  | IRCoT (pool adaptation) | 0.5943 | 0.5033 | 0.22 | 4,590 | 3.80 | 2.80 | 39.1 | 17.2 s |
+  | Adaptive-RAG-style (zero-shot) | 0.5735 | 0.4800 | 0.25 | 3,970 | 3.87 | 2.13 | 30.3 | 16.3 s |
+  | Backbone (ours) | 0.5161 | 0.4200 | 0.30 | 1,618 | 1.29 | 0.00 | 13.3 | 5.8 s |
+  | **Backbone + LER** | **0.6058** | **0.5000** | **0.19** | 2,474 | 1.78 | 0.00 | 16.5 | 8.8 s |
+
+  - Caption: "Matched comparison on 300 common questions and pools (passage-faithful rerun). Every system
+    searches only the question's pool with the same cross-encoder and answers with the same reader;
+    baselines keep their published-adaptation prompts and output contracts."
+  - Official-scorer F1: IRCoT 0.5901, Adaptive-RAG-style 0.5694, backbone 0.5124, backbone + LER 0.5989.
+  - Abstentions out of 300: IRCoT 65, Adaptive-RAG-style 76, backbone 91, backbone + LER 58.
+  - Adaptive-RAG-style routes (no retrieval / single-step / iterative): 9 / 107 / 184 (historical 7 / 108 /
+    185).
+- **Paired differences** (ours minus each system, end-to-end macro F1):
+  - IRCoT: +0.0116 [−0.0177, +0.0410] (interval includes zero).
+  - Adaptive-RAG-style: +0.0323 [+0.0031, +0.0627].
+  - Backbone alone: +0.0897 [+0.0597, +0.1215].
+- **Costs, totals over the 300 questions:**
+
+  | System | Tokens | Generation calls | Summed latency |
+  |---|---|---|---|
+  | Ours | 742,300 | 535 | 2,638.9 s |
+  | IRCoT | 1,376,886 | 1,139 | 5,150.1 s |
+  | Adaptive-RAG-style | 1,191,093 | 1,162 | 4,902.4 s |
+
+  - Ours relative to IRCoT: 53.9% of the tokens, 47.0% of the generation calls, 51.2% of the summed
+    latency.
+  - Ours relative to Adaptive-RAG-style: 62.3%, 46.0% and 53.8%.
+- **Supplement `tab:e4ds`** (F1, abstention rate in parentheses; no per-dataset intervals):
+
+  | System | HotpotQA | 2WikiMultihopQA | MuSiQue |
+  |---|---|---|---|
+  | IRCoT (pool adaptation) | 0.7210 (0.10) | 0.6227 (0.23) | 0.4390 (0.32) |
+  | Adaptive-RAG-style | 0.6915 (0.15) | 0.5999 (0.26) | 0.4293 (0.35) |
+  | Backbone | 0.6910 (0.10) | 0.4699 (0.40) | 0.3875 (0.41) |
+  | **Backbone + LER** | **0.7243** (0.06) | **0.6399** (0.23) | **0.4533** (0.29) |
+
+- **Supplement `tab:e4cost`** (means per question; the repair row is per trigger):
+
+  | System | Prompt tok. | Compl. tok. | Total tok. | Gen. | Retr. | CE pairs | Latency |
+  |---|---|---|---|---|---|---|---|
+  | IRCoT | 2,635 | 1,955 | 4,590 | 3.80 | 2.80 | 39.1 | 17.2 s |
+  | Adaptive-RAG-style | 2,061 | 1,909 | 3,970 | 3.87 | 2.13 | 30.3 | 16.3 s |
+  | Backbone | 960 | 658 | 1,618 | 1.29 | 0.00 | 13.3 | 5.8 s |
+  | Backbone + LER | 1,475 | 999 | 2,474 | 1.78 | 0.00 | 16.5 | 8.8 s |
+  | repair step alone, per trigger (91) | 1,699 | 1,124 | 2,823 | 1.64 | 0.00 | 10.5 | 9.7 s |
+
+- **What the results mean.** This is the most important change in this Part.
+  1. Against the IRCoT adaptation, no accuracy difference is established: +0.0116 [−0.0177, +0.0410]. Do
+     not write that LER outperforms IRCoT. Do not write that it matches, equals or is comparable to IRCoT
+     either.
+  2. LER reaches its accuracy with about half of IRCoT's tokens, generation calls and summed latency.
+     Present the IRCoT comparison as a cost comparison at an accuracy difference that was not
+     established.
+  3. Against the Adaptive-RAG-style adaptation, ours is higher: +0.0323 [+0.0031, +0.0627]. It also uses
+     62.3% of its tokens.
+  4. The historical sentence "The backbone itself also exceeds both adaptations" (M L1155–1156) is false in
+     the rerun: backbone 0.5161 against 0.5943 and 0.5735. Delete it.
+  5. **Historical against rerun.**
+     - The adaptations' scores rose: IRCoT from 0.4528 to 0.5943, Adaptive-RAG-style from 0.4841 to
+       0.5735.
+     - The rerun changes the search tool (BM25 to the shared cross-encoder), passage identity and the
+       execution. Do not attribute the rise to any single factor.
+     - The historical "+0.1702 / +0.1390" differences were not a matched comparison of search quality.
+       Keep them only in the historical supplement subsection, with that disclosure.
+  6. These are adaptations inside closed pools. They do not show how the original systems behave over a
+     full corpus (keep M L1156–1158 and L296–297).
+- **Edits.**
+  - **M §V-E, L956–963.** Rewrite:
+    - matched comparison;
+    - every system searches only the question's pool with the shared cross-encoder;
+    - routes 9 / 107 / 184.
+    - Replace "Uniform top-K and whole-pool context policies are also historical" with "Uniform top-K and
+      whole-pool context policies are rerun on a separate 300-question set (Section VI-G)."
+  - **M §VI-D, L1127–1158.**
+    - Replace "Table~\ref{tab:baselines} reports the historical implementation's 300-question comparison…"
+      with the rerun description.
+    - Replace the paired differences (+0.1702 / +0.1390) with claims 1 and 3, and the cost sentence
+      ("46% and 56% … 47% and 50%") with claim 2's percentages.
+    - Delete L1155–1156 (claim 4).
+  - **M L188–190, Related Work.** Replace "explicitly labelled historical adaptations" with "matched
+    adaptations".
+  - **S S5 (L839–891).** Put the rerun tables and text first. Keep the historical tables under "Historical
+    implementation" (`tab:e4ds-hist`, `tab:e4cost-hist`), together with:
+    - its paired differences;
+    - the disclosure that the historical adaptations searched with BM25.
+  - **S S6 L900–902.** The "655 completion tokens per question with Gemma" refers to the historical
+    backbone. The rerun's value is 658 (above), and Qwen's is 3,273 (14.8).
+  - A Search-o1 row will be added to these tables (14.13).
+
+**14.6 Model-judge audit of admitted answers (replaces tab:judgematrix, tab:judgefn).**
+- **What was run.**
+  - **Items:** the 192 answers LER admitted on cohort 1's 473 abstentions in the main evaluation (Part 5).
+    By the benchmark metric, they are 152 exact, 25 partial and 15 zero-F1.
+  - **Judge:** Qwen3-30B-A3B (different model family from the reader).
+  - **Judge input:**
+    - the question;
+    - the admitted answer;
+    - the verbatim evidence block of the reader's own request, that is, the same text the reader saw (no
+      reconstruction, no title lookup);
+    - never the gold answer.
+  - **Verdicts:** "correct" and "supported", each yes / no / unclear, with a one-line rationale.
+
+  | Benchmark ↓ / Judge → | Correct | Incorrect | Unclear | Total |
+  |---|---|---|---|---|
+  | Exact match | 145 | 7 | 0 | 152 |
+  | Partial overlap | 23 | 2 | 0 | 25 |
+  | Zero overlap | 9 | 5 | 1 | 15 |
+  | Total | 177 (92.2%) | 14 | 1 | 192 |
+
+  - "Supported": 178 yes, 14 no (92.7%).
+  - 5 answers are zero overlap and judged incorrect: both the metric and the judge reject them.
+- **Zero-overlap answers judged correct** (`tab:judgefn`). Add a Gold column. Quote the rows verbatim from
+  `RESULTS_SUMMARY.md`, section "Zero-overlap answers judged correct": nine rows, four HotpotQA and five
+  MuSiQue.
+  - Four are numerals against number words: "2" against "two Grammy awards", "5" against "five", "2"
+    against "two", "16" against "sixteen".
+  - The other five name a different entity or period than the gold answer, and the judge accepted them
+    from the evidence: Jeep Cherokee years; Chief Judge; theological interpretation; Gulf of Mexico; James
+    Conkling.
+- **Exact answers judged incorrect.** Seven, all MuSiQue; list them in the supplement from the same
+  file, section "Exact answers judged incorrect".
+- **Claims.**
+  1. "An independent model judge, shown the reader's exact evidence and no gold answer, labels 177 of 192
+     admitted answers correct (92.2%) and 178 supported (92.7%)." These are the judge's verdicts.
+     - They are not a validated semantic error rate.
+     - No human adjudication was done (Part 8).
+  2. Four of the nine zero-overlap answers the judge accepted differ from gold only as numeral against
+     number word. This shows that token F1 can score a correct answer as zero. Do not relabel these
+     answers or rescore the benchmark metric.
+  3. The judge rejects 7 benchmark-exact answers. The judge and the benchmark disagree; neither is treated
+     as ground truth.
+  4. **Historical.** 157/184 correct (85.3%), with evidence reconstructed through the global title
+     dictionary: substituted text on 31/184 items, and 1,200-character excerpts.
+     - Keep it in the supplement as historical and inconclusive.
+     - Do not present 92.2% as an "improvement" over 85.3%: the evidence input and the admission set both
+       changed.
+- **Edits.**
+  - **M §VI-F, L1234–1239.** Replace the historical judge sentences (184, 157/27, "Ten zero-overlap…",
+    "substituted passage text on 31 items") with claims 1–3. Then add one sentence pointing to the
+    historical audit in the supplement.
+  - **M L713–717.** Change "the historical model-judge outputs and their input limitations" to "the
+    model-judge outputs".
+  - **M L1406–1407, threats.** Replace "The historical judge has defective evidence inputs and supplies no
+    corrected error estimate" with "The judge is a single model whose verdicts are not adjudicated; it
+    supplies no validated error rate."
+  - **S S2.6 (L251–257).** Retitle the subsection "Model-judge protocol". Describe the rerun protocol
+    first, then keep the historical protocol paragraph.
+  - **S S8 (L1018–1079).** Put the rerun matrix, the zero-overlap table and the exact-but-rejected list
+    first. Keep the historical matrix and table under "Historical implementation"
+    (`tab:judgematrix-hist`, `tab:judgefn-hist`) with their text.
+  - **S tab:components, L72–73 caption.** Replace "Qwen is used only in the historical transfer/judge
+    studies" with "Qwen is the second reader and the judge."
+
+**14.7 Context ceiling and cost on the 300-question set (replaces tab:e1, tab:window, tab:constraints,
+tab:position, tab:ksweepclean, tab:aggregate).**
+- **What was run.**
+  - **Questions:** the same 300 questions as the historical context studies. They are a different set
+    from the 300 of 14.5.
+  - **Runs:** 20 uniform runs and LER on two K = 4 backbones, each a separate execution.
+  - **Reader settings:**
+    - "Shipped" is the inherited reader: document cap 8, sentence filter, 45 candidate spans, span-list
+      prompt.
+    - "Unconstrained" is cap 25, no sentence filter, 200 spans, simple prompt.
+  - **Whole-pool runs:** they keep the benchmark pool order and use no cross-encoder.
+- **`tab:e1` (uniform budget, reader as shipped; per-question means).**
+
+  | Arm | F1 | EM | Abst. | Tokens | Gen. | CE | Latency |
+  |---|---|---|---|---|---|---|---|
+  | Whole pool, pool order, no reranking | 0.3602 | 0.2933 | 0.477 | 2,656 | 1.47 | 0.0 | 8.1 s |
+  | Rerank K = 2 | 0.4101 | 0.3467 | 0.437 | 1,286 | 1.43 | 13.3 | 5.3 s |
+  | Rerank K = 4 (backbone) | 0.5163 | 0.4200 | 0.303 | 1,618 | 1.29 | 13.3 | 5.7 s |
+  | Rerank K = 6 | 0.5515 | 0.4733 | 0.283 | 1,965 | 1.27 | 13.3 | 6.2 s |
+  | Rerank K = 8 | 0.5845 | 0.5033 | 0.213 | 2,113 | 1.19 | 13.3 | 6.0 s |
+  | Rerank K = 10 | 0.5845 | 0.5033 | 0.213 | 2,113 | 1.19 | 13.3 | 6.0 s |
+  | **LER k = 2** (on the K = 4 backbone) | **0.6039** | 0.5000 | 0.190 | 2,467 | 1.78 | 16.5 | 8.6 s |
+  | LER k = 4 | 0.6221 | 0.5200 | 0.177 | 2,517 | 1.76 | 16.5 | 8.6 s |
+
+  - LER over its backbone: k = 2 +0.0876 [+0.0581, +0.1191]; k = 4 +0.1058 [+0.0730, +0.1398].
+  - In the historical table, LER k = 2 was the best row. In the rerun, LER k = 4 scores higher than LER
+    k = 2 (0.6221 against 0.6039). No paired test was run between these two rows here.
+- **`tab:window` (served window at K = 4, as shipped).**
+
+  | num_ctx | F1 | EM | Abst. | Prompt tok. |
+  |---|---|---|---|---|
+  | 4,096 | 0.5151 | 0.4233 | 0.293 | 955 |
+  | 32,768 (default) | 0.5163 | 0.4200 | 0.303 | 960 |
+  | 131,072 | 0.5136 | 0.4267 | 0.297 | 957 |
+
+  - The longest prompt is 1,484 tokens in all three runs, so every window holds every prompt; 0
+    overflow risk.
+  - The three F1 values lie within 0.0027 of each other. Do not test or claim equality.
+- **`tab:constraints` (whole pool in the prompt, pool order).**
+
+  | Configuration | F1 | EM | Abst. | Prompt tok. |
+  |---|---|---|---|---|
+  | As shipped (cap 8) | 0.3602 | 0.2933 | 0.477 | 1,722 |
+  | Document cap 8 → 25 | 0.6093 | 0.5133 | 0.203 | 2,146 |
+  | + no sentence filter | 0.5995 | 0.5167 | 0.213 | 2,284 |
+  | + candidate spans 45 → 200 | 0.6094 | 0.4967 | 0.173 | 2,444 |
+  | + simple prompt (no span list) | 0.6014 | 0.5167 | 0.220 | 2,179 |
+  | All constraints removed | **0.6267** | 0.5400 | 0.180 | 2,529 |
+
+  - Lifting the cap changes F1 by +0.2491; lifting all tested restrictions changes it by +0.2665 (the
+    historical values were +0.2721 and +0.2919).
+  - The "all constraints removed" row is identical to the historical row in F1, EM, abstention and prompt
+    tokens. This run has no cross-encoder and reads the pool in pool order. Report it as an observation,
+    not as validation of other rows.
+- **`tab:position` (whole pool, cap 25).** The reference row is the **pool order**; the historical caption
+  said "reranked order", which is wrong for this run. Gold-first and gold-last read gold labels and are
+  diagnostics.
+
+  | Order | F1 | EM | Abst. |
+  |---|---|---|---|
+  | Pool order (reference) | 0.6093 | 0.5133 | 0.203 |
+  | Gold documents first | 0.6069 | 0.5133 | 0.200 |
+  | Gold documents last | 0.5994 | 0.5100 | 0.200 |
+  | Random order (seeded) | 0.5986 | 0.5067 | 0.207 |
+
+  - Scores span 0.5986–0.6093. As before, similar point estimates do not show the absence of a position
+    effect.
+- **`tab:ksweepclean` (reranked K with the reader unconstrained, and shipped reference points).**
+
+  | Configuration | F1 | EM | Abst. | Prompt tok. |
+  |---|---|---|---|---|
+  | K = 4, unconstrained | 0.5115 | 0.4300 | 0.307 | 1,082 |
+  | K = 8, unconstrained | 0.6216 | 0.5333 | 0.203 | 1,760 |
+  | K = 16, unconstrained | **0.6267** | 0.5400 | 0.183 | 2,382 |
+  | Whole pool, unconstrained | 0.6267 | 0.5400 | 0.180 | 2,529 |
+  | K = 10, document cap 25 (otherwise shipped) | 0.5827 | 0.5000 | 0.210 | 1,697 |
+  | K = 4 as shipped | 0.5163 | 0.4200 | 0.303 | 960 |
+  | K = 8 as shipped | 0.5845 | 0.5033 | 0.213 | 1,434 |
+
+- **`tab:aggregate` (totals over the same 300 question keys).**
+  - "Tok./extra exact" = (T − T_ref) / (X − X_ref) against the reference, CE top-4 with the reader
+    unconstrained: 129 exact answers, 509,547 tokens.
+  - Give it only for policies with the unconstrained reader. Shipped-reader policies get "—" because their
+    reader contract differs from the reference's.
+
+  | Policy | F1 | EM | Exact | Tokens | Gen. | CE | Lat. | Tok./exact | Tok./extra exact |
+  |---|---|---|---|---|---|---|---|---|---|
+  | Whole pool, unconstrained | 0.6267 | 0.5400 | 162 | 967,262 | 353 | 0 | 1,877.7 s | 5,971 | 13,870 |
+  | K = 16, unconstrained | 0.6267 | 0.5400 | 162 | 908,753 | 355 | 3,999 | 1,795.0 s | 5,610 | 12,097 |
+  | LER k = 4, unconstrained backbone | 0.6219 | 0.5333 | 160 | 788,943 | 538 | 4,981 | 2,521.5 s | 4,931 | 9,013 |
+  | K = 8, unconstrained | 0.6216 | 0.5333 | 160 | 721,938 | 367 | 3,999 | 1,753.4 s | 4,512 | 6,851 |
+  | **LER k = 2, unconstrained backbone** | 0.6118 | 0.5233 | 157 | 768,138 | 544 | 4,981 | 2,504.1 s | 4,893 | 9,235 |
+  | LER k = 2, shipped backbone | 0.6039 | 0.5000 | 150 | 740,083 | 534 | 4,955 | 2,586.1 s | 4,934 | — |
+  | K = 8, shipped | 0.5845 | 0.5033 | 151 | 633,989 | 358 | 3,999 | 1,814.1 s | 4,199 | — |
+  | K = 4, shipped | 0.5163 | 0.4200 | 126 | 485,414 | 386 | 3,999 | 1,721.9 s | 3,852 | — |
+  | K = 4, unconstrained (ref.) | 0.5115 | 0.4300 | 129 | 509,547 | 393 | 3,999 | 1,637.1 s | 3,950 | — |
+  | Whole pool, shipped | 0.3602 | 0.2933 | 88 | 796,887 | 441 | 0 | 2,424.7 s | 9,056 | — |
+
+  - LER k = 2 on the unconstrained backbone, over that backbone: +0.1003 [+0.0687, +0.1343]. LER k = 4:
+    +0.1104 [+0.0769, +0.1458].
+- **What the results mean.**
+  1. **The eight-document cap is reproduced.** As shipped, K = 8 and K = 10 give identical results
+     (0.5845).
+     - With the reranker, lifting the cap at K = 10 does not raise F1 (0.5827).
+     - The cap matters when the whole pool is read in pool order: 0.3602 with the cap, 0.6093 without it.
+       Gold passages there can lie beyond the first eight documents.
+  2. **The served window does not matter at K = 4** in this setup: every prompt fits.
+  3. **The new uniform-versus-conditional result.**
+     - The historical sentence "Cleaned K = 16 scores 0.6286 versus historical LER's 0.6293" no longer
+       describes the evidence. In the rerun, uniform K = 16 and whole-pool reading with the unconstrained
+       reader both score 0.6267, and LER k = 2 on the matching backbone scores 0.6118.
+     - LER k = 2 uses 15.5% fewer tokens than K = 16 and 20.6% fewer than whole-pool reading. Its summed
+       latency is 39.5% and 33.4% higher, because it makes more generation calls (544 against 355 and 353).
+     - No paired test between these policies was pre-registered or run. Give the point estimates without
+       a significance claim.
+  4. **Uniform K = 8 with the unconstrained reader** scores 0.6216 with 721,938 tokens and 1,753.4 s.
+     - LER k = 2 on the matching backbone scores 0.6118 with 768,138 tokens and 2,504.1 s.
+     - On this question set, LER's point estimate is therefore lower and its tokens and latency higher than
+       this uniform policy's (point estimates, untested).
+     - The paper's token advantage for LER is established against whole-pool re-reading on the same
+       abstentions (Part 5, AV3), and on this set against K = 16 and whole-pool reading. It is not
+       established against uniform K = 8. State this plainly; it bounds the practical-guidance claim.
+  5. The whole-pool trigger-level comparison of Part 5 (AV3) is unchanged and stays the paper's primary
+     cost–accuracy comparison.
+- **Edits.**
+  - **M §VI-G, L1287–1301.** Rewrite the "Historical context audit" paragraph as "Context audit", using
+    claims 1–4.
+    - Replace "Its eight-document formatter cap gives identical F1 at K=8 and K=10 (0.5690)" with 0.5845.
+    - Replace "Whole-pool F1 rises from 0.3348 to 0.6069 … and to 0.6267" with 0.3602 → 0.6093 → 0.6267.
+    - Replace "Cleaned K=16 scores 0.6286 versus historical LER's 0.6293; the 0.0007 point difference…"
+      and "Historical LER uses 14.0% fewer tokens but 50.0% more summed latency…" with claims 3–4.
+  - **M L761–763 (remark)** and **M L961.** Replace "historical" with "separate uniform-context" for the
+    uniform study.
+  - **M §VII-C, L1339–1348.**
+    - Keep the cap sentence.
+    - Replace "The historical uniform K=16 and repair policies differ by 0.0007 macro F1 but use distinct
+      reader contracts" with claim 3.
+    - Keep "The new same-reader conditional comparison instead shows a whole-pool advantage of
+      0.012–0.018".
+    - Replace "These are different experiments, not contradictory estimates of one contrast" with a
+      sentence noting that both studies now point the same way: fuller reading is more accurate, LER is
+      cheaper in tokens than whole-pool or K = 16 reading, and uniform K = 8 is cheaper still on the
+      300-question set.
+  - **M §VII-F, L1412–1417, practical guidance.** Add after "Bounded selection is the lower-token option…":
+    "On a separate 300-question set, uniform reading of the top eight reranked passages with an
+    unconstrained reader scored higher than the repair at fewer total tokens, so the repair's token
+    advantage is relative to whole-pool and long-context reading, not to every uniform budget."
+  - **M L359–362, Related Work §II-E.** Keep, but replace "Our historical formatter audit" with "Our
+    formatter audit".
+  - **S S9 and S10.2–S10.3.**
+    - Put each rerun table first, with the captions corrected as above: "pool order" as the position
+      reference; the "Shipped" definition from S L1085–1086.
+    - Keep the historical tables under "Historical implementation" (`tab:window-hist`,
+      `tab:constraints-hist`, `tab:position-hist`, `tab:ksweepclean-hist`, `tab:e1-hist`,
+      `tab:aggregate-hist`) with their text.
+    - Replace the S10.3 marginal-cost definition (T_{K=4} = 515,084, C_{K=4} = 131) with the rerun
+      reference (509,547 tokens, 129 exact). Keep the historical one in the historical subsection.
+
+**14.8 Second reader family on cohort 3 (replaces tab:qwends).**
+- **What was run.** Qwen3-30B-A3B as both readers (backbone and grounded reader), cohort 3, 1,500
+  questions: backbone K = 4, then LER k = 2 on its 311 abstentions.
+  - Backbone: 1,885 requests, 0 errors.
+  - Repair: 436 requests, all finished normally, 0 errors.
+
+  | Dataset | Backbone | LER | Δ | Abstentions |
+  |---|---|---|---|---|
+  | HotpotQA | 0.7094 | 0.7536 | +0.0442 | 36 → 10 |
+  | 2WikiMultihopQA | 0.5833 | 0.7960 | +0.2127 | 128 → 17 |
+  | MuSiQue | 0.4349 | 0.5079 | +0.0730 | 147 → 97 |
+  | Macro | 0.5759 | 0.6858 | +0.1100 [+0.0952, +0.1250] | 311 → 124 |
+
+  - Caption: "Second reader (Qwen3-30B-A3B), cohort 3, end-to-end macro F1 and abstentions before → after
+    repair (passage-faithful rerun)." Per-dataset rows have no intervals.
+  - Macro EM: 0.4847 → 0.5847.
+  - Official scorer: 0.5737 → 0.6827.
+  - On the 311 triggers: 187 answered (150 exact, 22 partial, 15 zero-F1; zero share 0.080); trigger macro
+    F1 0.5643.
+- **Costs.**
+  - Qwen backbone, per question: 4,207 tokens, of which 3,273 are completion tokens (a long reasoning
+    trace); 1.26 generation calls; 21.1 s.
+  - Repair, per trigger: 5,304 tokens, 1.40 generation calls, 10.7 CE pairs, 25.1 s, 0 retrieval calls.
+  - Whole policy, per question: 5,307 tokens, 1.55 generation calls, 26.3 s.
+- **Gemma on the same questions** (Part 5): 0.5065 → 0.6394, +0.1330 [+0.1169, +0.1494].
+- **Claims.**
+  1. LER's gain carries over to the second tested reader family: +0.1100 [+0.0952, +0.1250] with Qwen,
+     against +0.1330 [+0.1169, +0.1494] with Gemma on the same questions.
+     - The two gains were not compared statistically. Do not say that they are equal, or that one is
+       larger.
+     - Two readers do not establish generality across models.
+  2. No committed backbone answer changes; repair runs only on abstentions.
+- **Edits.**
+  - **M §VI-E, L1162–1168.** Replace the historical sentences (0.5701 / 0.6797 / +0.1096, the Gemma
+    +0.1262, 322 → 135, "Its title-proxy classification is 69 / 253 / 0") with the rerun numbers and
+    claim 1.
+    - The rerun score files hold no passage-level class split for the Qwen run. Do not give A / B / C for
+      it, and do not carry the title-proxy split over.
+  - **S S6 (L894–930).**
+    - Replace "This is not a transfer evaluation of the passage-faithful rerun" with the rerun description.
+    - Put the rerun table and paragraph first.
+    - Keep the historical table and text (EM 0.4840 → 0.5840, 322 triggers, A / B / C 69 / 253 / 0,
+      costs) under "Historical implementation" (`tab:qwends-hist`).
+
+**14.9 Resource profile (replaces tab:resources).**
+- **What was run.** `profile_resources.py` sampled every 2 s.
+  - Uniform policies: 60 questions each (20 per dataset).
+  - LER repair: the 22 abstentions of the K = 4 profiling run.
+  - Device memory before each run (only the reader loaded): 5,333 MiB.
+
+  | Policy | Peak device GPU | Above baseline | Runner RSS | Ollama RSS | Elapsed | Scorer model |
+  |---|---|---|---|---|---|---|
+  | Rerank K = 4, as shipped | 8,579 MiB | 3,246 MiB | 1.45 GB | 11.19 GB | 363.0 s | cross-encoder |
+  | Rerank K = 16, unconstrained | 8,579 MiB | 3,246 MiB | 1.45 GB | 11.66 GB | 388.3 s | cross-encoder |
+  | Whole pool, unconstrained | **5,333 MiB** | 0 MiB | 0.04 GB | 11.77 GB | 354.4 s | none |
+  | LER repair step (22 triggers) | 8,683 MiB | 3,350 MiB | 1.44 GB | 11.55 GB | 247.1 s | cross-encoder |
+
+- **Claims.**
+  1. The cross-encoder is the only scorer model in the closed-pool pipeline. It adds about 3.2–3.4 GB of
+     device memory above the loaded reader; whole-pool reading adds none.
+  2. The historical profile (peak 10,941 MiB for reranking) included a retriever process with BM25 and a
+     dense model. The rerun loads no dense model in the closed pool. Do not compare the two profiles as one
+     pipeline.
+  3. Ollama RSS is the serving process's host memory. Do not attribute its differences between runs to
+     document count.
+  4. Profiling runs are short workloads, not the accuracy runs.
+- **Edits.**
+  - **S S11 (L1371–1401).** Put the rerun table first.
+    - Replace the allocator paragraph (2,434 / 2,530 / 4,601 MiB) with claims 1–3.
+    - Keep the historical table and text under "Historical implementation" (`tab:resources-hist`).
+  - **S S1.1, L98–102.** Keep the historical-environment sentences labelled historical. Add the rerun
+    figures: reader 5,333 MiB at idle; cross-encoder +3,246 MiB.
+  - **M L1299.** Replace "Resource profiling uses 60 questions per uniform policy and 21 repair triggers"
+    with "60 questions per uniform policy and 22 repair triggers".
+
+**14.10 Prompt-length and context-window micro-benchmark (replaces tab:microlen, tab:microctx).**
+- **What was run.** The same script and procedure as the historical benchmark (`exp_e11_cost_profile.py`):
+  idle GPU, only the pinned Gemma loaded, uniquely generated prompts.
+
+  | Prompt tok. | Prefill | Decode | Wall | Device MiB |
+  |---|---|---|---|---|
+  | 159 | 0.054 s | 0.126 s | 0.202 s | 5,333 |
+  | 526 | 0.111 s | 0.124 s | 0.284 s | 5,333 |
+  | 1,267 | 0.233 s | 0.127 s | 0.460 s | 5,333 |
+  | 2,489 | 0.411 s | 0.128 s | 0.676 s | 5,333 |
+  | 4,927 | 0.749 s | 0.131 s | 1.142 s | 5,333 |
+  | 9,808 | 1.450 s | 0.131 s | 2.035 s | 5,333 |
+
+  | num_ctx | Prompt tok. | Prefill | Device MiB | Δ vs 4K |
+  |---|---|---|---|---|
+  | 4,096 | 1,204 | 0.229 s | 4,695 | — |
+  | 8,192 | 1,203 | 0.219 s | 4,897 | +202 |
+  | 32,768 | 1,210 | 0.219 s | 5,329 | +634 |
+  | 131,072 | 1,194 | 0.210 s | 7,559 | +2,864 |
+
+- **Claims.**
+  1. Prefill grows by 1.396 s over 9,649 tokens, about 145 µs per token (historical about 144 µs).
+  2. Decode time and device memory are flat across prompt lengths under this configuration, and the served
+     window sets the allocated memory.
+  3. These are configuration-specific measurements, not a general memory law.
+- **Edits.**
+  - **S S10.4.** Replace the tables. Change "1.389 seconds over 9,649 tokens, or approximately 144 µs per
+    token" to "1.396 seconds over 9,649 tokens, or approximately 145 µs per token". Keep the historical
+    tables (`tab:microlen-hist`, `tab:microctx-hist`).
+  - **M L1297–1298.** Replace "about 144 µs" with "about 145 µs".
+
+**14.11 Serving variation of one configuration (EXPLORATORY; replaces the "53/529 … provenance does not
+isolate the cause" statements).**
+- **What was measured.** The same LER k = 2 configuration was executed twice on the same cohort: in the
+  main evaluation (Part 5) and as the within-run reference of a later study. In both executions:
+  - the model digest, decoding options and code were pinned;
+  - the appended passages were identical for every trigger;
+  - the first prompts were byte-identical for every trigger.
+
+  | Cohort | Triggers | Identical prompts | Identical raw output | Final answer differs | Answered → abstained | Abstained → answered | Both answered, differently | E2E F1 (first / second) |
+  |---|---|---|---|---|---|---|---|---|
+  | 2 | 496 | 496 | 196 | 46 | 22 | 9 | 15 | 0.6189 / 0.6170 |
+  | 1 | 473 | 473 | 215 | 31 | 10 | 12 | 9 | 0.6219 / 0.6224 |
+
+  - Within one execution, duplicate-prompt probes returned identical raw output on 51 of 84 requests, and
+    the same final answer on 57 of 60 questions.
+- **Claims (exploratory; no gold, no test).**
+  1. On this server, greedy decoding with a pinned model does not make outputs repeatable. With
+     byte-identical prompts, 9.3% (cohort 2) and 6.6% (cohort 1) of final answers differed between
+     executions, and end-to-end macro F1 moved by 0.0019 and 0.0005.
+  2. Differences between executions of this size can therefore arise from serving alone.
+     - The historical 53/529 difference is of the same order.
+     - The historical records cannot show that their prompts were identical, so do not attribute that
+       difference to a single cause.
+  3. This is why every ablation and sweep compares arms only within one execution (14.1).
+- **Edits.**
+  - **S S4.1, L796–801.** Replace with claims 1–2.
+  - **S S14.1, L1609–1612.** Replace "their missing fingerprints prevent isolation of ordinary serving
+    variation from configuration drift" with claim 2.
+  - **M L1119–1121.** See 14.4.
+  - **M L1390–1394, threats.** Keep "The pinned rerun's repeat probe returns the same answer in 57 of 60
+    repeated requests", and add claim 1.
+
+**14.12 Post-queue analyses of the main evaluation (Part 5 runs; descriptive; answers two AV6 items).**
+- **(a) Support visibility × final outcome** (all three cohorts, 1,462 triggers).
+  - Visibility level L3 means that every gold supporting text appears in the rendered prompt:
+    - for HotpotQA and 2WikiMultihopQA, each supporting sentence;
+    - for MuSiQue, each supporting paragraph in full. A paragraph longer than the 1,800-character display
+      clip therefore fails L3 even when its passage is present.
+
+  | Policy | Final outcome | Support visible (L3) | Not visible | Total |
+  |---|---|---|---|---|
+  | Whole-pool re-read | Exact | 549 | 3 | 552 |
+  | Whole-pool re-read | Answered, not exact | 193 | 2 | 195 |
+  | Whole-pool re-read | Unanswered | 696 | 19 | 715 |
+  | LER | Exact | 486 | 10 | 496 |
+  | LER | Answered, not exact | 145 | 17 | 162 |
+  | LER | Unanswered | 400 | 404 | 804 |
+
+  - Whole-pool reading has 24 not-visible triggers: 18 2WikiMultihopQA and 6 MuSiQue. These are the "24
+    whole-pool L3 exceptions" of S14.3.
+  - **Claim.** Of whole-pool reading's 715 final abstentions, 696 had every gold supporting text displayed.
+    So most remaining abstentions occur with the support on screen. This is a reader-side outcome (refusal
+    or rejected answer), not missing evidence.
+    - Do not call them "reasoning failures": the analysis does not separate reasoning from other reader
+      behaviour.
+    - For LER, half of its 804 final abstentions (404) lacked complete visible support, consistent with its
+      two-passage budget.
+  - **Edits.**
+    - **M §VII-D, L1357–1361.** Replace "Although 715 triggers remain unanswered after whole-pool reading,
+      the supplied aggregates do not cross-tabulate those refusals…" with this claim and the numbers.
+    - Delete the AV6 comment at **M L1362–1363** and at **S L430–431**.
+    - Add the table to supplement S3.2.
+- **(b) LER minus whole-pool re-read, per cohort and dataset** (end-to-end F1, 500 questions each;
+  exploratory; 9 intervals with no multiplicity correction):
+
+  | Cohort | HotpotQA | 2WikiMultihopQA | MuSiQue |
+  |---|---|---|---|
+  | 1 | −0.0007 [−0.0127, +0.0112] | −0.0149 [−0.0300, 0.0000] | −0.0213 [−0.0445, +0.0016] |
+  | 2 | +0.0047 [−0.0080, +0.0173] | −0.0059 [−0.0189, +0.0064] | −0.0512 [−0.0753, −0.0284] |
+  | 3 | −0.0028 [−0.0136, +0.0079] | −0.0099 [−0.0242, +0.0038] | −0.0230 [−0.0440, −0.0024] |
+
+  - **Claim.** The whole-pool advantage is concentrated in MuSiQue: its interval excludes zero on cohorts 2
+    and 3. HotpotQA and 2WikiMultihopQA intervals include zero; cohort 1 2WikiMultihopQA has an upper limit
+    of exactly 0.0000. This supports the draft's "especially on MuSiQue" (M L150–151) as a descriptive
+    statement.
+- **(c) Question types** (all three cohorts, 4,500 questions; Part 5 runs; replaces the historical cohort-1
+  `tab:qtype` as the primary table; keep that one as `tab:qtype-hist`):
+
+  | Dataset | Type | Questions | Abst. | LER answered (exact) | Whole pool answered (exact) | Mean F1: backbone / LER / whole pool |
+  |---|---|---|---|---|---|---|
+  | 2Wiki | bridge-comparison | 329 | 234 | 219 (216) | 229 (229) | 0.1976 / 0.8551 / 0.8936 |
+  | 2Wiki | comparison | 373 | 4 | 1 (1) | 2 (2) | 0.9149 / 0.9176 / 0.9202 |
+  | 2Wiki | compositional | 620 | 223 | 84 (57) | 86 (58) | 0.4128 / 0.5239 / 0.5249 |
+  | 2Wiki | inference | 178 | 95 | 52 (41) | 55 (41) | 0.3673 / 0.6332 / 0.6388 |
+  | HotpotQA | bridge | 1,212 | 171 | 109 (63) | 115 (61) | 0.6684 / 0.7392 / 0.7384 |
+  | HotpotQA | comparison | 288 | 18 | 7 (2) | 8 (2) | 0.7593 / 0.7662 / 0.7676 |
+  | MuSiQue | 2-hop | 716 | 296 | 82 (54) | 114 (73) | 0.3872 / 0.4714 / 0.5072 |
+  | MuSiQue | 3-hop (type 1) | 388 | 196 | 51 (35) | 60 (38) | 0.3241 / 0.4222 / 0.4251 |
+  | MuSiQue | 3-hop (type 2) | 132 | 46 | 17 (8) | 14 (10) | 0.4083 / 0.4929 / 0.4927 |
+  | MuSiQue | 4-hop (type 1) | 156 | 108 | 21 (13) | 40 (26) | 0.2030 / 0.3032 / 0.3929 |
+  | MuSiQue | 4-hop (type 2) | 37 | 21 | 2 (1) | 7 (3) | 0.2456 / 0.2835 / 0.3465 |
+  | MuSiQue | 4-hop (type 3) | 71 | 50 | 13 (5) | 17 (9) | 0.1537 / 0.2617 / 0.3274 |
+
+  - MuSiQue types are the dataset's question-id prefixes (2hop, 3hop1, 3hop2, 4hop1, 4hop2, 4hop3).
+  - **Claims (descriptive).**
+    - 2WikiMultihopQA bridge-comparison questions abstain most often (234 of 329). LER answers 216 of them
+      exactly; whole-pool reading answers 229 exactly.
+    - On 4-hop MuSiQue questions, whole-pool reading answers many more abstentions than LER (for example 40
+      against 21 of 108 for type 1). This is consistent with a two-passage budget that cannot complete
+      longer chains; it is not isolated from difficulty.
+    - Do not carry over the historical "admission fractions decrease with hop count": in the rerun, LER's
+      admission share is not monotone in hop count.
+  - **Edits.** **M §VI-E, L1211–1216.** Replace the archived cohort-1 sentences ("65 of 73 … bridge-comparison
+    …") with the first claim and the 4-hop observation.
+
+**14.13 Recent baseline: Search-o1 (EMNLP 2025). Status: running; do not add numbers yet.**
+- The author asked for one 2025 and one 2026 baseline from a Q1 journal or a CORE A* venue. The 2025 one is
+  Search-o1 (Li et al., EMNLP 2025 main conference). It was pre-registered in RERUN_SCOPE amendment 3 before
+  any output existed.
+  - The official prompts are copied verbatim from the authors' repository (commit c76a700, MIT licence).
+  - The official multi-hop settings are kept: up to 10 searches, 15 turns, 10 documents per search, 3,000
+    characters per document, and 8,192 tokens per generation.
+  - The design is matched with 14.5: the same 300 questions and pools, the shared cross-encoder as the only
+    search tool, the same Gemma reader, and the method's own boxed final answer (no box counts as an
+    abstention).
+- **The one pre-registered live choice** was how the reasoning continues after a search, with the reader's
+  thinking mode. The rule was recorded before the smoke tests ran, and accuracy was not read.
+  - With thinking on, Gemma put its plan in a separate thinking channel and emitted no search tag on most
+    questions, so neither continuation passed the gate.
+  - With thinking off, both continuations passed. As the rule specifies, the run uses the continuation of
+    the same assistant text (prefill), which is closest to the official implementation.
+- The full run started on 6 October 2026, 22:51 UTC. When it finishes, this section will give its row for
+  `tab:baselines`, `tab:e4ds` and `tab:e4cost`, and the paired difference "ours minus Search-o1". Use the
+  same claim rules as 14.5: an interval that includes zero establishes no difference in either direction.
+- **The 2026 baseline is not chosen yet.** The candidate (FutureMind, ICLR 2026) needs its paper, so that
+  its prompts and inference setup can be checked first. Do not mention a 2026 baseline in the paper until a
+  later update reports it.
+
+**14.14 Claims register additions (Part 10).**
+- **Allowed:**
+  - A1. "Both ranking signals contribute: link alone +0.0994 [+0.0648, +0.1346], conditioning alone +0.0785
+    [+0.0330, +0.1252], conditioning given the link +0.0402 [+0.0086, +0.0741], link given conditioning
+    +0.0611 [+0.0311, +0.0918] (cohort 1, trigger F1)."
+  - A2. "The reader retry adds +0.0270 [+0.0020, +0.0529]; re-reading E0 first adds −0.0033 [−0.0294,
+    +0.0226] at twice the generation calls."
+  - A3. "A larger budget k = 4 scores higher than the pre-registered k = 2 (cohort 1, trigger F1: k = 2
+    minus k = 4 = −0.0306 [−0.0592, −0.0023]); k = 2 was kept as pre-registered."
+  - B1. "Against a matched IRCoT adaptation, the accuracy difference is not established (+0.0116 [−0.0177,
+    +0.0410]); LER uses 54% of IRCoT's tokens and 51% of its summed latency."
+  - B2. "LER exceeds a matched Adaptive-RAG-style adaptation by +0.0323 [+0.0031, +0.0627] at 62% of its
+    tokens."
+  - J1. "An independent model judge, shown the reader's exact evidence and no gold answer, labels 177 of 192
+    admitted answers correct (92.2%)." This is model output, not a validated error rate.
+  - Q1. "With a second reader family (Qwen3-30B-A3B), LER adds +0.1100 [+0.0952, +0.1250] on cohort 3."
+  - X1. "Uniform K = 16 and whole-pool reading with an unconstrained reader score 0.6267 on the
+    300-question context set; LER k = 2 scores 0.6118 with 15.5% and 20.6% fewer tokens but higher summed
+    latency."
+  - X2. "Uniform K = 8 with an unconstrained reader scored 0.6216 with fewer tokens than LER on that set."
+  - S1 (exploratory). "With byte-identical prompts and a pinned model, 6.6–9.3% of final answers differed
+    between two executions."
+  - C1–C3 (conclusion). One sentence each:
+    - C1: the ablations (A1);
+    - C2: the second reader (Q1);
+    - C3: the matched baselines (B1–B2), stated as cost at an accuracy difference that was not established.
+- **Not allowed:**
+  - "LER outperforms IRCoT", or any parity wording ("matches", "comparable to", "on par with") for IRCoT;
+  - "the backbone exceeds both adaptations";
+  - any statement that LER is the lowest-token policy among uniform budgets;
+  - comparing the judge's 92.2% with the historical 85.3% as an improvement;
+  - equal or different Qwen and Gemma gains;
+  - "admission falls with hop count" for the rerun;
+  - any Search-o1 or 2026-baseline number before 14.13 is updated;
+  - any number not in this Part, Part 5 or Part 13.
+
+**14.15 What remains open (AV6).**
+- These items remain open, and their PENDING comments stay until the final validation report:
+  - the normalization edge cases (S L950–951);
+  - the policy-cost accounting of duplicate-prompt probes (S L1206–1207);
+  - the final artifact manifest and source/weight/input hashes (S L1577–1578, S L1693, the `tab:v2-trace`
+    row "AV6 final report pending").
+- **Comments you may delete:**
+  - the visibility cross-tab comments (M L1362–1363, S L430–431), since 14.12 supplies the cross-tab;
+  - M L86 and M L1440 ("finalize abstract … after reconciliation"), once the abstract, contributions and
+    conclusion follow Parts 13 and 14. The open AV6 items above do not change any headline result.

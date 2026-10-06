@@ -1,0 +1,25 @@
+{
+  "code": {
+    "exp_e5_judge.py": "416383dc6477528b7e6f13af935a0a393bbcf955dbc1db6429bd7ab7f105d971",
+    "judge_v2.py": "8e5fc67f02a41631c44daaa2a2c162f6f21c671acbc5e532d74ddffb64432392"
+  },
+  "config": {
+    "arm": "LER_MATCHED",
+    "judge_model": "qwen3:30b",
+    "num_ctx": 32768,
+    "runs": [
+      "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101"
+    ]
+  },
+  "evidence_source": "verbatim evidence block of the logged request whose answer was admitted",
+  "fingerprint": "355715eb6fe0e570c709cbfc52eae02fd42c889138fbf39a10a2b9fc44772805",
+  "gold_use": "none (judge never sees gold; scorer joins later)",
+  "inputs": {
+    "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef"
+  },
+  "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.judge_v2_manifest.v1",
+  "started": "2026-10-04T15:58:06+0000"
+}

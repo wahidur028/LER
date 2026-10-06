@@ -1,0 +1,220 @@
+{
+ "kind": "judge",
+ "runs": [
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/judge/c101"
+ ],
+ "items_zero_overlap_judged_correct": [
+  {
+   "dataset": "hotpotqa",
+   "example_id": "5a8318955542990548d0b177",
+   "question": "How many Grammy awards were won by an album named after the Joni Mitchell song from Love Actually?",
+   "answer": "2",
+   "gold_answers": [
+    "two Grammy awards"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence [1] states the album won two Grammy awards."
+  },
+  {
+   "dataset": "hotpotqa",
+   "example_id": "5a88f9555542995153361214",
+   "question": "The Jeep Cherokee was originally sold as a variant of a Jeep model produced during what years?",
+   "answer": "1974 through 1983",
+   "gold_answers": [
+    "1963 to 1991"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence [3] explicitly states the SJ series Cherokee was produced 1974 through 1983."
+  },
+  {
+   "dataset": "hotpotqa",
+   "example_id": "5a8c4c5f554299585d9e3651",
+   "question": "Luisa Miller is an opera with three acts, whereas Don Quichotte is an opera with how many acts?",
+   "answer": "5",
+   "gold_answers": [
+    "five"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence [2] explicitly states Don Quichotte is in five acts."
+  },
+  {
+   "dataset": "hotpotqa",
+   "example_id": "5ab8c3c65542991b5579effd",
+   "question": "How many albums did the company who released Tift Merritt's debut album release for Tif Merritt?",
+   "answer": "2",
+   "gold_answers": [
+    "two"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence explicitly states two albums for Lost Highway Records."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "2hop__263638_69048",
+   "question": "Who is the Chief Judge of the Tebesa Nemine's birthplace?",
+   "answer": "Rosaline Patricia Irorefe Bozimo",
+   "gold_answers": [
+    "Honorable Justice Abiodun Smith"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence [5] states Bozimo was Chief Justice of Delta State, the birthplace."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "2hop__35137_22932",
+   "question": "Which interpretation of the work of the writer of The Canon of Medicine was taught more in Islamic schools?",
+   "answer": "Theological interpretation",
+   "gold_answers": [
+    "al-Razi",
+    "Razi"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence explicitly states theological interpretation predominated in madrasahs."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "3hop1__131783_131926_89261",
+   "question": "Where does the body of water by the city where The Minikahda Club empty into the Gulf of Mexico?",
+   "answer": "Gulf of Mexico",
+   "gold_answers": [
+    "the Mississippi River Delta",
+    "Mississippi River Delta"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence states the Mississippi River empties into the Gulf of Mexico."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "3hop1__142044_538202_84283",
+   "question": "Who is the owner of the record label of the performer responsible for the album Just Got Started Lovin' You?",
+   "answer": "James Conkling",
+   "gold_answers": [
+    "Warner Music Group",
+    "Warner Music"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Evidence [5] states James Conkling founded Warner Bros. Records."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "3hop1__49236_89752_49923",
+   "question": "How many counties does the largest state in the region where the fictional Gilead in the Handmaid's Tale takes place have?",
+   "answer": "16",
+   "gold_answers": [
+    "sixteen"
+   ],
+   "judge_supported": "yes",
+   "judge_why": "Maine has 16 counties as stated in evidence [6]."
+  }
+ ],
+ "items_exact_judged_incorrect": [
+  {
+   "dataset": "musique",
+   "example_id": "2hop__130508_32379",
+   "question": "What is the oldest college in the state that contains Borough House Plantation?",
+   "answer": "College of Charles Towne",
+   "gold_answers": [
+    "College of Charles Towne",
+    "Charles Towne"
+   ],
+   "judge_supported": "no",
+   "judge_why": "The college does not contain the plantation."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "2hop__158010_58067",
+   "question": "Who was honoured with the highest award a citizen without military experience in India before becoming a president?",
+   "answer": "A.P.J. Abdul Kalam",
+   "gold_answers": [
+    "A.P.J. Abdul Kalam",
+    "A. P. J. Abdul Kalam",
+    "Abdul Kalam",
+    "Kalam",
+    "Avul Pakir Jainulabdeen Abdul Kalam"
+   ],
+   "judge_supported": "no",
+   "judge_why": "Evidence does not confirm no military experience."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "2hop__203437_152093",
+   "question": "What label was responsible for the performer of Live Life Loud?",
+   "answer": "Fair Trade Services",
+   "gold_answers": [
+    "Fair Trade Services"
+   ],
+   "judge_supported": "no",
+   "judge_why": "The album was released in 2009, but Fair Trade Services was signed in 2012."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "2hop__57638_72467",
+   "question": "What team picked the highest point average holder in NBA history in the NBA draft?",
+   "answer": "Seattle SuperSonics",
+   "gold_answers": [
+    "Seattle SuperSonics",
+    "Sonics"
+   ],
+   "judge_supported": "no",
+   "judge_why": "Chamberlain holds the record, not Durant."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "3hop1__139773_88110_77129",
+   "question": "What was the first OS to support the Hyper-V protocol, developed by the company that the letters MS stand for, in the network where The Rachel Maddow Show is found?",
+   "answer": "Windows 8",
+   "gold_answers": [
+    "Windows 8"
+   ],
+   "judge_supported": "no",
+   "judge_why": "Hyper-V was first supported in Windows Server 2008, not Windows 8."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "3hop2__326964_846_7713",
+   "question": "How long had the city where the Yongle Emperor greeted the Karmapa been the capitol city of Yaxing Coach's headquarters location?",
+   "answer": "about 400 years",
+   "gold_answers": [
+    "about 400 years"
+   ],
+   "judge_supported": "no",
+   "judge_why": "Nanjing is not Yaxing Coach's headquarters location."
+  },
+  {
+   "dataset": "musique",
+   "example_id": "4hop2__161602_474028_88460_21074",
+   "question": "Who runs the school system in the country on the natural boundary between the country that hosted the tournament and the country where A Don is from?",
+   "answer": "Ministry of Education",
+   "gold_answers": [
+    "the Ministry of Education"
+   ],
+   "judge_supported": "no",
+   "judge_why": "Evidence about Myanmar, not China."
+  }
+ ],
+ "items": 192,
+ "matrix_benchmark_by_judge": {
+  "exact|yes": 145,
+  "partial|yes": 23,
+  "zero|yes": 9,
+  "partial|no": 2,
+  "zero|no": 5,
+  "exact|no": 7,
+  "zero|unclear": 1
+ },
+ "judge_correct": {
+  "yes": 177,
+  "no": 14,
+  "unclear": 1
+ },
+ "judge_supported": {
+  "yes": 178,
+  "no": 14
+ },
+ "judge_correct_rate": 0.921875,
+ "judge_supported_rate": 0.9270833333333334,
+ "benchmark_zero_judged_correct": 9,
+ "benchmark_exact_judged_incorrect": 7,
+ "benchmark_partial_judged_incorrect": 2,
+ "failed_by_both": 5
+}

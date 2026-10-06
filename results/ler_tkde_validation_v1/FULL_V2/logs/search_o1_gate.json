@@ -1,0 +1,18 @@
+{
+  "prefill": {
+    "rows": 6,
+    "request_errors": 0,
+    "rows_with_parsed_queries": 2,
+    "rows_with_boxed_answer": 2,
+    "passes": false
+  },
+  "turns": {
+    "rows": 6,
+    "request_errors": 0,
+    "rows_with_parsed_queries": 2,
+    "rows_with_boxed_answer": 2,
+    "passes": false
+  },
+  "choice": "none",
+  "rule": "6 rows, 0 request errors, >=4/6 rows with >=1 search and every query non-empty, >=3/6 rows with a boxed answer; prefill preferred, turns fallback (RERUN_SCOPE amendment 3)"
+}
