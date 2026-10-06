@@ -58,7 +58,7 @@ ARMS = {  # arms_v2_runner.py definitions
     "K_ADAPTIVE": "LER with k from the historical requirement-counting rule (1..4)"}
 STAGES = (["ksweep_c102", "e4_ours_bb", "e4_ours_ler", "e4_ircot", "e4_arag", "judge_c101", "ablations_c101"]
           + [f"ctx_{c}" for c in CTX] + ["ler_on_top4_shipped", "ler_on_top4_unconstrained", "qwen_c103_bb", "qwen_c103_ler"]
-          + [f"prof_{p}" for p in PROF] + ["microbench"])
+          + [f"prof_{p}" for p in PROF] + ["microbench", "e4_search_o1"])
 
 
 def g(d, *path):
@@ -246,9 +246,13 @@ def main():
                 "historical prompts, and use the same final reader. Ours = cross-encoder top-4 backbone + LER k=2 on its abstentions.")
     e4 = doc.load(F / "e4/ircot/scores_e4.json", "e4_arag"); bb = doc.load(F / "e4/ours_backbone/scores_uniform.json", "e4_ours_bb")
     rep = doc.load(F / "e4/ours_ler/scores_arms.json", "e4_ours_ler")
-    systems = [("IRCoT (pool adaptation)", g(e4, "ircot")), ("Adaptive-RAG-style (zero-shot)", g(e4, "adaptive_rag")),
-               ("Backbone (ours)", {"end_to_end": bb["end_to_end"], "per_question": bb["cost_per_question"]} if bb else None),
-               ("Backbone + LER", g(e4, "ours"))]
+    named = {"ircot": "IRCoT (pool adaptation)", "adaptive_rag": "Adaptive-RAG-style (zero-shot)",
+             "search_o1": "Search-o1 (EMNLP 2025; pool adaptation)"}
+    extra = [m for m in (e4 or {}) if m not in ("kind", "runs", "ours", "ircot", "adaptive_rag")]   # later baselines
+    systems = [(named["ircot"], g(e4, "ircot")), (named["adaptive_rag"], g(e4, "adaptive_rag"))] \
+        + [(named.get(m, m), g(e4, m)) for m in extra] \
+        + [("Backbone (ours)", {"end_to_end": bb["end_to_end"], "per_question": bb["cost_per_question"]} if bb else None),
+           ("Backbone + LER", g(e4, "ours"))]
     rows, ds_rows, cost_rows = [], [], []
     for name, v in systems:
         if v is None: continue

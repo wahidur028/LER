@@ -59,3 +59,33 @@ length-only scores (reconciliation row N9). The defect was found from the implau
 tokenizer (`models/hf/bge-m3-safetensors-tokfix`, same weights) and fail-fast guards. Closed-pool results
 (AV2/AV3) are unaffected, because their candidate set is the whole pool and the cross-encoder scores every
 passage.
+
+## Amendment 3, 2026-10-06 (author request: recent published baselines)
+
+The matched comparison against IRCoT came out without a significant accuracy difference
+(+0.0116 [-0.0177, +0.0410]). The author asked for two recent baselines: one published in 2025 and one in
+2026, each in a Q1 journal or at a CORE A* conference. This amendment was written before any new baseline
+produced an output on the real reader. Whatever results follow are reported, and no baseline is added or
+dropped because of its outcome.
+
+- **2025: Search-o1** (Li et al., EMNLP 2025 main conference; CORE A*).
+  - The official prompts are copied verbatim (`tkde_validation/vendor/search_o1/`, commit c76a700, MIT).
+  - The official multi-hop settings are kept: 10 searches, 15 turns, 10 documents, 3,000 characters,
+    8,192 tokens.
+  - Runner: `tkde_validation/searcho1_v2_runner.py`.
+- **2026:** chosen from training-free methods (no fine-tuned component) with a verifiable venue and a
+  reproducible prompt specification. The candidate is FutureMind (ICLR 2026). It runs only if its prompts and
+  inference setup can be reproduced faithfully; otherwise the next qualifying method is used, and the
+  choice is recorded here before it runs.
+- **Matched design**, identical to the IRCoT / Adaptive-RAG comparison:
+  - the same 300 questions and pools;
+  - the backbone cross-encoder over the question's own pool as the only search tool;
+  - the same Gemma reader at the pinned digest, greedy for every call;
+  - the method's own final answer;
+  - scoring by `score_full_v2.py --kind e4`: our policy minus each baseline, paired stratified bootstrap
+    (20,000 replicates, seed 20261002), and costs per question.
+- **One live choice before the full run.** It concerns how the reasoning continues after a search result:
+  prefill of the assistant message, or a new turn, plus the reader's thinking mode. It is made on a smoke
+  test of two questions per dataset, checking only that the protocol executes (queries are emitted and
+  parsed). Accuracy is not read at that point. The choice is recorded here.
+- **Order:** after `FULL_V2/all.done`, one GPU job at a time.

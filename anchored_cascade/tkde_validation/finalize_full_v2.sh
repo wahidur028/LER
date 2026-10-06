@@ -20,11 +20,12 @@ E4="--dataset-file hotpotqa=reports/experiments/e4_cohort/hotpotqa_e4.jsonl --da
 SC="$PY $TV/score_full_v2.py --root ."
 log() { echo "$(date -Is) $*" | tee -a "$LOG"; }
 
-# score OUTFILE "STAGES IT NEEDS" "COMMAND"
+# score OUTFILE "STAGES IT NEEDS" "COMMAND" ["FILES THAT FORCE A RESCORE WHEN NEWER"]
 score() {
-  local out=$1 need=$2 cmd=$3 s
+  local out=$1 need=$2 cmd=$3 deps=${4:-} s f
   for s in $need; do [ -f "$OUT/$s.done" ] || { log "skip $out (stage $s not done)"; return 0; }; done
-  if [ -f "$out" ] && [ "$out" -nt "$TV/score_full_v2.py" ]; then log "up to date: $out"; return 0; fi
+  local stale=0; for f in $deps; do [ -f "$f" ] && [ "$f" -nt "$out" ] && stale=1; done
+  if [ -f "$out" ] && [ "$out" -nt "$TV/score_full_v2.py" ] && [ $stale -eq 0 ]; then log "up to date: $out"; return 0; fi
   log "scoring $out"
   if eval "$cmd" >> "$LOG" 2>&1 && [ -f "$out" ]; then log "ok: $out"; else log "SCORING FAILED: $out"; fi
 }
@@ -35,8 +36,13 @@ while pgrep -f "score_full_v2.py|score_av4.py" > /dev/null; do log "a scorer is 
 score $OUT/ksweep_c102/scores_arms.json ksweep_c102 "$SC --kind arms --run $OUT/ksweep_c102 --backbone-run $V/AV2_AV3/cohort102 $(cohort 102)"
 score $OUT/e4/ours_backbone/scores_uniform.json e4_ours_bb "$SC --kind uniform --run $OUT/e4/ours_backbone $E4"
 score $OUT/e4/ours_ler/scores_arms.json "e4_ours_bb e4_ours_ler" "$SC --kind arms --run $OUT/e4/ours_ler --backbone-run $OUT/e4/ours_backbone $E4"
+EXTRA_E4=""; EXTRA_DEPS=""     # recent baselines (RERUN_SCOPE amendment 3), included once their run is done
+for m in search_o1; do
+  [ -f $OUT/e4_$m.done ] && { EXTRA_E4="$EXTRA_E4 --run $OUT/e4/$m"; EXTRA_DEPS="$EXTRA_DEPS $OUT/e4/$m/baseline_rows.jsonl"; }
+done
 score $OUT/e4/ircot/scores_e4.json "e4_ours_bb e4_ours_ler e4_ircot e4_arag" \
-  "$SC --kind e4 --run $OUT/e4/ircot --run $OUT/e4/adaptive_rag --ours-arms $OUT/e4/ours_ler --ours-backbone $OUT/e4/ours_backbone $E4"
+  "$SC --kind e4 --run $OUT/e4/ircot --run $OUT/e4/adaptive_rag$EXTRA_E4 --ours-arms $OUT/e4/ours_ler --ours-backbone $OUT/e4/ours_backbone $E4" \
+  "$EXTRA_DEPS"
 score $OUT/judge/c101/scores_judge.json judge_c101 "$SC --kind judge --run $OUT/judge/c101 $(cohort 101)"
 score $OUT/ablations_c101/scores_arms.json ablations_c101 "$SC --kind arms --run $OUT/ablations_c101 --backbone-run $V/AV2_AV3/cohort101 $(cohort 101)"
 for c in top2_shipped top4_shipped top6_shipped top8_shipped top10_shipped all_shipped top4_ctx4096 top4_ctx131072 all_cap25 \

@@ -4,7 +4,9 @@ Answers deterministically by prompt type so every code path is exercised: ground
 "Support: ... / Answer: <a title from the evidence>" reply (every third prompt, by hash, abstains to exercise
 the retry and NOT_FOUND paths); backbone (AnswerAgent) prompts get the first candidate span or NOT_FOUND;
 IRCoT prompts get one reasoning sentence, then "So the answer is ..."; the router gets "C"; the judge gets a
-parseable verdict. /api/tags reports the pinned digests so the runners' digest check passes.
+parseable verdict. Search-o1 reasoning prompts search "query A", repeat it (refused), search "query B",
+then box an answer; its Reason-in-Documents prompts get a **Final Information** line. options.stop cuts the reply and
+drops the stop string, as Ollama does. /api/tags reports the pinned digests so the runners' digest check passes.
 
     python tkde_validation/mock_ollama.py --port 11500
 """
@@ -18,6 +20,14 @@ DIGESTS = {"gemma4:latest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69
 
 def reply(prompt: str) -> str:
     h = int(hashlib.sha256(prompt.encode()).hexdigest()[:8], 16)
+    if "You are tasked with reading and analyzing web pages" in prompt:            # Search-o1 Reason-in-Documents
+        t = re.search(r'"title": "([^"]*)"', prompt)
+        return f"Analysis.\n**Final Information**\n\n{t.group(1) if t else 'nothing'} is relevant."
+    if "To perform a search: write <|begin_search_query|>" in prompt:              # Search-o1 reasoning
+        n = prompt.count("<|begin_search_result|>") - 1                             # the instruction names the tag once
+        if n < 3:                                                                   # query A, A again (repeated), B
+            return f"Step {n}.\n<|begin_search_query|>query {'A' if n < 2 else 'B'}<|end_search_query|> trailing text"
+        return "Enough evidence. The answer is \\boxed{Paris}."
     if "Classify how much retrieval" in prompt:
         return "ABC"[h % 3]
     if "Write ONE next sentence of reasoning" in prompt:
@@ -54,6 +64,8 @@ class H(BaseHTTPRequestHandler):
         if self.path.startswith("/api/chat"):
             prompt = "\n".join(m.get("content", "") for m in body.get("messages", []))
             text = reply(prompt)
+            for s in (body.get("options") or {}).get("stop") or []:                # like Ollama: cut, drop the stop
+                if s in text: text = text.split(s, 1)[0]
             self._send({"message": {"role": "assistant", "content": text}, "done_reason": "stop",
                         "prompt_eval_count": len(prompt) // 4, "eval_count": max(1, len(text) // 4),
                         "total_duration": 1_000_000, "load_duration": 0, "prompt_eval_duration": 500_000,
