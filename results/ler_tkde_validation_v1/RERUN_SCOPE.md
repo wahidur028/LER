@@ -212,3 +212,9 @@ dropped because of its outcome.
     abstention, and reported. Serving errors still stop the run.
   - Mock test: the flattening path ran, with 0 crashes.
 - **Second attempt:** started from scratch into `FULL_V2/e4/thor`, because the code fingerprint changed.
+- **THOR full run complete** (second attempt, 2026-10-07 23:11 UTC). It was reviewed before it was marked done:
+  - 300 rows; 9,305 requests, 0 errors; every request finished normally and every reply parsed;
+  - 300 of 300 plans from the model; 0 crashes; nested indices flattened on 2 questions;
+  - the call budget bound on 223 of 300 questions (586 replans, 233 repairs).
+
+  It is scored by `score_full_v2.py --kind e4` through `finalize_full_v2.sh`, with no change to the scorer.

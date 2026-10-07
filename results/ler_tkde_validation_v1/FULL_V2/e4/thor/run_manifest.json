@@ -1,0 +1,52 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/thor_v2_runner.py": "6920af1a9e6e8d1ab3f93404b71ff02db79d9bb67fd6763afd732b9f87f1701d",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb"
+  },
+  "config": {
+    "call_budget": 30,
+    "ce_batch": 8,
+    "dataset_file": [
+      "hotpotqa=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+      "2wiki=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+      "musique=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl"
+    ],
+    "device": "cuda",
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "imax": 3,
+    "limit_per_dataset": 0,
+    "max_steps": 4,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "think": "default",
+    "thor_commit": "d9ea2f212de416067e79b4c967b3f622388c9a90",
+    "thor_dir": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/baselines/thor",
+    "top_k": 3
+  },
+  "fingerprint": "e8aa61d29ff7db08d571cd3ed28f5167277bcf144ea26e230eb2fc7a9d48b2d4",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+    "hotpotqa": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+    "musique": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a"
+  },
+  "method": "thor",
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "official_source": "github.com/ZaneLing/Theta-Gamma commit d9ea2f212de416067e79b4c967b3f622388c9a90 (no licence; imported, not copied)",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "retriever": "the shared cross-encoder over the question's pool (title pass, then title+text pass), top 3",
+  "schema_version": "ler_tkde_validation.thor_v2_manifest.v1",
+  "started": "2026-10-07T10:22:10+0000",
+  "thor_code": {
+    "Evaluation/metrics_em.py": "93fe07573a08d631c04aec32e9b2c8a551fe4f11ae611f5adc60b63965d7b87e",
+    "Evaluation/metrics_f1.py": "db02a0ffc013fd9ba297c46ca56592be5af897a2c7c5b9452bf51a62cb8b6bab",
+    "Theta-Gamma/Gamma/gamma.py": "edee0e61c0b0e9e976eb6ba90862cdb66b149462c7b40a7385b08568c40640da",
+    "Theta-Gamma/Theta/theta.py": "cfb4d947da288e13bf8681a37e92a0b8bc9042e376cb69f698127489e72a6b98",
+    "Theta-Gamma/pipeline.py": "ec35c85d349f12e1471937d68ad2b2f3902e100d1c3cb33e3a98945f6c408385",
+    "Theta-Gamma/rhythm_oscillation.py": "a494c5280fa8a1df30672e999d5a627354f866fad25b4574e2eeef5fc4b314d6"
+  }
+}

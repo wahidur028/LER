@@ -1,6 +1,6 @@
 # Full LER-v2.0 rerun campaign: results summary
 
-Generated 2026-10-07T00:37:21+00:00 by `tkde_validation/full_v2_summary.py` from score files only. Campaign COMPLETE (`FULL_V2/all.done` present).
+Generated 2026-10-07T23:13:33+00:00 by `tkde_validation/full_v2_summary.py` from score files only. Campaign COMPLETE (`FULL_V2/all.done` present).
 
 Conventions:
 - Macro scores weight the three datasets equally; the project scorer is primary, and the official scorer is given where noted.
@@ -53,6 +53,7 @@ Conventions:
 | prof_ler_repair | done |
 | microbench | done |
 | e4_search_o1 | done |
+| e4_thor | done |
 
 
 ## Main evaluation, three cohorts (AV2/AV3, already final)
@@ -142,6 +143,7 @@ Replaces in the draft: tab:baselines, tab:e4ds, tab:e4cost.
 | IRCoT (pool adaptation) | 0.5943 | 0.5033 | 0.22 | 4,590 | 3.80 | 2.80 | 39.1 | 17.2 s | 0.5901 | +0.0116 | [-0.0177, +0.0410] |
 | Adaptive-RAG-style (zero-shot) | 0.5735 | 0.4800 | 0.25 | 3,970 | 3.87 | 2.13 | 30.3 | 16.3 s | 0.5694 | +0.0323 | [+0.0031, +0.0627] |
 | Search-o1 (EMNLP 2025; pool adaptation) | 0.6098 | 0.4767 | 0.01 | 7,829 | 5.31 | 2.11 | 29.1 | 8.4 s | 0.5996 | -0.0040 | [-0.0499, +0.0418] |
+| THOR (ACL 2026; pool adaptation) | 0.5420 | 0.4533 | 0.01 | 39,957 | 31.02 | 21.06 | 282.1 | 153.7 s | 0.5439 | +0.0639 | [+0.0157, +0.1138] |
 | Backbone (ours) | 0.5161 | 0.4200 | 0.30 | 1,618 | 1.29 | 0.00 | 13.3 | 5.8 s | 0.5124 | n/a | n/a |
 | Backbone + LER | 0.6058 | 0.5000 | 0.19 | 2,474 | 1.78 | 0.00 | 16.5 | 8.8 s | 0.5989 | n/a | n/a |
 
@@ -152,6 +154,7 @@ Replaces in the draft: tab:baselines, tab:e4ds, tab:e4cost.
 | IRCoT (pool adaptation) | 0.7210 (0.10) | 0.6227 (0.23) | 0.4390 (0.32) |
 | Adaptive-RAG-style (zero-shot) | 0.6915 (0.15) | 0.5999 (0.26) | 0.4293 (0.35) |
 | Search-o1 (EMNLP 2025; pool adaptation) | 0.7705 (0.00) | 0.6707 (0.01) | 0.3882 (0.03) |
+| THOR (ACL 2026; pool adaptation) | 0.6885 (0.00) | 0.6055 (0.01) | 0.3319 (0.02) |
 | Backbone (ours) | 0.6910 (0.10) | 0.4699 (0.40) | 0.3875 (0.41) |
 | Backbone + LER | 0.7243 (0.06) | 0.6399 (0.23) | 0.4533 (0.29) |
 
@@ -162,6 +165,7 @@ Replaces in the draft: tab:baselines, tab:e4ds, tab:e4cost.
 | IRCoT (pool adaptation) | 2,635 | 1,955 | 4,590 | 3.80 | 2.80 | 39.1 | 17.2 s |
 | Adaptive-RAG-style (zero-shot) | 2,061 | 1,909 | 3,970 | 3.87 | 2.13 | 30.3 | 16.3 s |
 | Search-o1 (EMNLP 2025; pool adaptation) | 7,002 | 827 | 7,829 | 5.31 | 2.11 | 29.1 | 8.4 s |
+| THOR (ACL 2026; pool adaptation) | 21,541 | 18,416 | 39,957 | 31.02 | 21.06 | 282.1 | 153.7 s |
 | Backbone (ours) | 960 | 658 | 1,618 | 1.29 | 0.00 | 13.3 | 5.8 s |
 | Backbone + LER | 1,475 | 999 | 2,474 | 1.78 | 0.00 | 16.5 | 8.8 s |
 | repair step alone, per trigger (91 triggers) | 1,699 | 1,124 | 2,823 | 1.64 | 0.00 | 10.5 | 9.7 s |
@@ -494,7 +498,7 @@ The same LER k=2 configuration executed twice on the same cohort (the AV2 run an
 - `reports/ler_tkde_validation_v1/AV4/P50/backbone.jsonl` 276553364b9b36736d3bb0585ca862ac7783fdf0f2e7d95686d6f198029423f4
 - `reports/ler_tkde_validation_v1/AV4/P50/repair.jsonl` 0e56a096acdf3627c86b2e94e4ee08281c61f551e1b6af501951bb41e27c0b4f
 - `reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/scores_arms.json` 613ce56e6914c6887b710ca8e983b49881deb203250bb461d39b3593df0d1171
-- `reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json` 36e85fe72c80018f3ed91aa627f2824775a87d5fc16de5439b88387f2dc2d639
+- `reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json` d37fc1b17933ffa4cbd19371bd9a661167024570b5a2322df483ce42d67ef052
 - `reports/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/scores_uniform.json` 65d59e853acdbc2b737a3c181a61258711735babfd000935f498d18cfaf22c29
 - `reports/ler_tkde_validation_v1/FULL_V2/e4/ours_ler/scores_arms.json` 262e6a38fbb11efbd1ca1a5c927ca28f6e9a49d33ab489d275a5accf655995f2
 - `reports/ler_tkde_validation_v1/FULL_V2/judge/c101/scores_judge.json` fcbaaeae7fb2a184563e25b6e331a06b0ca14b32cdf8672edf201db04f8a27b3
@@ -551,5 +555,5 @@ The same LER k=2 configuration executed twice on the same cohort (the AV2 run an
 - `reports/ler_tkde_validation_v1/FULL_V2/microbench/e11a_micro_benchmark.json` 5e446fdef7cdec682162320f701237356314ba10b41377f0d0d00fc46234e796
 - `reports/ler_tkde_validation_v1/FULL_V2/microbench/ollama_tags.json` 2c50327147f9d3dccc96ceb4f84ce7be85881370c2958ab170e34c93f7d2e771
 - `reports/ler_tkde_validation_v1/AV6/post_queue/rerun_variability.json` 4cebd31d328c61e234f1937f19ff6e7318806c113c800a49dfa18ffe814cc6a8
-- generator `tkde_validation/full_v2_summary.py` 065b62f96c945e1b1a5e52247187b4990e6fc0c49489581b9130922185799121
+- generator `tkde_validation/full_v2_summary.py` cf082bfe1f75c23bb95d777ab0bb6f6b2036af733b63bf25d40f586f91c4bb2d
 - generator `tkde_validation/score_full_v2.py` 467f20a0be664aa7eeff207b19f41065f83a1994b43621579655d88879ac8ad5

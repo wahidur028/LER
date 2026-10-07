@@ -1590,7 +1590,8 @@ Not allowed:
 - Line numbers ("M L…", "S L…") refer to the 4 October working revision: `LER_manuscript.tex` (M) and
   `LER_supplementary.tex` (S). Always find the place by the quoted text, because earlier edits shift the
   lines.
-- The Search-o1 baseline (14.13) finished after this Part was first written; 14.13 now gives its numbers.
+- The Search-o1 (14.13) and THOR (14.13b) baselines finished after this Part was first written; both
+  sections now give their numbers.
 
 **14.1 What was run (common to every study).**
 - **Pipeline.** The same LER-v2.0 pipeline as Part 5.
@@ -2450,9 +2451,7 @@ isolate the cause" statements).**
   4. Search-o1 almost always answers (4 abstentions, against 58 for ours). Its macro EM is lower (0.4767
      against 0.5000), because its boxed answers are often longer phrases. These are descriptive
      observations; neither difference was tested.
-  5. With three adapted baselines (IRCoT, Adaptive-RAG-style, Search-o1), LER is higher than one
-     (Adaptive-RAG-style). Against the other two no accuracy difference is established. In every case it
-     uses fewer tokens and generation calls. This is the honest summary of the baseline evidence.
+  5. Read this together with THOR in 14.13b, whose summary gives the four-baseline picture.
 - **Edits.**
   - Add the Search-o1 row to `tab:baselines`, `tab:e4ds` and `tab:e4cost`, with `\cite` for Search-o1
     (Li et al., EMNLP 2025).
@@ -2464,9 +2463,75 @@ isolate the cause" statements).**
     smoke-test record.
   - Related work already cites learned and iterative search; check whether Search-o1 is in the bibliography
     and add it if missing.
-- **The 2026 baseline is not chosen yet.** The candidate (FutureMind, ICLR 2026) needs its paper, so that
-  its prompts and inference setup can be checked first. Do not mention a 2026 baseline in the paper until a
-  later update reports it.
+**14.13b Recent baseline: THOR (ACL 2026). Complete (updated 8 October 2026).**
+- **Choice.** RERUN_SCOPE amendment 3, part 2 records the choice before any THOR code or output existed.
+  - FutureMind (ICLR 2026) was excluded: it has no public code, its paper was unreachable, and it uses
+    distillation from a teacher LLM.
+  - S2G-RAG (ACL 2026) was excluded because its judge is fine-tuned.
+  - THOR is "THOR: A Theta–Gamma Hierarchical Oscillatory Reasoning Framework for Multi-hop QA" (Ling, Xu,
+    Sun). It is listed under ACL 2026 Accepted Main Conference Papers.
+  - It is training-free: a planner decomposes the question into subquestions. For each subquestion, it
+    retrieves the top 3 passages and calls an answer step that returns JSON. Rule-based checks then decide
+    continue, retry, repair or replan, and a final call integrates the answer.
+- **Adaptation** (matched with 14.5):
+  - THOR's own control loop, prompts, JSON parsing and rule checks run unchanged. They come from the official
+    repository at commit d9ea2f2, imported but not copied, since the repository has no licence. Settings:
+    max 4 steps, 3 retries.
+  - Search is the shared cross-encoder over the pool: a title pass, then a title + text pass, top 3. THOR's
+    dense pre-selection is dropped.
+  - Every call uses the same Gemma reader, greedy, in its default thinking mode. The official code uses
+    o3-mini for planning and GPT-3.5 for answering.
+  - Four deviations, each recorded before the run it affects:
+    1. a 30-call budget per question, after which the controller continues, because the released loop has
+       no global cap;
+    2. a markdown code fence around a whole reply is removed. Smoke 1 showed that Gemma's fenced JSON made
+       THOR's parser discard every plan;
+    3. nested fact-index lists are flattened. The first full-run attempt crashed in THOR's code on one;
+    4. crashes inside THOR's code are recorded as abstentions. There were none.
+  - The smoke gate (execution only) passed: 6 of 6 rows, every call parsed, 6 of 6 plans from the model.
+- **Validity.**
+  - 300 of 300 questions; 9,305 requests, all finished normally, 0 errors, 0 overflow risk; largest prompt
+    5,309 tokens.
+  - Every call parsed; 300 of 300 plans came from the model; 0 crashes; nested indices were flattened on
+    2 questions.
+- **Disclose this prominently.** THOR's rule checks rarely accepted the reader's sub-answers. Over the 300
+  questions there were 586 replans and 233 repairs, and the call budget ended the loop on 223 questions
+  (74%). A mean of 31.0 LLM calls per question, up to 120.
+- **Rows to add** (the same columns as 14.5):
+
+  | System | F1 | EM | Abst. | Tok./q | Gen./q | Retr./q | CE pairs/q | Lat. |
+  |---|---|---|---|---|---|---|---|---|
+  | THOR (pool adaptation) | 0.5420 | 0.4533 | 0.01 | 39,957 | 31.02 | 21.06 | 282.1 | 153.7 s |
+
+  - Official-scorer F1: 0.5439.
+  - Abstentions: 3 of 300 (HotpotQA 0, 2WikiMultihopQA 1, MuSiQue 2).
+  - `tab:e4ds` row: 0.6885 (0.00), 0.6055 (0.01), 0.3319 (0.02).
+  - `tab:e4cost` row (per question): prompt 21,541; completion 18,416; total 39,957 tokens; 31.02
+    generations; 21.06 searches; 282.1 CE pairs; 153.7 s.
+  - Totals: 11,986,976 tokens, 9,305 generation calls, 46,102.7 s summed latency.
+- **Paired difference** (ours minus THOR, end-to-end macro F1): +0.0639 [+0.0157, +0.1138]. The interval
+  excludes zero.
+- **What the results mean.**
+  1. In this matched closed-pool adaptation, LER scores above THOR: +0.0639 [+0.0157, +0.1138]. It uses 6.2%
+     of THOR's tokens, 5.7% of its generation calls and 5.7% of its summed latency.
+  2. The comparison is between adaptations: one 8B reader in place of THOR's o3-mini planner and GPT-3.5
+     answerer, the shared cross-encoder in place of its dense and reranker search, and a call budget that
+     bound on 74% of questions. Say so next to the result.
+     - Do not write that LER outperforms THOR as published, or THOR with its original models.
+     - Do not attribute THOR's score to any single one of these factors; none was tested.
+  3. THOR answers nearly every question (3 abstentions).
+- **Edits.**
+  - Add the THOR row to `tab:baselines`, `tab:e4ds` and `tab:e4cost`, with a citation to Ling et al., ACL
+    2026.
+  - Add one sentence to §V-E: official control loop and prompts; pool search through the shared
+    cross-encoder; single reader; call budget.
+  - Add claims 1–2 to §VI-D.
+  - In supplement S5, add the validity paragraph, the budget and repair/replan counts, the four deviations
+    and the smoke record.
+- **Summary of the four matched baselines.** LER's accuracy is higher than Adaptive-RAG-style (+0.0323
+  [+0.0031, +0.0627]) and THOR (+0.0639 [+0.0157, +0.1138]). Against IRCoT (+0.0116 [−0.0177, +0.0410]) and
+  Search-o1 (−0.0040 [−0.0499, +0.0418]) no difference is established. LER uses fewer tokens and generation
+  calls than all four, and has no latency advantage over Search-o1.
 
 **14.14 Claims register additions (Part 10).**
 - **Allowed:**
@@ -2483,6 +2548,9 @@ isolate the cause" statements).**
     tokens."
   - B3. "Against a matched Search-o1 adaptation, the accuracy difference is not established (−0.0040
     [−0.0499, +0.0418]); LER uses 32% of its tokens and 34% of its generation calls."
+  - B4. "Against a matched adaptation of THOR (ACL 2026) with the same reader and pool search, LER scores
+    +0.0639 [+0.0157, +0.1138] higher at about 6% of its tokens." Always add the adaptation caveat (14.13b,
+    claim 2).
   - J1. "An independent model judge, shown the reader's exact evidence and no gold answer, labels 177 of 192
     admitted answers correct (92.2%)." This is model output, not a validated error rate.
   - Q1. "With a second reader family (Qwen3-30B-A3B), LER adds +0.1100 [+0.0952, +0.1250] on cohort 3."
@@ -2495,8 +2563,8 @@ isolate the cause" statements).**
   - C1–C3 (conclusion). One sentence each:
     - C1: the ablations (A1);
     - C2: the second reader (Q1);
-    - C3: the matched baselines (B1–B3), stated as cost at an accuracy difference that was not established
-      (except Adaptive-RAG-style, B2).
+    - C3: the matched baselines (B1–B4): higher than Adaptive-RAG-style and THOR, no established
+      difference from IRCoT and Search-o1, and fewer tokens than all four.
 - **Not allowed:**
   - "LER outperforms IRCoT", or any parity wording ("matches", "comparable to", "on par with") for IRCoT;
   - "the backbone exceeds both adaptations";
@@ -2505,7 +2573,7 @@ isolate the cause" statements).**
   - equal or different Qwen and Gemma gains;
   - "admission falls with hop count" for the rerun;
   - "LER outperforms Search-o1", parity wording for Search-o1, or a latency advantage over Search-o1;
-  - any 2026-baseline claim before a later update reports it;
+  - "LER outperforms THOR" without the adaptation caveat, or any claim about THOR with its original models;
   - any number not in this Part, Part 5 or Part 13.
 
 **14.15 What remains open (AV6).**

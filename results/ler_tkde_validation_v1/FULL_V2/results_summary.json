@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-07T00:37:21+00:00",
+ "generated": "2026-10-07T23:13:33+00:00",
  "complete": true,
  "stages": {
   "ksweep_c102": "done",
@@ -38,10 +38,11 @@
   "prof_all_unconstrained": "done",
   "prof_ler_repair": "done",
   "microbench": "done",
-  "e4_search_o1": "done"
+  "e4_search_o1": "done",
+  "e4_thor": "done"
  },
  "code": {
-  "tkde_validation/full_v2_summary.py": "065b62f96c945e1b1a5e52247187b4990e6fc0c49489581b9130922185799121",
+  "tkde_validation/full_v2_summary.py": "cf082bfe1f75c23bb95d777ab0bb6f6b2036af733b63bf25d40f586f91c4bb2d",
   "tkde_validation/score_full_v2.py": "467f20a0be664aa7eeff207b19f41065f83a1994b43621579655d88879ac8ad5"
  },
  "sections": {
@@ -197,6 +198,10 @@
      },
      {
       "stage": "e4_search_o1",
+      "status": "done"
+     },
+     {
+      "stage": "e4_thor",
       "status": "done"
      }
     ]
@@ -575,7 +580,7 @@
     "tab:e4cost"
    ],
    "sources": {
-    "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json": "36e85fe72c80018f3ed91aa627f2824775a87d5fc16de5439b88387f2dc2d639",
+    "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json": "d37fc1b17933ffa4cbd19371bd9a661167024570b5a2322df483ce42d67ef052",
     "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/scores_uniform.json": "65d59e853acdbc2b737a3c181a61258711735babfd000935f498d18cfaf22c29",
     "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_ler/scores_arms.json": "262e6a38fbb11efbd1ca1a5c927ca28f6e9a49d33ab489d275a5accf655995f2"
    },
@@ -630,6 +635,23 @@
       "ci": [
        -0.049881304995264476,
        0.041764373468303105
+      ]
+     },
+     {
+      "sys": "THOR (ACL 2026; pool adaptation)",
+      "f1": 0.5419774292901228,
+      "em": 0.45333333333333337,
+      "ab": 0.01,
+      "tok": 39956.58666666667,
+      "gen": 31.016666666666666,
+      "ret": 21.06,
+      "ce": 282.06333333333333,
+      "lat": 153.67557768320043,
+      "off": 0.5438619489672122,
+      "d": 0.06385371734102384,
+      "ci": [
+       0.015715432131221608,
+       0.11376580282462635
       ]
      },
      {
@@ -708,6 +730,21 @@
       ]
      },
      {
+      "sys": "THOR (ACL 2026; pool adaptation)",
+      "hotpotqa": [
+       0.6884877344877346,
+       0.0
+      ],
+      "2wiki": [
+       0.6054968169085817,
+       0.01
+      ],
+      "musique": [
+       0.3319477364740523,
+       0.02
+      ]
+     },
+     {
       "sys": "Backbone (ours)",
       "hotpotqa": [
        0.6909796869796868,
@@ -768,6 +805,16 @@
       "ret": 2.1066666666666665,
       "ce": 29.093333333333334,
       "lat": 8.421562211622174
+     },
+     {
+      "sys": "THOR (ACL 2026; pool adaptation)",
+      "pt": 21540.92,
+      "ct": 18415.666666666668,
+      "tok": 39956.58666666667,
+      "gen": 31.016666666666666,
+      "ret": 21.06,
+      "ce": 282.06333333333333,
+      "lat": 153.67557768320043
      },
      {
       "sys": "Backbone (ours)",
