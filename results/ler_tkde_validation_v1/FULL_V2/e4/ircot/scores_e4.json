@@ -2,7 +2,8 @@
  "kind": "e4",
  "runs": [
   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/ircot",
-  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag"
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag",
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/search_o1"
  ],
  "ours": {
   "end_to_end": {
@@ -231,6 +232,87 @@
    "errors": 0,
    "overflow_risk": 0,
    "max_prompt_tokens": 1814
+  }
+ },
+ "search_o1": {
+  "end_to_end": {
+   "project": {
+    "macro_f1": 0.6098193609128953,
+    "macro_em": 0.4766666666666666,
+    "per_dataset_f1": {
+     "hotpotqa": 0.7705389162911541,
+     "2wiki": 0.6706820784239116,
+     "musique": 0.3882370880236204
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.6,
+     "2wiki": 0.58,
+     "musique": 0.25
+    }
+   },
+   "official": {
+    "macro_f1": 0.5995612977294916,
+    "macro_em": 0.47333333333333333,
+    "per_dataset_f1": {
+     "hotpotqa": 0.763982773818216,
+     "2wiki": 0.6628419568601057,
+     "musique": 0.3718591625101532
+    },
+    "per_dataset_em": {
+     "hotpotqa": 0.6,
+     "2wiki": 0.57,
+     "musique": 0.25
+    }
+   },
+   "abstentions": 4,
+   "n": 300,
+   "per_dataset_abstentions": {
+    "hotpotqa": 0,
+    "2wiki": 1,
+    "musique": 3
+   },
+   "per_dataset_n": {
+    "hotpotqa": 100,
+    "2wiki": 100,
+    "musique": 100
+   },
+   "exact_answers": 143
+  },
+  "costs": {
+   "prompt_tokens": 2100610,
+   "completion_tokens": 248138,
+   "generation_calls": 1594,
+   "ce_pairs": 8728,
+   "retrieval_calls": 632,
+   "summed_request_latency_s": 2526.468663486652,
+   "total_tokens": 2348748
+  },
+  "per_question": {
+   "prompt_tokens": 7002.033333333334,
+   "completion_tokens": 827.1266666666667,
+   "generation_calls": 5.3133333333333335,
+   "ce_pairs": 29.093333333333334,
+   "retrieval_calls": 2.1066666666666665,
+   "summed_request_latency_s": 8.421562211622174,
+   "total_tokens": 7829.16
+  },
+  "ours_minus_this_f1": {
+   "delta": -0.00398821428174867,
+   "ci95": [
+    -0.049881304995264476,
+    0.041764373468303105
+   ],
+   "n": 300
+  },
+  "routes": {},
+  "request_health": {
+   "requests": 1594,
+   "done_reasons": {
+    "stop": 1594
+   },
+   "errors": 0,
+   "overflow_risk": 0,
+   "max_prompt_tokens": 8113
   }
  }
 }

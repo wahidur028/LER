@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-06T14:32:12+00:00",
+ "generated": "2026-10-07T00:37:21+00:00",
  "complete": true,
  "stages": {
   "ksweep_c102": "done",
@@ -38,7 +38,7 @@
   "prof_all_unconstrained": "done",
   "prof_ler_repair": "done",
   "microbench": "done",
-  "e4_search_o1": "not run"
+  "e4_search_o1": "done"
  },
  "code": {
   "tkde_validation/full_v2_summary.py": "065b62f96c945e1b1a5e52247187b4990e6fc0c49489581b9130922185799121",
@@ -197,7 +197,7 @@
      },
      {
       "stage": "e4_search_o1",
-      "status": "not run"
+      "status": "done"
      }
     ]
    },
@@ -575,7 +575,7 @@
     "tab:e4cost"
    ],
    "sources": {
-    "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json": "05679543c22047b5f97a73be9b4310aec2615ddefcf3ebe4dd6c3fe87cbcb822",
+    "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json": "36e85fe72c80018f3ed91aa627f2824775a87d5fc16de5439b88387f2dc2d639",
     "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/scores_uniform.json": "65d59e853acdbc2b737a3c181a61258711735babfd000935f498d18cfaf22c29",
     "reports/ler_tkde_validation_v1/FULL_V2/e4/ours_ler/scores_arms.json": "262e6a38fbb11efbd1ca1a5c927ca28f6e9a49d33ab489d275a5accf655995f2"
    },
@@ -613,6 +613,23 @@
       "ci": [
        0.0030962148962148973,
        0.06268986568986569
+      ]
+     },
+     {
+      "sys": "Search-o1 (EMNLP 2025; pool adaptation)",
+      "f1": 0.6098193609128953,
+      "em": 0.4766666666666666,
+      "ab": 0.013333333333333334,
+      "tok": 7829.16,
+      "gen": 5.3133333333333335,
+      "ret": 2.1066666666666665,
+      "ce": 29.093333333333334,
+      "lat": 8.421562211622174,
+      "off": 0.5995612977294916,
+      "d": -0.00398821428174867,
+      "ci": [
+       -0.049881304995264476,
+       0.041764373468303105
       ]
      },
      {
@@ -676,6 +693,21 @@
       ]
      },
      {
+      "sys": "Search-o1 (EMNLP 2025; pool adaptation)",
+      "hotpotqa": [
+       0.7705389162911541,
+       0.0
+      ],
+      "2wiki": [
+       0.6706820784239116,
+       0.01
+      ],
+      "musique": [
+       0.3882370880236204,
+       0.03
+      ]
+     },
+     {
       "sys": "Backbone (ours)",
       "hotpotqa": [
        0.6909796869796868,
@@ -726,6 +758,16 @@
       "ret": 2.13,
       "ce": 30.263333333333332,
       "lat": 16.34140827546517
+     },
+     {
+      "sys": "Search-o1 (EMNLP 2025; pool adaptation)",
+      "pt": 7002.033333333334,
+      "ct": 827.1266666666667,
+      "tok": 7829.16,
+      "gen": 5.3133333333333335,
+      "ret": 2.1066666666666665,
+      "ce": 29.093333333333334,
+      "lat": 8.421562211622174
      },
      {
       "sys": "Backbone (ours)",

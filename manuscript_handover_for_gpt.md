@@ -1590,8 +1590,7 @@ Not allowed:
 - Line numbers ("M L…", "S L…") refer to the 4 October working revision: `LER_manuscript.tex` (M) and
   `LER_supplementary.tex` (S). Always find the place by the quoted text, because earlier edits shift the
   lines.
-- One study is still running: the Search-o1 baseline (14.13). Do not add a Search-o1 row until the update
-  of 14.13 gives its numbers.
+- The Search-o1 baseline (14.13) finished after this Part was first written; 14.13 now gives its numbers.
 
 **14.1 What was run (common to every study).**
 - **Pipeline.** The same LER-v2.0 pipeline as Part 5.
@@ -1961,7 +1960,7 @@ Not allowed:
     - the disclosure that the historical adaptations searched with BM25.
   - **S S6 L900–902.** The "655 completion tokens per question with Gemma" refers to the historical
     backbone. The rerun's value is 658 (above), and Qwen's is 3,273 (14.8).
-  - A Search-o1 row will be added to these tables (14.13).
+  - Add the Search-o1 row to these tables (14.13).
 
 **14.6 Model-judge audit of admitted answers (replaces tab:judgematrix, tab:judgefn).**
 - **What was run.**
@@ -2396,25 +2395,75 @@ isolate the cause" statements).**
   - **Edits.** **M §VI-E, L1211–1216.** Replace the archived cohort-1 sentences ("65 of 73 … bridge-comparison
     …") with the first claim and the 4-hop observation.
 
-**14.13 Recent baseline: Search-o1 (EMNLP 2025). Status: running; do not add numbers yet.**
-- The author asked for one 2025 and one 2026 baseline from a Q1 journal or a CORE A* venue. The 2025 one is
-  Search-o1 (Li et al., EMNLP 2025 main conference). It was pre-registered in RERUN_SCOPE amendment 3 before
-  any output existed.
+**14.13 Recent baseline: Search-o1 (EMNLP 2025). Complete (updated 7 October 2026, 00:45 UTC).**
+- **What was run.** The author asked for one 2025 and one 2026 baseline from a Q1 journal or a CORE A*
+  venue. The 2025 one is Search-o1 (Li et al., EMNLP 2025 main conference). It was pre-registered in
+  RERUN_SCOPE amendment 3 before any output existed.
   - The official prompts are copied verbatim from the authors' repository (commit c76a700, MIT licence).
-  - The official multi-hop settings are kept: up to 10 searches, 15 turns, 10 documents per search, 3,000
-    characters per document, and 8,192 tokens per generation.
-  - The design is matched with 14.5: the same 300 questions and pools, the shared cross-encoder as the only
-    search tool, the same Gemma reader, and the method's own boxed final answer (no box counts as an
-    abstention).
-- **The one pre-registered live choice** was how the reasoning continues after a search, with the reader's
-  thinking mode. The rule was recorded before the smoke tests ran, and accuracy was not read.
-  - With thinking on, Gemma put its plan in a separate thinking channel and emitted no search tag on most
-    questions, so neither continuation passed the gate.
-  - With thinking off, both continuations passed. As the rule specifies, the run uses the continuation of
-    the same assistant text (prefill), which is closest to the official implementation.
-- The full run started on 6 October 2026, 22:51 UTC. When it finishes, this section will give its row for
-  `tab:baselines`, `tab:e4ds` and `tab:e4cost`, and the paired difference "ours minus Search-o1". Use the
-  same claim rules as 14.5: an interval that includes zero establishes no difference in either direction.
+  - The official multi-hop settings are kept: up to 10 searches and 15 turns, 10 documents per search,
+    3,000 characters per document, and 8,192 tokens per generation. Each search result is condensed by
+    the official Reason-in-Documents step.
+  - The design is matched with 14.5: the same 300 questions and pools, the shared cross-encoder as the
+    only search tool, the same Gemma reader, and the method's own boxed final answer. A missing box counts
+    as an abstention.
+- **The one pre-registered live choice** was how the reasoning continues after a search, together with the
+  reader's thinking mode. The rule was recorded before the smoke tests ran, and accuracy was not read.
+  - With thinking on, Gemma wrote its plan in a separate thinking channel and emitted no search tag on
+    most questions, so neither continuation passed the gate.
+  - With thinking off, both continuations passed.
+  - As the rule specifies, the run continues the same assistant text (prefill), which is closest to the
+    official implementation.
+- **Validity.**
+  - 300 of 300 questions; 1,594 requests (962 reasoning, 632 Reason-in-Documents); all finished
+    normally, with 0 errors and 0 overflow risk; largest prompt 8,113 tokens; no thinking output.
+  - 298 of 300 questions issued at least one search. 32 repeated queries were refused with the official
+    message. Two questions reached the 15-turn limit.
+  - Gemma's channel marker `<channel|>` appears in the middle of 32 of the 962 reasoning generations (30
+    questions), after which the model kept writing. The text is kept as generated: queries were still
+    parsed and answers boxed. Disclose this in the supplement.
+- **Rows to add** (the same columns as 14.5):
+
+  | System | F1 | EM | Abst. | Tok./q | Gen./q | Retr./q | CE pairs/q | Lat. |
+  |---|---|---|---|---|---|---|---|---|
+  | Search-o1 (pool adaptation) | 0.6098 | 0.4767 | 0.01 | 7,829 | 5.31 | 2.11 | 29.1 | 8.4 s |
+
+  - Official-scorer F1: 0.5996.
+  - Abstentions: 4 of 300 (HotpotQA 0, 2WikiMultihopQA 1, MuSiQue 3).
+  - `tab:e4ds` row: 0.7705 (0.00), 0.6707 (0.01), 0.3882 (0.03).
+  - `tab:e4cost` row (means per question): prompt 7,002; completion 827; total 7,829 tokens; 5.31
+    generation calls; 2.11 searches; 29.1 CE pairs; 8.4 s.
+  - Totals over the 300 questions: 2,348,748 tokens, 1,594 generation calls, 2,526.5 s summed latency.
+- **Paired difference** (ours minus Search-o1, end-to-end macro F1): −0.0040 [−0.0499, +0.0418]. The
+  interval includes zero.
+- **What the results mean.**
+  1. Against Search-o1, no accuracy difference is established in either direction. Do not write that LER
+     outperforms, matches, or is comparable to Search-o1.
+  2. LER uses 31.6% of Search-o1's tokens (742,300 against 2,348,748) and 33.6% of its generation calls
+     (535 against 1,594).
+  3. Summed latency is not lower for LER: 2,638.9 s against 2,526.5 s.
+     - Search-o1 re-sends its growing reasoning prefix on every turn. The token counts include the whole
+       prompt.
+     - The fast prompt processing of its later turns (around 0.1 s per 1,000 tokens, against about 0.18 s
+       in the micro-benchmark with unique prompts) is consistent with the server reusing its prompt cache.
+       That is a property of this serving setup.
+     - Do not claim a latency advantage for either method.
+  4. Search-o1 almost always answers (4 abstentions, against 58 for ours). Its macro EM is lower (0.4767
+     against 0.5000), because its boxed answers are often longer phrases. These are descriptive
+     observations; neither difference was tested.
+  5. With three adapted baselines (IRCoT, Adaptive-RAG-style, Search-o1), LER is higher than one
+     (Adaptive-RAG-style). Against the other two no accuracy difference is established. In every case it
+     uses fewer tokens and generation calls. This is the honest summary of the baseline evidence.
+- **Edits.**
+  - Add the Search-o1 row to `tab:baselines`, `tab:e4ds` and `tab:e4cost`, with `\cite` for Search-o1
+    (Li et al., EMNLP 2025).
+  - Add one sentence to §V-E describing the adaptation: official prompts and settings; search restricted
+    to the pool through the shared cross-encoder; thinking off and prefill continuation, chosen by a
+    pre-registered execution check.
+  - Add claims 1–3 to §VI-D.
+  - In the supplement S5, add the validity paragraph above, including the channel-marker disclosure and the
+    smoke-test record.
+  - Related work already cites learned and iterative search; check whether Search-o1 is in the bibliography
+    and add it if missing.
 - **The 2026 baseline is not chosen yet.** The candidate (FutureMind, ICLR 2026) needs its paper, so that
   its prompts and inference setup can be checked first. Do not mention a 2026 baseline in the paper until a
   later update reports it.
@@ -2432,6 +2481,8 @@ isolate the cause" statements).**
     +0.0410]); LER uses 54% of IRCoT's tokens and 51% of its summed latency."
   - B2. "LER exceeds a matched Adaptive-RAG-style adaptation by +0.0323 [+0.0031, +0.0627] at 62% of its
     tokens."
+  - B3. "Against a matched Search-o1 adaptation, the accuracy difference is not established (−0.0040
+    [−0.0499, +0.0418]); LER uses 32% of its tokens and 34% of its generation calls."
   - J1. "An independent model judge, shown the reader's exact evidence and no gold answer, labels 177 of 192
     admitted answers correct (92.2%)." This is model output, not a validated error rate.
   - Q1. "With a second reader family (Qwen3-30B-A3B), LER adds +0.1100 [+0.0952, +0.1250] on cohort 3."
@@ -2444,7 +2495,8 @@ isolate the cause" statements).**
   - C1–C3 (conclusion). One sentence each:
     - C1: the ablations (A1);
     - C2: the second reader (Q1);
-    - C3: the matched baselines (B1–B2), stated as cost at an accuracy difference that was not established.
+    - C3: the matched baselines (B1–B3), stated as cost at an accuracy difference that was not established
+      (except Adaptive-RAG-style, B2).
 - **Not allowed:**
   - "LER outperforms IRCoT", or any parity wording ("matches", "comparable to", "on par with") for IRCoT;
   - "the backbone exceeds both adaptations";
@@ -2452,7 +2504,8 @@ isolate the cause" statements).**
   - comparing the judge's 92.2% with the historical 85.3% as an improvement;
   - equal or different Qwen and Gemma gains;
   - "admission falls with hop count" for the rerun;
-  - any Search-o1 or 2026-baseline number before 14.13 is updated;
+  - "LER outperforms Search-o1", parity wording for Search-o1, or a latency advantage over Search-o1;
+  - any 2026-baseline claim before a later update reports it;
   - any number not in this Part, Part 5 or Part 13.
 
 **14.15 What remains open (AV6).**

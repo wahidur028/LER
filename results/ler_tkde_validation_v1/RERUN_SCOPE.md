@@ -120,3 +120,12 @@ dropped because of its outcome.
   - Queries were real searches and the reasoning resumed after each search result.
 - **Choice: `--continuation prefill --think false`**, as the rule specifies. The full run started
   2026-10-06T22:51Z into `FULL_V2/e4/search_o1`.
+- **Full run complete** (2026-10-06 23:34 UTC). It was reviewed before it was marked done:
+  - 300 rows and 1,594 requests, with 0 errors; every request finished normally and none produced thinking
+    output;
+  - 298 of 300 questions searched;
+  - Gemma's `<channel|>` marker appears in the middle of 32 reasoning generations. This is disclosed and
+    the text is kept as generated.
+
+  It is scored by `score_full_v2.py --kind e4` (through `finalize_full_v2.sh`), with no change to the
+  scorer.
