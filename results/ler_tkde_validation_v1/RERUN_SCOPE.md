@@ -129,3 +129,53 @@ dropped because of its outcome.
 
   It is scored by `score_full_v2.py --kind e4` (through `finalize_full_v2.sh`), with no change to the
   scorer.
+
+### Amendment 3, part 2 (recorded 2026-10-07T09:25Z, before any THOR code or output existed): the 2026 baseline
+- **FutureMind (ICLR 2026) cannot be run faithfully.**
+  - It has no public code, and OpenReview blocks its PDF from this server, so the prompts cannot be checked.
+  - Its abstract describes "adaptive knowledge distillation from large language models", that is, a teacher
+    model, which the matched single-reader design excludes.
+- **S2G-RAG (ACL 2026 main) is excluded:** its sufficiency judge is a LoRA-fine-tuned model, so it is not
+  training-free.
+- **Choice: THOR** (Ling, Xu and Sun, "THOR: A Theta–Gamma Hierarchical Oscillatory Reasoning Framework for
+  Multi-hop QA"; ACL 2026 main conference, long paper). It is listed under "Accepted Main Conference Papers"
+  on 2026.aclweb.org/program/accepted_papers (checked).
+  - The official code is at github.com/ZaneLing/Theta-Gamma, commit d9ea2f2. That repository has no
+    licence, so its code is **not copied into our repositories**. The runner imports it from a clean clone
+    on the server at that commit and records file hashes in its manifest.
+  - THOR is training-free: every module is either a prompted LLM call or a rule.
+  - The pipeline:
+    1. builds a question schema and decomposes the question into 2–4 subquestions;
+    2. for each subquestion, retrieves the top 3 passages (titles first, then full text) and makes an answer
+       call that returns JSON;
+    3. rule-based checks of each sub-answer decide continue, retry, repair or replan;
+    4. a final call integrates the answer.
+- **Matched adaptation.** These are the same rules as the IRCoT, Adaptive-RAG and Search-o1 adaptations:
+  1. THOR's control loop (`pipeline.run_one_example`), its prompts, its JSON parsing and its rule-based
+     checks run unchanged, with `max_steps` 4 and `imax` 3 (official defaults).
+  2. Search uses the shared cross-encoder over the question's own pool, top 3.
+     - The title pass scores (query, title).
+     - The context pass scores (query, title + text), as the backbone does.
+     - THOR's dense pre-selection is dropped, because the cross-encoder is the only scorer in the matched
+       design.
+  3. Facts are the question's pool passages: index = pool position, with the full text.
+  4. Every call goes to the same Gemma reader at the pinned digest, with greedy decoding and THOR's
+     system/user message format. The official code instead uses o3-mini for planning, GPT-3.5 for answers,
+     and temperature 0.1–0.3.
+  5. Thinking mode is the reader's default, as for IRCoT, Adaptive-RAG and every LER reader call.
+  6. **Call budget (deviation).** The released loop has no global cap on repair and replan cycles. After 30
+     LLM calls on a question, the rhythm controller returns "continue". The remaining planned steps still
+     run, and the final integration call still happens. How often the budget binds is reported.
+  7. THOR's memory and log files are not written.
+  8. An empty final answer counts as an abstention.
+- **Smoke gate** (two questions per dataset; execution only; accuracy not read). THOR passes when:
+  - all 6 rows are produced;
+  - there are 0 request errors;
+  - at least 90% of calls return output that THOR's own `extract_json_from_text` can parse;
+  - at least 5 of 6 final answers are non-empty.
+
+  If the gate fails with the default thinking mode, it is rerun once with thinking off (the Search-o1
+  precedent). If that also fails, there is no full run, and THOR is reported as not executable on this
+  reader.
+- **Full run:** `FULL_V2/e4/thor`, the same 300 questions as the other baselines, scored by
+  `score_full_v2.py --kind e4`. The result is reported whatever it is.

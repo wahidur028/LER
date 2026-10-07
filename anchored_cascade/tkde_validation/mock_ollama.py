@@ -5,7 +5,10 @@ Answers deterministically by prompt type so every code path is exercised: ground
 the retry and NOT_FOUND paths); backbone (AnswerAgent) prompts get the first candidate span or NOT_FOUND;
 IRCoT prompts get one reasoning sentence, then "So the answer is ..."; the router gets "C"; the judge gets a
 parseable verdict. Search-o1 reasoning prompts search "query A", repeat it (refused), search "query B",
-then box an answer; its Reason-in-Documents prompts get a **Final Information** line. options.stop cuts the reply and
+then box an answer; its Reason-in-Documents prompts get a **Final Information** line. THOR prompts get its JSON
+shapes (schema, a two-step plan, a refined subquestion, an HPC answer that cites the first fact or reports
+not found by hash, a final answer); its core entity never appears in the evidence, so retries, replans and the
+call budget are exercised. options.stop cuts the reply and
 drops the stop string, as Ollama does. /api/tags reports the pinned digests so the runners' digest check passes.
 
     python tkde_validation/mock_ollama.py --port 11500
@@ -23,6 +26,23 @@ def reply(prompt: str) -> str:
     if "You are tasked with reading and analyzing web pages" in prompt:            # Search-o1 Reason-in-Documents
         t = re.search(r'"title": "([^"]*)"', prompt)
         return f"Analysis.\n**Final Information**\n\n{t.group(1) if t else 'nothing'} is relevant."
+    if "QUESTION SCHEMA ANALYZER" in prompt:                                        # THOR schema
+        return json.dumps({"question_type": "fact", "answer_form": "entity_name", "focus": "person",
+                           "entities": [{"name": "Mockentity", "type": "person", "role": "subject"}],
+                           "constraints": [], "notes": "two hops"})
+    if '"subquestions": array of' in prompt:                                        # THOR plan / repair / replan
+        return json.dumps({"subquestions": [
+            {"subquestion": "Who is Mockentity?", "core_entity": "Mockentity", "expected_answer_type": "person"},
+            {"subquestion": "Where was that person born?", "core_entity": "", "expected_answer_type": "unknown"}]})
+    if "Refine NEXT_SUBQUESTION" in prompt:                                         # THOR refine
+        return '```json\n{"subquestion": "Where was that person born?"}\n```'
+    if "You are HPC in a multi-hop QA system" in prompt:                            # THOR HPC answer
+        m = re.search(r"^\[(\d+)\] Title: (.+)$", prompt, flags=re.M)
+        if not m or not h % 3: return '{"found": false, "selected_fact_indices": [], "answer": null, "reasoning": "none"}'
+        return json.dumps({"found": True, "selected_fact_indices": [int(m.group(1))], "answer": m.group(2).strip(),
+                           "reasoning": f"Fact [{m.group(1)}] names {m.group(2).strip()}."})
+    if "You must produce a FINAL ANSWER" in prompt:                                 # THOR integrate
+        return '{"answer": "Paris", "reasoning": "mock"}'
     if "To perform a search: write <|begin_search_query|>" in prompt:              # Search-o1 reasoning
         n = prompt.count("<|begin_search_result|>") - 1                             # the instruction names the tag once
         if n < 3:                                                                   # query A, A again (repeated), B

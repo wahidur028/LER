@@ -37,7 +37,7 @@ score $OUT/ksweep_c102/scores_arms.json ksweep_c102 "$SC --kind arms --run $OUT/
 score $OUT/e4/ours_backbone/scores_uniform.json e4_ours_bb "$SC --kind uniform --run $OUT/e4/ours_backbone $E4"
 score $OUT/e4/ours_ler/scores_arms.json "e4_ours_bb e4_ours_ler" "$SC --kind arms --run $OUT/e4/ours_ler --backbone-run $OUT/e4/ours_backbone $E4"
 EXTRA_E4=""; EXTRA_DEPS=""     # recent baselines (RERUN_SCOPE amendment 3), included once their run is done
-for m in search_o1; do
+for m in search_o1 thor; do
   [ -f $OUT/e4_$m.done ] && { EXTRA_E4="$EXTRA_E4 --run $OUT/e4/$m"; EXTRA_DEPS="$EXTRA_DEPS $OUT/e4/$m/baseline_rows.jsonl"; }
 done
 score $OUT/e4/ircot/scores_e4.json "e4_ours_bb e4_ours_ler e4_ircot e4_arag" \
