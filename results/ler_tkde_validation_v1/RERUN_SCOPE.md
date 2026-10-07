@@ -195,3 +195,9 @@ dropped because of its outcome.
   the official API models return. The raw reply is still logged. Nothing else changes.
 - **Gate addition.** At least 5 of 6 smoke questions must run on a plan parsed from the model's own
   decomposition, not THOR's hard-coded fallback.
+- **Smoke 2** (thinking default, with the normalization): **passed the gate**
+  (`FULL_V2/logs/thor_gate_default.json`).
+  - 6 rows, 0 request errors, 157 of 157 calls parsed, 6 of 6 non-empty answers, 6 of 6 plans from the
+    model's own decomposition.
+  - The call budget bound on 3 of 6 questions; calls per question were 6–61.
+  - The full run started 2026-10-07T09:55Z into `FULL_V2/e4/thor` (thinking default).

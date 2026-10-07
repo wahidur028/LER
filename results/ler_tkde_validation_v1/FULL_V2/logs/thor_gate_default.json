@@ -1,0 +1,25 @@
+{
+  "rows": 6,
+  "request_errors": 0,
+  "parsed_share": 1.0,
+  "nonempty_answers": 6,
+  "model_plans": 6,
+  "passes": true,
+  "unfenced_calls": 157,
+  "budget_hit": 3,
+  "calls_per_q": [
+    12,
+    61,
+    12,
+    32,
+    6,
+    34
+  ],
+  "requests": 157,
+  "done": {
+    "stop": 157
+  },
+  "max_prompt": 2159,
+  "mean_wall_per_call": 4.76,
+  "think": "default"
+}
