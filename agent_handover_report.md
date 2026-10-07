@@ -1,5 +1,14 @@
 # Agent handover report: LER manuscript for IEEE TKDE
 
+**State as of 2026-10-08:**
+- Every experiment is complete and pushed to `main`, including the FULL_V2 rerun and the recent baselines
+  Search-o1 (EMNLP 2025) and THOR (ACL 2026).
+- `manuscript_handover_for_gpt.md` Parts 13–14 give every result, claim rule and text-located edit for the
+  4 October draft.
+- The first manuscript revision is next, done by the GPT agent.
+- Optional later work: a larger baseline comparison on cohort 1, IRCoT+LER, and further 2026 baselines
+  (STRIDE, LogicRAG, Hi-Q).
+
 **State as of 2026-10-06, 23:30 UTC:**
 - The FULL_V2 full rerun is complete: 36 stages, 0 failed. Finalized results are in
   `results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md`, built from score files only.

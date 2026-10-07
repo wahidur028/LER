@@ -82,3 +82,15 @@ latency and memory measurement runs with only the pinned Gemma resident, as in t
   `logs/search_o1_gate*.json` and `logs/fixes.log`.
   - The smoke test with thinking on failed the gate; the one with thinking off passed.
   - The full run uses prefill with thinking off and writes to `e4/search_o1`.
+
+## Recent baselines (RERUN_SCOPE amendment 3), complete
+- **Search-o1 (EMNLP 2025)**, `e4/search_o1`: finished 2026-10-06 23:34 UTC.
+  - 300 rows, 1,594 requests, 0 errors.
+  - Run with thinking off and prefill continuation, chosen by the pre-registered gate.
+- **THOR (ACL 2026)**, `e4/thor`: finished 2026-10-07 23:11 UTC.
+  - 300 rows, 9,305 requests, 0 errors, 0 crashes.
+  - The call budget bound on 223 of 300 questions.
+  - Code was imported from a clean clone of the unlicensed official repository and is not copied here.
+  - The first full-run attempt is archived unscored on the server.
+- Both are scored in `e4/ircot/scores_e4.json` (ours minus each) and appear in `RESULTS_SUMMARY.md`. The GPT brief
+  gives them in Parts 14.13 and 14.13b.
