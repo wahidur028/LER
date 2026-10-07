@@ -201,3 +201,14 @@ dropped because of its outcome.
     model's own decomposition.
   - The call budget bound on 3 of 6 questions; calls per question were 6–61.
   - The full run started 2026-10-07T09:55Z into `FULL_V2/e4/thor` (thinking default).
+- **First full-run attempt** (2026-10-07T10:21Z; archived unscored as `e4/thor_failed_20261007T1021Z`): it crashed after 6
+  of 300 questions inside THOR's own code.
+  - The reader returned `selected_fact_indices` as a nested list. THOR's `_run_gamma_once` tests each item for
+    membership in a dict, and raises `TypeError` on a list.
+- **Fix, recorded before the second attempt (deviation; no other change):**
+  - Nested lists in HPC's parsed `selected_fact_indices` are flattened. `[[1, 3]]` becomes `[1, 3]`, which is
+    the prompt's "array of integers".
+  - Any other exception raised inside THOR's code on a question is recorded as a crash: no answer, counted as an
+    abstention, and reported. Serving errors still stop the run.
+  - Mock test: the flattening path ran, with 0 crashes.
+- **Second attempt:** started from scratch into `FULL_V2/e4/thor`, because the code fingerprint changed.

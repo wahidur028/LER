@@ -25,6 +25,9 @@ Search-o1):
   7. Response normalization (added after smoke 1, before any full run): a reply that is a single markdown code
      block has its fence lines removed before THOR parses it (THOR's extract_json_from_text otherwise returns the
      last inner object of fenced nested JSON, discarding every plan); the raw reply is logged.
+  8. Robustness (added after the first full-run attempt crashed in THOR's own code): nested lists in HPC's
+     selected_fact_indices are flattened (THOR raises TypeError on a list element), and any other exception
+     raised inside THOR's code on a question is recorded as a crash: no answer (an abstention), reported.
 Every call is logged in full, with whether THOR's extract_json_from_text parses it. Gold is never read.
 
     python tkde_validation/thor_v2_runner.py --root . --dataset-file hotpotqa=... (x3) --think default --out ...
@@ -155,6 +158,22 @@ def main() -> int:
 
     gamma_mod.LLMClient.generate = generate
 
+    # ---- 8: flatten nested selected_fact_indices in HPC's parsed JSON (THOR's _run_gamma_once hashes each item)
+    orig_extract = gamma_mod.extract_json_from_text
+
+    def extract_json_hpc(text):
+        obj = orig_extract(text)
+        idxs = obj.get("selected_fact_indices") if isinstance(obj, dict) else None
+        if isinstance(idxs, list) and any(isinstance(x, (list, dict)) for x in idxs):
+            flat = []
+            for x in idxs:
+                flat.extend(x if isinstance(x, list) else ([] if isinstance(x, dict) else [x]))
+            obj["selected_fact_indices"] = [x for x in flat if not isinstance(x, (list, dict))]
+            state["flattened"] = state.get("flattened", 0) + 1
+        return obj
+
+    gamma_mod.extract_json_from_text = extract_json_hpc
+
     # ---- 1/2: HPC facts = the pool; search = the shared cross-encoder, top-k
     class _TitleView:                                     # renders as the title alone in the cross-encoder
         def __init__(self, title): self.metadata = {"title": title}; self.text = ""; self.source_doc_id = title
@@ -202,13 +221,20 @@ def main() -> int:
             n_items += 1; key = (ds, str(e.example_id))
             if key in done: continue
             q = str(e.question); pool = closed_pool_passages(ds, e)
-            state.update({"log": [], "ce_pairs": 0, "ce_s": 0.0, "passes": [], "pool": pool, "calls": 0, "budget_hit": False})
+            state.update({"log": [], "ce_pairs": 0, "ce_s": 0.0, "passes": [], "pool": pool, "calls": 0, "budget_hit": False,
+                          "flattened": 0})
             pfc._schema = pfc._schema_question = pfc._working_memory = pfc._wm_question = pfc._global_theta_memory = None
             gamma_llm.call_log = []
             example = {"question": q, "id": str(e.example_id), "_id": str(e.example_id)}
-            result = thor_pipeline.run_one_example(example=example, example_index=i, dataset_label=ds, theta_dataset=ds,
-                                                   pfc=pfc, acc=acc, oscillator=BudgetedRhythm(imax=a.imax),
-                                                   max_steps=a.max_steps)
+            crash = None
+            try:
+                result = thor_pipeline.run_one_example(example=example, example_index=i, dataset_label=ds, theta_dataset=ds,
+                                                       pfc=pfc, acc=acc, oscillator=BudgetedRhythm(imax=a.imax),
+                                                       max_steps=a.max_steps)
+            except requests.RequestException:
+                raise                                    # serving failures stop the run (resume later)
+            except Exception as exc:                     # 8: a failure inside THOR's own code
+                crash = f"{type(exc).__name__}: {exc}"; result = {"predicted_answer": "", "theta_gamma_trace": {}}
             log = state["log"]
             if result.get("skipped"):
                 raise RuntimeError(f"THOR skipped {key}: {result.get('skip_reason')}")
@@ -229,9 +255,10 @@ def main() -> int:
                 "method": "thor", "dataset": ds, "example_id": str(e.example_id), "question": q,
                 "predicted_answer": ans, "abstained": is_nf(ans), "route": "", "turns": len(attempts),
                 "searches": state["passes"], "selected_pids": pids, "pool_size": len(pool),
-                "budget_hit": bool(state["budget_hit"]), "llm_calls": len(log),
+                "budget_hit": bool(state["budget_hit"]), "llm_calls": len(log), "thor_crash": crash,
+                "flattened_index_lists": state["flattened"],
                 "json_unparsed_calls": sum(1 for r in log if not r.get("json_parsed")),
-                "plan_history": tr.get("plan_history"), "executed_subquestions": tr.get("executed_subquestions"),
+                "plan_history": tr.get("plan_history") or [], "executed_subquestions": tr.get("executed_subquestions"),
                 "gamma_attempts": attempts, "question_schema": {k: v for k, v in (tr.get("question_schema") or {}).items()
                                                                 if k not in ("raw_text", "raw_json")},
                 "final": {k: v for k, v in (tr.get("theta_final") or {}).items() if k != "raw_json"},

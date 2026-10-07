@@ -39,7 +39,8 @@ def reply(prompt: str) -> str:
     if "You are HPC in a multi-hop QA system" in prompt:                            # THOR HPC answer
         m = re.search(r"^\[(\d+)\] Title: (.+)$", prompt, flags=re.M)
         if not m or not h % 3: return '{"found": false, "selected_fact_indices": [], "answer": null, "reasoning": "none"}'
-        return json.dumps({"found": True, "selected_fact_indices": [int(m.group(1))], "answer": m.group(2).strip(),
+        sel = [[int(m.group(1))]] if h % 4 == 1 else [int(m.group(1))]           # sometimes nested, as Gemma did
+        return json.dumps({"found": True, "selected_fact_indices": sel, "answer": m.group(2).strip(),
                            "reasoning": f"Fact [{m.group(1)}] names {m.group(2).strip()}."})
     if "You must produce a FINAL ANSWER" in prompt:                                 # THOR integrate
         return '{"answer": "Paris", "reasoning": "mock"}'
