@@ -22,12 +22,15 @@ Search-o1):
   5. Call budget: after --call-budget LLM calls on a question the rhythm controller returns "continue" (the released
      loop has no global cap on repair/replan cycles); remaining planned steps and the final integration still run.
   6. THOR's memory/log files are not written; an empty final answer counts as an abstention.
+  7. Response normalization (added after smoke 1, before any full run): a reply that is a single markdown code
+     block has its fence lines removed before THOR parses it (THOR's extract_json_from_text otherwise returns the
+     last inner object of fenced nested JSON, discarding every plan); the raw reply is logged.
 Every call is logged in full, with whether THOR's extract_json_from_text parses it. Gold is never read.
 
     python tkde_validation/thor_v2_runner.py --root . --dataset-file hotpotqa=... (x3) --think default --out ...
 """
 from __future__ import annotations
-import argparse, json, platform, subprocess, sys, threading, time, types
+import argparse, json, platform, re, subprocess, sys, threading, time, types
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -58,6 +61,12 @@ def parse_args():
     p.add_argument("--ce-batch", type=int, default=8)
     p.add_argument("--limit-per-dataset", type=int, default=0)
     return p.parse_args()
+
+
+def unfence(text: str) -> str:
+    """Adaptation 7: strip the fence of a reply that is exactly one markdown code block; otherwise unchanged."""
+    m = re.fullmatch(r"```[A-Za-z0-9_-]*[ \t]*\n(.*?)\n?[ \t]*```", text.strip(), flags=re.S)
+    return m.group(1).strip() if (m and "```" not in m.group(1)) else text
 
 
 def load_thor(thor_dir: Path, commit: str):
@@ -129,12 +138,13 @@ def main() -> int:
             entry.update({"error": f"{type(exc).__name__}: {exc}", "wall_s": time.perf_counter() - t0})
             state["log"].append(entry); raise
         msg = d.get("message") or {}
-        text = msg.get("content", "") or ""
+        raw = msg.get("content", "") or ""
+        text = unfence(raw)
         try:
             gamma_mod.extract_json_from_text(text); parsed = True
         except Exception:
             parsed = False
-        entry.update({"raw": text, "thinking": msg.get("thinking"), "done_reason": d.get("done_reason"),
+        entry.update({"raw": raw, "unfenced": text != raw, "thinking": msg.get("thinking"), "done_reason": d.get("done_reason"),
                       "prompt_eval_count": d.get("prompt_eval_count"), "eval_count": d.get("eval_count"),
                       "total_duration_ns": d.get("total_duration"), "load_duration_ns": d.get("load_duration"),
                       "prompt_eval_duration_ns": d.get("prompt_eval_duration"), "eval_duration_ns": d.get("eval_duration"),

@@ -179,3 +179,19 @@ dropped because of its outcome.
   reader.
 - **Full run:** `FULL_V2/e4/thor`, the same 300 questions as the other baselines, scored by
   `score_full_v2.py --kind e4`. The result is reported whatever it is.
+- **Smoke 1** (thinking default, 2026-10-07T09:40Z; stopped after 4 of 6 questions, accuracy not read).
+  - Request health was fine: 118 requests, 0 errors, every response parsed.
+  - **But the protocol did not execute as intended.** Gemma wraps each JSON reply in a markdown fence
+    (```json … ```). On the fenced, nested plan JSON, THOR's `extract_json_from_text` fails to load the
+    whole text. Its regex then returns the last *inner* object, a single subquestion, so
+    `obj["subquestions"]` is empty.
+  - Every decomposition, repair and replan was therefore discarded, and THOR fell back to its hard-coded
+    two-step plan (the question, then "Using the answer from the previous step, <question>"), although Gemma's
+    plans were valid.
+  - The schema call survived only through THOR's own code-fence fallback, which the planning calls lack.
+  - The "parsed" gate criterion missed this, because a wrong inner object still parses.
+- **Fix, recorded before smoke 2: response normalization (deviation).** When a reader reply is a single
+  markdown code block, the fence lines are removed before the text reaches THOR, so THOR receives the bare JSON
+  the official API models return. The raw reply is still logged. Nothing else changes.
+- **Gate addition.** At least 5 of 6 smoke questions must run on a plan parsed from the model's own
+  decomposition, not THOR's hard-coded fallback.

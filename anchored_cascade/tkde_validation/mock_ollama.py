@@ -30,10 +30,10 @@ def reply(prompt: str) -> str:
         return json.dumps({"question_type": "fact", "answer_form": "entity_name", "focus": "person",
                            "entities": [{"name": "Mockentity", "type": "person", "role": "subject"}],
                            "constraints": [], "notes": "two hops"})
-    if '"subquestions": array of' in prompt:                                        # THOR plan / repair / replan
-        return json.dumps({"subquestions": [
+    if '"subquestions": array of' in prompt:                                        # THOR plan (fenced, as Gemma)
+        return "```json\n" + json.dumps({"subquestions": [
             {"subquestion": "Who is Mockentity?", "core_entity": "Mockentity", "expected_answer_type": "person"},
-            {"subquestion": "Where was that person born?", "core_entity": "", "expected_answer_type": "unknown"}]})
+            {"subquestion": "Where was that person born?", "core_entity": "", "expected_answer_type": "unknown"}]}, indent=2) + "\n```"
     if "Refine NEXT_SUBQUESTION" in prompt:                                         # THOR refine
         return '```json\n{"subquestion": "Where was that person born?"}\n```'
     if "You are HPC in a multi-hop QA system" in prompt:                            # THOR HPC answer
