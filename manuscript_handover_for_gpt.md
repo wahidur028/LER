@@ -1,6 +1,6 @@
 # Handover for the manuscript revision: Local Evidence Repair (LER), IEEE TKDE
 
-Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes) 4 October 2026, 09:00 UTC (Part 13: the corrected open-domain results, which replace Part 7's pending status) and 6 October 2026, 23:30 UTC (Part 14: the rerun of every other experiment, which replaces the historical ablations, budget sweep, baselines, judge, context and cost studies, second reader, resource profile and micro-benchmark as the paper's evidence)**. For the agent that will revise the manuscript. This report is
+Prepared 2 October 2026, 22:00 UTC; **updated 3 October 2026, 21:45 UTC (read Part 12 first: a retrieval defect changes Part 7 and adds wording fixes) 4 October 2026, 09:00 UTC (Part 13: the corrected open-domain results, which replace Part 7's pending status) 6 October 2026, 23:30 UTC (Part 14: the rerun of every other experiment, which replaces the historical ablations, budget sweep, baselines, judge, context and cost studies, second reader, resource profile and micro-benchmark as the paper's evidence) and 8 October 2026 (Parts 14.13 and 14.13b: two recent matched baselines, Search-o1 from EMNLP 2025 and THOR from ACL 2026; Part 15: step-by-step instructions for working from the GitHub repository)**. **All experiments are complete.** Where Parts differ, the later Part wins: 15, then 14, 13, 12, then 0–11. For the agent that will revise the manuscript. This report is
 self-contained: every number you need is written here, and nothing in it asks you to look a number up
 elsewhere. Where the manuscript must change, the current wording to search for is quoted.
 
@@ -8,14 +8,19 @@ elsewhere. Where the manuscript must change, the current wording to search for i
 
 ## Part 0. How to use this report
 
-**0.1 What you are editing.**
-- The main paper `manuscript/manuscript.tex` (IEEEtran, compsoc journal format) and the supplement
-  `manuscript/supplementary.tex`, with `manuscript/references.bib`.
-- Source: GitHub repository `wahidur028/LER`, branch `tkde-validation`, commit `fcb75b8` or later.
-- If you work from any other copy (for example an earlier Overleaf upload), first apply Part 3: the
-  repository version already contains 34 corrections that older copies lack.
-- An earlier uploaded copy, `LER_V1(1).tex`, also has an abstract error: it pairs 1,517 abstentions
-  with 34.8% / 65.2%, which are cohort-1 percentages. That pairing must not survive.
+**0.1 What you are editing** (updated 8 October 2026; this replaces the earlier version of 0.1).
+- Edit the **4 October 2026 working revision**: `LER_manuscript.tex` and `LER_supplementary.tex`, the revision
+  the GPT agent produced. Every text-located edit in Parts 13 and 14 refers to it.
+  - It is not in the GitHub repository. If you do not have it, stop and ask the author.
+- The repository's `manuscript/manuscript.tex`, `manuscript/supplementary.tex` and `manuscript/references.bib`
+  are the older repository version.
+  - Use them only to check that the Part 3 corrections are present in your revision, and as the source of
+    existing bibliography entries.
+  - Do not edit them.
+- **Source of truth:** GitHub repository `wahidur028/LER`, branch `main` (identical to `tkde-validation`).
+  Part 15 lists the files to use.
+- An earlier uploaded copy, `LER_V1(1).tex`, has an abstract error: it pairs 1,517 abstentions with
+  34.8% / 65.2%, which are cohort-1 percentages. That pairing must not survive in any copy.
 
 **0.2 What you must deliver.** A revised paper and supplement in which:
 1. the corrected rerun (Part 5) supplies the headline results;
@@ -27,6 +32,10 @@ elsewhere. Where the manuscript must change, the current wording to search for i
 6. the full rerun (Part 14) supplies every other experiment's results; item 2 now applies only to the
    development-phase studies (supplement S12), and each historical table stays in the supplement, labelled
    historical, beside its rerun replacement.
+7. the matched baseline comparison has four baselines, all adapted to the same pools, search tool and reader:
+   - IRCoT and Adaptive-RAG-style (Part 14.5);
+   - Search-o1, EMNLP 2025 (Part 14.13);
+   - THOR, ACL 2026 (Part 14.13b), reported with its adaptation caveat.
 
 **0.3 Five rules that override everything else.**
 1. Never present a historical number as a corrected one, or a corrected number as historical.
@@ -1858,7 +1867,7 @@ Not allowed:
     answers differ despite matching recorded ranking inputs. The executions remain separate" with claim 1
     and one sentence from 14.11.
 
-**14.5 Matched comparison with IRCoT and Adaptive-RAG (replaces tab:baselines, tab:e4ds, tab:e4cost).**
+**14.5 Matched comparison with IRCoT and Adaptive-RAG (replaces tab:baselines, tab:e4ds, tab:e4cost; the recent baselines Search-o1 and THOR are added to the same tables in 14.13 and 14.13b).**
 - **What was run.** The same 300 questions (100 per dataset) and pools as the historical comparison.
   - **One search tool for every system:** the backbone cross-encoder ranks the question's own pool. The
     historical adaptations searched with BM25 inside the pool (Part 12).
@@ -2586,3 +2595,171 @@ isolate the cause" statements).**
   - the visibility cross-tab comments (M L1362–1363, S L430–431), since 14.12 supplies the cross-tab;
   - M L86 and M L1440 ("finalize abstract … after reconciliation"), once the abstract, contributions and
     conclusion follow Parts 13 and 14. The open AV6 items above do not change any headline result.
+
+## Part 15. Working from the GitHub repository: instructions for the revising agent (8 October 2026)
+
+**15.0 Status.**
+- Every experiment is complete. No result in this report is pending, apart from the AV6 bookkeeping items of
+  14.15, which change no headline number.
+- Parts 13 and 14 give every number and every text-located edit. This Part says where things are and in what
+  order to work.
+
+**15.1 Where things are** (repository `github.com/wahidur028/LER`, branch `main`; `wahidur028/RECOVER` `main`
+is a mirror).
+
+| Need | File |
+|---|---|
+| Your instructions (this report) | `manuscript_handover_for_gpt.md` |
+| Every rerun number, by draft table | `results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md` (each section names the draft tables it replaces) |
+| The same, machine-readable | `results/ler_tkde_validation_v1/FULL_V2/results_summary.json` |
+| Main three-cohort evaluation (Part 5) | `results/ler_tkde_validation_v1/AV2_AV3/REPORT_THREE_COHORTS.md` and `AV2_AV3/cohort10{1,2,3}/scores/scores.json` |
+| Open-domain results (Part 13) | `results/ler_tkde_validation_v1/AV4/P20/scores/scores.json`, `AV4/P50/scores/scores.json` |
+| Matched baselines, all four, with ours-minus-each intervals | `results/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json` |
+| Protocols, pre-registrations, baseline choices, smoke gates, deviations | `results/ler_tkde_validation_v1/RERUN_SCOPE.md` (amendment 3 covers Search-o1 and THOR) |
+| Baseline adaptation details, in the code's own words | docstrings of `anchored_cascade/tkde_validation/searcho1_v2_runner.py` and `thor_v2_runner.py` |
+| Smoke-gate records | `results/ler_tkde_validation_v1/FULL_V2/logs/search_o1_gate.json`, `search_o1_gate_nothink.json`, `thor_gate_default.json` |
+| Post-queue analyses (14.12) | `results/ler_tkde_validation_v1/AV6/post_queue/*.json` |
+| Project status (background only) | `agent_handover_report.md` |
+
+- **Not in the repository:** the raw per-request records (`*.jsonl`) stay on the author's server, and so does
+  your 4 October revision.
+- **Do not use as results:** archived or invalid runs (`AV4_invalid_missing_tokenizer/`, any `*_failed_*`
+  directory) and smoke tests.
+
+**15.2 Order of work.**
+1. Read Part 0, Part 13, Part 14 (including 14.13 and 14.13b), and this Part.
+2. Check every number you will use against `RESULTS_SUMMARY.md`. A disagreement goes into deliverable (c)
+   (15.6); never resolve it silently.
+3. Main paper, front to back:
+   - the abstract and evidence-status paragraph (13.8, 14.2);
+   - the introduction (14.2);
+   - related work (15.4);
+   - §IV (13.8);
+   - §V Setup (14.2, 14.5, 15.3);
+   - §VI Results (14.3–14.13b, 13.8);
+   - §VII Discussion (14.7, 14.11, 14.12);
+   - the conclusion (14.14 C1–C3, 13.8).
+4. Supplement: S1–S14 per 13.8 and 14.2–14.13b. Put each rerun table first and keep each historical table
+   under a "Historical implementation" subsection with a `-hist` label.
+5. Global consistency:
+   - every cross-reference and hard-coded table or section number (14.2 item 13);
+   - every claim against the claims registers (Part 10, 13.9, 14.14);
+   - the PENDING comments (14.15).
+6. Compile until there are no errors and no undefined references or citations.
+
+**15.3 The matched baseline comparison (main-paper Table 6 = `tab:baselines`)**
+
+The rows below come from 14.5, 14.13 and 14.13b. Use four decimals.
+
+| System | F1 | EM | Abst. | Tok./q | Gen./q | Retr./q | CE pairs/q | Lat./q | Ours − system [95% CI] |
+|---|---|---|---|---|---|---|---|---|---|
+| IRCoT (pool adaptation) | 0.5943 | 0.5033 | 0.22 | 4,590 | 3.80 | 2.80 | 39.1 | 17.2 s | +0.0116 [−0.0177, +0.0410] |
+| Adaptive-RAG-style (zero-shot) | 0.5735 | 0.4800 | 0.25 | 3,970 | 3.87 | 2.13 | 30.3 | 16.3 s | +0.0323 [+0.0031, +0.0627] |
+| Search-o1 (pool adaptation) | 0.6098 | 0.4767 | 0.01 | 7,829 | 5.31 | 2.11 | 29.1 | 8.4 s | −0.0040 [−0.0499, +0.0418] |
+| THOR (pool adaptation) | 0.5420 | 0.4533 | 0.01 | 39,957 | 31.02 | 21.06 | 282.1 | 153.7 s | +0.0639 [+0.0157, +0.1138] |
+| Backbone (ours) | 0.5161 | 0.4200 | 0.30 | 1,618 | 1.29 | 0.00 | 13.3 | 5.8 s | +0.0897 [+0.0597, +0.1215] |
+| **Backbone + LER** | **0.6058** | **0.5000** | **0.19** | 2,474 | 1.78 | 0.00 | 16.5 | 8.8 s | — |
+
+- **Caption:**
+  > Matched comparison on 300 common questions and pools (passage-faithful rerun). Every system searches only
+  > the question's pool with the same cross-encoder and answers with the same reader (Gemma at a pinned
+  > digest, greedy). Baselines keep their published prompts and control logic; adaptations are listed in
+  > Section V-E and supplement S5. The last column is a paired bootstrap of end-to-end macro F1 (20,000
+  > replicates).
+- **Per-dataset and cost rows** for the supplement tables (`tab:e4ds`, `tab:e4cost`) are in 14.5, 14.13 and
+  14.13b.
+- **§V-E Baselines.** Describe the four adaptations in one or two sentences each (14.5, 14.13, 14.13b).
+  - **Search-o1:** official prompts and settings. The reader's thinking mode was off and the continuation was
+    prefill; both were chosen by a pre-registered execution check.
+  - **THOR:** official control loop and prompts; one reader instead of o3-mini plus GPT-3.5; shared
+    cross-encoder search; a 30-call budget per question; JSON fence normalization and flattening of nested
+    fact indices.
+  - **The rule for all four:** they are adaptations, not replications of the original systems.
+- **§VI-D Results paragraph.** A template; adapt the wording but keep the numbers and the logic.
+  > Table 6 compares LER with four published multi-hop policies adapted to the same pools, search tool and
+  > reader. LER's macro F1 is higher than the Adaptive-RAG-style adaptation's (+0.0323 [+0.0031, +0.0627]) and
+  > the THOR adaptation's (+0.0639 [+0.0157, +0.1138]). Against IRCoT (+0.0116 [−0.0177, +0.0410]) and
+  > Search-o1 (−0.0040 [−0.0499, +0.0418]) no difference is established. LER uses 53.9%, 62.3%, 31.6% and 6.2%
+  > of the tokens of IRCoT, Adaptive-RAG-style, Search-o1 and THOR, and fewer generation calls than each. Its
+  > summed latency is about half that of IRCoT and Adaptive-RAG-style, and not lower than Search-o1's (8.8 s
+  > against 8.4 s per question). The THOR comparison concerns our single-reader adaptation, in which THOR's
+  > rule checks rarely accepted the reader's sub-answers and its call budget ended the loop on 223 of 300
+  > questions; it does not measure THOR with its original models.
+- **Delete** the historical sentences "The archived paired differences are +0.1702 … +0.1390" and "The
+  backbone itself also exceeds both adaptations". Keep the historical table only in supplement S5,
+  labelled.
+- **Abstract** (optional, three decimals, if space allows): "Against four matched adaptations of published
+  multi-hop policies, LER is more accurate than two, shows no established difference from the other two, and
+  uses fewer tokens than all four."
+- **Conclusion:** claim C3 of 14.14.
+
+**15.4 Related work and bibliography.**
+- In §II-A ("Iterative and learned retrieval"), add one sentence naming Search-o1 and THOR as recent
+  training-free iterative methods, and cite both. Do not characterize their published results.
+- **Search-o1.** Authors and arXiv id are from the official repository README; the venue comes from the
+  EMNLP 2025 main-conference programme.
+
+  ```bibtex
+  @inproceedings{li2025searcho1,
+    author    = {Xiaoxi Li and Guanting Dong and Jiajie Jin and Yuyao Zhang and Yujia Zhou and
+                 Yutao Zhu and Peitian Zhang and Zhicheng Dou},
+    title     = {Search-o1: Agentic Search-Enhanced Large Reasoning Models},
+    booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+    year      = {2025},
+    note      = {arXiv:2501.05366}
+  }
+  ```
+
+- **THOR.** Title and authors are as listed on the official ACL 2026 accepted main-conference list.
+
+  ```bibtex
+  @inproceedings{ling2026thor,
+    author    = {Ziyang Ling and Ronald Xu and Mingzhai Sun},
+    title     = {{THOR}: A Theta--Gamma Hierarchical Oscillatory Reasoning Framework for Multi-hop {QA}},
+    booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics
+                 (Volume 1: Long Papers)},
+    year      = {2026}
+  }
+  ```
+
+- Before finalizing, look up pages, DOI and full author initials in the ACL Anthology. Search results give
+  `2026.acl-long.935` for THOR; this has not been verified. If you cannot verify a field, leave it out rather
+  than guess.
+- **Optional supplement note, labelled as protocol.** You may state how the recent baselines were chosen:
+  - one 2025 and one 2026 method from a CORE A* venue or Q1 journal;
+  - training-free, with official prompts;
+  - chosen before any output existed.
+
+  You may also note the exclusions: FutureMind (ICLR 2026), because it has no public code; S2G-RAG (ACL 2026),
+  because its judge is fine-tuned.
+- Do not mention any other candidate method.
+
+**15.5 Do not.**
+- Do not commit or push to the repository. Send your files to the author.
+- Do not compute new statistics, re-run anything, or take numbers from logs, `*.jsonl`, or any file not listed
+  in 15.1.
+- Do not mention any further 2026 baseline, larger-sample baseline comparison, or IRCoT+LER experiment. None
+  was run.
+- Do not add human annotation, and do not describe a planned human study.
+- Do not describe THOR's or Search-o1's original-paper results as comparable to ours.
+
+**15.6 Deliverables** (unchanged from Part 0.2, made concrete).
+- (a) The revised `LER_manuscript.tex` and `LER_supplementary.tex`, plus `references.bib`. They must compile
+  with no undefined references or citations.
+- (b) A change log: one line per edit, keyed to this report's item (for example "14.5 Edits, bullet 2" or
+  "15.3 Table 6").
+- (c) A list of any item you could not apply, any conflict between this report and the draft or results, and
+  any bibliography field you could not verify.
+- (d) The PENDING comments that remain. Only the AV6 items of 14.15 may remain.
+
+**15.7 Final check before you return.**
+- [ ] Whole-pool re-reading is reported as more accurate than LER, and LER's advantage as cost (Part 0.3).
+- [ ] No tie, parity or equivalence wording anywhere, including for IRCoT and Search-o1.
+- [ ] THOR is never described without its adaptation caveat.
+- [ ] Rerun tables are primary. Historical tables carry `-hist` labels and "historical implementation"
+      captions.
+- [ ] Every number in the text matches a table, this report, or `RESULTS_SUMMARY.md`. Tables use four
+      decimals and the abstract three.
+- [ ] The open-domain section uses Part 13, with no historical numbers presented as corrected.
+- [ ] No human-annotation text remains.
+- [ ] Search-o1 and THOR are cited, with only verified bibliography fields.
