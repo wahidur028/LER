@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "problems": [],
+  "per_cohort": {
+    "101": {
+      "expected_triggers": 473,
+      "backbone_triggers": 473,
+      "rows": 473,
+      "rows_are_triggers": true,
+      "complete": true,
+      "arms_present_on_every_row": true,
+      "e0_unchanged": true,
+      "evidence_starts_with_e0": true,
+      "additions_pool_confined_and_outside_e0": true,
+      "evidence_pool_confined": true,
+      "requests": 3152,
+      "unique_request_ids": true,
+      "tokens_reconcile_with_ledger": true,
+      "calls_reconcile_with_ledger": true,
+      "every_request_referenced_once": true,
+      "errors": 0,
+      "non_stop_finishes": 0,
+      "max_generations_per_arm": 2,
+      "schedule_rotations": {
+        "0": 119,
+        "1": 118,
+        "2": 118,
+        "3": 118
+      }
+    },
+    "102": {
+      "expected_triggers": 496,
+      "backbone_triggers": 496,
+      "rows": 496,
+      "rows_are_triggers": true,
+      "complete": true,
+      "arms_present_on_every_row": true,
+      "e0_unchanged": true,
+      "evidence_starts_with_e0": true,
+      "additions_pool_confined_and_outside_e0": true,
+      "evidence_pool_confined": true,
+      "requests": 3234,
+      "unique_request_ids": true,
+      "tokens_reconcile_with_ledger": true,
+      "calls_reconcile_with_ledger": true,
+      "every_request_referenced_once": true,
+      "errors": 0,
+      "non_stop_finishes": 0,
+      "max_generations_per_arm": 2,
+      "schedule_rotations": {
+        "0": 124,
+        "1": 124,
+        "2": 124,
+        "3": 124
+      }
+    },
+    "103": {
+      "expected_triggers": 493,
+      "backbone_triggers": 493,
+      "rows": 493,
+      "rows_are_triggers": true,
+      "complete": true,
+      "arms_present_on_every_row": true,
+      "e0_unchanged": true,
+      "evidence_starts_with_e0": true,
+      "additions_pool_confined_and_outside_e0": true,
+      "evidence_pool_confined": true,
+      "requests": 3217,
+      "unique_request_ids": true,
+      "tokens_reconcile_with_ledger": true,
+      "calls_reconcile_with_ledger": true,
+      "every_request_referenced_once": true,
+      "errors": 0,
+      "non_stop_finishes": 0,
+      "max_generations_per_arm": 2,
+      "schedule_rotations": {
+        "0": 124,
+        "1": 123,
+        "2": 123,
+        "3": 123
+      }
+    }
+  },
+  "manifests": {
+    "101": {
+      "fingerprint": "f472bbac99405d8e70e21e58014aabf360f64272b70b1b009387e018f654e854",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+        "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+        "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+      },
+      "inputs": {
+        "2wiki": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+        "backbone": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+        "hotpotqa": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+        "musique": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca"
+      }
+    },
+    "102": {
+      "fingerprint": "f7e8fe07fefe3a8e79f5baa92db6cc15224b6cf8f02813244d2946d9a344d2f1",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+        "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+        "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+      },
+      "inputs": {
+        "2wiki": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+        "backbone": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+        "hotpotqa": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+        "musique": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b"
+      }
+    },
+    "103": {
+      "fingerprint": "8e35b2455be606395f3d9404de7409db9cd557e9f6b69139a95acabbab8926cb",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762",
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+        "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+        "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+      },
+      "inputs": {
+        "2wiki": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+        "backbone": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+        "hotpotqa": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+        "musique": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+      }
+    }
+  },
+  "protocol_sha256": "c431f504b547d8e6b4c1bb997a14ca01aa9655d110b2c37dcd51bd4b5443bf0f",
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 20261002,
+    "quantile": "index-based on the sorted replicate set"
+  }
+}

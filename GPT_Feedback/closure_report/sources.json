@@ -1,0 +1,41 @@
+{
+  "definition": "Analysis-only closure report (existing records only; no inference; nothing modified).\nWrites review_closure_v1/closure_report/{1_..5_}*.csv and sources.json.\n\n1 matched selection: LER vs Append two (Q_NOLINK) vs Title only (LINK_ONLY) per execution, cohort, block and dataset:\n  end-to-end F1/EM levels and paired differences with 95% intervals (campaign bootstrap, re-implemented bit-exactly;\n  per-dataset intervals are exploratory). Executions are kept separate: cohort-1 ablation execution (17 arms,\n  2026-10-05), cohort-1 control execution (2026-10-08; has Q_TOP8_CONDITIONAL, no Title only), cohort-2/3 blocks 1-3.\n2 execution stability: block-level estimates, range, direction; block-averaged question-bootstrap interval kept apart.\n3 evidence-selection diagnosis: per policy, class A / class B triggers (denominators), answered, benchmark-exact,\n  annotated-support completion (every gold group intersects E0 + added passages); gold read offline only.\n4 resources: prompt tokens, completion tokens, generations, cross-encoder pairs/seconds, request latency (sum of\n  client-side request wall times), and latency including reranking, per policy and scope.\n5 provenance: trained components, use in the current pipeline, overlap of training/evaluation ids with the test\n  cohorts, checkpoint hashes and quantization.\n",
+  "sources": {
+    "backbone cohort 101": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl",
+    "backbone cohort 102": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl",
+    "backbone cohort 103": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort103/backbone.jsonl",
+    "cohort-1 ablation execution (17 arms, 2026-10-05)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl",
+    "cohort-1 control execution (2026-10-08)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/conditional_top8/repair.jsonl",
+    "cohort-2 confirmation block 1 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block1/repair.jsonl",
+    "cohort-2 confirmation block 2 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block2/repair.jsonl",
+    "cohort-2 confirmation block 3 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block3/repair.jsonl",
+    "cohort-3 confirmation block 1 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block1/repair.jsonl",
+    "cohort-3 confirmation block 2 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block2/repair.jsonl",
+    "cohort-3 confirmation block 3 (2026-10-16/17)": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block3/repair.jsonl",
+    "serving variation": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV6/post_queue/rerun_variability.json",
+    "main evaluation cohort 101": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl",
+    "main evaluation cohort 102": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/repair.jsonl",
+    "main evaluation cohort 103": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort103/repair.jsonl",
+    "context study top4_shipped": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top4_shipped/backbone.jsonl",
+    "context study top6_shipped": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top6_shipped/backbone.jsonl",
+    "context study top8_shipped": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top8_shipped/backbone.jsonl",
+    "context study top4_unconstrained": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top4_unconstrained/backbone.jsonl",
+    "context study top8_unconstrained": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top8_unconstrained/backbone.jsonl",
+    "context study top16_unconstrained": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top16_unconstrained/backbone.jsonl",
+    "context study all_unconstrained": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/all_unconstrained/backbone.jsonl",
+    "context study ler_on_top4_shipped": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_shipped/repair.jsonl",
+    "context study ler_on_top4_unconstrained": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_unconstrained/repair.jsonl",
+    "baseline ircot": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/baseline_rows.jsonl",
+    "baseline adaptive_rag": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag/baseline_rows.jsonl",
+    "baseline search_o1": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/search_o1/baseline_rows.jsonl",
+    "baseline thor": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/thor/baseline_rows.jsonl",
+    "raw dev-set splits of the historical learned extractor": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/RECOVER_EXACT_REPRO_20260818_075224/04_DATA/learned_su/raw_splits",
+    "exposure registry": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/exposure_cascade"
+  },
+  "timing_semantics": {
+    "request_latency_s_sum_of_wall": "sum over requests of the client-side wall time of one /api/chat call (v2_common.Recorder); excludes cross-encoder time",
+    "cross_encoder_seconds": "time of the cross-encoder scoring calls where recorded per row (backbone, main-evaluation LER arm, uniform runs, e4 baselines); NOT recorded per arm in arms_v2_runner executions (only arm wall time incl. selection)",
+    "published 'Lat.' columns (RESULTS_SUMMARY.md, score files)": "request latency + cross-encoder seconds (score_full_v2.cost_sum)",
+    "latency_incl_reranking_s": "request latency + cross-encoder seconds, where the latter is recorded"
+  }
+}

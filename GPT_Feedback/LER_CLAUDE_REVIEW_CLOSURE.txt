@@ -1,0 +1,246 @@
+CLAUDE HANDOVER — LER TKDE REVIEW CLOSURE
+Author-side review response, 8 October 2026
+
+EXECUTION MODE: OFFLINE ANALYSIS FIRST. DO NOT START NEW LLM INFERENCE BY DEFAULT.
+
+Decision: the completed experiments support the scoped conditional-repair result.
+New model calls are not currently necessary. Writing alone cannot authenticate
+missing historical records. Your immediate task is to recover and analyze the
+original records, then return a verified result-to-claim report.
+
+This task is specific to LER / IEEE TKDE. Do not use RAMAS files, server locations,
+TAI instructions or financial metrics. Do not edit the old manuscript/ folder in
+the repository. Do not commit, push, overwrite historical runs, or relabel versions.
+
+BASELINE AND AUTHORITATIVE INPUTS
+Repository: https://github.com/wahidur028/LER
+Inspected commit: e1108eaa804d75c9040c7a3be506a67b2c50044a
+Read manuscript_handover_for_gpt.md Parts 0, 13, 14 and 15 plus its listed scores.
+Use the accompanying revised LER_manuscript.tex and LER_supplementary.tex as the
+text baseline. Their latest additions address the review; do not blindly reapply
+older handover text edits. The attached change log/diff preserves exact changes.
+If the checkout differs from the inspected commit, record it, inspect differences
+in relevant code/results, and list conflicts before reusing numbers.
+
+WHAT HAS ALREADY BEEN DONE
+- Corrected raw-refusal wording to describe the actual substring detector.
+- Clarified fixed-backbone augmentation versus pipeline reconfiguration, without
+  claiming an observed production requirement or safety benefit.
+- Distinguished transfer of the whole repair policy from transfer of its signals.
+- Corrected the strict-visible filter description and documented the
+  diagnostic-versus-answer-ablation tie-rule difference.
+- Added an exploratory dataset-level four-arm decomposition from existing scores.
+  This is arithmetic reanalysis, not a new experiment or subgroup significance test.
+- Preserved original numerical tables and unfavorable comparisons.
+No new model requests were made.
+
+REPRODUCE THE COMPLETED AGGREGATE ANALYSIS
+From the supplied package root:
+python3 analysis/reconstruct_factorial_by_dataset.py \
+  --scores analysis/source/scores_arms.json \
+  --out analysis/reproduced
+The included score input is copied unchanged from
+results/ler_tkde_validation_v1/FULL_V2/ablations_c101/scores_arms.json.
+SHA256: 862259407221b109a9ab2cedf0405696f5bf143de552a3e98e415a65044f6c1f
+Require PASS; verify all five recovered macro means. Existing analysis/output/
+contains full-precision results and provenance. No new model call is needed here.
+
+PRIORITIES
+A. Required evidence closure: locate original raw records; reconcile cost/probe
+   accounting; check claimed provenance or retain its narrower operational wording.
+B. Useful existing-record analysis: paired uniform K8 versus LER comparison,
+   committed-answer changes, title-link prevalence and actual diagnostic tie impact.
+   These strengthen significance/interpretation; missing rows do not license fake CIs.
+C. Optional new inference: only the targeted conditional top8 comparison in section 5,
+   if the authors elect to support the stronger preference claim. Do not run it
+   automatically after A/B, or because an interval includes zero.
+
+0. PRESERVE VERSIONS AND FIND THE ACTUAL RECORDS
+
+Work from the completed LER-v2.0 campaign. The inspected local repository snapshot is evidence_final; published paths below are relative to its root. The executed server layout differs: code anchored_cascade/ maps to RECOVER_ANCHORED_CASCADE_V1/, and results/ler_tkde_validation_v1/ maps to reports/ler_tkde_validation_v1/. The original server root recorded by run_full_v2.sh and score JSON is /home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER. This is a historical recorded location: verify its existence; do not assume it is the author's current directory.
+
+Read manuscript_handover_for_gpt.md and results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md. Keep existing result directories immutable. Write new analysis code and outputs under a separate review_closure_v1 directory, recording commit, input SHA256 values, commands, and analysis definition. A missing file is MISSING, never zero. Do not borrow historical rows from results/experiments/exp_e9_why_context_fails/ or results/heldout/ to fill current FULL_V2 gaps.
+
+The public snapshot contains current score aggregates/manifests but not the relevant backbone.jsonl, repair.jsonl, or requests.jsonl files. The scorer deliberately strips per-question vectors before writing score JSON. Therefore a confidence interval or answer-change table cannot be recovered from those aggregates alone. Search the actual server and retained execution archives before declaring records lost. Compare recovered file hashes against run_manifest.json wherever a hash was recorded.
+
+Recover the completed rerun's hardware, software and serving metadata from its
+original manifests, request options, environment captures and execution logs.
+Record GPU type/count, driver/CUDA and relevant PyTorch/Transformers/Ollama
+versions, model digest/quantization, served context window (num_ctx), thinking
+options, concurrency/batching, cache behavior and timing boundaries where
+recorded. Distinguish archived run evidence from information queried today:
+the current machine environment is not proof of the historical execution's
+configuration. Mark unavailable fields explicitly; do not substitute the older
+campaign's hardware table. This is offline metadata recovery, not a new GPU
+benchmark. Return the evidence source for each field in run_environment.json.
+
+Carry forward all three AV6 items in handover 14.15: answer-normalization edge
+cases, duplicate-probe policy accounting, and final source/weight/input hashes.
+For normalization, recover the original edge-case inventory and exact prediction,
+gold, alias and normalizer inputs; record project and official scores and the
+reason for each disagreement under the frozen rules. Do not change normalization
+to improve a result or silently rewrite published scores. If an outcome changes,
+list the affected rows, aggregate delta and versioned correction for author review.
+For the final artifact manifest, verify archived source and input hashes and the
+model/weight identity actually recorded for each execution; do not infer a past
+weight digest from today's installation. Mark remaining unverifiable identities.
+
+1. CONFIGURABLE-PIPELINE COMPARISON: SAVED-OUTPUT REANALYSIS
+
+Inputs (under results/ler_tkde_validation_v1/FULL_V2/context/):
+  top4_unconstrained/{run_manifest.json,scores_uniform.json,backbone.jsonl,requests.jsonl}
+  top8_unconstrained/{run_manifest.json,scores_uniform.json,backbone.jsonl,requests.jsonl}
+  ler_on_top4_unconstrained/{run_manifest.json,scores_compose_LER_k2.json,repair.jsonl,requests.jsonl}
+
+The three input dataset hashes match across the manifests. Each uniform run scored 300 questions, 100 per dataset; top4 has 92 abstentions and therefore 208 committed outputs. Confirm unique (dataset, example_id) keys and exact set equality in the recovered rows. The E1 dataset paths recorded by the manifests are reports/exp_e1_efficiency/cohort/{hotpotqa,2wiki,musique}_e1.jsonl. Do not confuse this 300-question set with the E4 baseline set.
+
+Write a new CPU-only script, proposed name review_closure_v1/analyze_context_policies.py. Compose the LER policy from top4 backbone answers, replacing only keys present in repair.jsonl with arms.LER_k2.answer. The uniform policy uses top8 backbone.answer. Score predictions through the frozen GoldV2.score implementation in anchored_cascade/tkde_validation/score_v2.py, with project scoring primary and official scoring a sensitivity check. Reproduce every existing aggregate first; list discrepancies before continuing.
+
+Primary new estimand: macro F1(LER) minus macro F1(uniform top8), with equal dataset weight. Bootstrap paired question keys within dataset using anchored_cascade/common.py:stratified_bootstrap_delta, 20,000 replicates, seed 20261002, as in the campaign. Also report per-dataset differences, EM, abstention counts, and exact-answer counts. Release unrounded keyed scores. This interval measures question-sampling uncertainty conditional on saved outputs; the policies ran in separate executions, so it does not estimate serving variance.
+
+For the 208 top4 commitments, report raw-string and scorer-normalized answer changes separately, plus exact-to-nonexact losses, nonexact-to-exact gains, F1 increases/decreases, and newly abstained answers. For triggers, report recovered exact/partial/zero outcomes. Do not count a stylistic answer change as an error. Do not call preservation a demonstrated quality advantage unless these results support that proposition; preserving outputs can instead be a stated architectural requirement.
+
+Expected aggregate check targets are already published: LER F1 0.6118279461279461 versus top8 0.6216482891310477, total tokens 768138 versus 721938, summed latency 2504.1058476557955 versus 1753.3622361160815. Use raw score precision. An interval containing zero establishes neither equality nor a tie. A single-run latency contrast remains descriptive; do not manufacture latency significance from a question bootstrap.
+
+Optional analysis, still no inference: compose a gated top8 policy that retains top4 commitments and uses saved top8 answers only on the 92 top4 triggers. This tests a simple commitment-preserving alternative. Call it an offline policy composition from separate recorded executions. It uses the unconstrained AnswerAgent, not LER's GroundedReader; therefore it is not a matched-reader selection experiment. For costs, sum all top4 costs plus only top8 reader requests for trigger keys. Reuse the original CE ranking only after verifying ranked passage identities/scores agree; exclude top8's redundant CE cost when modeling reuse. If equality fails, specify and charge the actual reranking policy. Do not present recomposed summed requests as a newly measured deployment wall time.
+
+If raw rows cannot be recovered, retain the already reported point comparison and its limits. New paired intervals and committed-answer counts remain unavailable. Missing evidence is not permission to recreate a historical execution with fresh outputs and present them as the old run.
+
+2. MECHANISM BREAKDOWN: PARTLY POSSIBLE FROM THE RELEASED AGGREGATES NOW
+
+Source: results/ler_tkde_validation_v1/FULL_V2/ablations_c101/scores_arms.json. It already contains end_to_end.project.per_dataset_f1 for all 17 arms and the backbone, and backbone per_dataset_abstentions of 61 HotpotQA, 168 2Wiki, 244 MuSiQue. Each dataset has 500 questions. Thus no raw records or model calls are needed for descriptive dataset-level arm contrasts.
+
+For each arm A and dataset d, trigger mean F1 = 500*(end-to-end F1[A,d] - backbone F1[d])/trigger_count[d]. This uses the verified contract that nontriggers retain backbone outputs and triggers have zero backbone score. Verify the recovered dataset means average to the published trigger macro F1. Keep derivation in the provenance record.
+
+Recovered trigger means, rounded here only for inspection:
+                  Q_NOLINK   Q_LINK   COND_NOLINK   LER_k2   LINK_ONLY
+  HotpotQA          .36949   .42058       .49509    .51367      .45610
+  2Wiki             .33111   .54070       .42846    .53475      .51987
+  MuSiQue           .12466   .16223       .13723    .19565      .15781
+
+The conditioning increment with title priority (LER-Q_LINK) is positive descriptively in HotpotQA and MuSiQue, slightly negative in 2Wiki. Title priority's increment over conditioned ranking is positive descriptively in all three datasets. This is a more informative mechanism description than implying a uniform benefit. These subgroup values have no recoverable paired confidence intervals from aggregate JSON alone.
+
+For fuller analysis recover FULL_V2/ablations_c101/repair.jsonl and AV2_AV3/cohort101/backbone.jsonl plus the seed101 dataset files recorded in its manifest. The repair schema contains dataset, example_id, signature.question_family, ler_ranking with score/linked/pid, and arms.<name>.answer/added/cost. Write proposed analyze_factorial.py. Focus on Q_NOLINK, Q_LINK, COND_NOLINK, LER_k2, with LINK_ONLY as a cheap ancillary comparator. Do not compare this execution's arm answers against AV2_AV3's earlier LER execution.
+
+Report per-dataset and descriptive question-family results, denominators, and the four simple factorial contrasts. If computing intervals use paired within-dataset bootstrap and label subgroup analyses exploratory, with no claim of consistent significance required. Do not invent an interaction conclusion from positive simple effects; a formal interaction, if reported, requires its own explicitly exploratory paired contrast.
+
+For all 473 triggers, tabulate discarded-candidate title links as 0, 1, 2, and >2, separately by dataset; report selected-set disagreement across the four arms. Distinguish linked-candidate prevalence from gold overlap. Gold may enter only offline scoring of missing-support recovery. These diagnostics show whether the scorer has a choice among several linked candidates; they do not by themselves causally establish why a reader answered. No cross-encoder execution is needed if logged rankings are present. If rankings are lost, state prevalence unavailable rather than merging historical selections.
+
+3. REQUEST ACCOUNTING AND REFUSAL PROVENANCE: NO NEW INFERENCE
+
+For each AV2_AV3/cohort101, cohort102, cohort103 recover backbone.jsonl, repair.jsonl, requests.jsonl. Use v2_common.py:summarize_requests as the reference, not hand-entered totals. requests.jsonl contains request_id, key, role, prompt_sha256, raw, prompt_eval_count, eval_count, wall_s, options, error and finish metadata. Backbone/arm cost objects contain ordered request_ids; duplicate_probe has its own request_ids. Write proposed reconcile_request_ledger.py.
+
+Assert unique request IDs, resolvable cost references, correct key/role ownership, no repeated request charging within a deployed policy, and disjoint policy/probe partitions. Recompute calls, prompt/completion tokens and summed request latency by role. Add CE pairs/time separately from the saved records; do not double-charge the shared backbone when comparing full policies. Report repair-only and full-policy ratios separately. Missing token counts must fail reconciliation, not silently become zero. Preserve a separate execution-total category including all comparison arms and probes; it is not one deployable policy's cost.
+
+Inspect all unassigned requests and resume artifacts. The published primary execution totals leave 27/29/29 requests beyond backbone plus two arms, whereas the determinism report describes 84 matched probe-request comparisons. post_queue_analysis.py counts only probes whose prompt hash matches an earlier nonprobe request. This can explain different denominators, but verify every excluded request rather than assert it. Publish actual probes, matched pairs, unmatched probes, retries, and exact aggregate agreement. A discrepancy table is required if anything changes.
+
+For refusal origin, the current score_v2.py classifies the last raw response by substring 'not_found' after lowercasing/space replacement. Replay the frozen AnswerAgent control flow with recorded responses, reconstructing question, candidate spans, evidence and branch using the exact code hashes. Replace OllamaClient.generate with a replay stub that checks system/prompt hashes and yields only stored responses in order; prohibit network calls and fail on any unmatched request. Instrument cleaning, candidate resolution, canonicalization, yes/no rejection, and retry transitions. Require final replayed answer to equal recorded answer before assigning origin. Report explicit sentinel, postprocessing rejection, direct/no-call, mixed/ambiguous, and unreplayable categories under precise definitions. Merely finding NOT_FOUND inside a raw string is not proof of raw final refusal. If replay cannot be exact, change the prose to the detector's operational finding; the final-sentinel repair gate and passage taxonomy remain valid.
+
+4. SELECTION-DIAGNOSTIC TIE CHECK
+
+score_v2.py's conditioned/no_link diagnostic sorts by (-score, pid string), whereas v2_common.py and arms_v2_runner.py use numeric pool_index. With saved conditioned rankings, compare both selections for every diagnostic-eligible primary trigger. Obtain pool order from the backbone pool list or verified identity mapping. Count exact score ties, boundary-affecting ties, changed selected sets, and changes in any/all missing-support recovery. Regenerate only affected diagnostic summaries using the declared numeric rule. Do not rerun answer generation: the actual answer ablations already use numeric pool order. Do not alter method version or describe an observed numerical defect unless affected cases exist.
+
+5. WHEN A NEW EXPERIMENT WOULD ACTUALLY BE USEFUL
+
+A matched conditional top8 control would test whether the proposed selector beats simply expanding the cached question-only ranking while preserving commitments. This is optional for the present whole-pool trade-off claim, but valuable if the manuscript claims preference among eligible bounded repairs. It is not established by the existing uniform top8 run, whose reader contract and gating differ.
+
+If authorized, add a clearly new arm that appends the next four passages in frozen question-only CE order to E0, then uses exactly LER's GroundedReader, P1 admission, 1800-character clipping, one-retry allowance, pinned digest and served window. Compare it with LER_k2 and the already-existing equal-budget Q_NOLINK arm. Run all selected arms interleaved with rotated order in one new execution, on the already declared cohort101 triggers, without changing thresholds. Do not compare a fresh arm against an old LER answer run. The frozen cohort has 473 triggers; with three arms and at most two generation requests per grounded-reader arm the upper bound is 2,838 reader requests, excluding smoke tests. Reuse saved selection rankings if verified to avoid new CE inference; otherwise charge selection work and record it. Declare this supplementary exposed-cohort execution, not a new untouched test set.
+
+Primary contrast and stopping rule must be written before running. Compare paired end-to-end/trigger F1 and full-policy token costs; include all failures and retries. Report outcomes even if the simpler control wins. A positive accuracy difference with greater tokens is a trade-off, not dominance. Do not expand datasets or repeat until significance. This experiment cannot prove universal optimality, validate semantic correctness, or repair missing provenance of the original runs.
+
+DELIVERABLES
+
+Return scripts, immutable input manifest, availability/conflict report, keyed prediction/score CSVs where recoverable, mechanism tables, reconciled request ledger, refusal/tie audit, and a concise result-to-claim change list. Mark unrecoverable items explicitly outside manuscript prose. No repository commit or automatic expensive inference is implied by this analysis protocol. The immediate priority is recover-and-analyze, then update wording with the demonstrated findings; a new campaign is the last resort for a genuinely broader claim.
+
+
+6. OPTIONAL EXPERIMENT CONTRACT — ONLY IF THE CLAIM IS EXPANDED
+
+This is a proposed protocol, not an experiment already performed or a mandatory
+condition for the current manuscript. Write the contract before the first run.
+
+Eligible arms, all on the same frozen cohort-1 triggers:
+  A: LER_k2, conditioned + link, append 2.
+  B: Q_NOLINK, cached question-only order, append 2 (equal-budget control).
+  C: Q_TOP8_CONDITIONAL, cached question-only order, append next 4 (8 total).
+All retain E0 and the original backbone's nontrigger answers. C tests a different
+accuracy/resource point, not an equal-passage-budget ranking ablation.
+
+Primary contrast: A minus C end-to-end macro F1, paired by dataset/question key.
+Report trigger macro F1 separately because different dataset trigger prevalences
+change weighting. Report total and repair-only tokens, generation calls, CE pairs,
+and latency as distinct resources. Secondary A versus B replicates the equal-budget
+selector contrast; no general optimality, equivalence, or semantic-risk claim.
+
+Use 473 known triggers only after key/hash verification. Use the exact current
+GroundedReader prompt, P1 exceptions, 1800-character display, retry-on-initial-
+NOT_FOUND rule, pinned Gemma digest and served options of the matched primary
+protocol. No new training, retrieval, tuning of k, or post-hoc best-arm selection.
+All three arms must generate fresh answers in the same new execution; do not test
+one fresh control against earlier LER answers. Rotate arm order with a preregistered
+balanced schedule. Hash every rendered prompt and log all calls and failures.
+
+Budget: at most 3 * 473 * 2 = 2838 reader-generation requests under the one-retry
+contract, excluding explicitly budgeted smoke checks or diagnostic probes. This
+is a bound on calls, not tokens, dollars or time. Freeze smoke/probe rules and their
+separate cost categories before execution. Never increase repetitions merely to
+obtain a favorable interval. Do not present nominal seeds as independent executions.
+
+Use the same project/official scoring and paired stratified bootstrap contract as
+section 1. For end-to-end inference include all 1500 keys, with zero paired
+contrasts on nontriggers. Do not reuse a trigger-only interval scaled by a pooled
+trigger fraction. Include failures in intent-to-run denominators; preserve initial
+failed attempts and charge actual retries. If the predeclared protocol cannot be
+completed, report incomplete coverage instead of silently dropping questions.
+
+Record protocol deviations, branch/hash, input identities, all predicted answers,
+request IDs and costs. Report every arm whether it wins or loses. If C is stronger
+and cheaper, the appropriate response is to revise the practical conclusion, not
+add more experiments until LER wins. Existing main results retain their identity;
+this is a new supplementary execution on already exposed cohort-1 questions.
+
+7. OUTPUT CONTRACT AND STOPPING RULES
+
+Return one review_closure_v1 directory containing:
+  availability_manifest.json — exact available/missing paths, SHA256 and run identity.
+  run_environment.json — original rerun hardware/software/serving settings, with
+      a source and archived-versus-current status for each field; unknowns explicit.
+  discrepancies.csv — every conflict, including none as an explicit status.
+  normalization_edges.csv — original edge-case inputs and scores under frozen
+      project/official rules, or an explicit missing-inventory status.
+  context_policy_scores.csv — keyed answers/scores and commitment-change categories.
+  context_policy_comparison.json — estimands, point estimates, CIs and limitations.
+  mechanism_by_dataset.csv — verified aggregate decomposition; raw subgroup outputs
+      separately if recovered, with denominators and exploratory status.
+  title_link_diagnostics.csv — only if the saved rankings permit it.
+  request_ledger.csv — unique request IDs, question key, role/arm, retry/probe flags,
+      prompt/completion tokens, duration, and policy membership.
+  cost_reconciliation.json — execution totals versus deployed-policy totals;
+      agreement/conflicts with each published quantity.
+  refusal_provenance.json — replay classification or precise unresolved scope.
+  tie_impact.json — exact ties, boundary changes, selected-set/recovery changes.
+  scripts/ and commands.txt — reproducible offline entrypoints, no hidden API calls.
+  RESULT_TO_CLAIM.txt — each reviewed issue: resolved, narrowed, or unresolved;
+      proposed exact manuscript edit and source of each new value.
+
+Never create zero-filled rows for unavailable analyses. For unavailable outputs,
+provide a status entry with missing input and affected claim instead.
+
+The offline task is complete when all available records have been reconciled,
+recoverable requested analyses have run, and every missing item has an explicit
+claim consequence. If records are irretrievable, stop trying to reproduce the old
+execution; a new run cannot supply its provenance. Retain the existing qualified
+finding and return the evidence limitation to the author.
+
+A new inference run is justified only if (a) a desired broader comparison requires
+new answers, or (b) an identified, outcome-affecting implementation defect requires
+a corrected evaluation. A tie change confined to an offline selection diagnostic
+needs rescoring, not new reader calls. A text inconsistency needs editing, not
+experimentation. Do not launch a full-Wikipedia study, new model families, human
+annotation, or repeated-seed campaign for this review-closure task.
+
+MANUSCRIPT RULES
+Keep all historical/current version boundaries, adaptation caveats (especially
+THOR), and negative results. No tie/equivalence claims. No stronger mechanism or
+semantic-correctness claims from these offline analyses. Keep pending work and
+technical task lists in the returned report, not as PENDING comments inside TeX.
+Preserve current labels, cross-references, bibliography and correct writing.

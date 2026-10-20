@@ -1,0 +1,3182 @@
+{
+  "definition": "Review closure, section 0 and AV6 item \"final artifact manifest\": for every executed LER-v2.0 run (AV2_AV3, AV4,\nFULL_V2 incl. Search-o1 and THOR, and this review's supplementary execution), record which raw files exist (sha256),\nwhether each code and input hash recorded in its run_manifest.json still matches the file on disk, and the model\ndigest it recorded. Writes availability_manifest.json and run_environment.json (archived evidence separated from\nfacts queried today). Smoke, archived-invalid and failed runs are excluded. CPU only.\n\n    python tkde_validation/review_closure_v1/artifact_manifest.py\n",
+  "generated": "2026-10-08T01:50:29Z",
+  "runs": [
+    {
+      "run": "AV1/e0_check_cohort101",
+      "fingerprint": "39fc2b9ce5c93238c1a734619aa21045396659736b737744575a02c6d3b2f0e9",
+      "model_digest": null,
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-02T02:16:41+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "MISSING status.txt"
+      ],
+      "raw_files": {},
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": {
+          "recorded": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "current": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "0a35cb539e6eda9df0119352f0392c31b63e2493e7f665989e1168178ce5afee",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "NOT FOUND"
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "AV2_AV3/cohort101",
+      "fingerprint": "f69ca1ad37f97962de5c70216acb872b59c1d72578537386f33911e092126e7b",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-02T02:26:56+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=1500",
+        "BACKBONE_ROWS=1500",
+        "TRIGGERS=473",
+        "REPAIR_ROWS=473",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=21126.4",
+        "FINISHED=2026-10-02T08:19:21+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+          "lines": 1500
+        },
+        "repair.jsonl": {
+          "sha256": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+          "lines": 473
+        },
+        "requests.jsonl": {
+          "sha256": "b5181c8b82a0803d8b4b0351f9684cf7a5dc86e52af5cbf06beafba274e99af3",
+          "lines": 3508
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": {
+          "recorded": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "current": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "AV2_AV3/cohort102",
+      "fingerprint": "e1c9e2a0ca3960f061e7c065fe05a8eddd47844abb6de8d3a873c06e54760322",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-02T08:19:23+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=1500",
+        "BACKBONE_ROWS=1500",
+        "TRIGGERS=496",
+        "REPAIR_ROWS=496",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=21161.6",
+        "FINISHED=2026-10-02T14:12:38+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+          "lines": 1500
+        },
+        "repair.jsonl": {
+          "sha256": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+          "lines": 496
+        },
+        "requests.jsonl": {
+          "sha256": "2430c64c2b69fbf7980a74ff96909a9bd1ed4ae0d5f7d6b4232a01bd607773c2",
+          "lines": 3549
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": {
+          "recorded": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "current": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+          "current": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl",
+          "current": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+          "match": true
+        },
+        "musique": {
+          "recorded": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl",
+          "current": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "AV2_AV3/cohort103",
+      "fingerprint": "539cfd4237bb25ce3c686c8679d060f3afeeec422e357bed078d47f2cd7439ee",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-02T14:12:40+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=1500",
+        "BACKBONE_ROWS=1500",
+        "TRIGGERS=493",
+        "REPAIR_ROWS=493",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=21163.8",
+        "FINISHED=2026-10-02T20:05:48+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+          "lines": 1500
+        },
+        "repair.jsonl": {
+          "sha256": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+          "lines": 493
+        },
+        "requests.jsonl": {
+          "sha256": "cf5a2c4af0339da1ab20a4033a7e74d2fc2455a8a85dcb07f4379affe63fef1b",
+          "lines": 3541
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": {
+          "recorded": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "current": "bb039c9f6996067033c824de5079099fa2680c699b875220d663bdb17f5d992c",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+          "current": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+          "current": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "match": true
+        },
+        "musique": {
+          "recorded": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+          "current": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "AV4/P20",
+      "fingerprint": "da6053ebfb5c6821ec8a36678ec1e18c8a97c6795e3b57a1ebfd7903788ccc0f",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-03T21:31:15+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "P=20",
+        "QUESTIONS=1500",
+        "TRIGGERS=711",
+        "REPAIR_ROWS=711",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=19034.8",
+        "FINISHED=2026-10-04T02:48:37+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "2359d97958729cdddac0e4338de196e7eb125a5b8804807e6330fc683b8ec9a8",
+          "lines": 1500
+        },
+        "repair.jsonl": {
+          "sha256": "566927f2709ce40bcf9a074c2df4b778e426a8e6857594f7845e80a1332290a2",
+          "lines": 711
+        },
+        "requests.jsonl": {
+          "sha256": "e645c8a337ab2517efea59b8afac94856fb87719bfd9b2af4583bd0b41c21cfe",
+          "lines": 3566
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": {
+          "recorded": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+          "current": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/bm25_retriever.py": {
+          "recorded": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+          "current": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+          "match": true
+        },
+        "cessa_phase1/retrieval/hf_dense_retriever.py": {
+          "recorded": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d",
+          "current": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "AV4/P50",
+      "fingerprint": "52cc52dc52de07ad213de8c899c65d02aeb4b8730c9803a7dcc31c2650237a27",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T02:48:54+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "P=50",
+        "QUESTIONS=1500",
+        "TRIGGERS=707",
+        "REPAIR_ROWS=707",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=19173.6",
+        "FINISHED=2026-10-04T08:08:37+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "276553364b9b36736d3bb0585ca862ac7783fdf0f2e7d95686d6f198029423f4",
+          "lines": 1500
+        },
+        "repair.jsonl": {
+          "sha256": "0e56a096acdf3627c86b2e94e4ee08281c61f551e1b6af501951bb41e27c0b4f",
+          "lines": 707
+        },
+        "requests.jsonl": {
+          "sha256": "ff5e5a0a7e6952ec5b67046e852931ae082ea22c514b9bcd43c190ad3084e1f5",
+          "lines": 3513
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": {
+          "recorded": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+          "current": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/bm25_retriever.py": {
+          "recorded": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+          "current": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+          "match": true
+        },
+        "cessa_phase1/retrieval/hf_dense_retriever.py": {
+          "recorded": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d",
+          "current": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/ablations_c101",
+      "fingerprint": "e41506d5a9b0002eec86df3384ede10a973b9aa0e229d784741bf358eb402bbb",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T16:47:01+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=473",
+        "ROWS=473",
+        "ARMS=LER_k2,LER_k1,LER_k3,LER_k4,LER_k4_noretry,Q_NOLINK,Q_LINK,COND_NOLINK,LINK_ONLY,RANDOM,ORACLE,LEGACY,NORETRY,VERIFY,STAGE1,STAGES12,K_ADAPTIVE",
+        "GOLD_USED=ORACLE_ARM_ONLY",
+        "JOB_WALL_S_THIS_INVOCATION=81064.5",
+        "FINISHED=2026-10-05T15:18:21+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+          "lines": 473
+        },
+        "requests.jsonl": {
+          "sha256": "657138476ba1f8b283526fcbdf026ac7cc0a5271f0feabdbb89a67abbbf7cbc0",
+          "lines": 13798
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl",
+          "current": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25",
+      "fingerprint": "8c02bd34ada86f0a6be801b993f2a65bff305f7f35ebd16ff30e2e3c8b091c45",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T19:32:31+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2039.1",
+        "FINISHED=2026-10-05T20:06:30+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "890dfb3c32731f626b20eab7f077ff07266043d0f6f97c64a1eaa7cf68b2d2bc",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "17c0f8ebe1cc37df0f7c8e40ef7ace6684f9dd7bae079cc3f4ac61a8b1dddf1e",
+          "lines": 354
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_gold_first",
+      "fingerprint": "b2bbe37a03f4658bb0ba240b3545b32f1973fdafcc37a53158a843dda4c637e6",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T22:19:27+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=DOC_ORDER_DIAGNOSTIC",
+        "JOB_WALL_S_THIS_INVOCATION=1928.1",
+        "FINISHED=2026-10-05T22:51:35+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "5f28f4749d4de737c165b56cd9f17e1649d96c46b2dd457e7c175aed9eea40eb",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "1a323336a4e12a9e68cbfc452d4a8b7ae6263893231a58fa6b230cbded7cda93",
+          "lines": 353
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_gold_last",
+      "fingerprint": "bb88a3143b19c65d1b3b64b43370f96832de5059e13a8e443922c8c6a95368fb",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T22:51:52+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=DOC_ORDER_DIAGNOSTIC",
+        "JOB_WALL_S_THIS_INVOCATION=2047.9",
+        "FINISHED=2026-10-05T23:26:00+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "2f0e4858faeafcb06fc17e481d61ca46fa286665e64cd876ed24c512d5e26651",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "fef61b2c1b0b2c109c2fcb0738adfde0e1d806b2e794dd2bdf7aba02b50928ce",
+          "lines": 353
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_nofilter",
+      "fingerprint": "91dd6e702ad7015964b1bd3743c2adbf5faf79cfe5c254f36aff7bc67f3e32f7",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T20:06:49+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2095.7",
+        "FINISHED=2026-10-05T20:41:45+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "27a595d44175a3ff2487ca6049183609384d5d74e88c1a0be5578ff755d8460d",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "272d9a7714abe10eafbf0488d9f532d609009002c02a47e5ec63abbff937b00a",
+          "lines": 358
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_random",
+      "fingerprint": "286843f79046aa82d7e9906b8399c970746479f5e7bb18b0d75b37d6db8200e7",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T23:26:20+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2034.8",
+        "FINISHED=2026-10-06T00:00:14+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "21580d80966d5873759339220e600c4f972c15199b9aeb070e72893710ab8c02",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "53e8a83622b1804d0204507aa90a5545a1a97681c8af17d0c84de52011cb6728",
+          "lines": 356
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_simpleprompt",
+      "fingerprint": "59da9d21a416113784f2de764000cbe59fab0a8755068ccdf1c175d889c62dec",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T21:17:02+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1822.1",
+        "FINISHED=2026-10-05T21:47:24+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "a826ff34b06acfa67cf4b10a6627d94efb87afb0d42c5219152e9dea6f74dd75",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "081d0c0c041c2e78a619af65d3a462cc503eec62b4ac41f2f373163bdd98e42b",
+          "lines": 360
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_cap25_spans200",
+      "fingerprint": "a4f31964f02aa7c0fe1f768819d25bddf56f9a58e3fb85706fd62e3b59ce813c",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T20:42:02+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2083.2",
+        "FINISHED=2026-10-05T21:16:46+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "4bd77fd421b5867945de7c4f2e25bf95658db30d86becf319e71897bd6adab45",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "f9140bcdea055996ab3667cc86f6651161d2906ef2b7021079003cca9d64fdf5",
+          "lines": 352
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_shipped",
+      "fingerprint": "c50581bb65869cff7bc4fdc15546d0b16742703461eb7d38b7563c09b85b9529",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T17:50:54+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2437.2",
+        "FINISHED=2026-10-05T18:31:32+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "b5e3d1e9527ba6e3cb2ec69e8a6299040e018903465189687803d2d2053a188c",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "ec34959417982a2fe14f77e81b252ec019d3049c6dcb41bb7d12758004cc1ef3",
+          "lines": 441
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/all_unconstrained",
+      "fingerprint": "19210273a1cb42db2916efdeef4ffe4712a130df329bd737b5e14698a649917d",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T21:47:41+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1889.9",
+        "FINISHED=2026-10-05T22:19:11+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "e9db680d18720c4fe0bf7dc5925ae4e6935f3111582cf3a3fc928dd862ffdd69",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "d646f24e92d7b9a95c8bd2d4d5383da793c3f5900753ac65670f694d096d9a53",
+          "lines": 353
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/ler_on_top4_shipped",
+      "fingerprint": "1159501ea9c51c5d1656cc9915a1e12f12dfa893fbce014f12cd3816fa39dd14",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T02:02:00+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=91",
+        "ROWS=91",
+        "ARMS=LER_k2,LER_k4",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1730.4",
+        "FINISHED=2026-10-06T02:31:06+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "b85b806bab34b965902ebd3399a83fffa8fcbd37672019892ba889dce288c472",
+          "lines": 91
+        },
+        "requests.jsonl": {
+          "sha256": "e57a0a27c0e522964d90c0b084fed9011774ee6bf35d6ec6f78b624c0e0deaa4",
+          "lines": 289
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "041ccc00d4249078df9cceb1f90929c354c3a61ad7a4d276749bf33bd51e4e02",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top4_shipped/backbone.jsonl",
+          "current": "041ccc00d4249078df9cceb1f90929c354c3a61ad7a4d276749bf33bd51e4e02",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/ler_on_top4_unconstrained",
+      "fingerprint": "d67c1c85bb6f7cfba9b3be250d6c1dd19243dea4415b9e26445b4d90897d215d",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T02:31:07+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=92",
+        "ROWS=92",
+        "ARMS=LER_k2,LER_k4",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1773.2",
+        "FINISHED=2026-10-06T03:00:56+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "7ea3a26fba3c8a6f97185b7ea9a74412f7886b60846c0dd3e675a49f18e03181",
+          "lines": 92
+        },
+        "requests.jsonl": {
+          "sha256": "4d233a72b8b23423a395e5c0f91373894a18ec9ee3c83c56cf8bd965cfdcccab",
+          "lines": 296
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "54b1281ccee666bccdc84012b44011e9c3c00575ce757717cb8179b9c9e5b9f4",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/context/top4_unconstrained/backbone.jsonl",
+          "current": "54b1281ccee666bccdc84012b44011e9c3c00575ce757717cb8179b9c9e5b9f4",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top10_cap25",
+      "fingerprint": "015dbe3089f2b60d7c75a4dc33bde35c278fdd864ad2ceb1fe56ad22732d0f75",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T00:00:54+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1904.8",
+        "FINISHED=2026-10-06T00:32:54+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "e9018ce6b3b59254a24785dddc176d33d3f5096b7f2b97dbf4d976d49439f312",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "6b0ea6ada6016cc5236fdaf375ce971d5d1724ad7d42161f00054d11600aead6",
+          "lines": 358
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top10_shipped",
+      "fingerprint": "095f2490ede65788ddb4a951e1c95c6de8c977ac4545e0932d578e4c6d81b6eb",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T17:19:40+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1823.1",
+        "FINISHED=2026-10-05T17:50:32+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "c13240d8dbe84f40ed12c755d1587f8504aa7ba8e096013011c74e41df3ab330",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "54ca292863846aa2eb9f8b69c293a41839ed3298f8f8e72e583cba654c9e0314",
+          "lines": 358
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top16_unconstrained",
+      "fingerprint": "a379d2e9a1f5006c084e2fd0bab12594e8aea9a39c479c94a32c4af4f095cbe8",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T01:31:40+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1802.9",
+        "FINISHED=2026-10-06T02:01:58+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "478a3225a68774bad70d31506fc42ac1a53ed96f83d359953ebc13768d5eaf0d",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "5ea037d00aa62637f2a80ff9d3955bd9206a0afbc1c80536cdffe9c1e44179a1",
+          "lines": 355
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top2_shipped",
+      "fingerprint": "f6fbe23d53a50c4b0d75444c404586062b6d69fd9cff6fe5587452d8906d1066",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T15:19:01+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1587.4",
+        "FINISHED=2026-10-05T15:45:44+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "f31392b8813cb69d46070263b2dd89bc141a825543f6d243ca8a6757b763cac0",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "ec74985a02e3250595a946facc1e3d51f5d3b8fc027aaec78029caeb79b5dcdf",
+          "lines": 429
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top4_ctx131072",
+      "fingerprint": "9632cd45c4a9b6e0aa46405118f03f066c7bb42c14feacf1dae8ae14078f24a9",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T19:02:39+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1746.5",
+        "FINISHED=2026-10-05T19:32:05+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "950e400e40edc3a872ca00fd825bcc9b76d46b7934663ff638504252d11a78e0",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "c5f524e9083046b4c6321a4695edb00078619b80058f4c33a68ef95e35253b90",
+          "lines": 385
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top4_ctx4096",
+      "fingerprint": "182ebeb7feb8d71bdb257ad9fb407a36ddb1219fff3d84fc0e346548b714cada",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T18:32:35+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1730.3",
+        "FINISHED=2026-10-05T19:01:57+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "73432a17e26c7a7cd9e2cbeecd4d5c3d22bb9bdc22bf6f9b968ca974b3582f9d",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "b5a1efb6bd8210f8a5a251125fc3a4bc7d28e003ec88b04731f81551948b1d71",
+          "lines": 385
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top4_shipped",
+      "fingerprint": "6f2be4affda6638a51f8ebac33b6e528224884b3f5b54e5d2292e43ecff8f982",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T15:46:16+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1726.7",
+        "FINISHED=2026-10-05T16:15:20+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "041ccc00d4249078df9cceb1f90929c354c3a61ad7a4d276749bf33bd51e4e02",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "1af71620d24f23479baecb82d3a2d51733f355308a843868d62d1fb8264d7a9a",
+          "lines": 386
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top4_unconstrained",
+      "fingerprint": "d95a92527fb9175a959295cc394a418feb4d14d057b2c3dd0f0a9ae8e3d8c55d",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T00:33:23+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1641.2",
+        "FINISHED=2026-10-06T01:00:59+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "54b1281ccee666bccdc84012b44011e9c3c00575ce757717cb8179b9c9e5b9f4",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "c050856f9ee4f7a5ec1a8cae919467080c5cd1b98e939f6d1188db4f9b805650",
+          "lines": 393
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top6_shipped",
+      "fingerprint": "fbafaa1b913d206cc69eda885cde39f858bbd80c2a021ce98e2511b123a0e37f",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T16:16:09+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1860.3",
+        "FINISHED=2026-10-05T16:47:37+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "fc3a0d3a3b0ba7585b46cd81fe854b5c9153681ab5a60e9896beb93e6dd1fd66",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "6afa33d93714ba134914942d5deb154da81488754a84d94337baec80b2b55b07",
+          "lines": 380
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top8_shipped",
+      "fingerprint": "9fa37d8e8dd99e63ed560d9208551151b7da16bc1cbda522d4b74df9b11d602d",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-05T16:48:13+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1821.3",
+        "FINISHED=2026-10-05T17:18:50+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "9f10f9e62795839bb905cf00a5df2981a90f5bbd82e4b6026087e508ed706760",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "9fa486349a3c788d696f978a5fd786111b246900302966bf4eb88b92ef33a16d",
+          "lines": 358
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/context/top8_unconstrained",
+      "fingerprint": "720891d0bc77350c8e27911dfddd8098be910e9fdd789aa57901ad191ebc30c3",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T01:01:32+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1759.6",
+        "FINISHED=2026-10-06T01:31:07+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "5bfd98441e6f61b4b1086aafd58bffb58cf8a6f2537087ddf1fd881d5d48058e",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "ed180ce8f001950e34d88cb15449c262de378be79a07d852fcb28f3674968156",
+          "lines": 367
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/exp_e1_efficiency/cohort/musique_e1.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/adaptive_rag",
+      "fingerprint": "087aa13104a08185b01aed85ab02ebe9b7b6d98ab652c94de607118a2ad019b3",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T14:35:29+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "METHOD=adaptive_rag",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=4908.9",
+        "FINISHED=2026-10-04T15:57:32+0000"
+      ],
+      "raw_files": {
+        "requests.jsonl": {
+          "sha256": "585900e5aa61f146bda32abafa45bd9b8e5b8aabc7b4913fd41bb6da88871781",
+          "lines": 1162
+        },
+        "baseline_rows.jsonl": {
+          "sha256": "345d723588222e0739d9a511a89503743be0484e4659fddd582970a48d098318",
+          "lines": 300
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/exp_e4_baselines.py": {
+          "recorded": "f8d53c42130c20ee9a39ecaa2de09b22c9328270ce9e6744e8de1e808fc1ac7f",
+          "current": "f8d53c42130c20ee9a39ecaa2de09b22c9328270ce9e6744e8de1e808fc1ac7f",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/e4_v2_runner.py": {
+          "recorded": "b8bda9b04f9d7be71c2daa6c93315644bef9337d0322e39c31f6607880d0f6af",
+          "current": "b8bda9b04f9d7be71c2daa6c93315644bef9337d0322e39c31f6607880d0f6af",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/ircot",
+      "fingerprint": "dc54ef3d72fcac366af8a81c4784d29814446cf6d29e324528bb2038195ca32b",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T13:08:21+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "METHOD=ircot",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=5157.3",
+        "FINISHED=2026-10-04T14:34:34+0000"
+      ],
+      "raw_files": {
+        "requests.jsonl": {
+          "sha256": "8d03a1df2b764e163b55382c3a273684a5a309eb190491c23f62f15f0596d330",
+          "lines": 1139
+        },
+        "baseline_rows.jsonl": {
+          "sha256": "0f62d9f727d9de02cfb8a75374c30f81fa3f4a1f148522d627cb2b983e33a279",
+          "lines": 300
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/exp_e4_baselines.py": {
+          "recorded": "f8d53c42130c20ee9a39ecaa2de09b22c9328270ce9e6744e8de1e808fc1ac7f",
+          "current": "f8d53c42130c20ee9a39ecaa2de09b22c9328270ce9e6744e8de1e808fc1ac7f",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/e4_v2_runner.py": {
+          "recorded": "b8bda9b04f9d7be71c2daa6c93315644bef9337d0322e39c31f6607880d0f6af",
+          "current": "b8bda9b04f9d7be71c2daa6c93315644bef9337d0322e39c31f6607880d0f6af",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/ours_backbone",
+      "fingerprint": "edf9bbf1861e53d5e29049cb66a60d91073f090697b56cacfb0e5314ae165af2",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T12:22:09+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=1758.1",
+        "FINISHED=2026-10-04T12:51:42+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "daf1bd122f39a79987c2244905706b3d38d0b418d852f74097da84894bd48f8a",
+          "lines": 300
+        },
+        "requests.jsonl": {
+          "sha256": "41ea81fe691b972020ce30b3fb38fdc93e1a4c9cb873cfcd805a9f77fa979ff6",
+          "lines": 386
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/ours_ler",
+      "fingerprint": "6971bd93e2b2c9ba7cfcebb5649d08baa597c1080ff4e485384dc4d949e6d35e",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T12:51:44+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=91",
+        "ROWS=91",
+        "ARMS=LER_k2",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=905.6",
+        "FINISHED=2026-10-04T13:07:04+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "4471e15483fb990e63a3b7c3044d70c4c5454a98f169d990a5ef187e94fd7210",
+          "lines": 91
+        },
+        "requests.jsonl": {
+          "sha256": "b906c51056b9ba797bbc2aeaf61dfd8cf673e40eb7a10a918d5c2238655dd0f0",
+          "lines": 149
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "daf1bd122f39a79987c2244905706b3d38d0b418d852f74097da84894bd48f8a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/backbone.jsonl",
+          "current": "daf1bd122f39a79987c2244905706b3d38d0b418d852f74097da84894bd48f8a",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/search_o1",
+      "fingerprint": "5984f7b692ceca0cec8ea7bd5c2c71d0bb17f59a1df604cff8a8a92a22148d97",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T22:51:42+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "METHOD=search_o1",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=2529.9",
+        "FINISHED=2026-10-06T23:34:06+0000"
+      ],
+      "raw_files": {
+        "requests.jsonl": {
+          "sha256": "c415a26dacbcf431e43d32affce0480844867046e9a29110503e4d3c61b97c39",
+          "lines": 1594
+        },
+        "baseline_rows.jsonl": {
+          "sha256": "9d8f944e259a67a48d19caad7866899257afbd08df635d129ca9de78e68b1ee6",
+          "lines": 300
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/searcho1_v2_runner.py": {
+          "recorded": "5ed570ed2c325cb1db912a0423a65c0920e3fac73a3e52a766e80b1ecefa9079",
+          "current": "5ed570ed2c325cb1db912a0423a65c0920e3fac73a3e52a766e80b1ecefa9079",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/vendor/search_o1/prompts.py": {
+          "recorded": "55953688e42263d0eadebc82390e4f3a17c3fd2aec59c2e7f1d9c0436b27bce2",
+          "current": "55953688e42263d0eadebc82390e4f3a17c3fd2aec59c2e7f1d9c0436b27bce2",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/e4/thor",
+      "fingerprint": "e8aa61d29ff7db08d571cd3ed28f5167277bcf144ea26e230eb2fc7a9d48b2d4",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-07T10:22:10+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "METHOD=thor",
+        "QUESTIONS=300",
+        "ROWS=300",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=46120.0",
+        "FINISHED=2026-10-07T23:11:06+0000"
+      ],
+      "raw_files": {
+        "requests.jsonl": {
+          "sha256": "188693982145949ec493915c8299563a09e7b05b0fe77c628246318be31623ee",
+          "lines": 9305
+        },
+        "baseline_rows.jsonl": {
+          "sha256": "a4c46ed3f77f3b40dfb06450dd8f5e07a0175011b2f8b6b429e4897301e083dd",
+          "lines": 300
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/thor_v2_runner.py": {
+          "recorded": "6920af1a9e6e8d1ab3f93404b71ff02db79d9bb67fd6763afd732b9f87f1701d",
+          "current": "6920af1a9e6e8d1ab3f93404b71ff02db79d9bb67fd6763afd732b9f87f1701d",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/2wiki_e4.jsonl",
+          "current": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+          "current": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+          "match": true
+        },
+        "musique": {
+          "recorded": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/experiments/e4_cohort/musique_e4.jsonl",
+          "current": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/judge/c101",
+      "fingerprint": "355715eb6fe0e570c709cbfc52eae02fd42c889138fbf39a10a2b9fc44772805",
+      "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+      "method_version": null,
+      "started": "2026-10-04T15:58:06+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "ITEMS=192",
+        "ROWS=192",
+        "FINISHED=2026-10-04T16:39:37+0000"
+      ],
+      "raw_files": {
+        "requests.jsonl": {
+          "sha256": "7feaef57126dab6088631c0514cfabd72463531dd44248782c457dd2f4afdadf",
+          "lines": 192
+        }
+      },
+      "code": {
+        "exp_e5_judge.py": {
+          "recorded": "416383dc6477528b7e6f13af935a0a393bbcf955dbc1db6429bd7ab7f105d971",
+          "current": "416383dc6477528b7e6f13af935a0a393bbcf955dbc1db6429bd7ab7f105d971",
+          "match": true
+        },
+        "judge_v2.py": {
+          "recorded": "8e5fc67f02a41631c44daaa2a2c162f6f21c671acbc5e532d74ddffb64432392",
+          "current": "8e5fc67f02a41631c44daaa2a2c162f6f21c671acbc5e532d74ddffb64432392",
+          "match": true
+        }
+      },
+      "inputs": {
+        "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101": {
+          "recorded": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl",
+          "current": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/ksweep_c102",
+      "fingerprint": "5cb94f443e1ea135a04cb5338ad25472557e37ca7b0a280330a7034d16319f91",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-04T08:15:05+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=496",
+        "ROWS=496",
+        "ARMS=LER_k2,LER_k3,LER_k4",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=14769.5",
+        "FINISHED=2026-10-04T12:21:30+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "e859faa203c3886b20d8b3f3fe82d8fe05d85e0977636cf83d29aaf4d4a4bb02",
+          "lines": 496
+        },
+        "requests.jsonl": {
+          "sha256": "14a33eeb987c7bcc9d1f16626e2baebf24203dbed5a3652cda15ee85f61a6667",
+          "lines": 2305
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+          "current": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl",
+          "current": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl",
+          "current": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+          "match": true
+        },
+        "musique": {
+          "recorded": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl",
+          "current": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/qwen_c103/backbone",
+      "fingerprint": "eb9aa1ffd2dc28fc50d4e91bb8ea802eac9c5a0ce406b4879d196c0955d17efc",
+      "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T03:02:46+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "QUESTIONS=1500",
+        "ROWS=1500",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=31691.7",
+        "FINISHED=2026-10-06T11:51:14+0000"
+      ],
+      "raw_files": {
+        "backbone.jsonl": {
+          "sha256": "396d23f5a9a62ffed4dcd84185a872ea1580e5bc418b31360b3db09dd2b7b867",
+          "lines": 1500
+        },
+        "requests.jsonl": {
+          "sha256": "979d83b511bdfc709cdc1cb7c52a900eca8904f8476e05ed22baf4c7be150f59",
+          "lines": 1885
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/uniform_v2_runner.py": {
+          "recorded": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "current": "7b5d5ca523d505018aeef851736468219c0b79cface59f88e29142c37061cfbe",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+          "recorded": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "current": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+          "current": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+          "current": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "match": true
+        },
+        "musique": {
+          "recorded": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+          "current": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "FULL_V2/qwen_c103/ler",
+      "fingerprint": "e6d2979a016e4958b68c013737686f691ea6648c4abe26ce37df253416ebf73a",
+      "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-06T11:51:15+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "STATUS=COMPLETE",
+        "TRIGGERS=311",
+        "ROWS=311",
+        "ARMS=LER_k2",
+        "GOLD_USED=NONE",
+        "JOB_WALL_S_THIS_INVOCATION=7869.0",
+        "FINISHED=2026-10-06T14:02:48+0000"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "b2e585f5e1e65c77616b4938a68f275ba6f92cc3fde3705424f20157f552371c",
+          "lines": 311
+        },
+        "requests.jsonl": {
+          "sha256": "1861e19279c556d845de6635b3ffb5a1fbee4a8d6a463f025a8833bcec21763b",
+          "lines": 436
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": false,
+          "recorded_version_in_git_LER_HEAD": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+          "current": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "396d23f5a9a62ffed4dcd84185a872ea1580e5bc418b31360b3db09dd2b7b867",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/qwen_c103/backbone/backbone.jsonl",
+          "current": "396d23f5a9a62ffed4dcd84185a872ea1580e5bc418b31360b3db09dd2b7b867",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+          "current": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+          "match": true
+        },
+        "musique": {
+          "recorded": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+          "current": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py"
+      ],
+      "inputs_changed_since_run": []
+    },
+    {
+      "run": "review_closure_v1/conditional_top8",
+      "fingerprint": "2e2a3778a0c53f43d12f0fb068c6f834f68f159f38f2da37c513f502c56ce88f",
+      "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+      "started": "2026-10-08T01:33:33+0000",
+      "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+      "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+      "status": [
+        "MISSING status.txt"
+      ],
+      "raw_files": {
+        "repair.jsonl": {
+          "sha256": "29c53f5deef467ac38d0b6fb8d0ecf12e6fab998f87628fd74fe4320efc5c2a0",
+          "lines": 37
+        },
+        "requests.jsonl": {
+          "sha256": "11f17ee169966413322fb7d59b6335352a9af9b8622a7f6c2867e037078281dc",
+          "lines": 164
+        }
+      },
+      "code": {
+        "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": {
+          "recorded": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "current": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+          "recorded": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "current": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": {
+          "recorded": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "current": "8f72be5d0c90ecb455784b2624fbb1bc59702162a858a4e90af52233fecdb424",
+          "match": true
+        },
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+          "recorded": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "current": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+          "match": true
+        },
+        "cessa_phase1/agents/answer_agent.py": {
+          "recorded": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "current": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+          "match": true
+        },
+        "cessa_phase1/retrieval/support_unit_extractor.py": {
+          "recorded": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "current": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+          "match": true
+        }
+      },
+      "inputs": {
+        "2wiki": {
+          "recorded": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+          "current": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+          "match": true
+        },
+        "backbone": {
+          "recorded": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl",
+          "current": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+          "match": true
+        },
+        "hotpotqa": {
+          "recorded": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+          "current": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+          "match": true
+        },
+        "musique": {
+          "recorded": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+          "current": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+          "match": true
+        }
+      },
+      "code_changed_since_run": [],
+      "inputs_changed_since_run": []
+    }
+  ],
+  "summary": {
+    "runs": 40,
+    "runs_with_changed_code_files": {
+      "AV1/e0_check_cohort101": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "NOT FOUND"
+      },
+      "FULL_V2/ablations_c101": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      },
+      "FULL_V2/context/ler_on_top4_shipped": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      },
+      "FULL_V2/context/ler_on_top4_unconstrained": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      },
+      "FULL_V2/e4/ours_ler": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      },
+      "FULL_V2/ksweep_c102": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      },
+      "FULL_V2/qwen_c103/ler": {
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "anchored_cascade/tkde_validation/arms_v2_runner.py"
+      }
+    },
+    "note_on_changed_code": "arms_v2_runner.py changed on 2026-10-08 only by adding the review-closure arm Q_TOP8_CONDITIONAL; the recorded version of every FULL_V2 arms run is committed at LER HEAD. AV1/e0_check_cohort101 used a v2_common.py edited before the first commit; that version is not preserved (code identity unverifiable for this early diagnostic).",
+    "runs_with_changed_inputs": [],
+    "runs_missing_raw_records": [
+      "AV1/e0_check_cohort101"
+    ],
+    "model_digests": [
+      "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+      "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb"
+    ]
+  }
+}

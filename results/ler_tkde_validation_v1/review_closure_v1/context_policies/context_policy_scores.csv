@@ -1,0 +1,301 @@
+dataset,example_id,top4_trigger,top4_answer,LER_answer,top8_answer,top4_f1,LER_f1,top8_f1,top4_em,LER_em,top8_em,LER_f1_official,top8_f1_official,commitment_change_under_top8,gated_top8_f1
+2wiki,00989dbe08a711ebbd7fac1f6bf848b6,False,Jean-Mandé Sigogne,Jean-Mandé Sigogne,Jean-Mandé Sigogne,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,00df236c0bde11eba7f7acde48001122,False,Wyoming,Wyoming,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,newly_abstained,0.0
+2wiki,00ef78f80bdd11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,015a72a60bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,030942fc086711ebbd5eac1f6bf848b6,False,Gang War In Naples,Gang War In Naples,Gang War In Naples,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,03fc8da60bb011ebab90acde48001122,True,NOT_FOUND,Prince Ferdinand of Saxe-Coburg and Gotha,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+2wiki,045d87ae0bde11eba7f7acde48001122,False,London,London,London,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,04734cac08e011ebbda1ac1f6bf848b6,True,NOT_FOUND,American Hustle,American Hustle,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,050b59380bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,05b5c1e00baf11ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,Urraca of León,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+2wiki,05c006780baf11ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,064edb0908cd11ebbd93ac1f6bf848b6,False,Il Seduttore,Il Seduttore,Il Seduttore,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,06992de80bde11eba7f7acde48001122,False,Yale University,Yale University,Yale University,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+2wiki,07f908b20bdd11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,08b1888a089811ebbd77ac1f6bf848b6,False,no,no,no,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,08bb14940bdc11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,08ef74120bde11eba7f7acde48001122,True,NOT_FOUND,23 August 1837,9 August 1887,0.0,0.3333333333333333,1.0,0.0,0.0,1.0,0.3333333333333333,1.0,,1.0
+2wiki,094c02a40bde11eba7f7acde48001122,False,"Missoula, Montana","Missoula, Montana","Missoula, Montana",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,095c87880bdd11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,096cc7d00bdb11eba7f7acde48001122,False,French,French,American,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+2wiki,096e14a20bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,09aa1d54088611ebbd6dac1f6bf848b6,False,yes,yes,yes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,09ce0d5c0bda11eba7f7acde48001122,False,British,British,British,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,0ac40d780bdb11eba7f7acde48001122,False,University of British Columbia film professor,University of British Columbia film professor,University of British Columbia,0.8,0.8,1.0,0.0,0.0,1.0,0.8,1.0,nonexact_to_exact,0.8
+2wiki,0b91d3200bdb11eba7f7acde48001122,True,NOT_FOUND,"St. Pauli, the poorest part of Hamburg","St. Pauli, the poorest part of Hamburg",0.0,0.2857142857142857,0.2857142857142857,0.0,0.0,0.0,0.2857142857142857,0.2857142857142857,,0.2857142857142857
+2wiki,0b9a520108c211ebbd8bac1f6bf848b6,True,NOT_FOUND,Mumbai Delhi Mumbai,Mumbai Delhi Mumbai,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,0ba11cfd084a11ebbd55ac1f6bf848b6,True,NOT_FOUND,Beyaz Ölüm,Beyaz Ölüm,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,0beb61ca0bda11eba7f7acde48001122,False,"Del Norte, Colorado","Del Norte, Colorado","Del Norte, Colorado",0.5,0.5,0.5,0.0,0.0,0.0,0.5,0.5,unchanged,0.5
+2wiki,0c0a8c72088c11ebbd6fac1f6bf848b6,False,The Hound of Silver Creek,The Hound of Silver Creek,The Hound of Silver Creek,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,0c97f4720bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,0cc584100bb011ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,0e967bad08a711ebbd7fac1f6bf848b6,True,NOT_FOUND,Island Of Lost Men,Island of Lost Men,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,0e9a333e08e611ebbda4ac1f6bf848b6,False,no,no,no,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,0ea12031093c11ebbdaeac1f6bf848b6,False,Bajo Otro Sol,Bajo Otro Sol,Bajo Otro Sol,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,0f336af808b011ebbd84ac1f6bf848b6,False,yes,yes,yes,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,0fa64ffb08a111ebbd78ac1f6bf848b6,False,My Love and I,My Love and I,My Love and I,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,0fd8f56e08be11ebbd8aac1f6bf848b6,False,Werner Jaegerhuber,Werner Jaegerhuber,Werner Jaegerhuber,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,101255a80bdd11eba7f7acde48001122,False,"Cedofeita, Porto","Cedofeita, Porto","Cedofeita, Porto",0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+2wiki,101ad2d0085111ebbd58ac1f6bf848b6,False,The Day of the Wolves,The Day of the Wolves,The Day of the Wolves,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,114e11f40bde11eba7f7acde48001122,False,"Oildale, California","Oildale, California","Oildale, California",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,11963eee0bb011ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,127306580bdd11eba7f7acde48001122,False,Glendale's Forest Lawn Memorial Park Cemetery,Glendale's Forest Lawn Memorial Park Cemetery,Glendale's Forest Lawn Memorial Park Cemetery,0.7272727272727273,0.7272727272727273,0.7272727272727273,0.0,0.0,0.0,0.8,0.8,unchanged,0.7272727272727273
+2wiki,128bc56408b611ebbd88ac1f6bf848b6,False,Ward No.7,Ward No.7,Ward No.7,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,12c631c1088b11ebbd6fac1f6bf848b6,True,NOT_FOUND,Retalhos Da Vida De Um Médico,Retalhos da Vida de Um Médico,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,12c66ab4093211ebbdaeac1f6bf848b6,False,Santo Vs. Las Mujeres Vampiro,Santo Vs. Las Mujeres Vampiro,Santo Vs. Las Mujeres Vampiro,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,132a5430085d11ebbd5cac1f6bf848b6,False,no,no,no,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,13f2f6740baf11ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,13f92f1e0bda11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,1442e9a20bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,144eb98308da11ebbd9cac1f6bf848b6,False,Wolf Warrior,Wolf Warrior,Wolf Warrior,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,14a68691090311ebbdadac1f6bf848b6,False,Killing on Adrenaline,Killing on Adrenaline,Killing on Adrenaline,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,14b5893e08bf11ebbd8aac1f6bf848b6,False,Brooks Orpik,Brooks Orpik,Brooks Orpik,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1567b4a6088d11ebbd70ac1f6bf848b6,False,yes,yes,yes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,158467e00bda11eba7f7acde48001122,False,15 July 1973,15 July 1973,15 July 1973,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,15b86f340baf11ebab90acde48001122,False,"Siemowit IV, Duke of Masovia","Siemowit IV, Duke of Masovia","Siemowit IV, Duke of Masovia",0.5714285714285715,0.5714285714285715,0.5714285714285715,0.0,0.0,0.0,0.5714285714285715,0.5714285714285715,unchanged,0.5714285714285715
+2wiki,17384fa3087411ebbd67ac1f6bf848b6,True,NOT_FOUND,Rolling In Money,Rolling In Money,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,17ec5f82095d11ebbdaeac1f6bf848b6,False,Kana Kandaen,Kana Kandaen,Kana Kandaen,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1831cf5f086811ebbd5eac1f6bf848b6,False,no,no,no,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,18b63dd208a911ebbd7fac1f6bf848b6,True,NOT_FOUND,The Story Of A Maid,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+2wiki,18d4a1f8085611ebbd59ac1f6bf848b6,False,no,no,no,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,19e6c50508d711ebbd99ac1f6bf848b6,True,NOT_FOUND,College Lovers,College Lovers,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,1a3bb74508dc11ebbd9cac1f6bf848b6,False,The Fiddler of Florence,The Fiddler of Florence,The Fiddler of Florence,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1b1b8ed6085111ebbd58ac1f6bf848b6,False,Fire Maidens From Outer Space,Fire Maidens From Outer Space,Fire Maidens From Outer Space,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1bf30a41086611ebbd5eac1f6bf848b6,False,no,no,no,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,1bf402f708fc11ebbdadac1f6bf848b6,False,yes,yes,yes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1bfdd2d20bda11eba7f7acde48001122,True,NOT_FOUND,Otto Carlmar,Otto Carlmar,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,1cc76b380bda11eba7f7acde48001122,False,"June 7, 1729","June 7, 1729","June 7, 1729",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1db3dc120bde11eba7f7acde48001122,False,British,British,British,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,1dd18a37086a11ebbd5fac1f6bf848b6,True,NOT_FOUND,The Crowning Touch,The Crowning Touch,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,1ec26957097d11ebbdb0ac1f6bf848b6,False,Australia Marches With Britain,Australia Marches With Britain,Australia Marches With Britain,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1f320a7208dd11ebbd9dac1f6bf848b6,True,NOT_FOUND,Forbidden Temptations,Forbidden Temptations,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,1f4ea96308d211ebbd95ac1f6bf848b6,False,Eóin Ó Cuileannáin,Eóin Ó Cuileannáin,Eóin Ó Cuileannáin,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,1ff759ea0bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,209bf0000bdd11eba7f7acde48001122,False,Le Plessis-Bouchard,Le Plessis-Bouchard,Le Plessis-Bouchard,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,20dc870c08c011ebbd8aac1f6bf848b6,False,P. K. Abdul Aziz,P. K. Abdul Aziz,P. K. Abdul Aziz,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,214a91ca08ca11ebbd92ac1f6bf848b6,True,NOT_FOUND,Let'S Not Keep In Touch,Let's Not Keep in Touch,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,215f53a00bde11eba7f7acde48001122,False,"Los Angeles, California","Los Angeles, California","Los Angeles, California",0.5,0.5,0.5,0.0,0.0,0.0,0.5,0.5,unchanged,0.5
+2wiki,21a93ff60bde11eba7f7acde48001122,False,25 March 1957,25 March 1957,25 March 1957,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,21d392780bda11eba7f7acde48001122,False,Moshé Mizrahi,Moshé Mizrahi,Moshé Mizrahi,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,220661c4085811ebbd5aac1f6bf848b6,True,NOT_FOUND,L'Enfance D'Une Ville,L'Enfance D'Une Ville,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,2210c90b08c811ebbd91ac1f6bf848b6,True,NOT_FOUND,"Harvest: 3,000 Years","Harvest: 3,000 Years",0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+2wiki,2231ab5e0bdc11eba7f7acde48001122,False,British,British,British,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,2252d6700bdd11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,22bcb18e0bde11eba7f7acde48001122,False,15 April 1984,15 April 1984,15 April 1984,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,2433c9080bde11eba7f7acde48001122,False,Norwich School,Norwich School,Norwich School,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,245854c60bde11eba7f7acde48001122,False,American,American,American,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,249f8e8808e411ebbda4ac1f6bf848b6,False,yes,yes,yes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,24cc76f20bda11eba7f7acde48001122,False,Stevenage,Stevenage,Stevenage,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,27487988089e11ebbd78ac1f6bf848b6,True,NOT_FOUND,Mitrea Cocor,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+2wiki,283b6782094e11ebbdaeac1f6bf848b6,False,yes,yes,yes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,29bd8c0c0bb011ebab90acde48001122,False,"Robert de Ferrers, 2nd Earl of Derby","Robert de Ferrers, 2nd Earl of Derby","Robert de Ferrers, 2nd Earl of Derby",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,29bddf900bb011ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,2afaf71c0bdd11eba7f7acde48001122,False,Alena Mihulová,Alena Mihulová,Alena Mihulová,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,2c5930fa096011ebbdafac1f6bf848b6,False,no,no,no,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+2wiki,2c79e174090d11ebbdadac1f6bf848b6,False,Rhodes of Africa,Rhodes of Africa,Rhodes of Africa,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,2e1ba4e20bdc11eba7f7acde48001122,False,Poland,Poland,Polish,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,f1_up,0.0
+2wiki,2ef2a1900baf11ebab90acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+2wiki,2f09d429089e11ebbd78ac1f6bf848b6,False,The Appeal to Conscience,The Appeal to Conscience,The Appeal to Conscience,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,2f10177608d911ebbd9cac1f6bf848b6,False,Xu Yulan,Xu Yulan,Xu Yulan,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+2wiki,305b111e0bde11eba7f7acde48001122,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+hotpotqa,5a70f1685542994082a3e40f,False,Violin Sonata No. 5,Violin Sonata No. 5,Violin Sonata No. 5,0.28571428571428575,0.28571428571428575,0.28571428571428575,0.0,0.0,0.0,0.28571428571428575,0.28571428571428575,unchanged,0.28571428571428575
+hotpotqa,5a70f4695542994082a3e435,False,Whitewater Canal,Whitewater Canal,Whitewater Canal,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7108fa5542994082a3e4ef,False,Second Battle of Bull Run,Second Battle of Bull Run,Second Battle of Bull Run,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a711c535542994082a3e59b,False,"28,748","28,748","28,748",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a7128b05542994082a3e5f2,False,Laura's Star,Laura's Star,Laura's Star,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7130365542994082a3e645,False,Las Vegas,Las Vegas,Las Vegas,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7131565542994082a3e64f,False,Jon Hamm,Jon Hamm,Jon Hamm,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a713f3c5542994082a3e6eb,False,Lakeland station,Lakeland station,Lakeland station and Jacksonville station,0.5,0.5,0.5714285714285715,0.0,0.0,0.0,0.5,0.5714285714285715,f1_up,0.5
+hotpotqa,5a716dc15542994082a3e82b,False,Kirk Humphreys,Kirk Humphreys,Kirk Humphreys,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7228f655429971e9dc9312,False,The Company,The Company,The Company,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7271525542997f827839d0,False,"green, white, and orange","green, white, and orange","green, white and orange",0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,style_only,0.8
+hotpotqa,5a728f3c5542992359bc30f4,False,Chelsea,Chelsea,Chelsea,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7348555542994cef4bc503,True,NOT_FOUND,NOT_FOUND,Edward III,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+hotpotqa,5a734dad5542994cef4bc522,False,Istanbul,Istanbul,Istanbul,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a73672b5542991f29ee2de7,False,Bernard King,Bernard King,Bernard King,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a737dc455429908901be2c9,False,Olimpiyskiy National Sports Complex,Olimpiyskiy National Sports Complex,Olimpiyskiy National Sports Complex,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7385c45542992d56e7e359,False,Doris Lessing,Doris Lessing,Doris Lessing,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a73f4f75542993a88ae2ebc,False,Yoo Seung-ho,Yoo Seung-ho,Yoo Seung-ho,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a745e1455429929fddd83fd,False,Ephedrine,Ephedrine,Ephedrine,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a74760b55429974ef308c03,False,Wolfgang Amadeus Mozart,Wolfgang Amadeus Mozart,Wolfgang Amadeus Mozart,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a74b4e555429929fddd84c2,False,yes,yes,yes,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a74bc1555429929fddd84dd,False,Khan Kluay,Khan Kluay,Khan Kluay,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a74be7a55429929fddd84e4,True,NOT_FOUND,NOT_FOUND,Batida,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+hotpotqa,5a74c85055429916b0164218,False,William Bonfield,William Bonfield,William Bonfield,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a74d7685542996c70cfae0a,False,Richard Hauptmann,Richard Hauptmann,Richard Hauptmann,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a74e5aa5542996c70cfae2e,False,Lincoln,Lincoln,Lincoln,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a74f3f55542993748c8974b,False,Five Summer Stories,Five Summer Stories,Five Summer Stories,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7506f455429916b0164240,False,Bohemia,Bohemia,Bohemia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a751bbe5542993748c897ba,False,The Loneliness of the Long-Distance Runner,The Loneliness of the Long-Distance Runner,The Loneliness of the Long-Distance Runner,1.0,1.0,1.0,1.0,1.0,1.0,0.6666666666666665,0.6666666666666665,unchanged,1.0
+hotpotqa,5a755f0a5542996c70cfaee7,False,The Light in the Piazza,The Light in the Piazza,The Light in the Piazza,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7560585542992d0ec05f76,False,Maurice Ravel,Maurice Ravel,Maurice Ravel,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7571095542992d0ec05f97,False,Paula Patton,Paula Patton,Paula Patton,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a75abbb5542992d0ec05fd9,False,United States Auto Club,United States Auto Club,United States Auto Club,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7613c15542994ccc9186bf,True,NOT_FOUND,NOT_FOUND,Gesellschaft mit beschränkter Haftung,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+hotpotqa,5a7615fb5542992db9473727,False,yes,yes,yes,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a76244c554299109176e65d,False,Mylo Xyloto,Mylo Xyloto,A Rush of Blood to the Head,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,nonexact_to_exact,0.0
+hotpotqa,5a764c0b55429976ec32bd89,False,"the world's first multi-purpose, domed sports stadium","the world's first multi-purpose, domed sports stadium",NOT_FOUND,0.14285714285714288,0.14285714285714288,0.0,0.0,0.0,0.0,0.0,0.0,newly_abstained,0.14285714285714288
+hotpotqa,5a76b56d554299373536017b,False,midtown Manhattan,midtown Manhattan,midtown Manhattan,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+hotpotqa,5a771d6155429966f1a36c6d,False,Nathan Bedford Forrest,Nathan Bedford Forrest,Nathan Bedford Forrest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a772c395542993735360207,True,NOT_FOUND,NOT_FOUND,"Baghdad, the City of Peace",0.0,0.0,0.8571428571428571,0.0,0.0,0.0,0.0,0.8571428571428571,,0.8571428571428571
+hotpotqa,5a774a9855429972597f14ea,False,England,England,England,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7750a155429966f1a36cef,False,Hidesaburō Ueno,Hidesaburō Ueno,Hidesaburō Ueno,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7758895542994aec3b729c,False,Sugar Ray,Sugar Ray,Sugar Ray,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a775e095542994aec3b72b4,False,Lucretius,Lucretius,Lucretius,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7774e155429967ab10518d,False,Walt Disney Pictures,Walt Disney Pictures,Walt Disney Pictures,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77863555429949eeb29ec6,False,Richard Llewellyn,Richard Llewellyn,Richard Llewellyn,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+hotpotqa,5a778b1e55429949eeb29ee3,True,NOT_FOUND,Nashville Tribute Band,Nashville Tribute Band,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+hotpotqa,5a77a41a5542997042120ab9,False,2006,2006,2006,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77ba6c55429967ab10524c,False,"June 11, 1986","June 11, 1986","June 11, 1986",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77bdcb5542997042120b0b,False,Morgan Llywelyn,Morgan Llywelyn,Morgan Llywelyn,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77c4fe55429967ab10527b,False,Remix,Remix,Remix,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77c8905542995d831812ce,False,Levi Weeks,Levi Weeks,Levi Weeks,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77cb5e55429967ab1052a7,False,Kodos,Kodos,Kodos,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a77dadd5542997042120b59,False,Roger Staubach,Roger Staubach,Roger Staubach,0.4444444444444445,0.4444444444444445,0.4444444444444445,0.0,0.0,0.0,0.4444444444444445,0.4444444444444445,unchanged,0.4444444444444445
+hotpotqa,5a77e62b5542992a6e59dfea,True,NOT_FOUND,Tennessee,Tennessee,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+hotpotqa,5a78e49855429974737f78f3,True,NOT_FOUND,560,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+hotpotqa,5a7905ca554299148911f9c8,False,1961,1961,1961,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a792f3e554299029c4b5f20,False,Hungary,Hungary,Hungary,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a79abef5542994bb9457035,False,East Anglia,East Anglia,East Anglia,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+hotpotqa,5a79c6a55542994bb9457091,False,George Cayley,George Cayley,George Cayley,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a79dae35542994f819ef0d3,False,East Lothian,East Lothian,East Lothian,0.22222222222222224,0.22222222222222224,0.22222222222222224,0.0,0.0,0.0,0.22222222222222224,0.22222222222222224,unchanged,0.22222222222222224
+hotpotqa,5a79f27e5542990198eaf014,False,Harold Edward Holt,Harold Edward Holt,Harold Edward Holt,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a79fc8b5542994f819ef114,False,Karakoram range,Karakoram range,Karakoram range,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a7a06525542990198eaf04f,False,Terry Kath,Terry Kath,Terry Kath,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a7a1e635542990783324e69,False,NCAA Division II,NCAA Division II,NCAA Division II,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7a1f795542996c55b2dd1b,False,Harrods,Harrods,Harrods,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7a455c5542994f819ef1a7,False,George Archainbaud,George Archainbaud,George Archainbaud,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7a5ea15542994f819ef1c7,False,G. Stanley Hall,G. Stanley Hall,G. Stanley Hall,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7a633a55429941d65f2609,False,Jang Hyun-seung,Jang Hyun-seung,Jang Hyun-seung,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7a73e45542996c55b2ddb6,False,J. R. R. Tolkien's,J. R. R. Tolkien's,J. R. R. Tolkien's,0.888888888888889,0.888888888888889,0.888888888888889,0.0,0.0,0.0,0.75,0.75,unchanged,0.888888888888889
+hotpotqa,5a7a94f155429941d65f26ca,False,"about 1,000 ft above sea level","about 1,000 ft above sea level","about 1,000 ft above sea level",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7aa07d55429941d65f2703,False,Robert Redford,Robert Redford,Robert Redford,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7af4bb55429927d897bf1d,False,1926,1926,1926,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7af74e55429931da12c9b5,False,Duran Duran,Duran Duran,Duran Duran,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7b3d565542992d025e67b6,False,Andes,Andes,Andes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7b55bc55429927d897bf98,True,NOT_FOUND,20,NOT_FOUND,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,,0.0
+hotpotqa,5a7b73ad5542997c3ec9718c,False,"Jean-Claude Van Damme, martial arts action films","Jean-Claude Van Damme, martial arts action films","Jean-Claude Van Damme, martial arts action films",0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.7272727272727273,0.7272727272727273,unchanged,0.6666666666666666
+hotpotqa,5a7ba11d554299294a54aa39,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+hotpotqa,5a7bcbc8554299294a54aae2,False,Sir Syed University of Engineering and Technology,Sir Syed University of Engineering and Technology,Sir Syed University of Engineering and Technology,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7bf0d75542996dd594b85c,False,Joe Estevez,Joe Estevez,Joe Estevez,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a7c02c45542996dd594b880,False,Vienna State Opera and Vienna Volksoper,Vienna State Opera and Vienna Volksoper,Vienna,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+hotpotqa,5a7c07e15542997c3ec972c7,False,Nina Stibbe,Nina Stibbe,Nina Stibbe,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7c25035542997c3ec972e5,False,Kolkata,Kolkata,Kolkata,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7c25895542997c3ec972e6,False,Orlando Predators,Orlando Predators,Orlando Predators,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7c35025542996dd594b8d7,False,The Frost Report,The Frost Report,The Frost Report,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7c64bc5542996dd594b913,False,Michael McKean,Michael McKean,Michael McKean,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a7c703055429935c91b51aa,False,All Souls College,All Souls College,All Souls College,0.8571428571428571,0.8571428571428571,0.8571428571428571,0.0,0.0,0.0,0.8571428571428571,0.8571428571428571,unchanged,0.8571428571428571
+hotpotqa,5a7c8cea55429935c91b5214,False,Neighbours,Neighbours,Neighbours,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7cdd6b55429909bec76858,False,Louis XIV,Louis XIV,Louis XIV,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7d26fd554299452d57bb2a,False,their unusual behavior,their unusual behavior,their unusual behavior,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7d68e25542995f4f402270,False,Division I Football Bowl Subdivision,Division I Football Bowl Subdivision,NCAA Division I Football Bowl Subdivision,0.5,0.5,0.6666666666666666,0.0,0.0,0.0,0.5,0.6666666666666666,f1_up,0.5
+hotpotqa,5a7dab795542990b8f503a22,False,El Chavo Animado,El Chavo Animado,El Chavo Animado,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7dc2185542990b8f503a7b,False,"16,151","16,151","16,151",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a7dd9445542997cc2c474ac,False,J. G. Farrell,J. G. Farrell,J. G. Farrell,0.5,0.5,0.5,0.0,0.0,0.0,0.5,0.5,unchanged,0.5
+hotpotqa,5a7df6e65542995f4f402353,False,Cherie Currie,Cherie Currie,Cherie Currie,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+hotpotqa,5a7e2e3a55429934daa2fbe6,False,Fulham,Fulham,Fulham,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+hotpotqa,5a7e4414554299495941995c,True,NOT_FOUND,50,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+hotpotqa,5a7e513a5542994959419996,False,Ghana Technology University College,Ghana Technology University College,Ghana Technology University College,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+hotpotqa,5a7ef18c55429934daa2fc84,True,NOT_FOUND,The Deer Hunter,The Deer Hunter,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+hotpotqa,5a7f113d55429934daa2fcbe,False,Reggie Jackson,Reggie Jackson,Reggie Jackson,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,unchanged,0.6666666666666666
+musique,2hop__10114_599630,False,Wenzhou,Wenzhou,Wenzhou,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__10122_18974,True,NOT_FOUND,NOT_FOUND,Chen Zheng (陳政,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.8,,1.0
+musique,2hop__103889_86452,False,1989,1989,1989,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__107185_64006,True,NOT_FOUND,NOT_FOUND,"100,000",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__107238_64918,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__122565_37168,False,551-600,551-600,551-600,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__124933_653666,False,Lucy Mack Smith,Lucy Mack Smith,Lucy Mack Smith. It,1.0,1.0,0.8571428571428571,1.0,1.0,0.0,1.0,0.8571428571428571,exact_to_nonexact,1.0
+musique,2hop__125412_544665,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__126299_396277,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__130404_59180,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__131455_11960,True,NOT_FOUND,NOT_FOUND,JPMorgan Chase Tower,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+musique,2hop__132472_120537,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__135029_712629,False,"Charles, Prince of Wales","Charles, Prince of Wales",NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,newly_abstained,0.0
+musique,2hop__13548_13529,True,NOT_FOUND,NOT_FOUND,1982,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.6666666666666666,,0.6666666666666666
+musique,2hop__14092_8311,True,NOT_FOUND,NOT_FOUND,17 May 1220,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__141456_6455,False,Firefox,Firefox,Firefox,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__142443_768138,True,NOT_FOUND,NOT_FOUND,Matthew Lawrence. The,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+musique,2hop__142842_68489,False,Snapper Foster,Snapper Foster,Snapper Foster,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__145082_35034,False,"1,307,402","1,307,402","1,307,402",0.14285714285714288,0.14285714285714288,0.14285714285714288,0.0,0.0,0.0,0.0,0.0,unchanged,0.14285714285714288
+musique,2hop__145288_502838,False,Texas,Texas,"Duncanville, Texas",0.5,0.5,0.4,0.0,0.0,0.0,0.5,0.4,f1_down,0.5
+musique,2hop__147171_27537,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__149710_108549,False,Alfred Gough and Miles Millar,Alfred Gough and Miles Millar,Alfred Gough and Miles Millar,0.5714285714285715,0.5714285714285715,0.5714285714285715,0.0,0.0,0.0,0.5714285714285715,0.5714285714285715,unchanged,0.5714285714285715
+musique,2hop__14_59409,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__152700_141308,False,Apple Corps Ltd,Apple Corps Ltd,Apple Corps Ltd,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+musique,2hop__153009_44880,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__153532_72380,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__153573_109006,False,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,0.5714285714285715,0.5714285714285715,0.5714285714285715,0.0,0.0,0.0,0.5714285714285715,0.5714285714285715,unchanged,0.5714285714285715
+musique,2hop__15416_58040,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__15650_77173,False,One of the four primary mountain ranges,One of the four primary mountain ranges,over the state's eastern third,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+musique,2hop__156658_155922,True,NOT_FOUND,Port Jackson,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__156700_73244,True,NOT_FOUND,Thaba Putsoa,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__158275_35739,False,2013,2013,September,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0,0.6666666666666666,0.6666666666666666,changed_same_f1,0.6666666666666666
+musique,2hop__159741_161674,True,NOT_FOUND,October,October,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+musique,2hop__159903_419949,False,Brazzaville,Brazzaville,Republic of the Congo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+musique,2hop__160092_80144,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__160151_23241,True,NOT_FOUND,8 percent,NOT_FOUND,0.0,0.8,0.0,0.0,0.0,0.0,0.5,0.0,,0.0
+musique,2hop__16267_25719,False,406,406,NOT_FOUND,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,newly_abstained,1.0
+musique,2hop__1667_40502,False,"75,000","75,000","75,000",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__168816_144857,False,"Clatskanie, Oregon","Clatskanie, Oregon","Clatskanie, Oregon",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__170914_152093,True,NOT_FOUND,Fair Trade Services,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__171254_383727,False,Sir Geoffrey Boleyn,Sir Geoffrey Boleyn,Sir Geoffrey Boleyn,0.8,0.8,0.8,0.0,0.0,0.0,0.8,0.8,unchanged,0.8
+musique,2hop__17192_77606,True,NOT_FOUND,NOT_FOUND,Israel,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+musique,2hop__17455_21567,False,John Kukuzelis,John Kukuzelis,John Kukuzelis,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__194469_83289,True,NOT_FOUND,Matt Bennett,Matt Bennett,0.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,,1.0
+musique,2hop__203985_524737,False,Southwest Independent Soccer League,Southwest Independent Soccer League,Southwest Independent Soccer League,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__21104_16335,False,inter-marriage and conversions in the time of the Roman Empire,inter-marriage and conversions in the time of the Roman Empire,inter-marriage and conversions in the time of the Roman Empire,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__2148_78851,False,Washington Capitals,Washington Capitals,Sacramento Kings,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+musique,2hop__216256_141338,False,City University of New York,City University of New York,City University of New York,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__227791_75487,False,Andrew Scheer,Andrew Scheer,Andrew Scheer,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__22885_160040,False,Josh McDowell,Josh McDowell,Josh McDowell,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__23297_23366,True,NOT_FOUND,Western nations unwilling to accede to Soviet demands,With the Western nations unwilling to accede to Soviet demands,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__23459_35123,False,980–1037,980–1037,980–1037,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__242045_2684,True,NOT_FOUND,NOT_FOUND,Donda West Law,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+musique,2hop__242938_18803,False,divest from downstream business of all African countries except South Africa and Egypt,divest from downstream business of all African countries except South Africa and Egypt,"divest from downstream business of all African countries except South Africa and Egypt to Vitol and ""Helios",0.16,0.16,0.20689655172413793,0.0,0.0,0.0,0.16,0.20689655172413793,f1_up,0.16
+musique,2hop__244193_461106,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__245835_762148,False,Leftover Salmon,Leftover Salmon,Leftover Salmon,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__24661_66233,True,NOT_FOUND,"October 3, 2018",NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__24661_81961,False,"October 3, 2018","October 3, 2018","October 3, 2018",0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,unchanged,0.3333333333333333
+musique,2hop__24697_634490,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__25797_25839,False,500 mA,500 mA,500 mA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__25797_990,False,third generation,third generation,third generation,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__2683_577502,False,Maria Shriver,Maria Shriver,Maria Shriver,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__269766_43945,False,Great Britain,Great Britain,crystallized the rebellious demand for independence from Great Britain,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,changed_same_f1,1.0
+musique,2hop__275891_55984,False,Phil Hanseroth,Phil Hanseroth,Phil Hanseroth,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__276637_126089,False,Johan Remkes,Johan Remkes,Johan Remkes,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__280583_229757,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__284789_52835,False,John D. Loudermilk,John D. Loudermilk,John D. Loudermilk,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__286_574195,True,NOT_FOUND,NOT_FOUND,National Institute of Dramatic Art,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0
+musique,2hop__293131_110222,False,10 June 1819,10 June 1819,10 June 1819,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__29349_92763,False,University of Miami,University of Miami,University of Miami,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__301011_820181,False,Norton County,Norton County,Norton County,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__310112_88165,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__31124_31093,False,French,French,British,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+musique,2hop__315246_88622,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__31585_61048,False,J. Robert Oppenheimer,J. Robert Oppenheimer,Robert Oppenheimer,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,changed_same_f1,1.0
+musique,2hop__316374_82341,False,Northern Florida,Northern Florida,Northern Florida,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__32441_274635,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__327688_56873,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__333020_69048,True,NOT_FOUND,Rosaline Patricia Irorefe Bozimo,Rosaline Patricia Irorefe Bozimo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__34495_49388,False,Spain's La Liga,Spain's La Liga,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,newly_abstained,0.0
+musique,2hop__34594_160249,False,280 BC and 279 BC,280 BC and 279 BC,323–272 BC,0.25,0.25,1.0,0.0,0.0,1.0,0.28571428571428575,1.0,nonexact_to_exact,0.25
+musique,2hop__345_59409,False,Jay-Z,Jay-Z,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,newly_abstained,0.0
+musique,2hop__347686_127399,False,2005,2005,2005,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__351275_75487,False,Andrew Scheer,Andrew Scheer,Andrew Scheer,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__35136_35117,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__35137_22901,False,Sunni Hanafi. However,Sunni Hanafi. However,Sunni Hanafi. However,0.5,0.5,0.5,0.0,0.0,0.0,0.5,0.5,unchanged,0.5
+musique,2hop__35137_22943,False,"at least sometimes, below the Sun","at least sometimes, below the Sun",below the Sun,0.5714285714285715,0.5714285714285715,1.0,0.0,0.0,1.0,0.5714285714285715,1.0,nonexact_to_exact,0.5714285714285715
+musique,2hop__35686_58556,False,Food Safety Modernization Act,Food Safety Modernization Act,Food Safety Modernization Act,0.888888888888889,0.888888888888889,0.888888888888889,0.0,0.0,0.0,0.888888888888889,0.888888888888889,unchanged,0.888888888888889
+musique,2hop__37765_85990,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__386236_350892,True,NOT_FOUND,NOT_FOUND,"Eton College and King's College, Cambridge",0.0,0.0,0.4444444444444445,0.0,0.0,0.0,0.0,0.5,,0.4444444444444445
+musique,2hop__38828_89399,False,Matt Berry,Matt Berry,Mr. Lawrence,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,nonexact_to_exact,0.0
+musique,2hop__388523_75487,False,Andrew Scheer,Andrew Scheer,Andrew Scheer,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__391857_162018,False,1912,1912,1912,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__39231_17335,False,1520–1566,1520–1566,1520–1566,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unchanged,0.0
+musique,2hop__398344_54166,False,4,4,four,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,changed_same_f1,0.0
+musique,2hop__39954_65371,False,Modest Jonathan Mero,Modest Jonathan Mero,Modest Jonathan Mero,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,unchanged,1.0
+musique,2hop__401710_456439,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+musique,2hop__403580_37168,True,NOT_FOUND,551-600,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__41158_22946,True,NOT_FOUND,George Sarton,NOT_FOUND,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,0.0
+musique,2hop__415518_616002,True,NOT_FOUND,NOT_FOUND,NOT_FOUND,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0

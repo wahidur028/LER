@@ -1,0 +1,20 @@
+# Review closure v1 — offline entry points (CPU only; no model calls). Run from anywhere with the care env.
+PY=/home/jovyan/anaconda3/envs/care/bin/python
+D=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/review_closure_v1
+cd $D
+$PY artifact_manifest.py            # availability_manifest.json, run_environment.json
+$PY analyze_context_policies.py     # context_policies/context_policy_comparison.json, context_policy_scores.csv
+$PY analyze_factorial.py            # mechanism/factorial_raw.json, mechanism_by_dataset.csv, ..._by_question_family.csv, title_link_diagnostics.csv
+$PY reconcile_request_ledger.py     # accounting/request_ledger.csv, accounting/cost_reconciliation.json
+$PY refusal_provenance.py           # refusal_provenance.json, refusal_provenance_triggers.csv
+$PY tie_check.py                    # tie_impact.json
+$PY normalization_edges.py          # normalization_edges.csv, normalization_edges_summary.json
+$PY analyze_conditional_top8.py     # conditional_top8_analysis/ (after the supplementary execution completes)
+# GPT package reproduction (identical outputs, PASS):
+python3 <package>/analysis/reconstruct_factorial_by_dataset.py --scores <package>/analysis/source/scores_arms.json --out factorial_reproduced
+# The one GPU execution (pre-registered in PROTOCOL_conditional_top8.md; arms_v2_runner.py with the added arm):
+$PY ../arms_v2_runner.py --root /home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER --backbone-run reports/ler_tkde_validation_v1/AV2_AV3/cohort101 \
+   --dataset-file hotpotqa=reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl \
+   --dataset-file 2wiki=reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl \
+   --dataset-file musique=reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl \
+   --arms LER_k2,Q_NOLINK,Q_TOP8_CONDITIONAL --out reports/ler_tkde_validation_v1/review_closure_v1/conditional_top8

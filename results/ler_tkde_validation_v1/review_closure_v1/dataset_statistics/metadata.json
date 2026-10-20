@@ -1,0 +1,152 @@
+{
+  "definition": "Dataset statistics for the nine frozen cohort files of the primary evaluation (3 cohorts x 3 datasets). CPU only;\nno inference; the running experiments are not touched.\n\nPer question: query tokens (question alone); full-pool tokens (sum over every candidate of title + \"\\n\" + stored\npassage text, before any clipping; no instructions, no question); support count (distinct annotated supporting\npassages under the evidence audit's mapping, GoldV2.groups: one group per annotated title, or per supporting\nparagraph on MuSiQue; a group may map to several same-title pool passages, reported separately).\n\nTokenizer: the primary reader's own vocabulary and merges, read from the GGUF blob that serves gemma4:latest\n(architecture gemma4; 262,144 pieces; 514,906 BPE merges; the GGUF \"scores\" field holds token indices, so the\nvocabulary is a byte-fallback BPE, not a Unigram model). Built with the HF tokenizers library as BPE with the\nSentencePiece-style whitespace normalizer (\" \" -> \"\\u2581\"), no pre-tokenizer, byte fallback. Validation: on 400\nrecorded reader requests, the server's own prompt_eval_count exceeds this tokenizer's count of the prompt body by a\nconstant 16 tokens on every request (the fixed chat-template wrapper), i.e. the body tokenization is exact.\nSpecial tokens disabled, no truncation. Means and sample SD (ddof=1) over the 1,500 questions per dataset.\n\n    TOKENIZERS_PARALLELISM=false python tkde_validation/review_closure_v1/dataset_statistics.py\n",
+  "status": "PASS",
+  "problems": [],
+  "tokenizer": {
+    "ollama_model": "gemma4:latest",
+    "ollama_manifest_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "gguf_blob": "/home/jovyan/.ollama/models/blobs/sha256-4c27e0f5b5adf02ac956c7322bd2ee7636fe3f45a8512c9aba5385242cb6e09a",
+    "gguf_blob_sha256_from_name": "4c27e0f5b5adf02ac956c7322bd2ee7636fe3f45a8512c9aba5385242cb6e09a",
+    "gguf_metadata": {
+      "general.architecture": "gemma4",
+      "general.file_type": [
+        15
+      ],
+      "general.parameter_count": [
+        7996157674
+      ],
+      "general.quantization_version": [
+        2
+      ],
+      "tokenizer.ggml.add_bos_token": [
+        false
+      ],
+      "tokenizer.ggml.add_eos_token": [
+        false
+      ],
+      "tokenizer.ggml.add_mask_token": [
+        false
+      ],
+      "tokenizer.ggml.add_padding_token": [
+        false
+      ],
+      "tokenizer.ggml.add_unknown_token": [
+        false
+      ],
+      "tokenizer.ggml.bos_token_id": [
+        2
+      ],
+      "tokenizer.ggml.eos_token_id": [
+        1
+      ],
+      "tokenizer.ggml.mask_token_id": [
+        4
+      ],
+      "tokenizer.ggml.model": "llama",
+      "tokenizer.ggml.padding_token_id": [
+        0
+      ],
+      "tokenizer.ggml.pre": "gemma4",
+      "tokenizer.ggml.unknown_token_id": [
+        3
+      ]
+    },
+    "n_tokens": 262144,
+    "n_merges": 514906,
+    "scores_field": "token indices (score[i] == i), not log-probabilities",
+    "construction": "HF tokenizers BPE(vocab, merges, byte_fallback) + Replace(' ', '\\u2581') normalizer, no pre-tokenizer",
+    "library_versions": {
+      "tokenizers": "0.22.2",
+      "gguf": "0.19.0 (isolated scratch install)"
+    },
+    "special_tokens": "disabled (add_special_tokens=False; no post-processor, so no BOS)",
+    "truncation": "none",
+    "validation_against_server": {
+      "requests": 400,
+      "source": "AV2_AV3/cohort101/requests.jsonl (first 400)",
+      "prompt_eval_count_minus_body_tokens": {
+        "16": 400
+      },
+      "reading": "a single constant offset on every request = the fixed chat-template wrapper; body tokenization exact"
+    },
+    "probe_encodings": {
+      "Hello world": {
+        "tokens": [
+          "Hello",
+          "\u2581world"
+        ],
+        "n": 2
+      },
+      "Which canal was built between 1836 and 1847?": {
+        "tokens": [
+          "Which",
+          "\u2581canal",
+          "\u2581was",
+          "\u2581built",
+          "\u2581between",
+          "\u2581",
+          "1",
+          "8",
+          "3",
+          "6",
+          "\u2581and",
+          "\u2581",
+          "1",
+          "8",
+          "4",
+          "7",
+          "?"
+        ],
+        "n": 17
+      }
+    }
+  },
+  "source_files_sha256": {
+    "hotpotqa/seed101": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+    "2wiki/seed101": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+    "musique/seed101": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+    "hotpotqa/seed102": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+    "2wiki/seed102": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+    "musique/seed102": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+    "hotpotqa/seed103": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+    "2wiki/seed103": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+    "musique/seed103": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+  },
+  "verification": {
+    "hotpotqa": {
+      "per_cohort": {
+        "101": 500,
+        "102": 500,
+        "103": 500
+      },
+      "overlap_101_102": 0,
+      "overlap_101_103": 0,
+      "overlap_102_103": 0,
+      "union": 1500
+    },
+    "2wiki": {
+      "per_cohort": {
+        "101": 500,
+        "102": 500,
+        "103": 500
+      },
+      "overlap_101_102": 0,
+      "overlap_101_103": 0,
+      "overlap_102_103": 0,
+      "union": 1500
+    },
+    "musique": {
+      "per_cohort": {
+        "101": 500,
+        "102": 500,
+        "103": 500
+      },
+      "overlap_101_102": 0,
+      "overlap_101_103": 0,
+      "overlap_102_103": 0,
+      "union": 1500
+    }
+  },
+  "records": 4500,
+  "elapsed_s": 47.8
+}

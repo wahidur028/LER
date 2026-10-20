@@ -1,0 +1,97 @@
+execution,cohort,block,dataset,policy,end_to_end_f1,end_to_end_em,questions,abstentions
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,hotpotqa,LER,0.7492097959388287,0.598,500,20
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,2wiki,LER,0.6702940157881335,0.582,500,73
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,musique,LER,0.44783971224853575,0.372,500,186
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,macro,LER,0.6224478413251661,0.5173333333333333,1500,279
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,hotpotqa,Append two,0.7316200523490853,0.588,500,31
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,2wiki,Append two,0.6018726593667769,0.518,500,107
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,musique,Append two,0.4131968551056786,0.34,500,204
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,macro,Append two,0.5822298556071803,0.482,1500,342
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,hotpotqa,Title only,0.742186719015752,0.598,500,26
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,2wiki,Title only,0.6652940157881335,0.576,500,75
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,musique,Title only,0.4293730455818691,0.35,500,194
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,macro,Title only,0.6122845934619182,0.508,1500,295
+cohort-1 control execution (2026-10-08),101,,hotpotqa,LER,0.7475431292721623,0.598,500,22
+cohort-1 control execution (2026-10-08),101,,2wiki,LER,0.6772940157881335,0.59,500,72
+cohort-1 control execution (2026-10-08),101,,musique,LER,0.4497876975965212,0.37,500,176
+cohort-1 control execution (2026-10-08),101,,macro,LER,0.6248749475522724,0.5193333333333333,1500,270
+cohort-1 control execution (2026-10-08),101,,hotpotqa,Append two,0.7269533856824185,0.586,500,33
+cohort-1 control execution (2026-10-08),101,,2wiki,Append two,0.6005797300738477,0.516,500,109
+cohort-1 control execution (2026-10-08),101,,musique,Append two,0.41117304558186907,0.338,500,203
+cohort-1 control execution (2026-10-08),101,,macro,Append two,0.5795687204460451,0.48,1500,345
+cohort-1 control execution (2026-10-08),101,,hotpotqa,Append four (8 total),0.7442867190157519,0.598,500,24
+cohort-1 control execution (2026-10-08),101,,2wiki,Append four (8 total),0.6560797300738477,0.57,500,79
+cohort-1 control execution (2026-10-08),101,,musique,Append four (8 total),0.4306730455818691,0.358,500,186
+cohort-1 control execution (2026-10-08),101,,macro,Append four (8 total),0.6103464982238229,0.5086666666666666,1500,289
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,hotpotqa,LER,0.727663633950591,0.582,500,26
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,2wiki,LER,0.6968500388500392,0.62,500,83
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,musique,LER,0.42323530181154234,0.34,500,167
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,macro,LER,0.6159163248707241,0.514,1500,276
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,hotpotqa,Append two,0.7115779196648767,0.566,500,35
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,2wiki,Append two,0.5888616938616938,0.516,500,139
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,musique,Append two,0.4140523889389743,0.334,500,178
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,macro,Append two,0.5714973341551816,0.472,1500,352
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,hotpotqa,Title only,0.7192826815696386,0.574,500,30
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,2wiki,Title only,0.692045243645244,0.618,500,89
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,musique,Title only,0.41272015029639086,0.334,500,181
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,macro,Title only,0.6080160251704244,0.5086666666666667,1500,300
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,hotpotqa,LER,0.730616014902972,0.584,500,26
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,2wiki,LER,0.6980621600621605,0.622,500,85
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,musique,LER,0.42786337198698093,0.342,500,162
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,macro,LER,0.6188471823173711,0.516,1500,273
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,hotpotqa,Append two,0.712063633950591,0.57,500,33
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,2wiki,Append two,0.5871344211344212,0.516,500,141
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,musique,Append two,0.4072671257810795,0.326,500,178
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,macro,Append two,0.5688217269553638,0.4706666666666666,1500,352
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,hotpotqa,Title only,0.7216636339505912,0.572,500,31
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,2wiki,Title only,0.6821595293595295,0.612,500,90
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,musique,Title only,0.40111674680333215,0.32,500,185
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,macro,Title only,0.6016466367044843,0.5013333333333333,1500,306
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,hotpotqa,LER,0.7292307335176906,0.582,500,26
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,2wiki,LER,0.6993432955932959,0.624,500,85
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,musique,LER,0.42322150870809405,0.344,500,170
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,macro,LER,0.6172651792730268,0.5166666666666666,1500,281
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,hotpotqa,Append two,0.7108636339505909,0.568,500,34
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,2wiki,Append two,0.5858211344211344,0.514,500,139
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,musique,Append two,0.40486599024994396,0.32,500,182
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,macro,Append two,0.5671835862072231,0.4673333333333333,1500,355
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,hotpotqa,Title only,0.7219493482363052,0.576,500,28
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,2wiki,Title only,0.6865084471084473,0.614,500,91
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,musique,Title only,0.40163016671675206,0.324,500,186
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,macro,Title only,0.6033626540205016,0.5046666666666667,1500,305
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,hotpotqa,LER,0.7554831323647118,0.62,500,27
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,2wiki,LER,0.7462426573426575,0.666,500,48
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,musique,LER,0.41732359656167695,0.338,500,185
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,macro,LER,0.6396831287563488,0.5413333333333333,1500,260
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,hotpotqa,Append two,0.7413307514123306,0.608,500,37
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,2wiki,Append two,0.6114521811521814,0.538,500,116
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,musique,Append two,0.3978539755394243,0.32,500,198
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,macro,Append two,0.5835456360346455,0.48866666666666664,1500,351
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,hotpotqa,Title only,0.7428863069678862,0.608,500,33
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,2wiki,Title only,0.7285283716283717,0.65,500,57
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,musique,Title only,0.380949137687218,0.306,500,206
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,macro,Title only,0.6174546054278253,0.5213333333333333,1500,296
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,hotpotqa,LER,0.7545942434758228,0.618,500,26
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,2wiki,LER,0.7492664668664669,0.668,500,45
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,musique,LER,0.4141417783798587,0.334,500,181
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,macro,LER,0.6393341629073829,0.54,1500,252
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,hotpotqa,Append two,0.7431974180789974,0.608,500,34
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,2wiki,Append two,0.6157673326673329,0.542,500,115
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,musique,Append two,0.399520642206091,0.322,500,192
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,macro,Append two,0.5861617976508071,0.49066666666666664,1500,341
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,hotpotqa,Title only,0.7476863069678863,0.612,500,29
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,2wiki,Title only,0.7184244755244756,0.64,500,62
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,musique,Title only,0.3925443757824562,0.32,500,203
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,macro,Title only,0.6195517194249395,0.524,1500,294
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,hotpotqa,LER,0.7514831323647116,0.616,500,28
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,2wiki,LER,0.7479331335331337,0.666,500,44
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,musique,LER,0.414902961641042,0.334,500,184
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,macro,LER,0.6381064091796291,0.5386666666666667,1500,256
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,hotpotqa,Append two,0.7479974180789973,0.612,500,33
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,2wiki,Append two,0.6214521811521813,0.548,500,116
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,musique,Append two,0.3987777850632338,0.326,500,195
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,macro,Append two,0.5894091280981374,0.4953333333333334,1500,344
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,hotpotqa,Title only,0.7472196403012195,0.612,500,32
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,2wiki,Title only,0.7214006660006662,0.644,500,57
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,musique,Title only,0.37830628054436083,0.304,500,205
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,macro,Title only,0.6156421956154156,0.52,1500,294

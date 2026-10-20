@@ -1,0 +1,61 @@
+execution,cohort,block,policy,class,triggers_denominator,answered,benchmark_exact,support_complete_after_repair,all_missing_groups_added
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,LER,A,139,48,30,139,n/a (nothing missing)
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,LER,B,334,146,120,190,190
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Append two,A,139,42,27,139,n/a (nothing missing)
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Append two,B,334,89,70,111,111
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Title only,A,139,47,32,139,n/a (nothing missing)
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Title only,B,334,131,104,159,159
+cohort-1 control execution (2026-10-08),101,,LER,A,139,48,29,139,n/a (nothing missing)
+cohort-1 control execution (2026-10-08),101,,LER,B,334,155,124,190,190
+cohort-1 control execution (2026-10-08),101,,Append two,A,139,39,27,139,n/a (nothing missing)
+cohort-1 control execution (2026-10-08),101,,Append two,B,334,89,67,111,111
+cohort-1 control execution (2026-10-08),101,,Append four (8 total),A,139,47,29,139,n/a (nothing missing)
+cohort-1 control execution (2026-10-08),101,,Append four (8 total),B,334,137,108,189,189
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,LER,A,145,51,26,145,n/a (nothing missing)
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,LER,B,351,169,136,214,214
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Append two,A,145,45,23,145,n/a (nothing missing)
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Append two,B,351,99,76,112,112
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Title only,A,145,49,27,145,n/a (nothing missing)
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Title only,B,351,147,127,187,187
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,LER,A,145,52,27,145,n/a (nothing missing)
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,LER,B,351,171,138,214,214
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Append two,A,145,48,23,145,n/a (nothing missing)
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Append two,B,351,96,74,112,112
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Title only,A,145,46,25,145,n/a (nothing missing)
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Title only,B,351,144,118,187,187
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,LER,A,145,47,25,145,n/a (nothing missing)
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,LER,B,351,168,141,214,214
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Append two,A,145,44,20,145,n/a (nothing missing)
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Append two,B,351,97,72,112,112
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Title only,A,145,49,25,145,n/a (nothing missing)
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Title only,B,351,142,123,187,187
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,LER,A,122,40,26,122,n/a (nothing missing)
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,LER,B,371,193,154,242,242
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Append two,A,122,38,21,122,n/a (nothing missing)
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Append two,B,371,104,80,120,120
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Title only,A,122,40,23,122,n/a (nothing missing)
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Title only,B,371,157,127,186,186
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,LER,A,122,45,24,122,n/a (nothing missing)
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,LER,B,371,196,154,242,242
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Append two,A,122,46,27,122,n/a (nothing missing)
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Append two,B,371,106,77,120,120
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Title only,A,122,44,25,122,n/a (nothing missing)
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Title only,B,371,155,129,186,186
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,LER,A,122,41,24,122,n/a (nothing missing)
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,LER,B,371,196,152,242,242
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Append two,A,122,42,27,122,n/a (nothing missing)
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Append two,B,371,107,84,120,120
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Title only,A,122,41,23,122,n/a (nothing missing)
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Title only,B,371,158,125,186,186
+main evaluation (2026-10-02),101,,LER (main evaluation),A,139,46,32,139,n/a (nothing missing)
+main evaluation (2026-10-02),101,,LER (main evaluation),B,334,146,120,190,190
+main evaluation (2026-10-02),101,,Whole-pool re-read (main evaluation),A,139,44,25,139,n/a (nothing missing)
+main evaluation (2026-10-02),101,,Whole-pool re-read (main evaluation),B,334,186,141,334,334
+main evaluation (2026-10-02),102,,LER (main evaluation),A,145,53,26,145,n/a (nothing missing)
+main evaluation (2026-10-02),102,,LER (main evaluation),B,351,174,141,214,214
+main evaluation (2026-10-02),102,,Whole-pool re-read (main evaluation),A,145,55,24,145,n/a (nothing missing)
+main evaluation (2026-10-02),102,,Whole-pool re-read (main evaluation),B,351,205,164,351,351
+main evaluation (2026-10-02),103,,LER (main evaluation),A,122,44,25,122,n/a (nothing missing)
+main evaluation (2026-10-02),103,,LER (main evaluation),B,371,195,152,242,242
+main evaluation (2026-10-02),103,,Whole-pool re-read (main evaluation),A,122,41,22,122,n/a (nothing missing)
+main evaluation (2026-10-02),103,,Whole-pool re-read (main evaluation),B,371,216,176,371,371

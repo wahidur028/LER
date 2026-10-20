@@ -1,0 +1,47 @@
+execution,cohort,block,policy,scope,units,prompt_tokens,completion_tokens,generation_calls,cross_encoder_pairs,cross_encoder_seconds,request_latency_s_sum_of_wall,latency_incl_reranking_s,arm_wall_time_s_incl_selection
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,LER,repair stage only (triggers),473,772185,549358,768,5276,MISSING (not recorded per arm; arm wall time includes selection),4626.131,MISSING,4629.076
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Append two,repair stage only (triggers),473,849737,583385,822,0,MISSING (not recorded per arm; arm wall time includes selection),4938.126,MISSING,4941.102
+"cohort-1 ablation execution (17 arms, 2026-10-05)",101,,Title only,repair stage only (triggers),473,802696,555467,784,0,MISSING (not recorded per arm; arm wall time includes selection),4694.14,MISSING,4697.195
+cohort-1 control execution (2026-10-08),101,,LER,repair stage only (triggers),473,774614,546134,769,5276,MISSING (not recorded per arm; arm wall time includes selection),4578.307,MISSING,4580.973
+cohort-1 control execution (2026-10-08),101,,Append two,repair stage only (triggers),473,853840,586836,824,0,MISSING (not recorded per arm; arm wall time includes selection),4924.656,MISSING,4927.351
+cohort-1 control execution (2026-10-08),101,,Append four (8 total),repair stage only (triggers),473,986899,570693,769,0,MISSING (not recorded per arm; arm wall time includes selection),4834.067,MISSING,4836.951
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,LER,repair stage only (triggers),496,793869,568145,781,5225,MISSING (not recorded per arm; arm wall time includes selection),4969.398,MISSING,4972.467
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Append two,repair stage only (triggers),496,881235,597041,849,0,MISSING (not recorded per arm; arm wall time includes selection),5243.461,MISSING,5246.507
+cohort-2 confirmation block 1 (2026-10-16/17),102,1,Title only,repair stage only (triggers),496,822319,577103,805,0,MISSING (not recorded per arm; arm wall time includes selection),5069.1,MISSING,5072.184
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,LER,repair stage only (triggers),496,786876,560184,775,5225,MISSING (not recorded per arm; arm wall time includes selection),4871.222,MISSING,4874.209
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Append two,repair stage only (triggers),496,882992,600564,849,0,MISSING (not recorded per arm; arm wall time includes selection),5244.165,MISSING,5247.206
+cohort-2 confirmation block 2 (2026-10-16/17),102,2,Title only,repair stage only (triggers),496,824280,581491,809,0,MISSING (not recorded per arm; arm wall time includes selection),5069.156,MISSING,5072.323
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,LER,repair stage only (triggers),496,794965,567289,782,5225,MISSING (not recorded per arm; arm wall time includes selection),4936.165,MISSING,4939.09
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Append two,repair stage only (triggers),496,886607,608288,852,0,MISSING (not recorded per arm; arm wall time includes selection),5312.299,MISSING,5315.248
+cohort-2 confirmation block 3 (2026-10-16/17),102,3,Title only,repair stage only (triggers),496,820148,578662,805,0,MISSING (not recorded per arm; arm wall time includes selection),5050.857,MISSING,5053.903
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,LER,repair stage only (triggers),493,770987,550893,767,5424,MISSING (not recorded per arm; arm wall time includes selection),4798.695,MISSING,4802.345
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Append two,repair stage only (triggers),493,878208,599873,849,0,MISSING (not recorded per arm; arm wall time includes selection),5240.799,MISSING,5244.501
+cohort-3 confirmation block 1 (2026-10-16/17),103,1,Title only,repair stage only (triggers),493,817937,567995,801,0,MISSING (not recorded per arm; arm wall time includes selection),4962.958,MISSING,4966.594
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,LER,repair stage only (triggers),493,763840,541342,761,5424,MISSING (not recorded per arm; arm wall time includes selection),4632.989,MISSING,4637.22
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Append two,repair stage only (triggers),493,873397,603757,846,0,MISSING (not recorded per arm; arm wall time includes selection),5189.888,MISSING,5194.131
+cohort-3 confirmation block 2 (2026-10-16/17),103,2,Title only,repair stage only (triggers),493,808685,558113,792,0,MISSING (not recorded per arm; arm wall time includes selection),4794.259,MISSING,4798.547
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,LER,repair stage only (triggers),493,772471,552085,768,5424,MISSING (not recorded per arm; arm wall time includes selection),4586.747,MISSING,4589.968
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Append two,repair stage only (triggers),493,868375,592627,842,0,MISSING (not recorded per arm; arm wall time includes selection),4944.303,MISSING,4947.66
+cohort-3 confirmation block 3 (2026-10-16/17),103,3,Title only,repair stage only (triggers),493,816879,564306,801,0,MISSING (not recorded per arm; arm wall time includes selection),4707.185,MISSING,4710.5
+main evaluation (2026-10-02),101,,LER (main evaluation),repair stage only (triggers),473,772352,541425,768,5276,108.37980602588505,5036.195,5144.575,
+main evaluation (2026-10-02),101,,Whole-pool re-read (main evaluation),repair stage only (triggers),473,1570958,575533,727,0,0.0,5568.913,5568.913,
+main evaluation (2026-10-02),101,,Backbone (cross-encoder top-4 + reader),all questions,1500,1515010,1067639,1986,19968,260.6347196372226,9946.05,10206.685,
+main evaluation (2026-10-02),102,,LER (main evaluation),repair stage only (triggers),496,789335,559091,777,5225,107.59583813231438,5032.667,5140.263,
+main evaluation (2026-10-02),102,,Whole-pool re-read (main evaluation),repair stage only (triggers),496,1560392,601375,754,0,0.0,5634.194,5634.194,
+main evaluation (2026-10-02),102,,Backbone (cross-encoder top-4 + reader),all questions,1500,1520195,1081716,1989,19961,257.9716848684475,9904.329,10162.301,
+main evaluation (2026-10-02),103,,LER (main evaluation),repair stage only (triggers),493,771372,548010,767,5424,111.44075592886657,5050.505,5161.945,
+main evaluation (2026-10-02),103,,Whole-pool re-read (main evaluation),repair stage only (triggers),493,1590006,587596,739,0,0.0,5655.522,5655.522,
+main evaluation (2026-10-02),103,,Backbone (cross-encoder top-4 + reader),all questions,1500,1524914,1069975,2006,19984,261.339524875395,9842.425,10103.765,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top4_shipped,all questions,300,288044,197370,386,3999,49.52984408847988,1672.409,1721.938,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top6_shipped,all questions,300,379443,210197,380,3999,49.66515699122101,1805.104,1854.769,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top8_shipped,all questions,300,430197,203792,358,3999,49.38508465513587,1764.754,1814.139,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top4_unconstrained,all questions,300,324669,184878,393,3999,49.527448607608676,1587.584,1637.111,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top8_unconstrained,all questions,300,528023,193915,367,3999,49.32830497995019,1704.034,1753.362,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform top16_unconstrained,all questions,300,714584,194169,355,3999,49.513943201862276,1745.466,1794.98,
+"context study, 300-question set (2026-10-05/06)",E1,,uniform all_unconstrained,all questions,300,758598,208664,353,0,0.003790835849940777,1877.684,1877.688,
+"context study, 300-question set (2026-10-05/06)",E1,,ler_on_top4_shipped + LER k=2,repair stage only (triggers),91,153029,101640,148,956,MISSING (not recorded per arm; arm wall time includes selection),864.194,MISSING,
+"context study, 300-question set (2026-10-05/06)",E1,,ler_on_top4_unconstrained + LER k=2,repair stage only (triggers),92,156550,102041,151,982,MISSING (not recorded per arm; arm wall time includes selection),866.995,MISSING,
+"matched baselines, 300-question set",E4,,IRCoT (pool adaptation),all questions,300,790357,586529,1139,11719,148.68783570546657,5001.364,5150.052,
+"matched baselines, 300-question set",E4,,Adaptive-RAG-style,all questions,300,618433,572660,1162,9079,112.87179672159255,4789.551,4902.422,
+"matched baselines, 300-question set",E4,,Search-o1 (pool adaptation),all questions,300,2100610,248138,1594,8728,107.71686883829534,2418.752,2526.469,
+"matched baselines, 300-question set",E4,,THOR (pool adaptation),all questions,300,6462276,5524700,9305,84619,548.11224841699,45554.561,46102.673,

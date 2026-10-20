@@ -1,0 +1,157 @@
+{
+  "analysis_type": "Exploratory post-hoc decomposition of published aggregate scores",
+  "new_inference_calls": 0,
+  "source_path": "analysis/source/scores_arms.json",
+  "source_sha256": "862259407221b109a9ab2cedf0405696f5bf143de552a3e98e415a65044f6c1f",
+  "analysis_script_sha256": "97b13ccfeb98e183930db3362ca62e6b66b43b3929c9a850dbfcfc3f7717ae34",
+  "metric": "Project answer F1, range 0 to 1",
+  "formula": "trigger_F1[arm,d] = (end_to_end_F1[arm,d] - backbone_F1[d]) * N[d] / triggers[d]",
+  "macro_definition": "Arithmetic mean of the three dataset-specific trigger means; not a trigger-count-weighted pooled mean",
+  "assumptions": [
+    "Every compared arm modifies only the same frozen backbone abstentions.",
+    "Backbone abstentions score zero and nontrigger answers are unchanged.",
+    "The published score_full_v2.py constructs end-to-end answers by copying backbone answers then replacing repair keys."
+  ],
+  "limitations": [
+    "This validates aggregate arithmetic, not predictions, trigger identities, or serving behavior.",
+    "Aggregate means do not identify paired variation; no dataset-specific confidence interval or significance claim is produced.",
+    "Dataset-specific estimates are exploratory and do not establish transfer to other readers or question types."
+  ],
+  "n_questions": 1500,
+  "n_triggers": 473,
+  "per_dataset_n": {
+    "hotpotqa": 500,
+    "2wiki": 500,
+    "musique": 500
+  },
+  "per_dataset_triggers": {
+    "hotpotqa": 61,
+    "2wiki": 168,
+    "musique": 244
+  },
+  "arms": {
+    "Q_NOLINK": {
+      "description": "Question-only CE",
+      "per_dataset_trigger_f1": {
+        "hotpotqa": 0.36948998178506554,
+        "2wiki": 0.3311130007558575,
+        "musique": 0.124658469945355
+      },
+      "recovered_equal_dataset_trigger_macro_f1": 0.27508715082875934,
+      "recorded_equal_dataset_trigger_macro_f1": 0.275087150828759,
+      "recovery_absolute_error": 3.3306690738754696e-16
+    },
+    "Q_LINK": {
+      "description": "Link + question-only CE",
+      "per_dataset_trigger_f1": {
+        "hotpotqa": 0.4205828779599278,
+        "2wiki": 0.540700371057514,
+        "musique": 0.16222677595628401
+      },
+      "recovered_equal_dataset_trigger_macro_f1": 0.3745033416579086,
+      "recorded_equal_dataset_trigger_macro_f1": 0.37450334165790844,
+      "recovery_absolute_error": 1.6653345369377348e-16
+    },
+    "COND_NOLINK": {
+      "description": "Conditioned CE",
+      "per_dataset_trigger_f1": {
+        "hotpotqa": 0.49508897295782595,
+        "2wiki": 0.42845547309833004,
+        "musique": 0.13722677595628405
+      },
+      "recovered_equal_dataset_trigger_macro_f1": 0.35359040733748004,
+      "recorded_equal_dataset_trigger_macro_f1": 0.35359040733748,
+      "recovery_absolute_error": 5.551115123125783e-17
+    },
+    "LER_k2": {
+      "description": "LER (link + conditioned CE)",
+      "per_dataset_trigger_f1": {
+        "hotpotqa": 0.5136682079305033,
+        "2wiki": 0.5347479901051331,
+        "musique": 0.1956479313036688
+      },
+      "recovered_equal_dataset_trigger_macro_f1": 0.4146880431131017,
+      "recorded_equal_dataset_trigger_macro_f1": 0.41468804311310165,
+      "recovery_absolute_error": 5.551115123125783e-17
+    },
+    "LINK_ONLY": {
+      "description": "Link first, then pool order; no cross-encoder",
+      "per_dataset_trigger_f1": {
+        "hotpotqa": 0.4561020036429886,
+        "2wiki": 0.5198670377241806,
+        "musique": 0.1578064012490241
+      },
+      "recovered_equal_dataset_trigger_macro_f1": 0.3779251475387311,
+      "recorded_equal_dataset_trigger_macro_f1": 0.37792514753873063,
+      "recovery_absolute_error": 4.440892098500626e-16
+    }
+  },
+  "contrasts": {
+    "link_alone": {
+      "right_arm": "Q_LINK",
+      "left_arm": "Q_NOLINK",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.05109289617486229,
+        "2wiki": 0.20958737030165653,
+        "musique": 0.03756830601092902
+      },
+      "equal_dataset_macro_difference": 0.09941619082914928,
+      "positive_point_estimate_on_every_dataset": true
+    },
+    "conditioning_alone": {
+      "right_arm": "COND_NOLINK",
+      "left_arm": "Q_NOLINK",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.1255989911727604,
+        "2wiki": 0.09734247234247256,
+        "musique": 0.01256830601092905
+      },
+      "equal_dataset_macro_difference": 0.07850325650872068,
+      "positive_point_estimate_on_every_dataset": true
+    },
+    "conditioning_given_link": {
+      "right_arm": "LER_k2",
+      "left_arm": "Q_LINK",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.09308532997057545,
+        "2wiki": -0.005952380952380931,
+        "musique": 0.033421155347384796
+      },
+      "equal_dataset_macro_difference": 0.0401847014551931,
+      "positive_point_estimate_on_every_dataset": false
+    },
+    "link_given_conditioning": {
+      "right_arm": "LER_k2",
+      "left_arm": "COND_NOLINK",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.018579234972677328,
+        "2wiki": 0.10629251700680303,
+        "musique": 0.05842115534738476
+      },
+      "equal_dataset_macro_difference": 0.06109763577562171,
+      "positive_point_estimate_on_every_dataset": true
+    },
+    "combined_over_plain": {
+      "right_arm": "LER_k2",
+      "left_arm": "Q_NOLINK",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.14417822614543774,
+        "2wiki": 0.2036349893492756,
+        "musique": 0.07098946135831381
+      },
+      "equal_dataset_macro_difference": 0.1396008922843424,
+      "positive_point_estimate_on_every_dataset": true
+    },
+    "LER_over_link_only_no_CE": {
+      "right_arm": "LER_k2",
+      "left_arm": "LINK_ONLY",
+      "per_dataset_trigger_f1_difference": {
+        "hotpotqa": 0.05756620428751469,
+        "2wiki": 0.014880952380952439,
+        "musique": 0.03784153005464472
+      },
+      "equal_dataset_macro_difference": 0.03676289557437062,
+      "positive_point_estimate_on_every_dataset": true
+    }
+  }
+}

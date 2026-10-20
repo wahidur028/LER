@@ -1,0 +1,31 @@
+source,arm,dataset,triggers,trigger_mean_f1,trigger_mean_em
+verified aggregate decomposition (review package),Q_NOLINK,hotpotqa,61,0.36948998178506554,
+verified aggregate decomposition (review package),Q_NOLINK,2wiki,168,0.3311130007558575,
+verified aggregate decomposition (review package),Q_NOLINK,musique,244,0.124658469945355,
+verified aggregate decomposition (review package),Q_LINK,hotpotqa,61,0.4205828779599278,
+verified aggregate decomposition (review package),Q_LINK,2wiki,168,0.540700371057514,
+verified aggregate decomposition (review package),Q_LINK,musique,244,0.16222677595628401,
+verified aggregate decomposition (review package),COND_NOLINK,hotpotqa,61,0.49508897295782595,
+verified aggregate decomposition (review package),COND_NOLINK,2wiki,168,0.42845547309833004,
+verified aggregate decomposition (review package),COND_NOLINK,musique,244,0.13722677595628405,
+verified aggregate decomposition (review package),LER_k2,hotpotqa,61,0.5136682079305033,
+verified aggregate decomposition (review package),LER_k2,2wiki,168,0.5347479901051331,
+verified aggregate decomposition (review package),LER_k2,musique,244,0.1956479313036688,
+verified aggregate decomposition (review package),LINK_ONLY,hotpotqa,61,0.4561020036429886,
+verified aggregate decomposition (review package),LINK_ONLY,2wiki,168,0.5198670377241806,
+verified aggregate decomposition (review package),LINK_ONLY,musique,244,0.1578064012490241,
+raw keyed records,Q_NOLINK,hotpotqa,61,0.36948998178506387,0.22950819672131148
+raw keyed records,Q_NOLINK,2wiki,168,0.3311130007558579,0.32142857142857145
+raw keyed records,Q_NOLINK,musique,244,0.12465846994535519,0.11885245901639344
+raw keyed records,Q_LINK,hotpotqa,61,0.4205828779599272,0.2786885245901639
+raw keyed records,Q_LINK,2wiki,168,0.5407003710575139,0.5238095238095238
+raw keyed records,Q_LINK,musique,244,0.16222677595628412,0.15163934426229508
+raw keyed records,COND_NOLINK,hotpotqa,61,0.4950889729578255,0.32786885245901637
+raw keyed records,COND_NOLINK,2wiki,168,0.4284554730983302,0.4166666666666667
+raw keyed records,COND_NOLINK,musique,244,0.13722677595628413,0.12295081967213115
+raw keyed records,LER_k2,hotpotqa,61,0.513668207930503,0.3114754098360656
+raw keyed records,LER_k2,2wiki,168,0.534747990105133,0.5119047619047619
+raw keyed records,LER_k2,musique,244,0.195647931303669,0.18442622950819673
+raw keyed records,LINK_ONLY,hotpotqa,61,0.45610200364298725,0.3114754098360656
+raw keyed records,LINK_ONLY,2wiki,168,0.5198670377241805,0.49404761904761907
+raw keyed records,LINK_ONLY,musique,244,0.15780640124902415,0.13934426229508196

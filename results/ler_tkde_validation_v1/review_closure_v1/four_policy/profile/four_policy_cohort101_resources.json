@@ -1,0 +1,36 @@
+{
+  "label": "four_policy_cohort101",
+  "returncode": 0,
+  "elapsed_s": 19625.13678473048,
+  "samples": 7471,
+  "interval_s": 2.0,
+  "baseline_device_gpu_mb": 5329.0,
+  "baseline_ollama_gpu_mb": 0,
+  "peak": {
+    "device_gpu_mb": 8667.0,
+    "runner_gpu_mb": 0.0,
+    "ollama_gpu_mb": 0.0,
+    "runner_rss_mb": 1552.56640625,
+    "ollama_rss_mb": 11474.5546875,
+    "system_used_gb": 348.8536567687988
+  },
+  "peak_gpu_above_baseline_mb": 3338.0,
+  "command": [
+    "/home/jovyan/anaconda3/envs/care/bin/python",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py",
+    "--root",
+    ".",
+    "--dataset-file",
+    "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+    "--dataset-file",
+    "2wiki=reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+    "--dataset-file",
+    "musique=reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+    "--backbone-run",
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort101",
+    "--arms",
+    "LER_k2,Q_NOLINK,Q_TOP8_CONDITIONAL,LINK_ONLY",
+    "--out",
+    "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101"
+  ]
+}

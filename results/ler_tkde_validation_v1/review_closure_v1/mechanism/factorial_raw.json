@@ -1,0 +1,355 @@
+{
+  "definition": "Review closure, section 2: mechanism breakdown from the saved ablation records (FULL_V2/ablations_c101, cohort 1,\n473 triggers, one execution). CPU only; no model calls. EXPLORATORY: subgroup intervals are paired within-dataset\nbootstraps with no multiplicity correction and no claim of consistent significance.\n\nArms: Q_NOLINK (question-only order), Q_LINK (link first, then question-only), COND_NOLINK (conditioned order),\nLER_k2 (link first, then conditioned), LINK_ONLY (link first, pool order; ancillary). Answers come from this one\nexecution only (never compared with the AV2_AV3 LER execution).\n\nOutputs: per-dataset and question-family trigger F1 per arm; the four simple factorial contrasts plus an explicitly\nexploratory interaction contrast; discarded-candidate title-link counts (0/1/2/>2) by dataset, with linked-candidate\ngold overlap kept separate; selected-set disagreement across arms; missing-support recovery per arm (gold read only\nhere, for offline scoring).\n\n    python tkde_validation/review_closure_v1/analyze_factorial.py\n",
+  "status": "PASS",
+  "problems": [],
+  "inputs": {
+    "repair_jsonl_sha256": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+    "scores_arms_sha256": "862259407221b109a9ab2cedf0405696f5bf143de552a3e98e415a65044f6c1f",
+    "dataset_files_sha256": {
+      "hotpotqa": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+      "2wiki": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+      "musique": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca"
+    }
+  },
+  "trigger_macro_verification": {
+    "Q_NOLINK": {
+      "recovered_trigger_macro_f1": 0.275087150828759,
+      "published": 0.275087150828759,
+      "equal": true
+    },
+    "Q_LINK": {
+      "recovered_trigger_macro_f1": 0.37450334165790844,
+      "published": 0.37450334165790844,
+      "equal": true
+    },
+    "COND_NOLINK": {
+      "recovered_trigger_macro_f1": 0.35359040733748,
+      "published": 0.35359040733748,
+      "equal": true
+    },
+    "LER_k2": {
+      "recovered_trigger_macro_f1": 0.41468804311310165,
+      "published": 0.41468804311310165,
+      "equal": true
+    },
+    "LINK_ONLY": {
+      "recovered_trigger_macro_f1": 0.37792514753873063,
+      "published": 0.37792514753873063,
+      "equal": true
+    }
+  },
+  "contrasts_trigger_f1": {
+    "link_alone (Q_LINK - Q_NOLINK)": {
+      "macro": {
+        "delta": 0.09941619082914947,
+        "ci95": [
+          0.06476989702985018,
+          0.1346040983043325
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.05109289617486338,
+        "ci95": [
+          -0.01939890710382514,
+          0.12759562841530053
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": 0.20958737030165606,
+        "ci95": [
+          0.14496151996151996,
+          0.27631759774616915
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.03756830601092896,
+        "ci95": [
+          0.0,
+          0.07650273224043716
+        ],
+        "n": 244
+      }
+    },
+    "conditioning_alone (COND_NOLINK - Q_NOLINK)": {
+      "macro": {
+        "delta": 0.07850325650872099,
+        "ci95": [
+          0.03302758261774655,
+          0.12517364238675716
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.12559899117276166,
+        "ci95": [
+          0.01639344262295082,
+          0.23699033207229928
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": 0.09734247234247234,
+        "ci95": [
+          0.02591390091390091,
+          0.1691317941317941
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.012568306010928962,
+        "ci95": [
+          -0.027117486338797812,
+          0.05314207650273225
+        ],
+        "n": 244
+      }
+    },
+    "conditioning_given_link (LER_k2 - Q_LINK)": {
+      "macro": {
+        "delta": 0.04018470145519326,
+        "ci95": [
+          0.00863583138173302,
+          0.07408925318761385
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.09308532997057588,
+        "ci95": [
+          0.014691046658259769,
+          0.17780580075662045
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": -0.005952380952380952,
+        "ci95": [
+          -0.03869047619047619,
+          0.026785714285714284
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.03342115534738486,
+        "ci95": [
+          -0.007513661202185795,
+          0.07494145199063233
+        ],
+        "n": 244
+      }
+    },
+    "link_given_conditioning (LER_k2 - COND_NOLINK)": {
+      "macro": {
+        "delta": 0.061097635775621724,
+        "ci95": [
+          0.03113778298204527,
+          0.0917935206869633
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.018579234972677595,
+        "ci95": [
+          -0.04098360655737705,
+          0.08196721311475409
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": 0.10629251700680273,
+        "ci95": [
+          0.05272108843537415,
+          0.16284013605442177
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.05842115534738485,
+        "ci95": [
+          0.021516393442622947,
+          0.09776541764246684
+        ],
+        "n": 244
+      }
+    },
+    "both (LER_k2 - Q_NOLINK)": {
+      "macro": {
+        "delta": 0.13960089228434272,
+        "ci95": [
+          0.09744632553961202,
+          0.18283367361236214
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.14417822614543926,
+        "ci95": [
+          0.05128205128205128,
+          0.24316939890710385
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": 0.20363498934927507,
+        "ci95": [
+          0.13603294853294853,
+          0.2741917474060331
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.07098946135831381,
+        "ci95": [
+          0.025517174082747854,
+          0.11816939890710383
+        ],
+        "n": 244
+      }
+    },
+    "ancillary: LER_k2 - LINK_ONLY": {
+      "macro": {
+        "delta": 0.036762895574370985,
+        "ci95": [
+          -0.0016154863149398697,
+          0.07576651237853423
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": 0.05756620428751576,
+        "ci95": [
+          -0.040605296343001265,
+          0.15529634300126102
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": 0.014880952380952378,
+        "ci95": [
+          -0.03174603174603175,
+          0.062289562289562284
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.03784153005464481,
+        "ci95": [
+          -0.005601092896174863,
+          0.08196721311475409
+        ],
+        "n": 244
+      }
+    },
+    "EXPLORATORY interaction (LER_k2 - COND_NOLINK - Q_LINK + Q_NOLINK)": {
+      "macro": {
+        "delta": -0.03831855505352772,
+        "ci95": [
+          -0.08149771196219284,
+          0.0057746013347106245
+        ],
+        "n": 473
+      },
+      "hotpotqa": {
+        "delta": -0.032513661202185795,
+        "ci95": [
+          -0.12841530054644806,
+          0.06721311475409837
+        ],
+        "n": 61
+      },
+      "2wiki": {
+        "delta": -0.10329485329485329,
+        "ci95": [
+          -0.17893217893217891,
+          -0.028890091390091386
+        ],
+        "n": 168
+      },
+      "musique": {
+        "delta": 0.020852849336455894,
+        "ci95": [
+          -0.026258782201405158,
+          0.06854996096799375
+        ],
+        "n": 244
+      }
+    }
+  },
+  "title_link_counts_by_dataset": {
+    "hotpotqa": {
+      "0": 45,
+      "1": 13,
+      "2": 3
+    },
+    "2wiki": {
+      "1": 78,
+      "2": 30,
+      "0": 56,
+      ">2": 4
+    },
+    "musique": {
+      "0": 112,
+      "1": 69,
+      "2": 28,
+      ">2": 35
+    }
+  },
+  "linked_candidate_gold_overlap_by_dataset": {
+    "hotpotqa": {
+      "linked_candidates": 19,
+      "linked_candidates_that_are_gold": 11
+    },
+    "2wiki": {
+      "linked_candidates": 150,
+      "linked_candidates_that_are_gold": 126
+    },
+    "musique": {
+      "linked_candidates": 291,
+      "linked_candidates_that_are_gold": 65
+    }
+  },
+  "selected_set_disagreement": {
+    "differ": 434,
+    "LER_k2_vs_Q_LINK_differ": 339,
+    "LER_k2_vs_COND_NOLINK_differ": 138,
+    "LER_k2_vs_Q_NOLINK_differ": 420,
+    "Q_LINK_vs_Q_NOLINK_differ": 166,
+    "COND_NOLINK_vs_Q_NOLINK_differ": 420,
+    "all_four_identical": 39
+  },
+  "missing_support_recovery": {
+    "Q_NOLINK": {
+      "triggers_with_missing_support": 334,
+      "any_missing_group_added": 161,
+      "all_missing_groups_added": 111
+    },
+    "Q_LINK": {
+      "triggers_with_missing_support": 334,
+      "any_missing_group_added": 221,
+      "all_missing_groups_added": 183
+    },
+    "COND_NOLINK": {
+      "triggers_with_missing_support": 334,
+      "any_missing_group_added": 195,
+      "all_missing_groups_added": 152
+    },
+    "LER_k2": {
+      "triggers_with_missing_support": 334,
+      "any_missing_group_added": 227,
+      "all_missing_groups_added": 190
+    },
+    "LINK_ONLY": {
+      "triggers_with_missing_support": 334,
+      "any_missing_group_added": 197,
+      "all_missing_groups_added": 159
+    }
+  },
+  "limitations": [
+    "Exploratory subgroup analysis; per-dataset intervals are not adjusted for multiplicity.",
+    "Title-link prevalence shows whether the selector has a choice; it does not establish why the reader answered.",
+    "Gold is used only to score answers and missing-support recovery offline."
+  ]
+}

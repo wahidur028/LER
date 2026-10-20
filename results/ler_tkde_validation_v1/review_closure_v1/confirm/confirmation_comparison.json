@@ -1,0 +1,2175 @@
+{
+  "definition": "Analysis of the pre-registered confirmation on cohorts 2 and 3 (review_closure_v1/confirm/PROTOCOL_confirmation_\ncohorts_2_3.md). CPU only; reads the recorded execution blocks and the frozen cohort backbones.\n\nPer cohort: arms LER (LER_k2), Append two (Q_NOLINK), Title only (LINK_ONLY); three counterbalanced execution blocks.\nPolicy = recorded backbone answers with trigger answers replaced by the arm's answers (all 1,500 keys).\nC1 = LER - Append two (primary), C2 = LER - Title only (secondary), end-to-end dataset-macro F1 (project scorer;\nofficial as sensitivity): (a) per block, paired stratified bootstrap (20,000, seed 20261002, the campaign procedure\nre-implemented here with the sorted replicate set kept so 97.5% Bonferroni intervals come from the same draws);\n(b) block-averaged: per-question scores averaged over the completed blocks, then the same bootstrap (question\nsampling only; repeated outputs never count as extra questions); (c) execution variation: the block-level point\nestimates (mean/min/max) and the number of blocks whose own 95% interval excludes zero. Replication criterion: the\nblock-averaged C1 95% interval excludes zero; across cohorts requires both. Secondary: EM, trigger macro F1,\nper-dataset (exploratory), outcome counts, resources (separately), request health, coverage per block.\n\n    python tkde_validation/review_closure_v1/analyze_confirmation.py\n",
+  "protocol": "review_closure_v1/confirm/PROTOCOL_confirmation_cohorts_2_3.md",
+  "protocol_sha256": "059dda537c73743c21012a11644645f57befb1e40d47a1982c7e7a8ea2c37927",
+  "status": "PASS",
+  "problems": [],
+  "cohorts": {
+    "cohort102": {
+      "triggers": 496,
+      "blocks_found": [
+        1,
+        2,
+        3
+      ],
+      "blocks_complete": [
+        1,
+        2,
+        3
+      ],
+      "block_health": {
+        "1": {
+          "complete": true,
+          "coverage": 496,
+          "health": {
+            "requests": 2435,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2435
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2531
+          },
+          "arm_order_counts": {
+            "LER_k2|Q_NOLINK|LINK_ONLY": 166,
+            "Q_NOLINK|LINK_ONLY|LER_k2": 165,
+            "LINK_ONLY|LER_k2|Q_NOLINK": 165
+          }
+        },
+        "2": {
+          "complete": true,
+          "coverage": 496,
+          "health": {
+            "requests": 2433,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2433
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2531
+          },
+          "arm_order_counts": {
+            "Q_NOLINK|LINK_ONLY|LER_k2": 166,
+            "LINK_ONLY|LER_k2|Q_NOLINK": 165,
+            "LER_k2|Q_NOLINK|LINK_ONLY": 165
+          }
+        },
+        "3": {
+          "complete": true,
+          "coverage": 496,
+          "health": {
+            "requests": 2439,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2439
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2531
+          },
+          "arm_order_counts": {
+            "LINK_ONLY|LER_k2|Q_NOLINK": 166,
+            "LER_k2|Q_NOLINK|LINK_ONLY": 165,
+            "Q_NOLINK|LINK_ONLY|LER_k2": 165
+          }
+        }
+      },
+      "per_block": {
+        "1": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6159163248707241,
+                "macro_em": 0.514,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.727663633950591,
+                  "2wiki": 0.6968500388500392,
+                  "musique": 0.42323530181154234
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.582,
+                  "2wiki": 0.62,
+                  "musique": 0.34
+                }
+              },
+              "official": {
+                "macro_f1": 0.6107765743678158,
+                "macro_em": 0.5133333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.718454432041389,
+                  "2wiki": 0.6941718129823397,
+                  "musique": 0.4197034780797187
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.578,
+                  "2wiki": 0.62,
+                  "musique": 0.342
+                }
+              },
+              "abstentions": 276,
+              "per_dataset_abstentions": {
+                "hotpotqa": 26,
+                "2wiki": 83,
+                "musique": 167
+              },
+              "exact_answers": 771
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5714973341551816,
+                "macro_em": 0.472,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7115779196648767,
+                  "2wiki": 0.5888616938616938,
+                  "musique": 0.4140523889389743
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.566,
+                  "2wiki": 0.516,
+                  "musique": 0.334
+                }
+              },
+              "official": {
+                "macro_f1": 0.5666442428020902,
+                "macro_em": 0.4713333333333334,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.702711574898532,
+                  "2wiki": 0.5867092463092463,
+                  "musique": 0.4105119071984926
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.562,
+                  "2wiki": 0.516,
+                  "musique": 0.336
+                }
+              },
+              "abstentions": 352,
+              "per_dataset_abstentions": {
+                "hotpotqa": 35,
+                "2wiki": 139,
+                "musique": 178
+              },
+              "exact_answers": 708
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6080160251704244,
+                "macro_em": 0.5086666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7192826815696386,
+                  "2wiki": 0.692045243645244,
+                  "musique": 0.41272015029639086
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.574,
+                  "2wiki": 0.618,
+                  "musique": 0.334
+                }
+              },
+              "official": {
+                "macro_f1": 0.6029379376422225,
+                "macro_em": 0.508,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7100734796604367,
+                  "2wiki": 0.6895461719566984,
+                  "musique": 0.4091941613095324
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.57,
+                  "2wiki": 0.618,
+                  "musique": 0.336
+                }
+              },
+              "abstentions": 300,
+              "per_dataset_abstentions": {
+                "hotpotqa": 30,
+                "2wiki": 89,
+                "musique": 181
+              },
+              "exact_answers": 763
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.39368477560845966,
+              "outcomes": {
+                "abstained": 276,
+                "exact": 162,
+                "partial": 37,
+                "zero": 21
+              },
+              "repair_cost": {
+                "prompt_tokens": 793869,
+                "completion_tokens": 568145,
+                "generation_calls": 781,
+                "ce_pairs": 5225,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4969.397991657257,
+                "total_tokens": 1362014
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.25823811956301235,
+              "outcomes": {
+                "abstained": 352,
+                "exact": 99,
+                "partial": 29,
+                "zero": 16
+              },
+              "repair_cost": {
+                "prompt_tokens": 881235,
+                "completion_tokens": 597041,
+                "generation_calls": 849,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5243.460932013579,
+                "total_tokens": 1478276
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.3611372751924787,
+              "outcomes": {
+                "abstained": 300,
+                "zero": 13,
+                "exact": 154,
+                "partial": 29
+              },
+              "repair_cost": {
+                "prompt_tokens": 822319,
+                "completion_tokens": 577103,
+                "generation_calls": 805,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5069.100317275152,
+                "total_tokens": 1399422
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.04441899071554244,
+                "ci95": [
+                  0.03203332452987626,
+                  0.05728502098157271
+                ],
+                "ci97_5_bonferroni": [
+                  0.030328118624670348,
+                  0.05930374529684875
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.0441323315657254,
+                "ci95": [
+                  0.03174515067509623,
+                  0.056973988463643634
+                ],
+                "ci97_5_bonferroni": [
+                  0.030127082663924772,
+                  0.05899267399267399
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.042,
+                "ci95": [
+                  0.029333333333333333,
+                  0.054666666666666676
+                ],
+                "ci97_5_bonferroni": [
+                  0.027999999999999997,
+                  0.05666666666666667
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.13544665604544726,
+                "ci95": [
+                  0.09137130728092609,
+                  0.18025171125727238
+                ],
+                "ci97_5_bonferroni": [
+                  0.08477176886738781,
+                  0.18724985515483739
+                ],
+                "n": 496
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.0079002997002997,
+                "ci95": [
+                  -0.0011089133089133086,
+                  0.017029437229437228
+                ],
+                "ci97_5_bonferroni": [
+                  -0.0023135531135531125,
+                  0.018255411255411257
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.007838636725593246,
+                "ci95": [
+                  -0.0011583266974571325,
+                  0.016955311355311354
+                ],
+                "ci97_5_bonferroni": [
+                  -0.002385432924563358,
+                  0.018185401072357596
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.005333333333333333,
+                "ci95": [
+                  -0.004,
+                  0.014666666666666666
+                ],
+                "ci97_5_bonferroni": [
+                  -0.005333333333333333,
+                  0.016
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.03254750041598094,
+                "ci95": [
+                  -0.00492170524472288,
+                  0.07096885307496448
+                ],
+                "ci97_5_bonferroni": [
+                  -0.010218241011038,
+                  0.07621324523419827
+                ],
+                "n": 496
+              }
+            }
+          }
+        },
+        "2": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6188471823173711,
+                "macro_em": 0.516,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.730616014902972,
+                  "2wiki": 0.6980621600621605,
+                  "musique": 0.42786337198698093
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.584,
+                  "2wiki": 0.622,
+                  "musique": 0.342
+                }
+              },
+              "official": {
+                "macro_f1": 0.6136947865649754,
+                "macro_em": 0.5153333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7202401463271035,
+                  "2wiki": 0.6965126651126654,
+                  "musique": 0.42433154825515734
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.58,
+                  "2wiki": 0.622,
+                  "musique": 0.344
+                }
+              },
+              "abstentions": 273,
+              "per_dataset_abstentions": {
+                "hotpotqa": 26,
+                "2wiki": 85,
+                "musique": 162
+              },
+              "exact_answers": 774
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5688217269553638,
+                "macro_em": 0.4706666666666666,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.712063633950591,
+                  "2wiki": 0.5871344211344212,
+                  "musique": 0.4072671257810795
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.57,
+                  "2wiki": 0.516,
+                  "musique": 0.326
+                }
+              },
+              "official": {
+                "macro_f1": 0.5642110598446968,
+                "macro_em": 0.47,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7031972891842462,
+                  "2wiki": 0.5857092463092463,
+                  "musique": 0.4037266440405978
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.566,
+                  "2wiki": 0.516,
+                  "musique": 0.328
+                }
+              },
+              "abstentions": 352,
+              "per_dataset_abstentions": {
+                "hotpotqa": 33,
+                "2wiki": 141,
+                "musique": 178
+              },
+              "exact_answers": 706
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6016466367044843,
+                "macro_em": 0.5013333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7216636339505912,
+                  "2wiki": 0.6821595293595295,
+                  "musique": 0.40111674680333215
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.572,
+                  "2wiki": 0.612,
+                  "musique": 0.32
+                }
+              },
+              "official": {
+                "macro_f1": 0.5961825462902794,
+                "macro_em": 0.5006666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7112877653747224,
+                  "2wiki": 0.6796604576709842,
+                  "musique": 0.3975994158251317
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.568,
+                  "2wiki": 0.612,
+                  "musique": 0.322
+                }
+              },
+              "abstentions": 306,
+              "per_dataset_abstentions": {
+                "hotpotqa": 31,
+                "2wiki": 90,
+                "musique": 185
+              },
+              "exact_answers": 752
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.40543721134508526,
+              "outcomes": {
+                "abstained": 273,
+                "exact": 165,
+                "partial": 38,
+                "zero": 20
+              },
+              "repair_cost": {
+                "prompt_tokens": 786876,
+                "completion_tokens": 560184,
+                "generation_calls": 775,
+                "ce_pairs": 5225,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4871.222103157081,
+                "total_tokens": 1347060
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.2530243605621835,
+              "outcomes": {
+                "abstained": 352,
+                "zero": 22,
+                "exact": 97,
+                "partial": 25
+              },
+              "repair_cost": {
+                "prompt_tokens": 882992,
+                "completion_tokens": 600564,
+                "generation_calls": 849,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5244.164877123199,
+                "total_tokens": 1483556
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.3503866100989848,
+              "outcomes": {
+                "abstained": 306,
+                "zero": 14,
+                "exact": 143,
+                "partial": 33
+              },
+              "repair_cost": {
+                "prompt_tokens": 824280,
+                "completion_tokens": 581491,
+                "generation_calls": 809,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5069.155773588456,
+                "total_tokens": 1405771
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.05002545536200709,
+                "ci95": [
+                  0.037352055352055345,
+                  0.0629853022584057
+                ],
+                "ci97_5_bonferroni": [
+                  0.03547380701035874,
+                  0.06497052378017894
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.04948372672027845,
+                "ci95": [
+                  0.03688458142113315,
+                  0.06240110563765736
+                ],
+                "ci97_5_bonferroni": [
+                  0.035016937953489674,
+                  0.06428441188441188
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.04533333333333334,
+                "ci95": [
+                  0.03266666666666667,
+                  0.058
+                ],
+                "ci97_5_bonferroni": [
+                  0.03133333333333333,
+                  0.06
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.15241285078290165,
+                "ci95": [
+                  0.1115247814387909,
+                  0.195157606366803
+                ],
+                "ci97_5_bonferroni": [
+                  0.10575209119668694,
+                  0.2006224912217379
+                ],
+                "n": 496
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.017200545612886812,
+                "ci95": [
+                  0.007866646763198488,
+                  0.026680295143453037
+                ],
+                "ci97_5_bonferroni": [
+                  0.006425076637417836,
+                  0.028180612289505216
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.01751224027469589,
+                "ci95": [
+                  0.008166047205816793,
+                  0.027055974942931466
+                ],
+                "ci97_5_bonferroni": [
+                  0.006648468998583416,
+                  0.028535525528155536
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.014666666666666666,
+                "ci95": [
+                  0.005333333333333333,
+                  0.024000000000000004
+                ],
+                "ci97_5_bonferroni": [
+                  0.004,
+                  0.025333333333333336
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.055050601246100374,
+                "ci95": [
+                  0.015422912054707841,
+                  0.09595696379929657
+                ],
+                "ci97_5_bonferroni": [
+                  0.010032981630560676,
+                  0.10127053902548232
+                ],
+                "n": 496
+              }
+            }
+          }
+        },
+        "3": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6172651792730268,
+                "macro_em": 0.5166666666666666,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7292307335176906,
+                  "2wiki": 0.6993432955932959,
+                  "musique": 0.42322150870809405
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.582,
+                  "2wiki": 0.624,
+                  "musique": 0.344
+                }
+              },
+              "official": {
+                "macro_f1": 0.6125049672628148,
+                "macro_em": 0.516,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7201623685493257,
+                  "2wiki": 0.6976628482628484,
+                  "musique": 0.4196896849762704
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.578,
+                  "2wiki": 0.624,
+                  "musique": 0.346
+                }
+              },
+              "abstentions": 281,
+              "per_dataset_abstentions": {
+                "hotpotqa": 26,
+                "2wiki": 85,
+                "musique": 170
+              },
+              "exact_answers": 775
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5671835862072231,
+                "macro_em": 0.4673333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7108636339505909,
+                  "2wiki": 0.5858211344211344,
+                  "musique": 0.40486599024994396
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.568,
+                  "2wiki": 0.514,
+                  "musique": 0.32
+                }
+              },
+              "official": {
+                "macro_f1": 0.5624707823444192,
+                "macro_em": 0.4666666666666666,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.701997289184246,
+                  "2wiki": 0.5838728826728827,
+                  "musique": 0.401542175176129
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.564,
+                  "2wiki": 0.514,
+                  "musique": 0.322
+                }
+              },
+              "abstentions": 355,
+              "per_dataset_abstentions": {
+                "hotpotqa": 34,
+                "2wiki": 139,
+                "musique": 182
+              },
+              "exact_answers": 701
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6033626540205016,
+                "macro_em": 0.5046666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7219493482363052,
+                  "2wiki": 0.6865084471084473,
+                  "musique": 0.40163016671675206
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.576,
+                  "2wiki": 0.614,
+                  "musique": 0.324
+                }
+              },
+              "official": {
+                "macro_f1": 0.598077715372405,
+                "macro_em": 0.504,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7114068129937701,
+                  "2wiki": 0.6847366481471746,
+                  "musique": 0.3980896849762704
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.572,
+                  "2wiki": 0.614,
+                  "musique": 0.326
+                }
+              },
+              "abstentions": 305,
+              "per_dataset_abstentions": {
+                "hotpotqa": 28,
+                "2wiki": 91,
+                "musique": 186
+              },
+              "exact_answers": 757
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.3996198701532705,
+              "outcomes": {
+                "abstained": 281,
+                "exact": 166,
+                "partial": 32,
+                "zero": 17
+              },
+              "repair_cost": {
+                "prompt_tokens": 794965,
+                "completion_tokens": 567289,
+                "generation_calls": 782,
+                "ce_pairs": 5225,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4936.165473802015,
+                "total_tokens": 1362254
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.24719030490583638,
+              "outcomes": {
+                "abstained": 355,
+                "exact": 92,
+                "partial": 31,
+                "zero": 18
+              },
+              "repair_cost": {
+                "prompt_tokens": 886607,
+                "completion_tokens": 608288,
+                "generation_calls": 852,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5312.299471590668,
+                "total_tokens": 1494895
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.355046510431477,
+              "outcomes": {
+                "abstained": 305,
+                "zero": 17,
+                "exact": 148,
+                "partial": 26
+              },
+              "repair_cost": {
+                "prompt_tokens": 820148,
+                "completion_tokens": 578662,
+                "generation_calls": 805,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5050.856773916632,
+                "total_tokens": 1398810
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.05008159306580359,
+                "ci95": [
+                  0.037393256061677115,
+                  0.06292569525990578
+                ],
+                "ci97_5_bonferroni": [
+                  0.0354435588777694,
+                  0.06500964035964035
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.050034184918395445,
+                "ci95": [
+                  0.0372759474443685,
+                  0.06287470735891788
+                ],
+                "ci97_5_bonferroni": [
+                  0.03544990253411306,
+                  0.06504784844784844
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.04933333333333333,
+                "ci95": [
+                  0.03666666666666667,
+                  0.062
+                ],
+                "ci97_5_bonferroni": [
+                  0.035333333333333335,
+                  0.064
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.15242956524743415,
+                "ci95": [
+                  0.11033273841451578,
+                  0.19504954245847195
+                ],
+                "ci97_5_bonferroni": [
+                  0.10434480077638875,
+                  0.20128926469893674
+                ],
+                "n": 496
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.013902525252525255,
+                "ci95": [
+                  0.0049991341991342,
+                  0.022913852813852813
+                ],
+                "ci97_5_bonferroni": [
+                  0.0037387445887445895,
+                  0.02421854256854257
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.014427251890409784,
+                "ci95": [
+                  0.005526851316325,
+                  0.023434659297817195
+                ],
+                "ci97_5_bonferroni": [
+                  0.004319315382473277,
+                  0.02470277402908982
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.012000000000000002,
+                "ci95": [
+                  0.0026666666666666666,
+                  0.021333333333333333
+                ],
+                "ci97_5_bonferroni": [
+                  0.002,
+                  0.02266666666666667
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.044573359721793625,
+                "ci95": [
+                  0.005954492294724303,
+                  0.08397749796724559
+                ],
+                "ci97_5_bonferroni": [
+                  -7.342049230564529e-06,
+                  0.08913953578610916
+                ],
+                "n": 496
+              }
+            }
+          }
+        }
+      },
+      "block_averaged": {
+        "C1 LER minus Append two (primary)": {
+          "block_averaged_e2e_f1_project": {
+            "delta": 0.0481753463811177,
+            "ci95": [
+              0.036440466251500735,
+              0.060192485959291754
+            ],
+            "ci97_5_bonferroni": [
+              0.0346637660585029,
+              0.06207617937617937
+            ],
+            "n": 1500
+          },
+          "block_averaged_e2e_em_project": {
+            "delta": 0.04555555555555555,
+            "ci95": [
+              0.03377777777777779,
+              0.05755555555555555
+            ],
+            "ci97_5_bonferroni": [
+              0.03222222222222223,
+              0.05911111111111112
+            ],
+            "n": 1500
+          },
+          "block_averaged_trigger_f1": {
+            "delta": 0.14676302402526104,
+            "ci95": [
+              0.10878668553546376,
+              0.18557016927654035
+            ],
+            "ci97_5_bonferroni": [
+              0.10280692579986034,
+              0.19149424467579756
+            ],
+            "n": 496
+          },
+          "per_dataset_block_averaged_e2e_f1 (exploratory)": {
+            "hotpotqa": {
+              "delta": 0.01766839826839827,
+              "ci95": [
+                0.005838383838383839,
+                0.03045945165945166
+              ],
+              "ci97_5_bonferroni": [
+                0.004177777777777777,
+                0.03246349206349206
+              ],
+              "n": 500
+            },
+            "2wiki": {
+              "delta": 0.11081274836274836,
+              "ci95": [
+                0.08295793095793094,
+                0.13957087357087358
+              ],
+              "ci97_5_bonferroni": [
+                0.07938042513042512,
+                0.14385947940947938
+              ],
+              "n": 500
+            },
+            "musique": {
+              "delta": 0.016044892512206487,
+              "ci95": [
+                -0.002155609055191631,
+                0.03502762172693207
+              ],
+              "ci97_5_bonferroni": [
+                -0.0049045419714385235,
+                0.037719450702554135
+              ],
+              "n": 500
+            }
+          },
+          "execution_variation": {
+            "block_deltas_e2e_f1": [
+              0.04441899071554244,
+              0.05002545536200709,
+              0.05008159306580359
+            ],
+            "mean": 0.04817534638111771,
+            "min": 0.04441899071554244,
+            "max": 0.05008159306580359,
+            "blocks_with_95ci_excluding_zero": 3,
+            "blocks": 3
+          }
+        },
+        "C2 LER minus Title only": {
+          "block_averaged_e2e_f1_project": {
+            "delta": 0.013001123521903921,
+            "ci95": [
+              0.005280345261379743,
+              0.020909325345622985
+            ],
+            "ci97_5_bonferroni": [
+              0.004160633102193901,
+              0.02201863289966739
+            ],
+            "n": 1500
+          },
+          "block_averaged_e2e_em_project": {
+            "delta": 0.010666666666666666,
+            "ci95": [
+              0.0028888888888888883,
+              0.018666666666666665
+            ],
+            "ci97_5_bonferroni": [
+              0.0017777777777777783,
+              0.01977777777777778
+            ],
+            "n": 1500
+          },
+          "block_averaged_trigger_f1": {
+            "delta": 0.044057153794624986,
+            "ci95": [
+              0.011526151923084635,
+              0.078164516721072
+            ],
+            "ci97_5_bonferroni": [
+              0.006650585172428694,
+              0.08320864067807777
+            ],
+            "n": 496
+          },
+          "per_dataset_block_averaged_e2e_f1 (exploratory)": {
+            "hotpotqa": {
+              "delta": 0.008204906204906205,
+              "ci95": [
+                -0.0032395382395382405,
+                0.020444444444444446
+              ],
+              "ci97_5_bonferroni": [
+                -0.004701298701298701,
+                0.02242712842712843
+              ],
+              "n": 500
+            },
+            "2wiki": {
+              "delta": 0.011180758130758132,
+              "ci95": [
+                -0.003044155844155843,
+                0.026031573981573977
+              ],
+              "ci97_5_bonferroni": [
+                -0.004983483183483182,
+                0.02844886779886779
+              ],
+              "n": 500
+            },
+            "musique": {
+              "delta": 0.01961770623004743,
+              "ci95": [
+                0.005809195402298852,
+                0.034179200875752595
+              ],
+              "ci97_5_bonferroni": [
+                0.00403749813404986,
+                0.03617961099195219
+              ],
+              "n": 500
+            }
+          },
+          "execution_variation": {
+            "block_deltas_e2e_f1": [
+              0.0079002997002997,
+              0.017200545612886812,
+              0.013902525252525255
+            ],
+            "mean": 0.013001123521903921,
+            "min": 0.0079002997002997,
+            "max": 0.017200545612886812,
+            "blocks_with_95ci_excluding_zero": 2,
+            "blocks": 3
+          }
+        }
+      },
+      "block_averaged_macro_f1": {
+        "LER": 0.6173428954870408,
+        "Append two": 0.5691675491059228,
+        "Title only": 0.6043417719651367
+      },
+      "block_averaged_macro_em": {
+        "LER": 0.5155555555555555,
+        "Append two": 0.47,
+        "Title only": 0.5048888888888888
+      },
+      "replicated_C1": true,
+      "note": "replicated_C1 requires all three blocks complete and the block-averaged C1 95% interval above zero"
+    },
+    "cohort103": {
+      "triggers": 493,
+      "blocks_found": [
+        1,
+        2,
+        3
+      ],
+      "blocks_complete": [
+        1,
+        2,
+        3
+      ],
+      "block_health": {
+        "1": {
+          "complete": true,
+          "coverage": 493,
+          "health": {
+            "requests": 2417,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2417
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2188
+          },
+          "arm_order_counts": {
+            "LER_k2|Q_NOLINK|LINK_ONLY": 165,
+            "Q_NOLINK|LINK_ONLY|LER_k2": 164,
+            "LINK_ONLY|LER_k2|Q_NOLINK": 164
+          }
+        },
+        "2": {
+          "complete": true,
+          "coverage": 493,
+          "health": {
+            "requests": 2399,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2399
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2188
+          },
+          "arm_order_counts": {
+            "Q_NOLINK|LINK_ONLY|LER_k2": 165,
+            "LINK_ONLY|LER_k2|Q_NOLINK": 164,
+            "LER_k2|Q_NOLINK|LINK_ONLY": 164
+          }
+        },
+        "3": {
+          "complete": true,
+          "coverage": 493,
+          "health": {
+            "requests": 2411,
+            "errors": 0,
+            "done_reasons": {
+              "stop": 2411
+            },
+            "overflow_risk": 0,
+            "max_prompt_tokens": 2188
+          },
+          "arm_order_counts": {
+            "LINK_ONLY|LER_k2|Q_NOLINK": 165,
+            "LER_k2|Q_NOLINK|LINK_ONLY": 164,
+            "Q_NOLINK|LINK_ONLY|LER_k2": 164
+          }
+        }
+      },
+      "per_block": {
+        "1": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6396831287563488,
+                "macro_em": 0.5413333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7554831323647118,
+                  "2wiki": 0.7462426573426575,
+                  "musique": 0.41732359656167695
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.62,
+                  "2wiki": 0.666,
+                  "musique": 0.338
+                }
+              },
+              "official": {
+                "macro_f1": 0.6356133858610842,
+                "macro_em": 0.5406666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.752369689489255,
+                  "2wiki": 0.740778010878011,
+                  "musique": 0.41369245721598663
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.62,
+                  "2wiki": 0.664,
+                  "musique": 0.338
+                }
+              },
+              "abstentions": 260,
+              "per_dataset_abstentions": {
+                "hotpotqa": 27,
+                "2wiki": 48,
+                "musique": 185
+              },
+              "exact_answers": 812
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5835456360346455,
+                "macro_em": 0.48866666666666664,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7413307514123306,
+                  "2wiki": 0.6114521811521814,
+                  "musique": 0.3978539755394243
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.538,
+                  "musique": 0.32
+                }
+              },
+              "official": {
+                "macro_f1": 0.5798063404698283,
+                "macro_em": 0.48800000000000004,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7382173085368738,
+                  "2wiki": 0.6069875346875349,
+                  "musique": 0.3942141781850759
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.536,
+                  "musique": 0.32
+                }
+              },
+              "abstentions": 351,
+              "per_dataset_abstentions": {
+                "hotpotqa": 37,
+                "2wiki": 116,
+                "musique": 198
+              },
+              "exact_answers": 733
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6174546054278253,
+                "macro_em": 0.5213333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7428863069678862,
+                  "2wiki": 0.7285283716283717,
+                  "musique": 0.380949137687218
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.65,
+                  "musique": 0.306
+                }
+              },
+              "official": {
+                "macro_f1": 0.6132920294397277,
+                "macro_em": 0.5206666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7398363561559215,
+                  "2wiki": 0.7227303918303919,
+                  "musique": 0.3773093403328697
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.648,
+                  "musique": 0.306
+                }
+              },
+              "abstentions": 296,
+              "per_dataset_abstentions": {
+                "hotpotqa": 33,
+                "2wiki": 57,
+                "musique": 206
+              },
+              "exact_answers": 782
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.4354425554252992,
+              "outcomes": {
+                "abstained": 260,
+                "zero": 20,
+                "exact": 180,
+                "partial": 33
+              },
+              "repair_cost": {
+                "prompt_tokens": 770987,
+                "completion_tokens": 550893,
+                "generation_calls": 767,
+                "ce_pairs": 5424,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4798.694588667713,
+                "total_tokens": 1321880
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.2622045903708862,
+              "outcomes": {
+                "abstained": 351,
+                "partial": 22,
+                "zero": 19,
+                "exact": 101
+              },
+              "repair_cost": {
+                "prompt_tokens": 878208,
+                "completion_tokens": 599873,
+                "generation_calls": 849,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5240.799479761161,
+                "total_tokens": 1478081
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.3605220144564407,
+              "outcomes": {
+                "abstained": 296,
+                "partial": 27,
+                "zero": 20,
+                "exact": 150
+              },
+              "repair_cost": {
+                "prompt_tokens": 817937,
+                "completion_tokens": 567995,
+                "generation_calls": 801,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4962.958467992954,
+                "total_tokens": 1385932
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.05613749272170324,
+                "ci95": [
+                  0.042972172856383384,
+                  0.06959870129870131
+                ],
+                "ci97_5_bonferroni": [
+                  0.04110334168755222,
+                  0.07164391534391534
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.05580704539125591,
+                "ci95": [
+                  0.04272609301030353,
+                  0.06919576719576719
+                ],
+                "ci97_5_bonferroni": [
+                  0.040701921470342524,
+                  0.07122380952380951
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.05266666666666667,
+                "ci95": [
+                  0.03933333333333334,
+                  0.066
+                ],
+                "ci97_5_bonferroni": [
+                  0.038,
+                  0.06799999999999999
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.173237965054413,
+                "ci95": [
+                  0.1288770348004715,
+                  0.21824854946102845
+                ],
+                "ci97_5_bonferroni": [
+                  0.12336038197624864,
+                  0.22462211976448385
+                ],
+                "n": 493
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.02222852332852333,
+                "ci95": [
+                  0.012918133718133717,
+                  0.03194165464165464
+                ],
+                "ci97_5_bonferroni": [
+                  0.011677633477633476,
+                  0.033363876863876867
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.022321356421356423,
+                "ci95": [
+                  0.012799999999999999,
+                  0.03227128427128428
+                ],
+                "ci97_5_bonferroni": [
+                  0.011570562770562768,
+                  0.033686435786435785
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.02,
+                "ci95": [
+                  0.010666666666666666,
+                  0.03
+                ],
+                "ci97_5_bonferroni": [
+                  0.009333333333333334,
+                  0.03133333333333333
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.07492054096885849,
+                "ci95": [
+                  0.03637411268990217,
+                  0.11508550512001763
+                ],
+                "ci97_5_bonferroni": [
+                  0.0311075707969582,
+                  0.12070980888927395
+                ],
+                "n": 493
+              }
+            }
+          }
+        },
+        "2": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6393341629073829,
+                "macro_em": 0.54,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7545942434758228,
+                  "2wiki": 0.7492664668664669,
+                  "musique": 0.4141417783798587
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.618,
+                  "2wiki": 0.668,
+                  "musique": 0.334
+                }
+              },
+              "official": {
+                "macro_f1": 0.6351504228981212,
+                "macro_em": 0.5393333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.751480800600366,
+                  "2wiki": 0.7438018204018204,
+                  "musique": 0.41016864769217704
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.618,
+                  "2wiki": 0.666,
+                  "musique": 0.334
+                }
+              },
+              "abstentions": 252,
+              "per_dataset_abstentions": {
+                "hotpotqa": 26,
+                "2wiki": 45,
+                "musique": 181
+              },
+              "exact_answers": 810
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5861617976508071,
+                "macro_em": 0.49066666666666664,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7431974180789974,
+                  "2wiki": 0.6157673326673329,
+                  "musique": 0.399520642206091
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.542,
+                  "musique": 0.322
+                }
+              },
+              "official": {
+                "macro_f1": 0.5823174515809395,
+                "macro_em": 0.49000000000000005,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7400839752035406,
+                  "2wiki": 0.610987534687535,
+                  "musique": 0.3958808448517427
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.608,
+                  "2wiki": 0.54,
+                  "musique": 0.322
+                }
+              },
+              "abstentions": 341,
+              "per_dataset_abstentions": {
+                "hotpotqa": 34,
+                "2wiki": 115,
+                "musique": 192
+              },
+              "exact_answers": 736
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6195517194249395,
+                "macro_em": 0.524,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7476863069678863,
+                  "2wiki": 0.7184244755244756,
+                  "musique": 0.3925443757824562
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.64,
+                  "musique": 0.32
+                }
+              },
+              "official": {
+                "macro_f1": 0.6158470558947543,
+                "macro_em": 0.5233333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7446363561559216,
+                  "2wiki": 0.7126668997669,
+                  "musique": 0.3902379117614411
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.638,
+                  "musique": 0.32
+                }
+              },
+              "abstentions": 294,
+              "per_dataset_abstentions": {
+                "hotpotqa": 29,
+                "2wiki": 62,
+                "musique": 203
+              },
+              "exact_answers": 786
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.4335910741519025,
+              "outcomes": {
+                "abstained": 252,
+                "zero": 29,
+                "exact": 178,
+                "partial": 34
+              },
+              "repair_cost": {
+                "prompt_tokens": 763840,
+                "completion_tokens": 541342,
+                "generation_calls": 761,
+                "ce_pairs": 5424,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4632.989110965282,
+                "total_tokens": 1305182
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.27231690279553683,
+              "outcomes": {
+                "abstained": 341,
+                "partial": 24,
+                "zero": 24,
+                "exact": 104
+              },
+              "repair_cost": {
+                "prompt_tokens": 873397,
+                "completion_tokens": 603757,
+                "generation_calls": 846,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 5189.8875621901825,
+                "total_tokens": 1477154
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.3723582067499238,
+              "outcomes": {
+                "abstained": 294,
+                "zero": 20,
+                "partial": 25,
+                "exact": 154
+              },
+              "repair_cost": {
+                "prompt_tokens": 808685,
+                "completion_tokens": 558113,
+                "generation_calls": 792,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4794.259095992893,
+                "total_tokens": 1366798
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.05317236525657578,
+                "ci95": [
+                  0.04001392369813423,
+                  0.06663727753727754
+                ],
+                "ci97_5_bonferroni": [
+                  0.037825877825877825,
+                  0.06864309764309764
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.052832971317181864,
+                "ci95": [
+                  0.03957212475633528,
+                  0.0662733500417711
+                ],
+                "ci97_5_bonferroni": [
+                  0.03746736285157337,
+                  0.068291701475912
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.04933333333333334,
+                "ci95": [
+                  0.036000000000000004,
+                  0.06266666666666666
+                ],
+                "ci97_5_bonferroni": [
+                  0.034,
+                  0.06466666666666666
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.1612741713563656,
+                "ci95": [
+                  0.1161082867426812,
+                  0.20605205928760717
+                ],
+                "ci97_5_bonferroni": [
+                  0.11013258752280596,
+                  0.21279919548753842
+                ],
+                "n": 493
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.01978244348244348,
+                "ci95": [
+                  0.009867917267917267,
+                  0.03022486772486772
+                ],
+                "ci97_5_bonferroni": [
+                  0.008455026455026453,
+                  0.03152246272246272
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.019303367003367003,
+                "ci95": [
+                  0.009180952380952382,
+                  0.029830880230880236
+                ],
+                "ci97_5_bonferroni": [
+                  0.007792784992784993,
+                  0.031167388167388167
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.016,
+                "ci95": [
+                  0.006000000000000001,
+                  0.02666666666666666
+                ],
+                "ci97_5_bonferroni": [
+                  0.004666666666666667,
+                  0.028
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.061232867401978704,
+                "ci95": [
+                  0.01828183437329253,
+                  0.10504766350322865
+                ],
+                "ci97_5_bonferroni": [
+                  0.012844409436298996,
+                  0.11083470212029313
+                ],
+                "n": 493
+              }
+            }
+          }
+        },
+        "3": {
+          "end_to_end": {
+            "LER": {
+              "project": {
+                "macro_f1": 0.6381064091796291,
+                "macro_em": 0.5386666666666667,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7514831323647116,
+                  "2wiki": 0.7479331335331337,
+                  "musique": 0.414902961641042
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.616,
+                  "2wiki": 0.666,
+                  "musique": 0.334
+                }
+              },
+              "official": {
+                "macro_f1": 0.6339255551732533,
+                "macro_em": 0.538,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7483696894892548,
+                  "2wiki": 0.7424684870684871,
+                  "musique": 0.41093848896201834
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.616,
+                  "2wiki": 0.664,
+                  "musique": 0.334
+                }
+              },
+              "abstentions": 256,
+              "per_dataset_abstentions": {
+                "hotpotqa": 28,
+                "2wiki": 44,
+                "musique": 184
+              },
+              "exact_answers": 808
+            },
+            "Append two": {
+              "project": {
+                "macro_f1": 0.5894091280981374,
+                "macro_em": 0.4953333333333334,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7479974180789973,
+                  "2wiki": 0.6214521811521813,
+                  "musique": 0.3987777850632338
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.548,
+                  "musique": 0.326
+                }
+              },
+              "official": {
+                "macro_f1": 0.5861142769777647,
+                "macro_em": 0.49466666666666664,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7448839752035404,
+                  "2wiki": 0.6169875346875349,
+                  "musique": 0.39647132104221877
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.546,
+                  "musique": 0.326
+                }
+              },
+              "abstentions": 344,
+              "per_dataset_abstentions": {
+                "hotpotqa": 33,
+                "2wiki": 116,
+                "musique": 195
+              },
+              "exact_answers": 743
+            },
+            "Title only": {
+              "project": {
+                "macro_f1": 0.6156421956154156,
+                "macro_em": 0.52,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7472196403012195,
+                  "2wiki": 0.7214006660006662,
+                  "musique": 0.37830628054436083
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.644,
+                  "musique": 0.304
+                }
+              },
+              "official": {
+                "macro_f1": 0.6114708654185637,
+                "macro_em": 0.5193333333333333,
+                "per_dataset_f1": {
+                  "hotpotqa": 0.7441030228225882,
+                  "2wiki": 0.7156430902430905,
+                  "musique": 0.3746664831900125
+                },
+                "per_dataset_em": {
+                  "hotpotqa": 0.612,
+                  "2wiki": 0.642,
+                  "musique": 0.304
+                }
+              },
+              "abstentions": 294,
+              "per_dataset_abstentions": {
+                "hotpotqa": 32,
+                "2wiki": 57,
+                "musique": 205
+              },
+              "exact_answers": 780
+            }
+          },
+          "trigger_level": {
+            "LER": {
+              "trigger_macro_f1": 0.42440318830310203,
+              "outcomes": {
+                "abstained": 256,
+                "zero": 25,
+                "exact": 176,
+                "partial": 36
+              },
+              "repair_cost": {
+                "prompt_tokens": 772471,
+                "completion_tokens": 552085,
+                "generation_calls": 768,
+                "ce_pairs": 5424,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4586.746971011162,
+                "total_tokens": 1324556
+              }
+            },
+            "Append two": {
+              "trigger_macro_f1": 0.2900518888825505,
+              "outcomes": {
+                "abstained": 344,
+                "partial": 20,
+                "zero": 18,
+                "exact": 111
+              },
+              "repair_cost": {
+                "prompt_tokens": 868375,
+                "completion_tokens": 592627,
+                "generation_calls": 842,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4944.303478370421,
+                "total_tokens": 1461002
+              }
+            },
+            "Title only": {
+              "trigger_macro_f1": 0.36415706218122096,
+              "outcomes": {
+                "abstained": 294,
+                "partial": 27,
+                "zero": 24,
+                "exact": 148
+              },
+              "repair_cost": {
+                "prompt_tokens": 816879,
+                "completion_tokens": 564306,
+                "generation_calls": 801,
+                "ce_pairs": 0,
+                "retrieval_calls": 0,
+                "summed_request_latency_s": 4707.184658388607,
+                "total_tokens": 1381185
+              }
+            }
+          },
+          "contrasts": {
+            "C1 LER minus Append two (primary)": {
+              "e2e_f1_project": {
+                "delta": 0.0486972810814916,
+                "ci95": [
+                  0.03553090301511354,
+                  0.06185646692488797
+                ],
+                "ci97_5_bonferroni": [
+                  0.03375584415584416,
+                  0.06392743981165033
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.04781127819548872,
+                "ci95": [
+                  0.03454814814814814,
+                  0.06101921470342522
+                ],
+                "ci97_5_bonferroni": [
+                  0.0328010582010582,
+                  0.06297705374547478
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.043333333333333335,
+                "ci95": [
+                  0.030000000000000002,
+                  0.056666666666666664
+                ],
+                "ci97_5_bonferroni": [
+                  0.028666666666666663,
+                  0.058666666666666666
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.1343512994205515,
+                "ci95": [
+                  0.09172636084629182,
+                  0.17708082419902957
+                ],
+                "ci97_5_bonferroni": [
+                  0.08507140221549193,
+                  0.18370949811847137
+                ],
+                "n": 493
+              }
+            },
+            "C2 LER minus Title only": {
+              "e2e_f1_project": {
+                "delta": 0.022464213564213565,
+                "ci95": [
+                  0.012921115921115917,
+                  0.03258547378547378
+                ],
+                "ci97_5_bonferroni": [
+                  0.011550505050505049,
+                  0.03402366522366523
+                ],
+                "n": 1500
+              },
+              "e2e_f1_official": {
+                "delta": 0.022454689754689755,
+                "ci95": [
+                  0.012855940355940357,
+                  0.032545695045695044
+                ],
+                "ci97_5_bonferroni": [
+                  0.011532804232804233,
+                  0.033920634920634914
+                ],
+                "n": 1500
+              },
+              "e2e_em_project": {
+                "delta": 0.018666666666666665,
+                "ci95": [
+                  0.009333333333333334,
+                  0.028666666666666663
+                ],
+                "ci97_5_bonferroni": [
+                  0.008,
+                  0.029333333333333333
+                ],
+                "n": 1500
+              },
+              "trigger_f1": {
+                "delta": 0.06024612612188109,
+                "ci95": [
+                  0.017023500284932557,
+                  0.10392364214624784
+                ],
+                "ci97_5_bonferroni": [
+                  0.011120398264487996,
+                  0.10954320747245684
+                ],
+                "n": 493
+              }
+            }
+          }
+        }
+      },
+      "block_averaged": {
+        "C1 LER minus Append two (primary)": {
+          "block_averaged_e2e_f1_project": {
+            "delta": 0.05266904635325687,
+            "ci95": [
+              0.04042212602212602,
+              0.06525997147751532
+            ],
+            "ci97_5_bonferroni": [
+              0.038544089179176906,
+              0.06702877986211318
+            ],
+            "n": 1500
+          },
+          "block_averaged_e2e_em_project": {
+            "delta": 0.048444444444444436,
+            "ci95": [
+              0.036444444444444446,
+              0.06066666666666667
+            ],
+            "ci97_5_bonferroni": [
+              0.03466666666666667,
+              0.06244444444444445
+            ],
+            "n": 1500
+          },
+          "block_averaged_trigger_f1": {
+            "delta": 0.1562878119437767,
+            "ci95": [
+              0.11603014683422776,
+              0.19679211641247876
+            ],
+            "ci97_5_bonferroni": [
+              0.11080450317723828,
+              0.2029495677858604
+            ],
+            "n": 493
+          },
+          "per_dataset_block_averaged_e2e_f1 (exploratory)": {
+            "hotpotqa": {
+              "delta": 0.009678306878306876,
+              "ci95": [
+                -0.0012465608465608465,
+                0.021460317460317464
+              ],
+              "ci97_5_bonferroni": [
+                -0.0026370370370370367,
+                0.02336719576719577
+              ],
+              "n": 500
+            },
+            "2wiki": {
+              "delta": 0.1315901875901876,
+              "ci95": [
+                0.10297113997113998,
+                0.16196796536796537
+              ],
+              "ci97_5_bonferroni": [
+                0.09896796536796537,
+                0.16668225108225107
+              ],
+              "n": 500
+            },
+            "musique": {
+              "delta": 0.01673864459127617,
+              "ci95": [
+                -0.00291638945849472,
+                0.03694343434343434
+              ],
+              "ci97_5_bonferroni": [
+                -0.005582924482924483,
+                0.03968835978835979
+              ],
+              "n": 500
+            }
+          },
+          "execution_variation": {
+            "block_deltas_e2e_f1": [
+              0.05613749272170324,
+              0.05317236525657578,
+              0.0486972810814916
+            ],
+            "mean": 0.05266904635325687,
+            "min": 0.0486972810814916,
+            "max": 0.05613749272170324,
+            "blocks_with_95ci_excluding_zero": 3,
+            "blocks": 3
+          }
+        },
+        "C2 LER minus Title only": {
+          "block_averaged_e2e_f1_project": {
+            "delta": 0.021491726791726787,
+            "ci95": [
+              0.013195991662658328,
+              0.03027583774250441
+            ],
+            "ci97_5_bonferroni": [
+              0.01206509539842873,
+              0.031533381433381434
+            ],
+            "n": 1500
+          },
+          "block_averaged_e2e_em_project": {
+            "delta": 0.018222222222222223,
+            "ci95": [
+              0.010222222222222223,
+              0.02688888888888889
+            ],
+            "ci97_5_bonferroni": [
+              0.00911111111111111,
+              0.028000000000000008
+            ],
+            "n": 1500
+          },
+          "block_averaged_trigger_f1": {
+            "delta": 0.06546651149757277,
+            "ci95": [
+              0.029254211020101156,
+              0.10351460532651213
+            ],
+            "ci97_5_bonferroni": [
+              0.023977765637242198,
+              0.10897569357448562
+            ],
+            "n": 493
+          },
+          "per_dataset_block_averaged_e2e_f1 (exploratory)": {
+            "hotpotqa": {
+              "delta": 0.007922751322751324,
+              "ci95": [
+                -0.003655026455026455,
+                0.020604232804232812
+              ],
+              "ci97_5_bonferroni": [
+                -0.005261375661375662,
+                0.022437037037037037
+              ],
+              "n": 500
+            },
+            "2wiki": {
+              "delta": 0.025029581529581527,
+              "ci95": [
+                0.010043290043290043,
+                0.040969696969696975
+              ],
+              "ci97_5_bonferroni": [
+                0.008021645021645022,
+                0.043503607503607516
+              ],
+              "n": 500
+            },
+            "musique": {
+              "delta": 0.031522847522847515,
+              "ci95": [
+                0.01604978354978355,
+                0.04860221260221261
+              ],
+              "ci97_5_bonferroni": [
+                0.013837181337181335,
+                0.05112650312650313
+              ],
+              "n": 500
+            }
+          },
+          "execution_variation": {
+            "block_deltas_e2e_f1": [
+              0.02222852332852333,
+              0.01978244348244348,
+              0.022464213564213565
+            ],
+            "mean": 0.021491726791726794,
+            "min": 0.01978244348244348,
+            "max": 0.022464213564213565,
+            "blocks_with_95ci_excluding_zero": 3,
+            "blocks": 3
+          }
+        }
+      },
+      "block_averaged_macro_f1": {
+        "LER": 0.6390412336144536,
+        "Append two": 0.5863721872611967,
+        "Title only": 0.6175495068227267
+      },
+      "block_averaged_macro_em": {
+        "LER": 0.54,
+        "Append two": 0.49155555555555547,
+        "Title only": 0.5217777777777778
+      },
+      "replicated_C1": true,
+      "note": "replicated_C1 requires all three blocks complete and the block-averaged C1 95% interval above zero"
+    }
+  },
+  "replicated_across_cohorts": true,
+  "reporting_rules": [
+    "An interval including zero establishes no difference (not a tie).",
+    "Blocks are repeated executions, not independent question samples.",
+    "Supplementary executions on exposed cohorts; cohort 1 remains exploratory."
+  ]
+}

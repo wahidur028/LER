@@ -20,7 +20,14 @@ Arms (name: selection rule / budget / reader):
   STAGE1       re-read E0 only with the grounded reader (no evidence added)
   STAGES12     STAGE1, then LER k=2 if still NOT_FOUND
   K_ADAPTIVE   LER rule with k from the historical requirement-counting rule (cascade_runner.adaptive_k, 1..4)
+  Q_TOP8_CONDITIONAL  review-closure control (review_closure_v1/PROTOCOL_conditional_top8.md): the backbone's
+               question-only CE order (scores reused), next 4 after E0 (8 passages in total); grounded reader
 
+Timing (fixed 2026-10-19): arm_wall_s = candidate pick + reader calls and EXCLUDES the conditioned ranking, which is
+computed once per trigger before the arms; selection_s (digest/query preparation + cross-encoder scoring) and
+ce_score_s (forward passes only) are recorded and attributed to the arms that use the conditioned ranking;
+total_repair_latency_s = selection_s + arm_wall_s; shared_prep_s (extractor, options, link flags, cached ordering)
+is recorded per trigger and not attributed. Arm order rotates by trigger index (cyclic Latin square; recorded).
 Gold is read only when ORACLE is requested (manifest stamps it). The conditioned ranking is computed once per
 trigger with the same cross-encoder and query as ler_v2_runner and shared by every arm that uses it.
 
@@ -39,7 +46,8 @@ from v2_common import (METHOD_VERSION, Recorder, append_jsonl, closed_pool_passa
 
 DATASETS = ("hotpotqa", "2wiki", "musique")
 ALL_ARMS = ["LER_k2", "LER_k1", "LER_k3", "LER_k4", "LER_k4_noretry", "Q_NOLINK", "Q_LINK", "COND_NOLINK",
-            "LINK_ONLY", "RANDOM", "ORACLE", "LEGACY", "NORETRY", "VERIFY", "STAGE1", "STAGES12", "K_ADAPTIVE"]
+            "LINK_ONLY", "RANDOM", "ORACLE", "LEGACY", "NORETRY", "VERIFY", "STAGE1", "STAGES12", "K_ADAPTIVE",
+            "Q_TOP8_CONDITIONAL"]
 
 
 def parse_args():
@@ -123,6 +131,10 @@ def main() -> int:
     assert set(passages) == need, f"{len(need - set(passages))} triggers missing from the dataset files"
 
     reranker = ManualCrossEncoderReranker(model_name=str(root / a.reranker_model), device=a.device, batch_size=a.repair_ce_batch)
+    ce_clock = {"s": 0.0}; _orig_score = reranker.score            # timing fix (2026-10-19): measure cross-encoder scoring time
+    def _timed_score(q_, docs):
+        t_ = time.perf_counter(); out = _orig_score(q_, docs); ce_clock["s"] += time.perf_counter() - t_; return out
+    reranker.score = _timed_score
     agent = AnswerAgent(verbose=False, use_ollama=True, model=a.ollama_model, base_url=a.ollama_base_url)
     client = OllamaClient(model=a.ollama_model, base_url=a.ollama_base_url, timeout=900)
     readers = {"grounded": GroundedReader(client, agent, max_chars_per_doc=a.clip, max_docs=10 ** 6, verify=False, allow_retry=True),
@@ -143,15 +155,21 @@ def main() -> int:
             e0 = [pid2p[x] for x in b["e0"]]; e0_ids = set(b["e0"])
             cand = [p for p in pool if p.pid not in e0_ids]
             qscore = {r["pid"]: r["score"] for r in b["ranking"]}
+            t_prep0 = time.perf_counter()
             units, gist, sig = extractor.extract(q)
             ctx = QueryContext(query_id=b["example_id"], question=q, support_units=units, query_gist=gist, query_signature=sig)
             atype, fam = sig.get("answer_type", "fact"), sig.get("question_family", "unknown")
             opts = question_options(q)
-            need_cond = any(x not in ("Q_NOLINK", "Q_LINK", "LINK_ONLY", "RANDOM", "STAGE1") for x in arms)
+            need_cond = any(x not in ("Q_NOLINK", "Q_LINK", "LINK_ONLY", "RANDOM", "STAGE1", "Q_TOP8_CONDITIONAL") for x in arms)
+            t_sel0 = time.perf_counter(); ce_before = ce_clock["s"]
             sel = ler_select(reranker, q, e0, pool, 4, a.snippet_chars, a.repair_ce_batch) if need_cond else None
+            sel_s = (time.perf_counter() - t_sel0) if need_cond else 0.0        # digest/query preparation + conditioned scoring
+            ce_score_s = ce_clock["s"] - ce_before                                 # the cross-encoder forward passes alone
             ler_order = [pool_p for pool_p in (pid2p[x["pid"]] for x in sel["ranking"])] if sel else []
             lnk = {p.pid: linked(e0, p) for p in cand}
             qorder = sorted(cand, key=lambda p: (-(qscore.get(p.pid) if qscore.get(p.pid) is not None else float("-inf")), p.pool_index))
+            shared_prep_s = (time.perf_counter() - t_prep0) - sel_s               # extractor, options, link flags, cached ordering
+            COND_ARMS = ("COND_NOLINK", "LEGACY", "NORETRY", "VERIFY", "STAGES12", "K_ADAPTIVE")
 
             def pick(arm: str) -> tuple[list, int, dict]:
                 """returns (added passages, cross-encoder pairs spent on selection, extra info)"""
@@ -166,6 +184,8 @@ def main() -> int:
                     return order[:2], len(cand), {"k": 2}
                 if arm == "Q_NOLINK":
                     return qorder[:2], 0, {"k": 2, "scores": "backbone question-only CE (reused)"}
+                if arm == "Q_TOP8_CONDITIONAL":
+                    return qorder[:4], 0, {"k": 4, "scores": "backbone question-only CE (reused)"}
                 if arm == "Q_LINK":
                     order = [p for p in qorder if lnk[p.pid]] + [p for p in qorder if not lnk[p.pid]]
                     return order[:2], 0, {"k": 2, "scores": "backbone question-only CE (reused)"}
@@ -221,8 +241,15 @@ def main() -> int:
                                  "notes": getattr(r, "notes", {}),
                                  "strict": strict_verdict(r.answer if not is_nf(r.answer) else (getattr(r, "notes", {}) or {}).get("rejected_answer", ""),
                                                           getattr(r, "quote", ""), ev, a.clip, None, opts),
-                                 "arm_wall_s": time.perf_counter() - t0, "cost": {"retrieval_calls": 0, **summarize_requests(reqs)}}
-            append_jsonl(rp_path, {"dataset": key[0], "example_id": key[1], "trigger_index": t, "arm_order": order,
+                                 "arm_wall_s": time.perf_counter() - t0,          # pick + reader calls; EXCLUDES conditioned selection
+                                 "uses_conditioned_ranking": arm.startswith("LER_k") or arm in COND_ARMS,
+                                 "selection_s": sel_s if (arm.startswith("LER_k") or arm in COND_ARMS) else 0.0,
+                                 "ce_score_s": ce_score_s if (arm.startswith("LER_k") or arm in COND_ARMS) else 0.0,
+                                 "shared_prep_s": shared_prep_s, "reader_s": summarize_requests(reqs)["summed_request_latency_s"],
+                                 "total_repair_latency_s": (sel_s if (arm.startswith("LER_k") or arm in COND_ARMS) else 0.0) + (time.perf_counter() - t0),
+                                 "selected_passages": len(added), "displayed_passages": len(ev),
+                                 "cost": {"retrieval_calls": 0, **summarize_requests(reqs)}}
+            append_jsonl(rp_path, {"dataset": key[0], "example_id": key[1], "trigger_index": t, "arm_order": order, "schedule_rotation": rot,
                                    "e0": b["e0"], "signature": {"answer_type": atype, "question_family": fam},
                                    "ler_ranking": sel["ranking"] if sel else None, "arms": res_arms})
             done.add(key)

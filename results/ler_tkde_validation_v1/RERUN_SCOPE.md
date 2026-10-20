@@ -218,3 +218,28 @@ dropped because of its outcome.
   - the call budget bound on 223 of 300 questions (586 replans, 233 repairs).
 
   It is scored by `score_full_v2.py --kind e4` through `finalize_full_v2.sh`, with no change to the scorer.
+
+## Amendment 4, 2026-10-08: review closure (offline analyses plus one supplementary execution)
+- The reviewer's closure request (`LER/GPT_Feedback/LER_CLAUDE_REVIEW_CLOSURE.txt`) asks for offline
+  reanalysis of the saved records, in a new directory, `review_closure_v1/`. Existing results stay unchanged.
+- At the author's request, it also includes the optional conditional top-8 control, a supplementary execution
+  on the exposed cohort-1 triggers. It was pre-registered in
+  `review_closure_v1/PROTOCOL_conditional_top8.md`, written before any code change or run.
+- **Confirmation on cohorts 2 and 3 (2026-10-16).** The reviewer noted that the LER-versus-Append-two result is a
+  single exploratory execution on cohort 1. At the author's request, the contrast is confirmed on cohort 2 (496
+  abstentions) and cohort 3 (493), three separately recorded execution blocks each, with the Title-only control
+  as a third arm. Pre-registered in `review_closure_v1/confirm/PROTOCOL_confirmation_cohorts_2_3.md`
+  (sha256 059dda53…) before any run; driver `review_closure_v1/run_confirmation.sh`; outputs
+  `review_closure_v1/confirm/cohort10{2,3}/block{1,2,3}`. No existing result changes.
+- **Confirmation run complete** (driver 2026-10-16 00:34 → 2026-10-17 01:45 UTC; smoke 0 errors; six blocks, each
+  exit 0, 4.0–4.3 h per block; all markers present). Analysis by `review_closure_v1/analyze_confirmation.py`
+  (pre-registered contrasts; bootstrap re-implemented bit-exactly from `common.stratified_bootstrap_delta`,
+  verified on the cohort-1 control data). No interim result was read before completion.
+- **Four-policy comparison (2026-10-19).** At the author's request
+  (`LER/GPT_Feedback/LER_complete_control_experiment_prompt.md`), LER, Append two, Append four and Title only
+  are run in one fresh block per cohort (1, 2, 3), arms interleaved, order rotated per trigger. Pre-registered in
+  `review_closure_v1/four_policy/PROTOCOL.md` (sha256 c431f504…) before the first scored request. The runner
+  `arms_v2_runner.py` gained explicit selection, cross-encoder and reader timing fields; arm behaviour is
+  unchanged. Driver `review_closure_v1/run_four_policy.sh`; analysis `review_closure_v1/analyze_four_policy.py`.
+  Complete 2026-10-19 22:36 UTC: 9,603 scored generations, 0 errors, validation PASS
+  (`review_closure_v1/four_policy/analysis/`). No existing result changes.

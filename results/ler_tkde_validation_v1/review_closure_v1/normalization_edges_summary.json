@@ -1,0 +1,236 @@
+{
+  "definition": "Review closure / AV6 item \"answer-normalization edge cases\": inventory of every main-evaluation prediction whose\nproject score and official score disagree (AV2_AV3 cohorts 101-103; systems: backbone, backbone + LER, backbone +\nwhole-pool re-read). Scores use the frozen GoldV2 rules; nothing is rescored or changed. CPU only.\n\nProject normalizer (cessa metrics_answer.normalize_answer): lowercase; articles removed; every character outside\n[a-z0-9 whitespace] replaced by a space (so accented letters and intra-word punctuation split tokens). Official\nnormalizer (score_v2.off_norm, SQuAD style): lowercase; ASCII punctuation deleted (joining the pieces); articles\nremoved; non-ASCII letters kept; official F1 is 0 on HotpotQA/2Wiki when exactly one side is yes/no/noanswer.\n\nReason for each disagreement (first that applies): yes_no_rule; non_ascii (prediction or a gold answer contains a\nnon-ASCII character); intraword_punctuation (punctuation between word characters, e.g. \"U.S.\", \"O'Neill\", \"1990-91\");\nother_punctuation; other. Also reports macro F1/EM under both scorers and the LER gain under both.\n\n    python tkde_validation/review_closure_v1/normalization_edges.py\n",
+  "status": "PASS",
+  "problems": [],
+  "disagreement_count": 449,
+  "by_system_and_reason": {
+    "LER|intraword_punctuation": 110,
+    "LER|non_ascii": 44,
+    "POOL|intraword_punctuation": 115,
+    "POOL|non_ascii": 45,
+    "backbone|intraword_punctuation": 94,
+    "backbone|non_ascii": 41
+  },
+  "cohorts": {
+    "cohort101": {
+      "files_sha256": {
+        "hotpotqa": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+        "2wiki": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+        "musique": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca"
+      },
+      "macro": {
+        "backbone": {
+          "project": {
+            "macro_f1": 0.5098414958188205,
+            "macro_em": 0.41733333333333333
+          },
+          "official": {
+            "macro_f1": 0.5054382604376438,
+            "macro_em": 0.41733333333333333
+          }
+        },
+        "LER": {
+          "project": {
+            "macro_f1": 0.6219240318013565,
+            "macro_em": 0.5186666666666667
+          },
+          "official": {
+            "macro_f1": 0.6164497563491399,
+            "macro_em": 0.5186666666666667
+          }
+        },
+        "POOL": {
+          "project": {
+            "macro_f1": 0.6342426429393224,
+            "macro_em": 0.528
+          },
+          "official": {
+            "macro_f1": 0.6282410761404597,
+            "macro_em": 0.528
+          }
+        }
+      },
+      "LER_gain": {
+        "project": {
+          "delta": 0.11208253598253598,
+          "ci95": [
+            0.09706267066267066,
+            0.12772563362563363
+          ],
+          "n": 1500
+        },
+        "official": {
+          "delta": 0.11101149591149591,
+          "ci95": [
+            0.09608730158730157,
+            0.12667070707070704
+          ],
+          "n": 1500
+        }
+      },
+      "disagreements": {
+        "backbone|non_ascii": 15,
+        "backbone|intraword_punctuation": 27,
+        "LER|non_ascii": 16,
+        "LER|intraword_punctuation": 32,
+        "POOL|non_ascii": 16,
+        "POOL|intraword_punctuation": 36
+      },
+      "published_end_to_end_keys": [
+        "BACKBONE/project",
+        "BACKBONE/official",
+        "LER/project",
+        "LER/official",
+        "POOL/project",
+        "POOL/official"
+      ]
+    },
+    "cohort102": {
+      "files_sha256": {
+        "hotpotqa": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+        "2wiki": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+        "musique": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b"
+      },
+      "macro": {
+        "backbone": {
+          "project": {
+            "macro_f1": 0.49355895031679764,
+            "macro_em": 0.40599999999999997
+          },
+          "official": {
+            "macro_f1": 0.48976475562260297,
+            "macro_em": 0.4053333333333333
+          }
+        },
+        "LER": {
+          "project": {
+            "macro_f1": 0.6188926795505272,
+            "macro_em": 0.5173333333333333
+          },
+          "official": {
+            "macro_f1": 0.6141571447149923,
+            "macro_em": 0.5166666666666667
+          }
+        },
+        "POOL": {
+          "project": {
+            "macro_f1": 0.636374588244777,
+            "macro_em": 0.5313333333333333
+          },
+          "official": {
+            "macro_f1": 0.6318257999959888,
+            "macro_em": 0.5306666666666667
+          }
+        }
+      },
+      "LER_gain": {
+        "project": {
+          "delta": 0.12533372923372924,
+          "ci95": [
+            0.10992924482924483,
+            0.14131468161468164
+          ],
+          "n": 1500
+        },
+        "official": {
+          "delta": 0.12439238909238909,
+          "ci95": [
+            0.1089952380952381,
+            0.14040549450549453
+          ],
+          "n": 1500
+        }
+      },
+      "disagreements": {
+        "backbone|intraword_punctuation": 35,
+        "backbone|non_ascii": 10,
+        "LER|intraword_punctuation": 40,
+        "LER|non_ascii": 12,
+        "POOL|intraword_punctuation": 40,
+        "POOL|non_ascii": 13
+      },
+      "published_end_to_end_keys": [
+        "BACKBONE/project",
+        "BACKBONE/official",
+        "LER/project",
+        "LER/official",
+        "POOL/project",
+        "POOL/official"
+      ]
+    },
+    "cohort103": {
+      "files_sha256": {
+        "hotpotqa": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+        "2wiki": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+        "musique": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+      },
+      "macro": {
+        "backbone": {
+          "project": {
+            "macro_f1": 0.506493681166901,
+            "macro_em": 0.42133333333333334
+          },
+          "official": {
+            "macro_f1": 0.5032890176367159,
+            "macro_em": 0.4206666666666667
+          }
+        },
+        "LER": {
+          "project": {
+            "macro_f1": 0.6394442158174357,
+            "macro_em": 0.5393333333333333
+          },
+          "official": {
+            "macro_f1": 0.635149364697063,
+            "macro_em": 0.5386666666666667
+          }
+        },
+        "POOL": {
+          "project": {
+            "macro_f1": 0.6513242315132409,
+            "macro_em": 0.5533333333333333
+          },
+          "official": {
+            "macro_f1": 0.6467576632211509,
+            "macro_em": 0.5526666666666666
+          }
+        }
+      },
+      "LER_gain": {
+        "project": {
+          "delta": 0.13295053465053466,
+          "ci95": [
+            0.11692982202982201,
+            0.14939653679653678
+          ],
+          "n": 1500
+        },
+        "official": {
+          "delta": 0.13186034706034705,
+          "ci95": [
+            0.11590618640618643,
+            0.14825946275946275
+          ],
+          "n": 1500
+        }
+      },
+      "disagreements": {
+        "backbone|intraword_punctuation": 32,
+        "backbone|non_ascii": 16,
+        "LER|intraword_punctuation": 38,
+        "LER|non_ascii": 16,
+        "POOL|intraword_punctuation": 39,
+        "POOL|non_ascii": 16
+      },
+      "published_end_to_end_keys": [
+        "BACKBONE/project",
+        "BACKBONE/official",
+        "LER/project",
+        "LER/official",
+        "POOL/project",
+        "POOL/official"
+      ]
+    }
+  },
+  "conclusion": "Inventory only. The frozen rules are unchanged; the project scorer stays primary and the official scorer is reported as sensitivity; no published score is rewritten."
+}

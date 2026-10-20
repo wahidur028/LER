@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering\small
+\caption{Exploratory dataset decomposition of the cohort-1 four-arm ranking study. Entries are project F1 on the same frozen backbone triggers (61 HotpotQA, 168 2Wiki, 244 MuSiQue). Dataset means are recovered from the published end-to-end and backbone means; Macro equally weights the three datasets. These point estimates do not supply dataset-specific uncertainty.}
+\label{tab:fourarm-by-dataset}
+\begin{tabular}{lrrrr}
+\toprule
+Ranking rule & HotpotQA & 2Wiki & MuSiQue & Macro \\
+\midrule
+Question-only CE & 0.3695 & 0.3311 & 0.1247 & 0.2751 \\
+Link + question-only CE & 0.4206 & 0.5407 & 0.1622 & 0.3745 \\
+Conditioned CE & 0.4951 & 0.4285 & 0.1372 & 0.3536 \\
+LER (link + conditioned CE) & 0.5137 & 0.5347 & 0.1956 & 0.4147 \\
+\bottomrule
+\end{tabular}
+\end{table*}

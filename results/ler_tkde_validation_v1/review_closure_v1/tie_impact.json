@@ -1,0 +1,140 @@
+{
+  "definition": "Review closure, section 4: impact of the tie rule in the selection-level mechanism diagnostic (score_v2.py).\n\nscore_v2's \"conditioned/no_link\" diagnostic orders by (-score, pid string); the answer-producing code (v2_common,\narms_v2_runner) breaks ties by numeric pool_index. For every diagnostic-eligible trigger of the main evaluation\n(cohorts 101-103: some gold group missing from E0 and the pool contains every gold group), this recomputes the\nselection under both rules from the saved conditioned rankings and counts exact score ties, ties that straddle the\nk=2 boundary, changed selected sets, and changes in any/all missing-gold recovery. The published diagnostic counts\nare reproduced first. Pool order comes from the pid suffix (ds:qid:index), checked against the backbone pool list.\nNo answer is regenerated (answers never used this diagnostic).\n\n    python tkde_validation/review_closure_v1/tie_check.py\n",
+  "status": "PASS",
+  "problems": [],
+  "cohorts": {
+    "cohort101": {
+      "counts": {
+        "eligible": 334,
+        "triggers_with_any_exact_score_tie": 0,
+        "boundary_affecting_ties": 0,
+        "selected_set_changed": 0,
+        "any_recovery_changed": 0,
+        "all_recovery_changed": 0
+      },
+      "recovery_by_rule": {
+        "pid_rule": {
+          "triggers": 334,
+          "any_missing_gold_added": 195,
+          "all_missing_gold_added": 152
+        },
+        "pool_index_rule": {
+          "triggers": 334,
+          "any_missing_gold_added": 195,
+          "all_missing_gold_added": 152
+        }
+      },
+      "reproduction": {
+        "triggers": {
+          "published": 334,
+          "recomputed_pid_rule": 334,
+          "equal": true
+        },
+        "any_missing_gold_added": {
+          "published": 195,
+          "recomputed_pid_rule": 195,
+          "equal": true
+        },
+        "all_missing_gold_added": {
+          "published": 152,
+          "recomputed_pid_rule": 152,
+          "equal": true
+        }
+      },
+      "inputs_sha256": {
+        "backbone.jsonl": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+        "repair.jsonl": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+        "scores/scores.json": "d1939d325453df705c375d8422fa44eeb8f806a22de7e84ae7087f9b18bcd173"
+      }
+    },
+    "cohort102": {
+      "counts": {
+        "eligible": 351,
+        "triggers_with_any_exact_score_tie": 0,
+        "boundary_affecting_ties": 0,
+        "selected_set_changed": 0,
+        "any_recovery_changed": 0,
+        "all_recovery_changed": 0
+      },
+      "recovery_by_rule": {
+        "pid_rule": {
+          "triggers": 351,
+          "any_missing_gold_added": 216,
+          "all_missing_gold_added": 168
+        },
+        "pool_index_rule": {
+          "triggers": 351,
+          "any_missing_gold_added": 216,
+          "all_missing_gold_added": 168
+        }
+      },
+      "reproduction": {
+        "triggers": {
+          "published": 351,
+          "recomputed_pid_rule": 351,
+          "equal": true
+        },
+        "any_missing_gold_added": {
+          "published": 216,
+          "recomputed_pid_rule": 216,
+          "equal": true
+        },
+        "all_missing_gold_added": {
+          "published": 168,
+          "recomputed_pid_rule": 168,
+          "equal": true
+        }
+      },
+      "inputs_sha256": {
+        "backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+        "repair.jsonl": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+        "scores/scores.json": "34386e8c4e0d5d72d053838c793735ca359828162adaac33d02ee81143894730"
+      }
+    },
+    "cohort103": {
+      "counts": {
+        "eligible": 371,
+        "triggers_with_any_exact_score_tie": 0,
+        "boundary_affecting_ties": 0,
+        "selected_set_changed": 0,
+        "any_recovery_changed": 0,
+        "all_recovery_changed": 0
+      },
+      "recovery_by_rule": {
+        "pid_rule": {
+          "triggers": 371,
+          "any_missing_gold_added": 242,
+          "all_missing_gold_added": 196
+        },
+        "pool_index_rule": {
+          "triggers": 371,
+          "any_missing_gold_added": 242,
+          "all_missing_gold_added": 196
+        }
+      },
+      "reproduction": {
+        "triggers": {
+          "published": 371,
+          "recomputed_pid_rule": 371,
+          "equal": true
+        },
+        "any_missing_gold_added": {
+          "published": 242,
+          "recomputed_pid_rule": 242,
+          "equal": true
+        },
+        "all_missing_gold_added": {
+          "published": 196,
+          "recomputed_pid_rule": 196,
+          "equal": true
+        }
+      },
+      "inputs_sha256": {
+        "backbone.jsonl": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+        "repair.jsonl": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+        "scores/scores.json": "1c68d099127893db9c51a4d1dcef6ff714e2f5d382ce0d3b5cb28fa729ad8ebe"
+      }
+    }
+  },
+  "conclusion": "No diagnostic-eligible trigger changes its selected set under the numeric pool-index rule; the documented rule difference has no numerical effect."
+}

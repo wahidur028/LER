@@ -1,0 +1,416 @@
+{
+  "definition": "Analysis of the pre-registered conditional top-8 control (review_closure_v1/PROTOCOL_conditional_top8.md).\nCPU only; reads the one supplementary execution review_closure_v1/conditional_top8 and the cohort-1 backbone.\n\nArms: A = LER_k2, B = Q_NOLINK (append 2, question-only order), C = Q_TOP8_CONDITIONAL (append the next 4 in\nquestion-only order, 8 passages). Each policy = cohort-1 backbone answers with the trigger answers replaced by the arm.\nPrimary: A minus C, end-to-end macro F1 (project scorer), all 1,500 keys (non-triggers contribute 0), paired stratified\nbootstrap (20,000, seed 20261002). Secondary: A minus B end to end; A minus C and A minus B on trigger macro F1;\nper-dataset differences; EM; abstentions; exact/partial/zero; official-scorer sensitivity. Resources reported\nseparately: repair-only and full-policy tokens, generation calls, cross-encoder pairs, summed request latency.\nIntent-to-run: all 473 triggers; incomplete coverage is reported, never dropped silently.\n\n    python tkde_validation/review_closure_v1/analyze_conditional_top8.py\n",
+  "protocol": "review_closure_v1/PROTOCOL_conditional_top8.md",
+  "protocol_sha256": "339d260bfc19c539d2f57357083744f9185fb5f3265606cce68f85d31dfff83f",
+  "status": "PASS",
+  "problems": [],
+  "run_manifest_fingerprint": "2e2a3778a0c53f43d12f0fb068c6f834f68f159f38f2da37c513f502c56ce88f",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "coverage": {
+    "intended_triggers": 473,
+    "completed": 473,
+    "missing": []
+  },
+  "request_health": {
+    "requests": 2362,
+    "errors": 0,
+    "done_reasons": {
+      "stop": 2362
+    },
+    "overflow_risk": 0,
+    "max_prompt_tokens": 2289,
+    "by_arm": {
+      "LER_k2": 769,
+      "Q_NOLINK": 824,
+      "Q_TOP8_CONDITIONAL": 769
+    }
+  },
+  "end_to_end": {
+    "A": {
+      "project": {
+        "macro_f1": 0.6248749475522724,
+        "macro_em": 0.5193333333333333,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7475431292721623,
+          "2wiki": 0.6772940157881335,
+          "musique": 0.4497876975965212
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.598,
+          "2wiki": 0.59,
+          "musique": 0.37
+        }
+      },
+      "official": {
+        "macro_f1": 0.6202895609889445,
+        "macro_em": 0.5193333333333333,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7427074843615171,
+          "2wiki": 0.673463646157764,
+          "musique": 0.4446975524475525
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.598,
+          "2wiki": 0.59,
+          "musique": 0.37
+        }
+      },
+      "abstentions": 270,
+      "per_dataset_abstentions": {
+        "hotpotqa": 22,
+        "2wiki": 72,
+        "musique": 176
+      },
+      "exact_answers": 779
+    },
+    "B": {
+      "project": {
+        "macro_f1": 0.5795687204460451,
+        "macro_em": 0.48,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7269533856824185,
+          "2wiki": 0.6005797300738477,
+          "musique": 0.41117304558186907
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.586,
+          "2wiki": 0.516,
+          "musique": 0.338
+        }
+      },
+      "official": {
+        "macro_f1": 0.5749877072870907,
+        "macro_em": 0.48,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7220165752706079,
+          "2wiki": 0.5968636461577639,
+          "musique": 0.4060829004329004
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.586,
+          "2wiki": 0.516,
+          "musique": 0.338
+        }
+      },
+      "abstentions": 345,
+      "per_dataset_abstentions": {
+        "hotpotqa": 33,
+        "2wiki": 109,
+        "musique": 203
+      },
+      "exact_answers": 720
+    },
+    "C": {
+      "project": {
+        "macro_f1": 0.6103464982238229,
+        "macro_em": 0.5086666666666666,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7442867190157519,
+          "2wiki": 0.6560797300738477,
+          "musique": 0.4306730455818691
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.598,
+          "2wiki": 0.57,
+          "musique": 0.358
+        }
+      },
+      "official": {
+        "macro_f1": 0.6057670723664558,
+        "macro_em": 0.5086666666666666,
+        "per_dataset_f1": {
+          "hotpotqa": 0.7392832419372748,
+          "2wiki": 0.6523636461577638,
+          "musique": 0.425654329004329
+        },
+        "per_dataset_em": {
+          "hotpotqa": 0.598,
+          "2wiki": 0.57,
+          "musique": 0.358
+        }
+      },
+      "abstentions": 289,
+      "per_dataset_abstentions": {
+        "hotpotqa": 24,
+        "2wiki": 79,
+        "musique": 186
+      },
+      "exact_answers": 763
+    }
+  },
+  "trigger_level": {
+    "A": {
+      "trigger_macro_f1": 0.41840934458030477,
+      "trigger_per_dataset_f1": {
+        "hotpotqa": 0.5000070057447107,
+        "2wiki": 0.5555813234384663,
+        "musique": 0.19963970455773733
+      },
+      "trigger_macro_em": 0.34250585480093676,
+      "outcomes": {
+        "exact": 153,
+        "abstained": 270,
+        "partial": 31,
+        "zero": 19
+      }
+    },
+    "B": {
+      "trigger_macro_f1": 0.25967164395150344,
+      "trigger_per_dataset_f1": {
+        "hotpotqa": 0.33123861566484525,
+        "2wiki": 0.32726499690785404,
+        "musique": 0.12051131928181108
+      },
+      "trigger_macro_em": 0.21444834764506895,
+      "outcomes": {
+        "exact": 94,
+        "abstained": 345,
+        "partial": 16,
+        "zero": 18
+      }
+    },
+    "C": {
+      "trigger_macro_f1": 0.3754096741362549,
+      "trigger_per_dataset_f1": {
+        "hotpotqa": 0.4733151183970856,
+        "2wiki": 0.49244356833642544,
+        "musique": 0.1604703356752537
+      },
+      "trigger_macro_em": 0.3144678636481915,
+      "outcomes": {
+        "zero": 26,
+        "abstained": 289,
+        "exact": 137,
+        "partial": 21
+      }
+    }
+  },
+  "contrasts": {
+    "PRIMARY A_minus_C_e2e_macro_f1_project": {
+      "delta": 0.014528449328449329,
+      "ci95": [
+        0.004187301587301588,
+        0.025046153846153846
+      ],
+      "n": 1500
+    },
+    "A_minus_B_e2e_macro_f1_project": {
+      "delta": 0.045306227106227115,
+      "ci95": [
+        0.03382393162393163,
+        0.05718046398046398
+      ],
+      "n": 1500
+    },
+    "A_minus_C_e2e_macro_f1_official": {
+      "delta": 0.014522488622488621,
+      "ci95": [
+        0.004203607503607503,
+        0.02505115995115995
+      ],
+      "n": 1500
+    },
+    "A_minus_B_e2e_macro_f1_official": {
+      "delta": 0.045301853701853696,
+      "ci95": [
+        0.03383833943833944,
+        0.057170229770229765
+      ],
+      "n": 1500
+    },
+    "A_minus_C_e2e_macro_em_project": {
+      "delta": 0.010666666666666666,
+      "ci95": [
+        0.0006666666666666666,
+        0.02066666666666667
+      ],
+      "n": 1500
+    },
+    "A_minus_C_trigger_macro_f1": {
+      "delta": 0.04299967044404984,
+      "ci95": [
+        0.002624902419984388,
+        0.083246297678382
+      ],
+      "n": 473
+    },
+    "A_minus_B_trigger_macro_f1": {
+      "delta": 0.15873770062880133,
+      "ci95": [
+        0.11715932064292721,
+        0.201719159710963
+      ],
+      "n": 473
+    },
+    "C_minus_B_trigger_macro_f1": {
+      "delta": 0.1157380301847515,
+      "ci95": [
+        0.07248568826437679,
+        0.15962626854020298
+      ],
+      "n": 473
+    }
+  },
+  "per_dataset": {
+    "hotpotqa": {
+      "A_minus_C_e2e": {
+        "delta": 0.0032564102564102554,
+        "ci95": [
+          -0.008410256410256412,
+          0.01533333333333333
+        ],
+        "n": 500
+      },
+      "A_minus_B_e2e": {
+        "delta": 0.02058974358974359,
+        "ci95": [
+          0.008333333333333331,
+          0.034256410256410255
+        ],
+        "n": 500
+      },
+      "triggers": 61
+    },
+    "2wiki": {
+      "A_minus_C_e2e": {
+        "delta": 0.021214285714285717,
+        "ci95": [
+          0.0022142857142857155,
+          0.04042857142857143
+        ],
+        "n": 500
+      },
+      "A_minus_B_e2e": {
+        "delta": 0.07671428571428572,
+        "ci95": [
+          0.052714285714285714,
+          0.102
+        ],
+        "n": 500
+      },
+      "triggers": 168
+    },
+    "musique": {
+      "A_minus_C_e2e": {
+        "delta": 0.019114652014652015,
+        "ci95": [
+          -0.0028476190476190476,
+          0.041157875457875456
+        ],
+        "n": 500
+      },
+      "A_minus_B_e2e": {
+        "delta": 0.038614652014652015,
+        "ci95": [
+          0.016809523809523805,
+          0.0613912087912088
+        ],
+        "n": 500
+      },
+      "triggers": 244
+    }
+  },
+  "costs": {
+    "backbone": {
+      "prompt_tokens": 1515010,
+      "completion_tokens": 1067639,
+      "generation_calls": 1986,
+      "ce_pairs": 19968,
+      "retrieval_calls": 0,
+      "summed_request_latency_s": 10206.684807432815,
+      "total_tokens": 2582649
+    },
+    "A": {
+      "repair_only": {
+        "prompt_tokens": 774614,
+        "completion_tokens": 546134,
+        "generation_calls": 769,
+        "ce_pairs": 5276,
+        "retrieval_calls": 0,
+        "summed_request_latency_s": 4578.307082422078,
+        "total_tokens": 1320748
+      },
+      "repair_only_per_trigger": {
+        "prompt_tokens": 1637.661733615222,
+        "completion_tokens": 1154.6173361522199,
+        "generation_calls": 1.6257928118393234,
+        "ce_pairs": 11.154334038054968,
+        "retrieval_calls": 0.0,
+        "summed_request_latency_s": 9.679296157340545,
+        "total_tokens": 2792.279069767442
+      },
+      "full_policy": {
+        "prompt_tokens": 2289624,
+        "ce_pairs": 25244,
+        "completion_tokens": 1613773,
+        "summed_request_latency_s": 14784.991889854893,
+        "generation_calls": 2755,
+        "total_tokens": 3903397,
+        "retrieval_calls": 0
+      }
+    },
+    "B": {
+      "repair_only": {
+        "prompt_tokens": 853840,
+        "completion_tokens": 586836,
+        "generation_calls": 824,
+        "ce_pairs": 0,
+        "retrieval_calls": 0,
+        "summed_request_latency_s": 4924.655524559319,
+        "total_tokens": 1440676
+      },
+      "repair_only_per_trigger": {
+        "prompt_tokens": 1805.1585623678648,
+        "completion_tokens": 1240.6680761099365,
+        "generation_calls": 1.7420718816067653,
+        "ce_pairs": 0.0,
+        "retrieval_calls": 0.0,
+        "summed_request_latency_s": 10.411533878560927,
+        "total_tokens": 3045.826638477801
+      },
+      "full_policy": {
+        "prompt_tokens": 2368850,
+        "ce_pairs": 19968,
+        "completion_tokens": 1654475,
+        "summed_request_latency_s": 15131.340331992134,
+        "generation_calls": 2810,
+        "total_tokens": 4023325,
+        "retrieval_calls": 0
+      }
+    },
+    "C": {
+      "repair_only": {
+        "prompt_tokens": 986899,
+        "completion_tokens": 570693,
+        "generation_calls": 769,
+        "ce_pairs": 0,
+        "retrieval_calls": 0,
+        "summed_request_latency_s": 4834.066779768094,
+        "total_tokens": 1557592
+      },
+      "repair_only_per_trigger": {
+        "prompt_tokens": 2086.4672304439746,
+        "completion_tokens": 1206.53911205074,
+        "generation_calls": 1.6257928118393234,
+        "ce_pairs": 0.0,
+        "retrieval_calls": 0.0,
+        "summed_request_latency_s": 10.220014333547768,
+        "total_tokens": 3293.0063424947148
+      },
+      "full_policy": {
+        "prompt_tokens": 2501909,
+        "ce_pairs": 19968,
+        "completion_tokens": 1638332,
+        "summed_request_latency_s": 15040.75158720091,
+        "generation_calls": 2755,
+        "total_tokens": 4140241,
+        "retrieval_calls": 0
+      }
+    }
+  },
+  "reporting_rules": [
+    "An interval including zero establishes no difference (not a tie).",
+    "A positive accuracy difference at greater token cost is a trade-off, not dominance.",
+    "Supplementary execution on exposed cohort-1 triggers; not a new held-out test."
+  ]
+}

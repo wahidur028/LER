@@ -1,0 +1,29 @@
+EXPLORATORY AGGREGATE REANALYSIS — NO NEW MODEL INFERENCE
+
+The four-arm aggregate decomposition is algebraically determined by the published
+project-F1 end-to-end means, the common backbone means, and the dataset-specific
+trigger counts: F1_trigger = (F1_end_to_end - F1_backbone) * N / n_trigger.
+The scorer gives abstentions zero F1 and retains backbone answers for nontriggers.
+The equal-dataset mean of the recovered trigger means matches every recorded arm
+macro F1 within 1e-12. This checks arithmetic consistency, not the raw predictions.
+
+Suggested manuscript prose:
+The exploratory dataset decomposition in Table~\ref{tab:fourarm-by-dataset}
+shows that the combined rule improves on question-only ranking in all three
+dataset point estimates, but its component increments differ. Adding conditioning
+to link-prioritized ranking changes trigger F1 by +0.0931 on HotpotQA, -0.0060 on
+2Wiki, and +0.0334 on MuSiQue; adding the link prior to conditioned ranking changes
+it by +0.0186, +0.1063, and +0.0584, respectively. Thus, the positive macro contrast
+does not establish a uniform benefit from conditioning. These estimates are
+reconstructed from existing aggregate scores and do not support dataset-specific
+significance or transfer claims.
+
+Comparator distinction:
+Q_LINK orders linked candidates first and then uses the cached question-only CE
+order. LINK_ONLY instead breaks ordering by original pool order and uses no CE.
+They are different comparators and must not share a label. The separate LINK_ONLY
+trigger F1 estimates are available in the JSON/CSV, but are not part of the 2x2 table.
+
+No confidence intervals were reconstructed: aggregate means do not supply paired
+per-question information. Previously recorded macro confidence intervals remain
+separate evidence; this analysis neither replaces nor extends them.
