@@ -1,0 +1,311 @@
+{
+  "schema": "ler.question_type_map.v1",
+  "generated_utc": "2026-10-21T00:28:22+00:00",
+  "script": {
+    "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/review_closure_v1/export_question_types.py",
+    "sha256": "8f76daf4a1d1c07aa3e998beb8b45d1767cc6f71d3b78d0a2c6aafc8bf7dcd38",
+    "python": "3.13.9",
+    "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35"
+  },
+  "scope": "2WikiMultihopQA questions of the four-policy comparison, cohorts 101/102/103, 500 each",
+  "columns": {
+    "cohort": "cohort seed as in policy_scores.csv (101, 102, 103)",
+    "dataset": "2wiki",
+    "example_id": "benchmark _id, as policy_scores.csv example_id",
+    "question_type": "benchmark `type` field, verbatim"
+  },
+  "label_source": "the `type` field of the frozen cohort files, cross-checked by exact _id against the original benchmark split; no label is inferred from question wording or assigned by a model",
+  "normalization": {
+    "rule": "identity (no relabelling)",
+    "raw_values_seen_in_frozen_files": [
+      "bridge_comparison",
+      "comparison",
+      "compositional",
+      "inference"
+    ],
+    "raw_values_seen_in_source": [
+      "bridge_comparison",
+      "comparison",
+      "compositional",
+      "inference"
+    ],
+    "note": "The benchmark already writes bridge_comparison with an underscore; no hyphenated form occurs, so no mapping was needed."
+  },
+  "sources": {
+    "cohort_manifest": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/cohort_manifest.json",
+      "sha256": "f25901a08edcfde0b26d19af6a509091f3e9aa5f577a1ca718ff34baf9cd32af"
+    },
+    "run_manifest_cohort101": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101/run_manifest.json",
+      "sha256": "768bdeddd8059892a0b2367489320baf7f4977774ebf662446e1ab7c493affdb"
+    },
+    "frozen_2wiki_cohort101": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+      "relative_path": "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+      "sha256": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+      "rows": 500,
+      "resolved_from": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101/run_manifest.json: config.dataset_file"
+    },
+    "run_manifest_cohort102": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort102/run_manifest.json",
+      "sha256": "8d4f9f12c2de28f6580dfc16bb39043f88b39a202194b97afe0d74005550b2c3"
+    },
+    "frozen_2wiki_cohort102": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+      "relative_path": "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+      "sha256": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+      "rows": 500,
+      "resolved_from": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort102/run_manifest.json: config.dataset_file"
+    },
+    "run_manifest_cohort103": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort103/run_manifest.json",
+      "sha256": "e2d70b532f6ed830166ce764b3c34929f4c0b7035504718fc46d8c40eaa94934"
+    },
+    "frozen_2wiki_cohort103": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+      "relative_path": "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+      "sha256": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+      "rows": 500,
+      "resolved_from": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort103/run_manifest.json: config.dataset_file"
+    },
+    "original_benchmark": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/data/benchmarks/full_validation/2wiki_validation.jsonl",
+      "sha256": "7234ba683f479270a44704f3853dbf185edc1806e5ab6836cf0e6c0b873c855a",
+      "rows": 12576,
+      "duplicate_ids": 0,
+      "type_counts": {
+        "compositional": 5236,
+        "comparison": 3040,
+        "inference": 1549,
+        "bridge_comparison": 2751
+      },
+      "drawn_by": "RECOVER_ANCHORED_CASCADE_V1/build_test_cohort.py",
+      "downloaded_by": "download_hf_benchmarks.py (default dataset id xanhho/2WikiMultihopQA, split validation)"
+    },
+    "cohort_builder": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/build_test_cohort.py",
+      "sha256": "b737b298ae1303dc967f8023e479eb577220e1ebc121a158e0e9f7eb2d0eaa35"
+    },
+    "downloader": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/download_hf_benchmarks.py",
+      "sha256": "f5ada96e543a91c70740ddfe69a00df96c0013d5a5395a079159870d8c08344b"
+    },
+    "policy_scores": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/policy_scores.csv",
+      "sha256": "d32654c91b17c6957791c71167c7a4fa3101d882adeda0147462397a788ed2d8",
+      "rows_2wiki": 6000
+    },
+    "prior_question_type_report": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV6/post_queue/question_types.json",
+      "sha256": "cbc2d05cea2b8848c75f53d172664b2bdcd4683a42658893157cdd6dbd200038",
+      "produced_by": "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/post_queue_analysis.py",
+      "scope": "AV2/AV3 cohorts 101-103, same frozen cohort files, type field read per row"
+    },
+    "prior_question_type_script": {
+      "path": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/post_queue_analysis.py",
+      "sha256": "cf7bfdde454edad2d33a2969054630fc572743de43a3cecc2191e88153f6f1f6"
+    }
+  },
+  "counts": {
+    "by_cohort": {
+      "101": {
+        "comparison": 118,
+        "bridge_comparison": 105,
+        "compositional": 219,
+        "inference": 58
+      },
+      "102": {
+        "comparison": 119,
+        "bridge_comparison": 106,
+        "compositional": 218,
+        "inference": 57
+      },
+      "103": {
+        "comparison": 136,
+        "bridge_comparison": 118,
+        "compositional": 183,
+        "inference": 63
+      }
+    },
+    "overall": {
+      "comparison": 373,
+      "bridge_comparison": 329,
+      "compositional": 620,
+      "inference": 178
+    },
+    "prior_report_overall": {
+      "comparison": 373,
+      "bridge_comparison": 329,
+      "compositional": 620,
+      "inference": 178
+    },
+    "prior_report_agrees": true
+  },
+  "validation": {
+    "all_pass": true,
+    "checks": {
+      "cohort101: one 2wiki dataset_file in run manifest": {
+        "pass": true,
+        "detail": [
+          "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl"
+        ]
+      },
+      "cohort101: frozen file sha256 = run manifest inputs.2wiki": {
+        "pass": true,
+        "detail": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413"
+      },
+      "cohort101: frozen file sha256 = cohort manifest": {
+        "pass": true
+      },
+      "cohort101: 500 rows": {
+        "pass": true,
+        "detail": 500
+      },
+      "cohort101: unique _id": {
+        "pass": true
+      },
+      "cohort101: every row has a non-empty type": {
+        "pass": true
+      },
+      "cohort102: one 2wiki dataset_file in run manifest": {
+        "pass": true,
+        "detail": [
+          "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl"
+        ]
+      },
+      "cohort102: frozen file sha256 = run manifest inputs.2wiki": {
+        "pass": true,
+        "detail": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96"
+      },
+      "cohort102: frozen file sha256 = cohort manifest": {
+        "pass": true
+      },
+      "cohort102: 500 rows": {
+        "pass": true,
+        "detail": 500
+      },
+      "cohort102: unique _id": {
+        "pass": true
+      },
+      "cohort102: every row has a non-empty type": {
+        "pass": true
+      },
+      "cohort103: one 2wiki dataset_file in run manifest": {
+        "pass": true,
+        "detail": [
+          "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl"
+        ]
+      },
+      "cohort103: frozen file sha256 = run manifest inputs.2wiki": {
+        "pass": true,
+        "detail": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105"
+      },
+      "cohort103: frozen file sha256 = cohort manifest": {
+        "pass": true
+      },
+      "cohort103: 500 rows": {
+        "pass": true,
+        "detail": 500
+      },
+      "cohort103: unique _id": {
+        "pass": true
+      },
+      "cohort103: every row has a non-empty type": {
+        "pass": true
+      },
+      "map: 1,500 rows, unique (cohort, example_id)": {
+        "pass": true,
+        "detail": 1500
+      },
+      "map: example_id unique across cohorts (cohorts disjoint)": {
+        "pass": true
+      },
+      "benchmark: source _id unique": {
+        "pass": true,
+        "detail": 0
+      },
+      "benchmark: every frozen _id found in the source": {
+        "pass": true,
+        "detail": []
+      },
+      "benchmark: frozen type == source type (verbatim)": {
+        "pass": true,
+        "detail": []
+      },
+      "benchmark: frozen question == source question (join sanity)": {
+        "pass": true,
+        "detail": []
+      },
+      "labels: subset of the four official 2Wiki types": {
+        "pass": true,
+        "detail": [
+          "bridge_comparison",
+          "comparison",
+          "compositional",
+          "inference"
+        ]
+      },
+      "labels: no hyphenated form present": {
+        "pass": true
+      },
+      "scores: exactly 1,500 unique 2Wiki keys": {
+        "pass": true,
+        "detail": 1500
+      },
+      "scores: exactly 500 2Wiki keys per cohort": {
+        "pass": true,
+        "detail": {
+          "101": 500,
+          "102": 500,
+          "103": 500
+        }
+      },
+      "scores: no duplicate key within a policy": {
+        "pass": true
+      },
+      "scores: every policy covers all 1,500 keys": {
+        "pass": true,
+        "detail": {
+          "LER": 1500,
+          "Append two": 1500,
+          "Append four": 1500,
+          "Title only": 1500
+        }
+      },
+      "join: every evaluated 2Wiki key matches exactly one map row": {
+        "pass": true,
+        "detail": 0
+      },
+      "join: every map row is an evaluated key": {
+        "pass": true,
+        "detail": 0
+      },
+      "join: no missing labels": {
+        "pass": true
+      },
+      "prior report: bridge_comparison = 329": {
+        "pass": true,
+        "detail": 329
+      },
+      "prior report: all four type counts agree": {
+        "pass": true,
+        "detail": {
+          "prior": {
+            "comparison": 373,
+            "bridge_comparison": 329,
+            "compositional": 620,
+            "inference": 178
+          },
+          "now": {
+            "comparison": 373,
+            "bridge_comparison": 329,
+            "compositional": 620,
+            "inference": 178
+          }
+        }
+      }
+    }
+  },
+  "not_done": "no inference, no cohort regeneration, no existing result modified"
+}

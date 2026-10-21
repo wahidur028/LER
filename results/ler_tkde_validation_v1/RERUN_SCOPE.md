@@ -243,3 +243,10 @@ dropped because of its outcome.
   unchanged. Driver `review_closure_v1/run_four_policy.sh`; analysis `review_closure_v1/analyze_four_policy.py`.
   Complete 2026-10-19 22:36 UTC: 9,603 scored generations, 0 errors, validation PASS
   (`review_closure_v1/four_policy/analysis/`). No existing result changes.
+- **Question-type sensitivity (2026-10-21; exploratory, specified after the primary evaluation).** A CPU-only
+  reanalysis of the saved four-policy scores that excludes the 329 2Wiki bridge_comparison questions. Labels are
+  the benchmark `type` field, exported by `review_closure_v1/export_question_types.py` to
+  `review_closure_v1/question_types/`. The analysis script was supplied with the request
+  (`review_closure_v1/analyze_question_type_exclusion.py`) and reproduced on the server, validation PASS
+  (`review_closure_v1/question_type_exclusion/REPRODUCTION.md`). No model call and no rescoring; the full-sample
+  results stay primary. Complete.

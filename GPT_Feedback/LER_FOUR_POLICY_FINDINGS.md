@@ -118,3 +118,13 @@ Files: `policy_scores.csv` (18,000 rows), `repair_outputs.jsonl` (5,848), `reque
 `resources.csv`, `memory_profile.csv`, `table_accuracy.tex`, `table_accuracy_panel.tex`, `table_resources.tex`,
 `validation.json`. Raw prompts/responses stay on the server: `four_policy/cohort10{1,2,3}/{repair,requests}.jsonl`
 (hashes in `raw_record_hashes.json`).
+
+## Addendum, 21 October 2026: question-type sensitivity (exploratory)
+Specified after the primary evaluation; CPU only; nothing above changes. Excluding the 329 2WikiMultihopQA
+bridge_comparison questions (4,171 remain; the nine strata keep equal weight), LER − Append two is +0.0222
+[+0.0159, +0.0286], LER − Append four +0.0037 [−0.0018, +0.0093] and LER − Title only +0.0118 [+0.0069, +0.0167].
+The gains over Append two and Title only survive, including the three-contrast adjustment. The advantage over
+Append four becomes uncertain, which does not establish equivalence. The excluded questions carry 56.8% / 70.6% /
+26.7% of the original matched F1 gains; these are matched-selection gains, not the repair-policy gain over the RAG
+baseline. Title guidance remains active, the remaining benchmarks are still Wikipedia-derived, and the intervals
+do not measure execution variation. Details: `../../question_type_exclusion/REPRODUCTION.md`.

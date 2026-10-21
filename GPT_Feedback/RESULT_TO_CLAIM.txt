@@ -113,3 +113,20 @@ UNRESOLVED = the evidence is not available.
     Edit: label the headline "exploratory on cohort 1, confirmed on cohorts 2 and 3"; report absolute gains with
     intervals (relative 7.8% / 8.5% / 9.0% only as a triple); conditioned scoring described as a measured gain
     over Title only at cross-encoder cost, not as necessary. Whole-pool re-reading remains more accurate.
+
+11. Question-type sensitivity of the four-policy matched-selection contrasts (exploratory, specified after the
+    primary evaluation; CPU only; 21 October 2026) — COMPLETE (reproduced); claim NARROWED.
+    The 329 2WikiMultihopQA bridge_comparison questions (105 / 106 / 118 by cohort; benchmark type field) are
+    excluded; 4,171 remain; the nine cohort × dataset strata keep equal weight. End-to-end dataset-macro F1:
+    - LER − Append two +0.0222 [+0.0159, +0.0286] (98.33% [+0.0145, +0.0300]); full sample +0.0454.
+    - LER − Append four +0.0037 [−0.0018, +0.0093] (98.33% [−0.0031, +0.0106]); full sample +0.0088.
+    - LER − Title only +0.0118 [+0.0069, +0.0167] (98.33% [+0.0059, +0.0178]); full sample +0.0158.
+    - The excluded questions carry 56.8% / 70.6% / 26.7% of the original matched F1 gains over Append two /
+      Append four / Title only.
+    [question_type_exclusion/REPRODUCTION.md, question_type_exclusion/results/, question_types/]
+    Edit: the gains over Append two and Title only survive the exclusion, including the three-contrast adjustment;
+    the advantage over Append four becomes uncertain, which does not establish equivalence. The percentages
+    concern matched-selection gains, not the complete repair-policy gain over the RAG baseline. Report it as an
+    exploratory sensitivity analysis beside the primary full-sample results, which stay primary. Title guidance
+    remains active and the remaining benchmarks are still Wikipedia-derived. Bootstrap intervals do not measure
+    execution variation.

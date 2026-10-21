@@ -1,0 +1,51 @@
+{
+  "arms": [
+    "LER_k2",
+    "Q_NOLINK",
+    "Q_TOP8_CONDITIONAL",
+    "LINK_ONLY"
+  ],
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/cascade_runner.py": "c426326f03b9d5b923c41aa472d01bc5ed12c1940face5c0d90e161ddf458d08",
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/arms_v2_runner.py": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "allow_gold_diagnostic": false,
+    "arms": "LER_k2,Q_NOLINK,Q_TOP8_CONDITIONAL,LINK_ONLY",
+    "backbone_run": "reports/ler_tkde_validation_v1/AV2_AV3/cohort103",
+    "clip": 1800,
+    "dataset_file": [
+      "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+      "2wiki=reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+      "musique=reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl"
+    ],
+    "device": "cuda",
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "limit_triggers": 0,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "repair_ce_batch": 16,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "seed": 42,
+    "snippet_chars": 220
+  },
+  "fingerprint": "8e35b2455be606395f3d9404de7409db9cd557e9f6b69139a95acabbab8926cb",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+    "backbone": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+    "hotpotqa": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+    "musique": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.arms_v2_manifest.v1",
+  "started": "2026-10-19T16:54:02+0000"
+}

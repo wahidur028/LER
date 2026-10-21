@@ -1,0 +1,84 @@
+LER QUESTION-TYPE EXCLUSION ANALYSIS — 21 OCTOBER 2026
+
+Decision
+LER's aggregate F1 advantages over Append two and Title only remain positive
+when the 329 2Wiki bridge_comparison questions are excluded. The smaller
+advantage over Append four is no longer statistically established.
+This is an exploratory post hoc robustness check, not a preregistered result.
+No new model calls were made and no manuscript or source result was changed.
+
+Main comparison: LER minus control, end-to-end dataset-macro F1
+Control        All 4,500 questions   After exclusion: gain [95% CI]
+Append two     +0.0454               +0.0222 [ +0.0159, +0.0286 ]
+Append four    +0.0088               +0.0037 [ -0.0018, +0.0093 ]
+Title only     +0.0158               +0.0118 [ +0.0069, +0.0167 ]
+
+After exclusion, the relative F1 gains are 3.78%, 0.61%, and 1.96%,
+respectively. An exploratory Bonferroni sensitivity covering these three
+aggregate F1 contrasts gives 98.3333% intervals of [0.0145, 0.0300],
+[-0.0031, 0.0106], and [0.0059, 0.0178]. The same two conclusions survive.
+These intervals do not adjust for every inspected subgroup or metric.
+A CI crossing zero establishes neither a difference nor equivalence.
+
+After exclusion: policy scores
+Policy        F1       EM
+Append two    0.5880   0.4825
+Append four   0.6065   0.4993
+Title only    0.5985   0.4900
+LER           0.6102   0.5010
+
+EM is secondary. Its LER-minus-control 95% intervals are:
+Append two: +0.0186 [0.0124, 0.0249]
+Append four: +0.0017 [-0.0037, 0.0071]
+Title only: +0.0110 [0.0063, 0.0159].
+
+Concentration of the original matched-selection gain
+The excluded questions constitute 329/4,500 = 7.31% of the full sample.
+They account for 56.77% of the original summed F1 advantage over Append two,
+70.58% over Append four, and 26.69% over Title only. These shares use the
+original sample weights. They are not computed by dividing the reduction
+in the reweighted exclusion estimate by the original estimate.
+This is concentration of the matched-selection contrasts, not the earlier
+estimate of concentration of the complete repair-policy gain over RAG.
+
+Validation and provenance
+All 1,500 evaluated 2Wiki question keys join exactly once to the supplied
+map, across all four policies. There are 329 bridge_comparison questions,
+with 105, 106, and 118 in cohorts 101, 102, and 103. All 34 local checks pass.
+The score-file hash, export-script hash, run-manifest hashes, and frozen
+input hashes match the supplied metadata. The original aggregate point
+estimates and 95% intervals for all three contrasts and three scoring
+metrics reproduce within 1e-12.
+The supplied map records 35 successful server-side checks, including exact
+ID, question, and label agreement with the original benchmark split.
+That original split is not present locally: our independent checks validate
+keys, hashes, and scores, rather than independently rereading that split.
+
+Estimand and uncertainty
+The retained sample has 4,171 questions. The 2Wiki strata contain 395, 394,
+and 382 questions; each other cohort-by-dataset stratum still contains 500.
+All nine strata retain equal weight (1/9). The statistic is therefore not
+the pooled mean across 4,171 questions. Exclusion changes the analyzed
+question population; it does not alter any model input or saved answer.
+Paired bootstrap: 20,000 resamples, seed 20261002, sampled within strata,
+with paired question indices shared across policies and metrics. The script
+uses the original campaign's sorted keys, random generator, and index
+quantile convention. Cohort and dataset intervals in the output use the
+shared nine-stratum draw stream; only the original aggregate intervals
+were reproduced exactly from the reference table.
+Intervals quantify question-sampling uncertainty conditional on saved
+outputs. They do not quantify variation between model executions.
+
+Limits and manuscript implications
+The selection result is not confined entirely to bridge_comparison
+questions, but much of its original magnitude is concentrated there.
+The exclusion does not disable title guidance, and all remaining datasets
+are still Wikipedia-derived. It does not establish title-independent or
+non-Wikipedia generalization. Within the remaining 2Wiki questions alone,
+the LER-versus-Title-only interval still crosses zero; do not claim uniform
+component benefits across datasets. Full per-cohort, per-dataset, official
+scoring sensitivity, and wins/losses are provided in the CSV files.
+Do not replace the primary full-sample results with this post hoc subset.
+Report it as a robustness analysis alongside the concentration limitation.
+The fair common-reader comparison against uniform Top-6/Top-8 remains a
+separate priority. This analysis does not resolve that comparison.

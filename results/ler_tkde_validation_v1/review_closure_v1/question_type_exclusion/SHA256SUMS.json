@@ -1,0 +1,18 @@
+{
+  "README.txt": "af13cce9d9e5c278d98fc102e18b676215159d0a8112ca9a8b84d8537ace4328",
+  "REPORT.txt": "583ebce655d4caf7ddfd67e564bc4b6b35b76db3167087029896f03fda2d59ae",
+  "analyze_exclusion.py": "5a92c563d81c51cb57e77fa37a467be24e8a351c7137ed2a1fabc317bab67cc1",
+  "inputs/LER_question_type_map.zip": "6ea9326d06863e508f3f082a4149ff0952bdf0c84103d035c19beaf63a7077ae",
+  "inputs/manifests/cohort101/run_manifest.json": "768bdeddd8059892a0b2367489320baf7f4977774ebf662446e1ab7c493affdb",
+  "inputs/manifests/cohort102/run_manifest.json": "8d4f9f12c2de28f6580dfc16bb39043f88b39a202194b97afe0d74005550b2c3",
+  "inputs/manifests/cohort103/run_manifest.json": "e2d70b532f6ed830166ce764b3c34929f4c0b7035504718fc46d8c40eaa94934",
+  "inputs/original_paired_contrasts.csv": "6c68b460bfda122598054cdac26e9dabdddd004da54a19efd904f7debc73e1e8",
+  "inputs/policy_scores.csv": "d32654c91b17c6957791c71167c7a4fa3101d882adeda0147462397a788ed2d8",
+  "results/gain_concentration.csv": "c2e408a303efe703e40dd867db4e47f29001014d01c8b60ba15fd4d5bde379c0",
+  "results/paired_contrasts.csv": "2fe4fe4aae704a93ff56166bf2d55b130841270bb05feba0bcb368ef6c30fad3",
+  "results/policy_scores_summary.csv": "72f4b1b505f03e47e633ea941898da902c1d166e3a2348f3033bc132d6c1968e",
+  "results/stratum_scores.csv": "21f47f29f7c66d8012255cfcc50b3638f15e76187c9d54d42a30c314a57aa7ae",
+  "results/type_counts.csv": "8d2b23e4ed0c80a8e8fe66c22aedf94974d0faf540accf02a9be9f844a1f7707",
+  "results/validation.json": "224e9aee6b4e1f4fad91702b169e20b52b20743983f01188bb20976f4b425c39",
+  "results/wins_losses.csv": "73c13313c8dc7d91c524225618016b56c2d1b39c0aa9c691583ee7ca590fffea"
+}
