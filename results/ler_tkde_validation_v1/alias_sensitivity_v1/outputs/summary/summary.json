@@ -1,0 +1,82 @@
+{
+ "contrasts_compared": 791,
+ "status_changes": 10,
+ "sign_changes": 5,
+ "changed_prediction_records": 2530,
+ "category_moves": {
+  "A->B partial->exact": 183,
+  "C->D partial->exact": 175,
+  "A->B partial->partial": 74,
+  "C->D partial->partial": 66,
+  "A->B zero->partial": 41,
+  "C->D zero->partial": 43,
+  "A->B zero->exact": 56,
+  "C->D zero->exact": 64
+ },
+ "e1_mean": [
+  {
+   "cohort": "mean",
+   "variant": "A",
+   "BACKBONE_f1": 0.5032980424341731,
+   "LER_f1": 0.6267536423897732,
+   "POOL_f1": 0.6406471542324468,
+   "BACKBONE_em": 0.41488888888888886,
+   "LER_em": 0.5251111111111111,
+   "POOL_em": 0.5375555555555556,
+   "gain_f1": 0.12345559995560007,
+   "relative_gain_f1": 0.24529322498159123,
+   "gain_em": 0.11022222222222222,
+   "relative_gain_em": 0.2656668452062132,
+   "whole_pool_gain_f1": 0.1373491117982737,
+   "LER_retention_of_whole_pool_gain_f1": 0.8988452734730517
+  },
+  {
+   "cohort": "mean",
+   "variant": "B",
+   "BACKBONE_f1": 0.5114289547317521,
+   "LER_f1": 0.635705420241551,
+   "POOL_f1": 0.649873679558972,
+   "BACKBONE_em": 0.4271111111111111,
+   "LER_em": 0.5384444444444445,
+   "POOL_em": 0.5513333333333333,
+   "gain_f1": 0.12427646550979887,
+   "relative_gain_f1": 0.24299849345640337,
+   "gain_em": 0.1113333333333334,
+   "relative_gain_em": 0.2606659729448493,
+   "whole_pool_gain_f1": 0.13844472482721992,
+   "LER_retention_of_whole_pool_gain_f1": 0.8976612555292147
+  },
+  {
+   "cohort": "mean",
+   "variant": "C",
+   "BACKBONE_f1": 0.4994973445656542,
+   "LER_f1": 0.6219187552537317,
+   "POOL_f1": 0.6356081797858665,
+   "BACKBONE_em": 0.41444444444444445,
+   "LER_em": 0.5246666666666667,
+   "POOL_em": 0.5371111111111111,
+   "gain_f1": 0.12242141068807755,
+   "relative_gain_f1": 0.24508921222500396,
+   "gain_em": 0.11022222222222228,
+   "relative_gain_em": 0.265951742627346,
+   "whole_pool_gain_f1": 0.13611083522021228,
+   "LER_retention_of_whole_pool_gain_f1": 0.8994244322284354
+  },
+  {
+   "cohort": "mean",
+   "variant": "D",
+   "BACKBONE_f1": 0.5078370686034175,
+   "LER_f1": 0.6310952178615669,
+   "POOL_f1": 0.6451142720233313,
+   "BACKBONE_em": 0.4266666666666667,
+   "LER_em": 0.538,
+   "POOL_em": 0.5508888888888889,
+   "gain_f1": 0.12325814925814937,
+   "relative_gain_f1": 0.2427119973678107,
+   "gain_em": 0.11133333333333334,
+   "relative_gain_em": 0.2609375,
+   "whole_pool_gain_f1": 0.13727720341991378,
+   "LER_retention_of_whole_pool_gain_f1": 0.8978777698516929
+  }
+ ]
+}

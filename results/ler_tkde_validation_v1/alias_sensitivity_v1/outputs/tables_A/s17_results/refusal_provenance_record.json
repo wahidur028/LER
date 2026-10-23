@@ -1,0 +1,81 @@
+{
+  "definition": "Review closure, section 3 (refusal provenance): replay the frozen backbone AnswerAgent on the recorded model\nresponses of the main evaluation (AV2_AV3 cohorts 101-103) and classify where each final NOT_FOUND came from.\n\nExact replay: the code files hashed in each cohort's run_manifest.json are checked first (answer_agent.py,\nsupport_unit_extractor.py, v2_common.py, ler_v2_runner.py). Inputs are rebuilt as ler_v2_runner built them: the\nquestion, the backbone support-unit extractor (PipelineConfig as in the runner), and E0's original EvidenceItems from\nclosed_pool_passages. OllamaClient.generate is replaced by a stub that serves only the recorded responses of that\nquestion, in order, and fails on any prompt/system hash mismatch, an extra call, or an unconsumed record; no network\ncall is possible. _clean_answer, _canonicalize_answer_for_em and _resolve_candidate_answer are instrumented.\nA question is classified only if its replayed final answer equals the recorded answer.\n\nCategories for a final NOT_FOUND (definitions fixed here):\n  explicit_sentinel        every model call's reply (first non-empty line, list/answer prefixes and quotes stripped)\n                           is exactly NOT_FOUND\n  lexical_abstention       every call's reply is mapped to NOT_FOUND by _clean_answer's abstention patterns, and at\n                           least one is not the exact sentinel (e.g. \"not found\", \"the evidence does not ...\")\n  postprocessing_rejection every call's reply is a non-abstention string, yet the final answer is NOT_FOUND (e.g. the\n                           yes/no guardrail rejected a non-yes/no reply, or canonicalization emptied it)\n  mixed                    some calls abstained and some were rejected after cleaning\n  no_call                  NOT_FOUND without any model call\n  unreplayable             the replay did not reproduce the recorded answer or request sequence\nThe published operational detector (score_v2: substring \"not_found\" in the last raw reply) is compared alongside.\n\n    python tkde_validation/review_closure_v1/refusal_provenance.py\n",
+  "status": "PASS",
+  "problems": [],
+  "cohorts": {
+    "cohort101": {
+      "code_hashes_match_manifest": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": true,
+        "cessa_phase1/agents/answer_agent.py": true,
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": true,
+        "cessa_phase1/retrieval/support_unit_extractor.py": true
+      },
+      "replay_all_questions": {
+        "exact": 1500
+      },
+      "trigger_categories": {
+        "explicit_sentinel": 472,
+        "mixed": 1
+      },
+      "published_detector_vs_category": {
+        "raw_refusal -> explicit_sentinel": 472,
+        "raw_refusal -> mixed": 1
+      },
+      "published_trigger_provenance": {
+        "raw_refusal": 473
+      }
+    },
+    "cohort102": {
+      "code_hashes_match_manifest": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": true,
+        "cessa_phase1/agents/answer_agent.py": true,
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": true,
+        "cessa_phase1/retrieval/support_unit_extractor.py": true
+      },
+      "replay_all_questions": {
+        "exact": 1500
+      },
+      "trigger_categories": {
+        "explicit_sentinel": 495,
+        "mixed": 1
+      },
+      "published_detector_vs_category": {
+        "raw_refusal -> explicit_sentinel": 495,
+        "raw_refusal -> mixed": 1
+      },
+      "published_trigger_provenance": {
+        "raw_refusal": 496
+      }
+    },
+    "cohort103": {
+      "code_hashes_match_manifest": {
+        "RECOVER_ANCHORED_CASCADE_V1/reader.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/ler_v2_runner.py": true,
+        "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": true,
+        "cessa_phase1/agents/answer_agent.py": true,
+        "cessa_phase1/evaluation/direct_and_rerank_baselines.py": true,
+        "cessa_phase1/retrieval/support_unit_extractor.py": true
+      },
+      "replay_all_questions": {
+        "exact": 1500
+      },
+      "trigger_categories": {
+        "explicit_sentinel": 493
+      },
+      "published_detector_vs_category": {
+        "raw_refusal -> explicit_sentinel": 493
+      },
+      "published_trigger_provenance": {
+        "raw_refusal": 493
+      }
+    }
+  },
+  "pooled_trigger_categories": {
+    "explicit_sentinel": 1460,
+    "mixed": 2
+  }
+}

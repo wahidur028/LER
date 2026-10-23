@@ -1,0 +1,57 @@
+{
+ "scorers (unchanged, shared)": {
+  "score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+  "cessa_phase1/evaluation/metrics_answer.py": "5476d0717ac3209c2ce6826f682d0271cf5f0179b6b9b0c388d967dea8c70424",
+  "av0_rescore.py": "ae91cf71cbe307f2d05934fc8dc89ea7aa9d8cd9d0103f235ce6f5b5a8d8d7c0"
+ },
+ "alias harness": {
+  "alias_patch.py": "29a5addeac5bb50b7f7e9bf7eb0f1cb9f2c7f44e342d9f30cd07607686f5536a",
+  "alias_patch_av0.py": "0f54594e2a496f8a89509337d0753849cded2171a42536f5771a255dd61ef491",
+  "build_alias_map.py": "7c2d6bbe7192ebd3385822e9cc366175ffeba41d8373c59928aa81732561644e",
+  "compare.py": "6b6f02bef24179e6b179eaf1e83393d07225f7f54afc1e3d39a445f8318770f0",
+  "run_scoring.py": "167004108e4a03dd98f0b7e5b7c859fa3f493a8a55fe79ed05bf35e1159efacf",
+  "run_scoring_hist.py": "53cc2981dc858e8b1205aaa12bc180e83a094bc2c440d38b893fdb270a5ad386",
+  "run_table_variants.py": "3a8d0ffb62e9a64729a63b2167f83dab41eeae328c234e04dab2008b93d45514",
+  "summarize.py": "225309f46a292e75035a6e2d56f494fc03a5074f6f66b916068ca38be63baea1",
+  "validate_vs_evaluator.py": "d7dfc23982363d28c2e633285991d0a12ac3769aacb759235abe02b8568a7e6d"
+ },
+ "derived analysis copies": {
+  "EDITS.md": "9268ec9a58c0c069e78cba5d953eb2a353e1c7152ae40b733cbb0e66e33a25ad",
+  "exclusion_variant.py": "7e92088c6920e46aac62af08b33c020ddaa461db42184139817b1b4fab264161",
+  "s17_variant.py": "4dd8ff4f4ad516621b743f2bf97d84fbf4914748608b0000043ca10bf75d3478"
+ },
+ "authors' evaluator": {
+  "2wikimultihop_evaluate_v1.1.py": "7c09ee2ec98c7ecb57df79eb68dba22eb381ab58d50e730dfcefafb4dda31458"
+ },
+ "reference map": {
+  "alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+  "reference_mapping.csv": "91466c9a6f8c2031c422c85f9e02fcfdf7df0fdefb6e5b3fa8bf2ef55a6f6575",
+  "join_report.json": "54bc72df382f4fad6ea8a97c4e38ac6d13d71c80646b84ff93f824ff8ebbcc51"
+ },
+ "dataset (not redistributed)": {
+  "data_ids.zip": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d",
+  "data_ids/dev.json": "21b0a6ffef454f887b5a7a6115db443d3476e99fefeb05d4c5fb73be01582554",
+  "data_ids/id_aliases.json": "f08ffcb6c2cefca9bdbe86b4248d6ad7a7743762d3f7264c14ff0bae85726fb6"
+ },
+ "specification": {
+  "SPEC.md": "049e169e65d76a7e0fd31af044e5a80e073aed989686a8c5adc8735e921f2a98"
+ },
+ "summary tables": {
+  "changed_predictions.csv": "d2281b058bb4e011ecdd3e448036a30fea0b59f6b6b84ae6d4deefe6235173ee",
+  "contrast_changes.csv": "ff4681147c00c3378a7678fe9969005f45243426169843d716406acd13a27901",
+  "four_policy_levels.csv": "88ada0d3f66f421f96f9b2e63e4c87db75000152242f38df4384dd61f7686b2a",
+  "main_recovery.csv": "df6890af81130b72a9faa3e3da63ee3ca8b9898b3e2264c1dfcd8ae6e45352d5",
+  "s17_variants.csv": "6a11845fb262386ac8fcb4d5c59a31473fb6fcc0857d92ab858bcbb924b2c236",
+  "summary.json": "309f42ff190aa40195ab564265ddf7b9fdb3d91c994537f1fb4ba627d9cb5953",
+  "trigger_outcomes.csv": "58177d190601644971cdd3933e2861db625f911b01b426042985f26c86d4d9b1"
+ },
+ "historical AV0 comparison": {
+  "AV0_SCORE_COMPARISON_alias_refs.csv": "a9e7e2209567bf5c66367bfa32fddb144ada5ed7cb507eb2f10a95b69b36a979",
+  "AV0_SCORE_COMPARISON_existing_refs.csv": "162b57a5e9bd6beae41f83ca26e4752f7fe6257f19138887051ca1a7f491c760"
+ },
+ "archive manifests": {
+  "outputs_manifest.sha256": "e9d17e594b937ab65fff4a3395059e849b6000e566d60e49ae9a3dafeb92a272",
+  "originals_before.sha256": "6683b505aa21fa1de8d91d503b5968891da17670cabd0c25570245c76d608051",
+  "originals_after.sha256": "6683b505aa21fa1de8d91d503b5968891da17670cabd0c25570245c76d608051"
+ }
+}

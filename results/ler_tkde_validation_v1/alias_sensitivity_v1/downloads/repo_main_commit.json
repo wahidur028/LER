@@ -1,0 +1,101 @@
+{
+  "sha": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+  "node_id": "C_kwDOEkXzuNoAKDEzODAwZTViZTU3ZGYxYjQwNDBiOWIxNTg4YzZjODExNzc5ZTY5ZTk",
+  "commit": {
+    "author": {
+      "name": "Xanh Ho",
+      "email": "xanhhocntt@gmail.com",
+      "date": "2023-08-21T05:30:25Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2023-08-21T05:30:25Z"
+    },
+    "message": "Update README.md",
+    "tree": {
+      "sha": "5cd9850985f45c61f0290d0e907c86c43f5104bf",
+      "url": "https://api.github.com/repos/Alab-NII/2wikimultihop/git/trees/5cd9850985f45c61f0290d0e907c86c43f5104bf"
+    },
+    "url": "https://api.github.com/repos/Alab-NII/2wikimultihop/git/commits/13800e5be57df1b4040b9b1588c6c811779e69e9",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJk4vZxCRBK7hj4Ov3rIwAAGP8IAGJrRNxt3Ho1w0teFZ5xvWY1\nv2Zt0g5u8zysueBFLgwLILCbVVtFL00rJqmH6IaULr64wq951WmgrEBMi04tUKB6\n4JVYDLNgWslVHFmEccK8njTc5Ex63BIGphkv8z4RK6UXc/EvmBrlJwpMI+z0Ej+W\n/QUx4Tx5kKkRdV95EWpVRuFpV6UBDU/gxnZHmMomULM9v4s0WVV77SpPwN5gehhh\nGAEUMvt8K+kR9m7dKaLB+vd5ncgn7RCz8ygQO43bVwa4EBhZv8t15DdAbwwLmexd\nLtjkBt1S2Ya1+aFa0RiTDCMpOwwL4/x7XiKJLhC3k8UJyy1xiydQp89y39LqM/k=\n=jmvq\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 5cd9850985f45c61f0290d0e907c86c43f5104bf\nparent 5e36e9232a61eae327cc264f603d246559a863b7\nauthor Xanh Ho <xanhhocntt@gmail.com> 1692595825 +0900\ncommitter GitHub <noreply@github.com> 1692595825 +0900\n\nUpdate README.md",
+      "verified_at": "2024-01-16T19:59:59Z"
+    }
+  },
+  "url": "https://api.github.com/repos/Alab-NII/2wikimultihop/commits/13800e5be57df1b4040b9b1588c6c811779e69e9",
+  "html_url": "https://github.com/Alab-NII/2wikimultihop/commit/13800e5be57df1b4040b9b1588c6c811779e69e9",
+  "comments_url": "https://api.github.com/repos/Alab-NII/2wikimultihop/commits/13800e5be57df1b4040b9b1588c6c811779e69e9/comments",
+  "author": {
+    "login": "xanhho",
+    "id": 17422458,
+    "node_id": "MDQ6VXNlcjE3NDIyNDU4",
+    "avatar_url": "https://avatars.githubusercontent.com/u/17422458?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/xanhho",
+    "html_url": "https://github.com/xanhho",
+    "followers_url": "https://api.github.com/users/xanhho/followers",
+    "following_url": "https://api.github.com/users/xanhho/following{/other_user}",
+    "gists_url": "https://api.github.com/users/xanhho/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/xanhho/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/xanhho/subscriptions",
+    "organizations_url": "https://api.github.com/users/xanhho/orgs",
+    "repos_url": "https://api.github.com/users/xanhho/repos",
+    "events_url": "https://api.github.com/users/xanhho/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/xanhho/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "5e36e9232a61eae327cc264f603d246559a863b7",
+      "url": "https://api.github.com/repos/Alab-NII/2wikimultihop/commits/5e36e9232a61eae327cc264f603d246559a863b7",
+      "html_url": "https://github.com/Alab-NII/2wikimultihop/commit/5e36e9232a61eae327cc264f603d246559a863b7"
+    }
+  ],
+  "stats": {
+    "total": 1,
+    "additions": 1,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "0c13b3956bde5304fa70720e0ddf2df2fe8c54fd",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/Alab-NII/2wikimultihop/blob/13800e5be57df1b4040b9b1588c6c811779e69e9/README.md",
+      "raw_url": "https://github.com/Alab-NII/2wikimultihop/raw/13800e5be57df1b4040b9b1588c6c811779e69e9/README.md",
+      "contents_url": "https://api.github.com/repos/Alab-NII/2wikimultihop/contents/README.md?ref=13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "patch": "@@ -34,6 +34,7 @@ This is the repository for the paper: [Constructing A Multi-hop QA Dataset for C\n | June 14, 2021 | BigBird-base model (Anonymous) | 71.42 |  77.64 |  73.84 |  90.68 | 24.64 | 63.69 |  21.37 | 51.44 |\n | Dec 11, 2021 |RoBERTa-base (Anonymous)  | 32.24 | 40.90 | 40.91 | 71.85 | 13.80 | 41.37 | 6.92 |  20.54 |\n | Oct 25, 2020 | [Baseline model](https://www.aclweb.org/anthology/2020.coling-main.580.pdf) | 36.53 | 43.93 | 24.99 | 65.26 | 1.07 | 14.94 | 0.35 | 5.41 |\n+| Aug 2, 2023 | [Beam Retrieval](https://arxiv.org/abs/2308.08973) | 88.47 |  90.87 |   95.87 |  98.15 | x | x |  x | x |\n | July 30, 2021 | HGN-revise model (Anonymous) | 71.20 |  75.69 |  69.35 |  89.07 | x | x |  x | x |\n   \n "
+    }
+  ]
+}

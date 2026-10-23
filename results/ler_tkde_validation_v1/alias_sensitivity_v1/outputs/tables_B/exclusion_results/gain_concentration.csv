@@ -1,0 +1,7 @@
+contrast,metric,total_summed_gain,bridge_comparison_summed_gain,remaining_summed_gain,bridge_comparison_share,subgroup_n,all_n,note
+LER minus Append two,f1,204.96644925123186,116.0,88.96644925123186,0.5659462825441068,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score
+LER minus Append two,em,190.0,116.0,74.0,0.6105263157894737,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score
+LER minus Append four,f1,40.99900558378819,28.0,12.99900558378819,0.6829433934141991,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score
+LER minus Append four,em,32.0,28.0,4.0,0.875,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score
+LER minus Title only,f1,70.80765716612397,19.0,51.807657166123974,0.2683325612005991,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score
+LER minus Title only,em,65.0,19.0,46.0,0.2923076923076923,329,4500,original equal-size-stratum weights; differs from renormalized post-exclusion score

@@ -1,0 +1,765 @@
+{
+ "summary": {
+  "steps": 45,
+  "steps_all_identical": 41,
+  "steps_with_differences": [
+   "E2_four_policy",
+   "E7_conditional_top8",
+   "E7_context_policies",
+   "E7_closure_report"
+  ]
+ },
+ "steps": [
+  {
+   "id": "E1_c101",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "evidence_transitions.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E1_c102",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "evidence_transitions.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E1_c103",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "evidence_transitions.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ksweep_c102",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_arms.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_e4_ours_backbone",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_e4_ours_ler",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_arms.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_e4_baselines",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_e4.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_judge_c101",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_judge.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ablations_c101",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_arms.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top2_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top4_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top6_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top8_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top10_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_shipped",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top4_ctx4096",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top4_ctx131072",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_nofilter",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_spans200",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_simpleprompt",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_unconstrained",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_gold_first",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_gold_last",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_all_cap25_random",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top10_cap25",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top4_unconstrained",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top8_unconstrained",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ctx_top16_unconstrained",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_uniform.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ler_on_top4_shipped_LER_k2",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_compose_LER_k2.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ler_on_top4_shipped_LER_k4",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_compose_LER_k4.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ler_on_top4_unconstrained_LER_k2",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_compose_LER_k2.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_ler_on_top4_unconstrained_LER_k4",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_compose_LER_k4.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_qwen_compose",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_compose_LER_k2.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E5_qwen_arms",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores_arms.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E6_P20",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E6_P50",
+   "rc": 0,
+   "files": [
+    {
+     "file": "scores.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E2_four_policy",
+   "rc": 0,
+   "files": [
+    {
+     "file": "across_cohort_summary.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort_accuracy.csv",
+     "status": "DIFFERS",
+     "rows_old": 13,
+     "rows_new": 13,
+     "differing_cells": 7,
+     "examples": [
+      [
+       5,
+       6,
+       "0.40168283513902375",
+       "0.4016828351390238"
+      ],
+      [
+       6,
+       6,
+       "0.25059883125677224",
+       "0.2505988312567723"
+      ],
+      [
+       7,
+       6,
+       "0.39745158791710217",
+       "0.3974515879171023"
+      ],
+      [
+       9,
+       6,
+       "0.41467821572221913",
+       "0.41467821572221925"
+      ],
+      [
+       11,
+       6,
+       "0.35417327548020977",
+       "0.3541732754802098"
+      ],
+      [
+       12,
+       6,
+       "0.35321719662530704",
+       "0.3532171966253071"
+      ],
+      [
+       12,
+       7,
+       "0.30219553860623743",
+       "0.3021955386062375"
+      ]
+     ]
+    },
+    {
+     "file": "dataset_accuracy.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "memory_profile.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "paired_contrasts.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "policy_scores.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "repair_outputs.jsonl",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "request_ledger.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "resources.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "table_accuracy.tex",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "table_resources.tex",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "validation.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": false
+  },
+  {
+   "id": "E7_confirmation",
+   "rc": 0,
+   "files": [
+    {
+     "file": "PROTOCOL_confirmation_cohorts_2_3.md",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "all.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort102_block1.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort102_block2.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort102_block3.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort103_block1.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort103_block2.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "cohort103_block3.done",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "confirmation_comparison.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "confirmation_scores.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "smoke.done",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E7_conditional_top8",
+   "rc": 0,
+   "files": [
+    {
+     "file": "conditional_top8_comparison.json",
+     "status": "DIFFERS",
+     "n_diffs": 0,
+     "max_abs_numeric": 0,
+     "diffs": []
+    },
+    {
+     "file": "conditional_top8_trigger_scores.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": false
+  },
+  {
+   "id": "E7_context_policies",
+   "rc": 0,
+   "files": [
+    {
+     "file": "context_policy_comparison.json",
+     "status": "DIFFERS",
+     "n_diffs": 0,
+     "max_abs_numeric": 0,
+     "diffs": []
+    },
+    {
+     "file": "context_policy_scores.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": false
+  },
+  {
+   "id": "E7_factorial",
+   "rc": 0,
+   "files": [
+    {
+     "file": "factorial_raw.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "mechanism_by_dataset.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "mechanism_by_question_family.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "title_link_diagnostics.csv",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E7_tie_check",
+   "rc": 0,
+   "files": [
+    {
+     "file": "tie_impact.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  },
+  {
+   "id": "E7_closure_report",
+   "rc": 0,
+   "files": [
+    {
+     "file": "1_matched_selection_contrasts.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "1_matched_selection_levels.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "2_execution_stability.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "3_evidence_selection.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "4_resources.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "5_provenance.csv",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "FINDINGS.md",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "bge-m3-data_README_snapshot_20261019.md",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "run.log",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "sources.json",
+     "status": "DIFFERS",
+     "n_diffs": 7,
+     "max_abs_numeric": 0,
+     "diffs": [
+      {
+       "path": ".sources.cohort-1 control execution (2026-10-08)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/conditional_top8/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/conditional_top8/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-2 confirmation block 1 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block1/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort102/block1/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-2 confirmation block 2 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block2/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort102/block2/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-2 confirmation block 3 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block3/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort102/block3/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-3 confirmation block 1 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block1/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort103/block1/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-3 confirmation block 2 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block2/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort103/block2/repair.jsonl"
+      },
+      {
+       "path": ".sources.cohort-3 confirmation block 3 (2026-10-16/17)",
+       "old": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block3/repair.jsonl",
+       "new": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/existing/E7/review_closure_v1/confirm/cohort103/block3/repair.jsonl"
+      }
+     ]
+    }
+   ],
+   "all_identical": false
+  },
+  {
+   "id": "E3a_post_queue",
+   "rc": 0,
+   "files": [
+    {
+     "file": "visibility_by_outcome.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "question_types.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "ler_minus_pool_per_dataset.json",
+     "status": "IDENTICAL"
+    },
+    {
+     "file": "four_arm_contrasts_v2.json",
+     "status": "IDENTICAL"
+    }
+   ],
+   "all_identical": true
+  }
+ ]
+}

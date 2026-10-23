@@ -1,0 +1,5 @@
+population,questions,exact,nonexact_answered,abstained,abstentions_share_of_nonexact_or_abstained,initial_nonexact_answers_unchanged_by_LER
+pooled,4500,1865,1173,1462,0.5548387096774193,1173
+2wiki,1500,624,320,556,0.634703196347032,320
+hotpotqa,1500,835,476,189,0.28421052631578947,476
+musique,1500,406,377,717,0.6553930530164533,377

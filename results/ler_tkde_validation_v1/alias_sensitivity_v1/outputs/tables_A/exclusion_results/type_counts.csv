@@ -1,0 +1,13 @@
+cohort,question_type,n
+101,bridge_comparison,105
+101,comparison,118
+101,compositional,219
+101,inference,58
+102,bridge_comparison,106
+102,comparison,119
+102,compositional,218
+102,inference,57
+103,bridge_comparison,118
+103,comparison,136
+103,compositional,183
+103,inference,63

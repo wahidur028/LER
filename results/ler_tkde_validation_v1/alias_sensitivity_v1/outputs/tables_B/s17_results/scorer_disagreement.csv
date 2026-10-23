@@ -1,0 +1,6 @@
+policy,disagreements,project_exact_official_nonexact,project_nonexact_official_exact,disagreements_on_triggers
+Baseline,4,3,1,0
+Append two,4,3,1,0
+Append four,4,3,1,0
+Title only,4,3,1,0
+LER,4,3,1,0

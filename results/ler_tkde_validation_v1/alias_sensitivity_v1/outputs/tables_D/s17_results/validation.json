@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "policy rows complete and unique",
+      "passed": true
+    },
+    {
+      "check": "four expected policies",
+      "passed": true
+    },
+    {
+      "check": "repair rows complete and unique",
+      "passed": true
+    },
+    {
+      "check": "request ledger complete and unique",
+      "passed": true
+    },
+    {
+      "check": "requests error free and stop normally",
+      "passed": true
+    },
+    {
+      "check": "nonempty answers",
+      "passed": true
+    },
+    {
+      "check": "binary exact labels",
+      "passed": true
+    },
+    {
+      "check": "F1 in range",
+      "passed": true
+    },
+    {
+      "check": "trigger population",
+      "passed": true
+    },
+    {
+      "check": "cohort trigger counts",
+      "passed": true
+    },
+    {
+      "check": "nontrigger outputs and scores identical",
+      "passed": true
+    },
+    {
+      "check": "strata balanced",
+      "passed": true
+    },
+    {
+      "check": "abstentions score zero",
+      "passed": true
+    },
+    {
+      "check": "repair export agrees with policy scores",
+      "passed": true
+    },
+    {
+      "check": "repair export covers exactly triggers",
+      "passed": true
+    },
+    {
+      "check": "per-repair prompt_tokens reconciles",
+      "passed": true
+    },
+    {
+      "check": "per-repair completion_tokens reconciles",
+      "passed": true
+    },
+    {
+      "check": "per-repair generation_calls reconciles",
+      "passed": true
+    },
+    {
+      "check": "each request referenced once",
+      "passed": true
+    },
+    {
+      "check": "exclusion population",
+      "passed": true
+    },
+    {
+      "check": "scorer differences shared by all policies",
+      "passed": true
+    },
+    {
+      "check": "title diagnostics reproduce 2wiki",
+      "passed": true
+    },
+    {
+      "check": "title diagnostics reproduce hotpotqa",
+      "passed": true
+    },
+    {
+      "check": "title diagnostics reproduce musique",
+      "passed": true
+    },
+    {
+      "check": "CE is part of selection Append four",
+      "passed": true
+    },
+    {
+      "check": "total repair includes selection Append four",
+      "passed": true,
+      "max_timer_gap_s": 8.705072104930878e-05
+    },
+    {
+      "check": "CE is part of selection Append two",
+      "passed": true
+    },
+    {
+      "check": "total repair includes selection Append two",
+      "passed": true,
+      "max_timer_gap_s": 7.578916847705841e-05
+    },
+    {
+      "check": "CE is part of selection LER",
+      "passed": true
+    },
+    {
+      "check": "total repair includes selection LER",
+      "passed": true,
+      "max_timer_gap_s": 8.367374539375305e-05
+    },
+    {
+      "check": "CE is part of selection Title only",
+      "passed": true
+    },
+    {
+      "check": "total repair includes selection Title only",
+      "passed": true,
+      "max_timer_gap_s": 0.00011377967894077301
+    },
+    {
+      "check": "source original accounting reports PASS",
+      "passed": true
+    },
+    {
+      "check": "source original refusal replay reports PASS",
+      "passed": true
+    },
+    {
+      "check": "human audit unique paired questions",
+      "passed": true
+    }
+  ],
+  "checks_passed": 35,
+  "no_new_inference": true,
+  "new_study_outputs_accessed": false,
+  "statistical_scope": "post hoc paired question bootstrap conditional on saved executions",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "numpy": "2.2.5",
+  "pandas": "2.3.3"
+}

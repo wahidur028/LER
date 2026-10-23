@@ -1,0 +1,15 @@
+{
+  "cost_reconciliation.json": "68654e8a3882530c294822ab0cc41b6c6ac4925e84702106e7bbaac2acb128db",
+  "factorial_raw.json": "1d9ec057f1cd6b4055f643c03da46e1f6890f9e89d151d8e91d447706a1520b4",
+  "four_policy_protocol.txt": "c431f504b547d8e6b4c1bb997a14ca01aa9655d110b2c37dcd51bd4b5443bf0f",
+  "policy_scores.csv": "7d59b82f6a12989b2d3b952a621a18586b67c047498d612b21eccc2beb8c2bec",
+  "question_type_map.csv": "68b1f6b764ff1d11f999ab30dc0bbc8533dbeadcd6c8828f709e0b8d7a046cff",
+  "refusal_provenance.json": "180b9a7f4565726a1f5d6b6629833149e8fe6e23d497ca117c72fa6d21d64230",
+  "refusal_provenance_triggers.csv": "c5ce562909d77efdbd5141f3393edcfad7db5632824f17f671593f6996391d15",
+  "repair_outputs.jsonl": "e67923e69f7da9744b7dd53f1e7758b0376bf63ce666261df89e532280e3762c",
+  "request_ledger.csv": "410f6dc7fc893ea0a1401165f1d7e319ad4469482e7bb76f9222e75b88358244",
+  "resources.csv": "0780c145830aecc191fdd8371ef94e7843e907109f8fc263449b822b77ecd9b0",
+  "source_paired_contrasts.csv": "6c68b460bfda122598054cdac26e9dabdddd004da54a19efd904f7debc73e1e8",
+  "source_validation.json": "cc43f295cd8fda9443899c3f855083c73344e14350f11a37a0571fafbabebc64",
+  "title_link_diagnostics.csv": "a7c13cfa72d0db80a895f7e8d00e0863e899091602b59ad514d739cbbf47a09c"
+}

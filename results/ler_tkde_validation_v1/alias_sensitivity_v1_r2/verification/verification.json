@@ -1,0 +1,53 @@
+{
+ "1_archive_integrity": {
+  "entries": 363,
+  "mismatched_or_missing": [],
+  "n_bad": 0,
+  "pass": true
+ },
+ "2_originals": {
+  "entries": 1180,
+  "mismatched_or_missing": [],
+  "n_bad": 0,
+  "pass": true
+ },
+ "3_summaries": {
+  "rc": 0,
+  "files": {
+   "changed_predictions.csv": true,
+   "contrast_changes.csv": true,
+   "four_policy_levels.csv": true,
+   "main_recovery.csv": true,
+   "s17_variants.csv": true,
+   "summary.json": true,
+   "trigger_outcomes.csv": true
+  },
+  "pass": true
+ },
+ "4_reference_map": {
+  "rc": 0,
+  "files": {
+   "alias_refs.json": true,
+   "reference_mapping.csv": true,
+   "join_report.json": true
+  },
+  "pass": true
+ },
+ "5_evaluator_identity": {
+  "rc": 0,
+  "predictions_compared": 6635,
+  "mismatches": 0,
+  "synthetic_mismatches": 0,
+  "equal_to_archived_record": true,
+  "pass": true
+ },
+ "6_historical_av0": {
+  "copies_equal_run_outputs": {
+   "existing": true,
+   "alias": true
+  },
+  "existing_refs_equal_original_AV0": true,
+  "pass": true
+ },
+ "all_pass": true
+}

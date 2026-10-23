@@ -1,0 +1,11 @@
+{
+ "reference_sets": "frozen answer + official extra references",
+ "predictions_compared": 6635,
+ "abstentions_excluded": 1977,
+ "mismatches": 0,
+ "synthetic_cases": 10,
+ "synthetic_mismatches": 0,
+ "status": "PASS",
+ "examples": [],
+ "evaluator": "2wikimultihop_evaluate_v1.1.py update_answer (answer task only; supporting-fact and evidence tasks not used)"
+}

@@ -1,0 +1,61 @@
+experiment,cohort,policy,variant,exact,partial,zero,admitted,trigger_macro_f1,abstained
+E1 main,101,LER_MATCHED,A,152,25,15,192,0.40808512872330205,
+E1 main,101,POOL_MATCHED,A,166,33,31,230,0.43943163360673626,
+E1 main,101,LER_MATCHED,B,153,24,15,192,0.4089354688593565,
+E1 main,101,POOL_MATCHED,B,168,32,30,230,0.44237633000381366,
+E1 main,102,LER_MATCHED,A,167,35,25,227,0.40664661595997664,
+E1 main,102,POOL_MATCHED,A,188,44,28,260,0.4376493587822323,
+E1 main,102,LER_MATCHED,B,168,35,24,227,0.40752236855986707,
+E1 main,102,POOL_MATCHED,B,190,43,27,260,0.4395700434615377,
+E1 main,103,LER_MATCHED,A,177,38,24,239,0.43580841403964793,
+E1 main,103,POOL_MATCHED,A,198,30,29,257,0.46785260869362405,
+E1 main,103,LER_MATCHED,B,180,37,22,239,0.4407309189621527,
+E1 main,103,POOL_MATCHED,B,201,29,27,257,0.47195429279530815,
+E2 four-policy,101,Append four,A,144,21,19,,,289
+E2 four-policy,101,Append two,A,96,21,15,,,341
+E2 four-policy,101,LER,A,153,24,18,,,278
+E2 four-policy,101,Title only,A,131,27,9,,,306
+E2 four-policy,102,Append four,A,161,31,21,,,283
+E2 four-policy,102,Append two,A,97,28,17,,,354
+E2 four-policy,102,LER,A,161,39,19,,,277
+E2 four-policy,102,Title only,A,143,30,17,,,306
+E2 four-policy,103,Append four,A,148,31,27,,,287
+E2 four-policy,103,Append two,A,102,23,19,,,349
+E2 four-policy,103,LER,A,171,36,25,,,261
+E2 four-policy,103,Title only,A,143,33,20,,,297
+E2 four-policy,101,Append four,C,144,21,19,,,289
+E2 four-policy,101,Append two,C,96,21,15,,,341
+E2 four-policy,101,LER,C,153,24,18,,,278
+E2 four-policy,101,Title only,C,131,25,11,,,306
+E2 four-policy,102,Append four,C,161,29,23,,,283
+E2 four-policy,102,Append two,C,97,27,18,,,354
+E2 four-policy,102,LER,C,161,37,21,,,277
+E2 four-policy,102,Title only,C,143,28,19,,,306
+E2 four-policy,103,Append four,C,148,30,28,,,287
+E2 four-policy,103,Append two,C,102,22,20,,,349
+E2 four-policy,103,LER,C,171,33,28,,,261
+E2 four-policy,103,Title only,C,143,31,22,,,297
+E2 four-policy,101,Append four,B,145,20,19,,,289
+E2 four-policy,101,Append two,B,97,20,15,,,341
+E2 four-policy,101,LER,B,154,23,18,,,278
+E2 four-policy,101,Title only,B,133,25,9,,,306
+E2 four-policy,102,Append four,B,162,30,21,,,283
+E2 four-policy,102,Append two,B,98,28,16,,,354
+E2 four-policy,102,LER,B,162,39,18,,,277
+E2 four-policy,102,Title only,B,145,28,17,,,306
+E2 four-policy,103,Append four,B,150,30,26,,,287
+E2 four-policy,103,Append two,B,104,23,17,,,349
+E2 four-policy,103,LER,B,173,36,23,,,261
+E2 four-policy,103,Title only,B,146,32,18,,,297
+E2 four-policy,101,Append four,D,145,20,19,,,289
+E2 four-policy,101,Append two,D,97,20,15,,,341
+E2 four-policy,101,LER,D,154,23,18,,,278
+E2 four-policy,101,Title only,D,133,23,11,,,306
+E2 four-policy,102,Append four,D,162,28,23,,,283
+E2 four-policy,102,Append two,D,98,27,17,,,354
+E2 four-policy,102,LER,D,162,38,19,,,277
+E2 four-policy,102,Title only,D,145,27,18,,,306
+E2 four-policy,103,Append four,D,150,29,27,,,287
+E2 four-policy,103,Append two,D,104,22,18,,,349
+E2 four-policy,103,LER,D,173,33,26,,,261
+E2 four-policy,103,Title only,D,146,30,20,,,297

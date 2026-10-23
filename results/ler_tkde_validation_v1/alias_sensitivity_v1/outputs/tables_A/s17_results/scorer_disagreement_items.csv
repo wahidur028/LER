@@ -1,0 +1,17 @@
+cohort,dataset,example_id,policy,source,answer,em,em_official
+102,hotpotqa,5a751bbe5542993748c897ba,LER,recorded_backbone_answer,The Loneliness of the Long-Distance Runner,1.0,0.0
+102,hotpotqa,5ae33f9a5542990afbd1e0f1,LER,recorded_backbone_answer,Acid house,1.0,0.0
+102,musique,2hop__67956_463572,LER,recorded_backbone_answer,M-G-M Records,0.0,1.0
+102,hotpotqa,5a751bbe5542993748c897ba,Append two,recorded_backbone_answer,The Loneliness of the Long-Distance Runner,1.0,0.0
+102,hotpotqa,5ae33f9a5542990afbd1e0f1,Append two,recorded_backbone_answer,Acid house,1.0,0.0
+102,musique,2hop__67956_463572,Append two,recorded_backbone_answer,M-G-M Records,0.0,1.0
+102,hotpotqa,5a751bbe5542993748c897ba,Append four,recorded_backbone_answer,The Loneliness of the Long-Distance Runner,1.0,0.0
+102,hotpotqa,5ae33f9a5542990afbd1e0f1,Append four,recorded_backbone_answer,Acid house,1.0,0.0
+102,musique,2hop__67956_463572,Append four,recorded_backbone_answer,M-G-M Records,0.0,1.0
+102,hotpotqa,5a751bbe5542993748c897ba,Title only,recorded_backbone_answer,The Loneliness of the Long-Distance Runner,1.0,0.0
+102,hotpotqa,5ae33f9a5542990afbd1e0f1,Title only,recorded_backbone_answer,Acid house,1.0,0.0
+102,musique,2hop__67956_463572,Title only,recorded_backbone_answer,M-G-M Records,0.0,1.0
+103,2wiki,c97532fb08cb11ebbd93ac1f6bf848b6,LER,recorded_backbone_answer,Le Donk& Scor- zay- zee,1.0,0.0
+103,2wiki,c97532fb08cb11ebbd93ac1f6bf848b6,Append two,recorded_backbone_answer,Le Donk& Scor- zay- zee,1.0,0.0
+103,2wiki,c97532fb08cb11ebbd93ac1f6bf848b6,Append four,recorded_backbone_answer,Le Donk& Scor- zay- zee,1.0,0.0
+103,2wiki,c97532fb08cb11ebbd93ac1f6bf848b6,Title only,recorded_backbone_answer,Le Donk& Scor- zay- zee,1.0,0.0

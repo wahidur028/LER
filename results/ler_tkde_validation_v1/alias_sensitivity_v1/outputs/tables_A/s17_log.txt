@@ -1,0 +1,39 @@
+Bootstrapping full 4500
+Bootstrapping exclude_bridge_comparison 4171
+PASS: 40 checks
+               population      policy    n  answered_count  exact_count  nonexact_answered_count  macro_f1  macro_em  macro_coverage  exact_accuracy_among_answers_weighted  precision_ci95_low  precision_ci95_high  new_answered  new_exact  new_nonexact  penalized_c0.5  penalized_c1  penalized_c2
+                     full    Baseline 4500            3038         1867                     1171  0.503298  0.414889        0.675111                               0.614549            0.597281             0.631562             0          0             0        0.284778      0.154667     -0.105556
+                     full  Append two 4500            3456         2162                     1294  0.578853  0.480444        0.768000                               0.625579            0.609615             0.641292           418        295           123        0.336667      0.192889     -0.094667
+                     full Append four 4500            3641         2320                     1321  0.615444  0.515556        0.809111                               0.637188            0.621802             0.652451           603        453           150        0.368778      0.222000     -0.071556
+                     full  Title only 4500            3591         2284                     1307  0.608438  0.507556        0.798000                               0.636035            0.620406             0.651435           553        417           136        0.362333      0.217111     -0.073333
+                     full         LER 4500            3684         2352                     1332  0.624260  0.522667        0.818667                               0.638436            0.623026             0.653625           646        485           161        0.374667      0.226667     -0.069333
+exclude_bridge_comparison    Baseline 4171            2943         1802                     1141  0.530296  0.435500        0.707051                               0.615939            0.598263             0.633284             0          0             0        0.299724      0.163949     -0.107602
+exclude_bridge_comparison  Append two 4171            3258         1996                     1262  0.588019  0.482450        0.782726                               0.616372            0.599595             0.633015           315        194           121        0.332313      0.182175     -0.118101
+exclude_bridge_comparison Append four 4171            3355         2066                     1289  0.606503  0.499291        0.805832                               0.619597            0.603085             0.635826           412        264           148        0.346020      0.192750     -0.113792
+exclude_bridge_comparison  Title only 4171            3296         2021                     1275  0.598459  0.490003        0.793895                               0.617213            0.600623             0.633628           353        219           134        0.338056      0.186110     -0.117782
+exclude_bridge_comparison         LER 4171            3369         2070                     1299  0.610218  0.501037        0.810254                               0.618370            0.601958             0.634468           426        268           158        0.346428      0.191819     -0.117398
+               population          contrast  penalty  difference  ci95_low  ci95_high  ci_bonferroni24_low  ci_bonferroni24_high  adjusted_confidence  replicates     seed
+                     full    LER - Baseline      0.5    0.089889  0.080667   0.099333             0.074889              0.105019             0.997917       20000 20261021
+                     full    LER - Baseline      1.0    0.072000  0.061556   0.082444             0.055778              0.088667             0.997917       20000 20261021
+                     full    LER - Baseline      2.0    0.036222  0.021778   0.050444             0.014000              0.057556             0.997917       20000 20261021
+                     full  LER - Append two      0.5    0.038000  0.030222   0.046111             0.025889              0.050556             0.997917       20000 20261021
+                     full  LER - Append two      1.0    0.033778  0.024889   0.043111             0.020000              0.048222             0.997917       20000 20261021
+                     full  LER - Append two      2.0    0.025333  0.012889   0.037778             0.006889              0.044222             0.997917       20000 20261021
+                     full LER - Append four      0.5    0.005889 -0.000667   0.012556            -0.004482              0.016111             0.997917       20000 20261021
+                     full LER - Append four      1.0    0.004667 -0.003333   0.012667            -0.008259              0.016889             0.997917       20000 20261021
+                     full LER - Append four      2.0    0.002222 -0.009333   0.014000            -0.016444              0.020037             0.997917       20000 20261021
+                     full  LER - Title only      0.5    0.012333  0.006222   0.018556             0.002648              0.021778             0.997917       20000 20261021
+                     full  LER - Title only      1.0    0.009556  0.002000   0.017333            -0.002889              0.021333             0.997917       20000 20261021
+                     full  LER - Title only      2.0    0.004000 -0.007333   0.015556            -0.014482              0.021778             0.997917       20000 20261021
+exclude_bridge_comparison    LER - Baseline      0.5    0.046704  0.038514   0.055020             0.033641              0.060056             0.997917       20000 20261022
+exclude_bridge_comparison    LER - Baseline      1.0    0.027870  0.018146   0.037626             0.011731              0.043694             0.997917       20000 20261022
+exclude_bridge_comparison    LER - Baseline      2.0   -0.009796 -0.024127   0.004262            -0.033462              0.012816             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Append two      0.5    0.014116  0.006973   0.021133             0.002820              0.025388             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Append two      1.0    0.009645  0.001167   0.018024            -0.003685              0.022768             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Append two      2.0    0.000703 -0.011451   0.012562            -0.018545              0.019361             0.997917       20000 20261022
+exclude_bridge_comparison LER - Append four      0.5    0.000408 -0.006029   0.006814            -0.009543              0.010174             0.997917       20000 20261022
+exclude_bridge_comparison LER - Append four      1.0   -0.000930 -0.008879   0.007017            -0.013539              0.011417             0.997917       20000 20261022
+exclude_bridge_comparison LER - Append four      2.0   -0.003606 -0.015713   0.008359            -0.022664              0.015319             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Title only      0.5    0.008372  0.002407   0.014365            -0.000928              0.017787             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Title only      1.0    0.005709 -0.001837   0.013363            -0.006317              0.017414             0.997917       20000 20261022
+exclude_bridge_comparison  LER - Title only      2.0    0.000384 -0.011108   0.011987            -0.017864              0.018161             0.997917       20000 20261022

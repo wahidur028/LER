@@ -1,0 +1,3 @@
+policy,repair_request_plus_ce_s_per_trigger,whole_policy_request_plus_ce_s_per_question,scope
+LER,10.565515164784685,10.204340754581615,"recomputed from original reconciliation totals, not a new replay; excludes index access and other unrecorded overhead"
+Whole pool,11.531209986540967,10.518084272227767,"recomputed from original reconciliation totals, not a new replay; excludes index access and other unrecorded overhead"

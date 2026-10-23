@@ -1,0 +1,213 @@
+{
+  "status": "PASS",
+  "classification": "exploratory_posthoc_robustness_analysis",
+  "map_zip_sha256": "6ea9326d06863e508f3f082a4149ff0952bdf0c84103d035c19beaf63a7077ae",
+  "map_csv_sha256": "68b1f6b764ff1d11f999ab30dc0bbc8533dbeadcd6c8828f709e0b8d7a046cff",
+  "scores_sha256": "d32654c91b17c6957791c71167c7a4fa3101d882adeda0147462397a788ed2d8",
+  "script_sha256": "7e92088c6920e46aac62af08b33c020ddaa461db42184139817b1b4fab264161",
+  "replicates": 20000,
+  "seed": 20261002,
+  "weighting": "nine equally weighted cohort x dataset strata; conditional means renormalized within each remaining stratum",
+  "n_original": 4500,
+  "n_excluded": 329,
+  "n_remaining": 4171,
+  "n_remaining_by_stratum": {
+    "101|2wiki": 395,
+    "101|hotpotqa": 500,
+    "101|musique": 500,
+    "102|2wiki": 394,
+    "102|hotpotqa": 500,
+    "102|musique": 500,
+    "103|2wiki": 382,
+    "103|hotpotqa": 500,
+    "103|musique": 500
+  },
+  "checks": [
+    {
+      "check": "export script hash matches metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "score-file SHA256 matches supplied type-map metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "18,000 score rows",
+      "pass": true,
+      "detail": 18000
+    },
+    {
+      "check": "1,500 unique type-map keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "type-map dataset is 2wiki",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "exact official type vocabulary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "no cross-cohort duplicate example IDs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "101:500 type-map keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "101: run manifest hash matches export metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "101:frozen input hash matches executed manifest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "102:500 type-map keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "102: run manifest hash matches export metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "102:frozen input hash matches executed manifest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "103:500 type-map keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "103: run manifest hash matches export metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "103:frozen input hash matches executed manifest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "4,500 keys in every policy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "identical question keys in all four policies",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "type-map keys exactly match evaluated 2wiki keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "329 bridge-comparison keys",
+      "pass": true,
+      "detail": 329
+    },
+    {
+      "check": "excluded counts105/106/118",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source flags agree across policy arms",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "nontrigger answers/scores unchanged across arms",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all_questions:nine nonempty strata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append two:f1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append two:em",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append two:f1_official",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append four:f1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append four:em",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Append four:f1_official",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Title only:f1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Title only:em",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full replication:Title only:f1_official",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "excluding_bridge_comparison:nine nonempty strata",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "all_local_checks_pass": true,
+  "supplied_source_validation_pass": true,
+  "source_validation_scope": "Original benchmark text is not present locally; the supplied server-side source cross-check is distinguished from local key/hash/score validation.",
+  "uncertainty_scope": "question resampling conditional on the saved outputs, not execution variation",
+  "runtime": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "numpy": "2.2.5",
+    "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35"
+  },
+  "limitations": [
+    "Exclusion and subgroup analyses were selected after review, not preregistered.",
+    "All remaining questions still come from Wikipedia-derived benchmarks.",
+    "Removing a question type does not disable title guidance.",
+    "Intervals do not include serving/model-call variation.",
+    "Different post-exclusion stratum sizes mean the nine-stratum mean is not the pooled mean of 4,171 questions."
+  ]
+}

@@ -1,0 +1,26 @@
+{"id": "E1_c101", "rc": 0, "seconds": 207.3, "refs": "existing"}
+{"id": "E1_c102", "rc": 0, "seconds": 210.0, "refs": "existing"}
+{"id": "E1_c103", "rc": 0, "seconds": 211.8, "refs": "existing"}
+{"id": "E8_hist_vs_revised_c101", "rc": 0, "seconds": 0.7, "refs": "existing"}
+{"id": "E8_hist_vs_revised_c102", "rc": 0, "seconds": 0.6, "refs": "existing"}
+{"id": "E8_hist_vs_revised_c103", "rc": 0, "seconds": 0.7, "refs": "existing"}
+{"id": "E8_av6_historical", "rc": 0, "seconds": 30.2, "refs": "existing"}
+{"id": "E8_av0", "rc": 0, "seconds": 112.5, "refs": "existing"}
+{
+ "steps": 45,
+ "steps_all_identical": 41,
+ "steps_with_differences": [
+  "E2_four_policy",
+  "E7_conditional_top8",
+  "E7_context_policies",
+  "E7_closure_report"
+ ]
+}
+{"id": "E1_c101", "rc": 0, "seconds": 207.6, "refs": "aliases"}
+{"id": "E1_c102", "rc": 0, "seconds": 207.6, "refs": "aliases"}
+{"id": "E1_c103", "rc": 0, "seconds": 199.5, "refs": "aliases"}
+{"id": "E8_hist_vs_revised_c101", "rc": 0, "seconds": 0.8, "refs": "aliases"}
+{"id": "E8_hist_vs_revised_c102", "rc": 0, "seconds": 0.8, "refs": "aliases"}
+{"id": "E8_hist_vs_revised_c103", "rc": 0, "seconds": 0.8, "refs": "aliases"}
+{"id": "E8_av6_historical", "rc": 0, "seconds": 29.9, "refs": "aliases"}
+{"id": "E8_av0", "rc": 0, "seconds": 103.6, "refs": "aliases"}
