@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "status COMPLETE": true,
+    "rows = fixed smoke list": true,
+    "displayed passages = recorded ranking[:K]": true,
+    "repair iff TOP4 final NOT_FOUND": true,
+    "repair evidence = E0 + <=2 added": true,
+    "LER preserves TOP4 answers": true,
+    "every scored request referenced once": true,
+    "no request error": true,
+    "every scored request done_reason stop": true,
+    "no context-overflow risk": true,
+    "no flush request (protocol v1.1)": true,
+    "server metadata recorded on every scored request": true,
+    "warm-up requests logged": true
+  },
+  "all_engineering_checks_pass": true,
+  "questions": 9,
+  "seconds_per_question_mean": 21.863545495395858,
+  "reader_calls_per_question_mean": 3.6666666666666665,
+  "estimated_hours_for_campaign": 81.98829560773447,
+  "question_executions": 13500,
+  "max_hours": 140.0,
+  "cache_and_timing": {
+    "note": "shared-server timings with prompt caching enabled; descriptive only, no bound is derived",
+    "prompt_eval_s_mean": 0.10333951515151515,
+    "generation_s_mean": 5.705288272727273,
+    "wall_s_mean": 5.88953040534574,
+    "cached_token_field_returned": 33,
+    "scored_requests": 33,
+    "cached_tokens_mean_where_returned": 452.1515151515151
+  },
+  "note": "engineering record only; no answer is scored"
+}

@@ -1,0 +1,12 @@
+scope,label,baseline_device_gpu_mb,peak_device_gpu_mb,peak_runner_rss_mb,peak_ollama_rss_mb,elapsed_s,calls,mean_mb,max_mb
+c101_e1,"shared provisioning (all four policies, one process pair)",5329.0,8811.0,1632.0078125,11824.03515625,40702.14323558658,,,
+c101_e2,"shared provisioning (all four policies, one process pair)",5333.0,8941.0,1650.34375,12471.1875,40754.5589718055,,,
+c101_e3,"shared provisioning (all four policies, one process pair)",5333.0,8679.0,1661.63671875,12686.19140625,40699.394134283066,,,
+c102_e1,"shared provisioning (all four policies, one process pair)",5333.0,8675.0,1650.23828125,12287.54296875,41646.625784318894,,,
+c102_e2,"shared provisioning (all four policies, one process pair)",5333.0,8699.0,1663.41015625,12656.78515625,41501.63998828083,,,
+c102_e3,"shared provisioning (all four policies, one process pair)",5333.0,8643.0,1675.45703125,12559.015625,41657.41634527035,,,
+c103_e1,"shared provisioning (all four policies, one process pair)",5333.0,8727.0,1653.37109375,12446.890625,40597.94814779982,,,
+c103_e2,"shared provisioning (all four policies, one process pair)",5333.0,8867.0,2392.1640625,12627.65234375,40505.78275216743,,,
+c103_e3,"shared provisioning (all four policies, one process pair)",5333.0,9341.0,1652.88671875,12616.12890625,40709.04498097859,,,
+"LER conditioned scoring, per call",attributable: cross-encoder allocation above its resident weights,,,,,,5127,228.12649246254512,356.56201171875
+"question-only re-ranking, per question (shared)","shared, outside every policy boundary",,,,,,13500,99.45893211082176,178.14892578125

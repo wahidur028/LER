@@ -1,0 +1,5 @@
+dataset,triggers,triggers_with_any_link,match_prevalence,linked_candidates,linked_candidates_annotated_gold,candidate_gold_precision,linked_candidates_gt2_triggers,triggers_missing_support,all_four_selectors_same_set
+pooled,473,260,0.5496828752642706,460,202,0.4391304347826087,39,334,39
+2wiki,168,112,0.6666666666666666,150,126,0.84,4,122,25
+hotpotqa,61,16,0.26229508196721313,19,11,0.5789473684210527,0,23,7
+musique,244,132,0.5409836065573771,291,65,0.22336769759450173,35,189,7

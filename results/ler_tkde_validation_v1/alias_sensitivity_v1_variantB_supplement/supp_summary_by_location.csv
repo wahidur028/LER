@@ -1,0 +1,167 @@
+location,STALE_A,UPDATED_B,UNCHANGED,UNCHANGED_INDEPENDENT,CONSTANT,SMALL_INT_NOT_CHECKED,HISTORICAL
+tab:evidence-guide,0,0,0,0,0,1,0
+tab:components,0,0,0,6,0,1,0
+Implementation › Components and serving,0,0,3,18,1,7,0
+Implementation › Passage identity and ranking,0,0,2,3,1,4,0
+Implementation › The retained permissive admission policy,0,0,0,13,2,3,0
+Implementation › Inherited reading and historical defects,0,0,6,8,0,2,0
+Protocol detail › Study populations and units of analysis,2,0,0,0,0,0,0
+tab:study-registry,0,0,0,35,0,18,0
+Protocol detail › Exposure registry and cohort construction,0,0,5,3,5,4,0
+Protocol detail › Dataset characterization,0,0,0,2,2,3,0
+tab:supp-dataset-statistics,0,0,0,15,0,0,0
+Protocol detail › Exposure disclosure in full,0,0,0,1,0,0,0
+Protocol detail › Answer-recovery and whole-pool protocol,0,0,1,9,3,14,0
+Protocol detail › Complete four-policy selection protocol,0,0,1,9,1,19,0
+Protocol detail › Open-domain protocols,0,0,3,4,1,0,0
+Protocol detail › Statistics and metric provenance,0,0,2,11,19,15,0
+Protocol detail › Model-judge protocol,0,0,0,4,1,2,0
+Closed-pool evaluation and ablations › Passage-faithful re-evaluation: scores and admissions,5,0,5,0,3,3,0
+tab:v2-overall,0,36,14,0,0,7,0
+tab:v2-datasets,17,0,38,0,0,8,0
+tab:v2-contrasts,78,0,3,0,0,9,0
+tab:dataset-wholepool-contrasts,9,0,20,0,0,1,0
+tab:v2-taxonomy,0,0,0,35,0,2,0
+Closed-pool evaluation and ablations › Passage-level taxonomy and visibility,0,0,11,0,1,2,0
+tab:v2-taxonomy-ds,0,0,0,15,0,0,0
+tab:v2-visibility,0,0,0,25,0,2,0
+tab:visibility-outcomes,4,0,14,0,0,0,0
+tab:v2-admissions,33,0,13,0,0,2,0
+Closed-pool evaluation and ablations › New admissions and exploratory evidence-class outcomes,15,0,11,4,1,5,0
+tab:v2-class-outcomes,11,2,28,0,0,2,0
+tab:v2-filter,5,0,8,0,0,2,0
+Closed-pool evaluation and ablations › Selection-level mechanism diagnostic,0,0,3,0,0,0,0
+tab:v2-mechanism,0,0,0,46,0,1,0
+Closed-pool evaluation and ablations › Historical cohort scores and costs,0,0,0,0,0,0,19
+tab:perseed-hist,0,0,0,0,0,0,36
+tab:costseed-hist,0,0,0,0,0,0,27
+tab:tax3-hist,0,0,0,0,0,0,31
+tab:coverage-hist,0,0,0,0,0,0,21
+Closed-pool evaluation and ablations › Earlier ranking comparison across three cohorts,0,0,2,28,5,10,8
+tab:ranking-three-cohort,24,2,32,0,0,0,0
+tab:ranking-three-cohort-contrasts,11,0,17,0,0,0,0
+Closed-pool evaluation and ablations › Complete ablation,13,0,55,0,5,28,28
+tab:ablfull,77,0,51,0,0,2,0
+tab:ablfull-resources,0,0,77,0,0,2,0
+tab:abldeltas,21,0,43,0,0,7,0
+tab:factorial,0,0,16,0,0,0,0
+tab:factorial-dataset,8,0,9,0,0,0,0
+tab:factorial-dataset-contrasts,0,0,61,0,0,0,0
+tab:ablation-hist,0,0,0,0,0,0,30
+tab:ablfull-hist,0,0,0,0,0,0,101
+tab:ablfull-hist-resources,0,0,0,0,0,0,72
+tab:abldeltas-hist,0,0,0,0,0,0,52
+tab:factorial-hist,0,0,0,0,0,0,17
+Closed-pool evaluation and ablations › Question-type results,0,0,7,0,1,2,2
+tab:qtype,4,0,79,0,0,0,0
+tab:qtype-scores,9,0,38,0,0,0,0
+tab:qtype-hist,0,0,0,0,0,0,48
+Closed-pool evaluation and ablations › Historical admitted-answer categories,0,0,0,0,0,0,11
+Repair-budget studies › Development-fixed budget and its replication,17,0,11,11,0,24,21
+tab:ksweep,16,0,15,0,0,1,0
+tab:ksweep-hist,0,0,0,0,0,0,32
+Repair-budget studies › The failed adaptive budget,0,0,0,0,0,0,33
+Adapted baselines in full › Primary passage-faithful matched comparison,27,0,21,13,2,2,5
+tab:e4ds,6,0,30,0,0,0,0
+tab:e4cost,0,0,0,50,0,0,0
+Adapted baselines in full › Shared components and policy-specific contracts,0,0,3,2,1,3,0
+tab:baseline-contract,0,0,0,5,0,0,0
+Adapted baselines in full › Search-o1 protocol and execution checks,0,0,13,6,2,7,0
+Adapted baselines in full › THOR protocol and execution checks,3,0,10,8,1,3,0
+Adapted baselines in full › Historical implementation,0,0,0,0,0,0,27
+tab:baselines-hist,0,0,0,0,0,0,25
+tab:e4ds-hist,0,0,0,0,0,0,21
+tab:e4cost-hist,0,0,0,0,0,0,33
+Second-reader study › Primary passage-faithful evaluation,14,0,9,5,1,2,7
+tab:qwends,8,0,14,0,0,0,0
+Second-reader study › Historical implementation,0,0,0,0,0,0,35
+tab:qwends-hist,0,0,0,0,0,0,22
+Open-domain protocols and results › Primary passage-faithful protocol and results,17,0,43,17,1,5,29
+tab:e3tax,0,0,0,20,0,0,0
+tab:e3ds,7,0,9,36,0,0,0
+Open-domain protocols and results › Historical protocol and outcomes,0,0,0,0,0,0,63
+tab:opendomain-hist,0,0,0,0,0,0,30
+tab:e3tax-hist,0,0,0,0,0,0,18
+tab:e3ds-hist,0,0,0,0,0,0,52
+Model-judge audit › Primary passage-faithful evaluation,0,0,1,0,0,5,10
+tab:judgematrix,4,0,10,0,0,3,0
+tab:judgefn,0,0,0,13,0,4,0
+tab:judgeexact,0,0,0,4,0,2,0
+Model-judge audit › Historical implementation,0,0,0,0,0,0,21
+tab:judgematrix-hist,0,0,0,0,0,0,13
+tab:judgefn-hist,0,0,0,0,0,0,14
+Matched selection and initial-context controls › Complete four-policy matched-selection comparison,6,0,23,1,9,22,37
+tab:four-policy-accuracy,80,0,5,0,0,15,0
+tab:four-policy-aggregate,20,0,8,0,3,1,0
+tab:four-policy-cohort-contrasts,51,0,34,0,3,2,0
+tab:four-policy-datasets,24,0,50,0,0,7,0
+tab:four-policy-dataset-contrasts,18,0,73,0,0,1,0
+tab:four-policy-outcomes,26,0,30,0,0,10,0
+tab:four-policy-resources,0,0,0,97,0,3,0
+tab:four-policy-timing,0,0,0,80,0,4,0
+tab:four-policy-full-cost,0,0,0,83,0,7,0
+tab:question-type-sensitivity,20,0,1,0,1,0,0
+Matched selection and initial-context controls › Separate uniform initial-context audit,10,0,7,2,3,18,0
+tab:window,6,0,6,0,3,0,0
+tab:constraints,12,0,18,0,0,0,0
+tab:position,8,0,4,0,0,0,0
+tab:ksweepclean,14,0,21,0,0,0,0
+Matched selection and initial-context controls › Paired uniform top-eight comparison,10,0,21,1,4,10,0
+Matched selection and initial-context controls › Earlier three-policy conditional-expansion execution,0,0,33,0,9,4,0
+tab:conditional-expansion,16,0,42,4,3,1,0
+tab:conditional-expansion-contrasts,0,0,24,0,1,0,0
+Matched selection and initial-context controls › Historical implementation,0,0,0,0,0,0,10
+tab:window-hist,0,0,0,0,0,0,15
+tab:constraints-hist,0,0,0,0,0,0,28
+tab:position-hist,0,0,0,0,0,0,12
+tab:ksweepclean-hist,0,0,0,0,0,0,28
+Cost in full › Passage-faithful matched costs,1,0,7,22,0,1,9
+tab:v2-costs,0,0,0,33,0,0,0
+tab:v2-cost-totals,9,0,0,18,0,3,0
+tab:v2-marginal,6,0,0,0,0,3,0
+Cost in full › Context budget as shipped,8,0,2,0,3,10,1
+tab:e1,15,0,48,0,0,0,0
+tab:e1-hist,0,0,0,0,0,0,60
+Cost in full › Aggregate cost on 300 questions,13,0,10,5,1,12,22
+tab:aggregate,40,0,53,0,0,0,0
+tab:aggregate-hist,0,0,0,0,0,0,91
+tab:microlen,0,0,0,30,0,0,0
+Cost in full › Prompt-token micro-benchmark,0,0,0,4,0,0,4
+tab:microctx,0,0,0,19,0,0,0
+tab:microlen-hist,0,0,0,0,0,0,30
+tab:microctx-hist,0,0,0,0,0,0,19
+Resource provisioning › Fresh four-policy execution blocks,0,0,0,1,0,1,6
+tab:four-policy-profiles,0,0,0,16,0,2,0
+Resource provisioning › Earlier passage-faithful profiles,0,0,1,6,2,2,0
+tab:resources,0,0,0,20,0,3,0
+Resource provisioning › Historical implementation,0,0,0,0,0,0,8
+tab:resources-hist,0,0,0,0,0,0,17
+Historical development-phase evidence,0,0,0,0,0,0,8
+Historical development-phase evidence › Three development cohorts,0,0,0,0,0,0,13
+tab:dev3-hist,0,0,0,0,0,0,31
+Historical development-phase evidence › Against the prior global-search system and matched controls,0,0,0,0,0,0,13
+tab:controls-hist,0,0,0,0,0,0,28
+tab:devbaselines-hist,0,0,0,0,0,0,18
+Historical development-phase evidence › Why the design is conditional,0,0,0,0,0,0,4
+Reproducibility and artifacts,0,0,1,3,0,5,1
+tab:trace-hist,0,0,0,0,0,0,1
+tab:v2-trace,0,0,0,4,0,1,0
+tab:four-policy-trace,0,0,0,3,0,6,0
+tab:four-policy-raw-trace,0,0,0,20,0,9,0
+Reproducibility and artifacts › Recorded manifests and the reproduction boundary,0,0,0,2,0,3,0
+Reproducibility and artifacts › Retained records and coverage limits,0,0,0,3,0,0,0
+Implementation checks and reproducibility limits › Historical evidence-path defects,0,0,0,0,0,0,50
+tab:hist-new-main,0,0,0,0,0,0,30
+Implementation checks and reproducibility limits › Historical versus passage-faithful outcomes,0,0,0,0,0,0,27
+tab:hist-new-states,0,0,0,0,0,0,27
+Implementation checks and reproducibility limits › Validation scope and reproducibility limits,0,0,9,12,1,3,0
+tab:reader-contract,0,0,0,1,0,2,0
+Executable reader contract and exact repair prompt › The complete grounded-reader template,0,0,0,0,2,0,0
+tab:related,0,0,0,0,0,5,0
+Exploratory error-penalty and acceptance sensitivity,0,0,2,0,0,0,0
+Exploratory error-penalty and acceptance sensitivity › Error-penalty analysis,2,0,9,0,13,6,0
+tab:penalty-coverage,9,0,11,0,0,0,0
+tab:penalty-full,28,0,10,0,0,1,0
+tab:penalty-excluded,30,0,8,0,0,1,0
+tab:penalty-p2,12,0,4,0,0,0,0
+Exploratory error-penalty and acceptance sensitivity › Retrospective acceptance sensitivity,8,0,2,0,0,0,0

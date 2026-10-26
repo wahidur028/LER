@@ -1,0 +1,47 @@
+{
+ "files": {
+  "E7/review_closure_v1/closure_report/1_matched_selection_contrasts.csv": "csv",
+  "E7/review_closure_v1/closure_report/2_execution_stability.csv": "csv",
+  "E3a/root/reports/ler_tkde_validation_v1/AV6/post_queue/ler_minus_pool_per_dataset.json": "json",
+  "E8/root/reports/ler_tkde_validation_v1/AV0/av0_rescore.json": "json"
+ },
+ "contrasts": 181,
+ "by_file": {
+  "E7/review_closure_v1/closure_report/1_matched_selection_contrasts.csv": 152,
+  "E7/review_closure_v1/closure_report/2_execution_stability.csv": 14,
+  "E3a/root/reports/ler_tkde_validation_v1/AV6/post_queue/ler_minus_pool_per_dataset.json": 9,
+  "E8/root/reports/ler_tkde_validation_v1/AV0/av0_rescore.json": 6
+ },
+ "status_changes": 1,
+ "sign_changes": 1,
+ "changed": [
+  {
+   "source": "E3a/root/reports/ler_tkde_validation_v1/AV6/post_queue/ler_minus_pool_per_dataset.json",
+   "contrast": "/101|2wiki",
+   "estimate_key": "LER_minus_POOL",
+   "interval": "ci95",
+   "delta_A": -0.014888888888888889,
+   "ci_A": "[-0.0300, +0.0000]",
+   "status_A": "includes 0",
+   "delta_B": -0.017,
+   "ci_B": "[-0.0330, -0.0020]",
+   "status_B": "negative",
+   "status_changed": true,
+   "sign_changed": false
+  },
+  {
+   "source": "E7/review_closure_v1/closure_report/1_matched_selection_contrasts.csv",
+   "contrast": "execution=cohort-2 confirmation block 1 (2026-10-16/17) | cohort=102 | block=1 | dataset=2wiki | contrast=LER minus Title only",
+   "estimate_key": "delta_em",
+   "interval": "em_ci95",
+   "delta_A": 0.002,
+   "ci_A": "[-0.0140, +0.0180]",
+   "status_A": "includes 0",
+   "delta_B": 0.0,
+   "ci_B": "[-0.0160, +0.0160]",
+   "status_B": "includes 0",
+   "status_changed": false,
+   "sign_changed": "True"
+  }
+ ]
+}

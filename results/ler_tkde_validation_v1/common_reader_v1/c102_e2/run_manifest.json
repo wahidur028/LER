@@ -1,0 +1,89 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/common_reader_v1/cr_runner.py": "0f6d280f1199d48ee04c3bf602ff983aa37ebf06c606f32b418caa888802a832",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/llm/ollama_client.py": "40f7e66d3e601db68220f9cdd35706da20112035b75d0050c90d6262d9c27c03",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "allow_limited": false,
+    "backbone_run": "reports/ler_tkde_validation_v1/AV2_AV3/cohort102",
+    "clip": 1800,
+    "cohort": "102",
+    "dataset_file": [
+      "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl",
+      "2wiki=reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+      "musique=reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl"
+    ],
+    "device": "cuda",
+    "execution": 2,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "k": 2,
+    "limit_per_dataset": 0,
+    "max_reader_calls": 10000,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "protocol": "reports/ler_tkde_validation_v1/common_reader_v1/PROTOCOL.md",
+    "question_ce_batch": 8,
+    "question_ids": null,
+    "repair_ce_batch": 16,
+    "request_timeout": 900,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "snippet_chars": 220,
+    "warmup": 3
+  },
+  "fingerprint": "1bb2eff8ce5b7640a8c96ec095f9d10d95b0862884fd9e93ec087b1a1d17370b",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+    "backbone": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+    "hotpotqa": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+    "musique": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+    "protocol": "6df4ceb3d70da1ce6617f8307817bbacf8894f7377da9233dea29cfa44c6ee98"
+  },
+  "limited": false,
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "ollama_version": "0.34.2",
+  "orders": [
+    [
+      "LER_UNIT",
+      "TOP6",
+      "TOP8"
+    ],
+    [
+      "LER_UNIT",
+      "TOP8",
+      "TOP6"
+    ],
+    [
+      "TOP6",
+      "LER_UNIT",
+      "TOP8"
+    ],
+    [
+      "TOP6",
+      "TOP8",
+      "LER_UNIT"
+    ],
+    [
+      "TOP8",
+      "LER_UNIT",
+      "TOP6"
+    ],
+    [
+      "TOP8",
+      "TOP6",
+      "LER_UNIT"
+    ]
+  ],
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.cr_v1_manifest.v1",
+  "started": "2026-10-23T03:06:38+0000",
+  "study": "CR-v1"
+}

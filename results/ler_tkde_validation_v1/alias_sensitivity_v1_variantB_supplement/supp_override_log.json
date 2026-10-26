@@ -1,0 +1,20 @@
+{
+ "applied": 431,
+ "problems": [],
+ "text_changes": [
+  {
+   "line": 772,
+   "printed": "0.0000",
+   "A": 0.0,
+   "B": -0.002,
+   "change": "Cohort-1 2Wiki L-W upper endpoint is -0.0020 under B, so the interval excludes zero (against LER). Revise L769-772: 'The whole-pool advantage is clearest in MuSiQue (cohorts 2 and 3) and also excludes zero for cohort-1 2WikiMultihopQA (-0.0170 [-0.0330, -0.0020]); the other HotpotQA and 2WikiMultihopQA intervals include zero.'"
+  },
+  {
+   "line": 3189,
+   "printed": "four",
+   "A": 4.0,
+   "B": 3.0,
+   "change": "Commitment changes under uniform K=8: 'four other answers gain F1' becomes three, and 'one other loses F1' becomes two (L3188-3189)."
+  }
+ ]
+}

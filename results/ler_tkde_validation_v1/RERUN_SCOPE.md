@@ -250,3 +250,47 @@ dropped because of its outcome.
   (`review_closure_v1/analyze_question_type_exclusion.py`) and reproduced on the server, validation PASS
   (`review_closure_v1/question_type_exclusion/REPRODUCTION.md`). No model call and no rescoring; the full-sample
   results stay primary. Complete.
+
+## Amendment 5, 2026-10-21: common-reader study CR-v1 (separate study)
+- At the author's request, conditional LER is compared with uniform Top-6 and Top-8 under one reader contract (the
+  grounded reader for every policy), three executions per cohort, all 4,500 questions, frozen pools and rankings.
+  It is a separate study: its scores are never pooled with, or substituted for, any earlier result.
+- Protocol `common_reader_v1/PROTOCOL.md`, sha256 8d5fe6b13afb2489fade18ab70352e5cd6f8ee99cfef3592cdb1791b75f8fd36, frozen before any reader
+  request of the study. Code (sha256, first 16 hex): cr_runner.py b9bec6d9898ba278, run_common_reader.sh
+  a305c102904b3156, smoke_check.py 9ad7baa1a843956b, analyze_common_reader.py 64a300caaf6e251b;
+  smoke list smoke_questions.json 3267a9e51f35efd1.
+- CPU tests passed before the freeze (runner 33/33, analysis 25/25, driver refusal / full flow / stall watchdog).
+- On the author's instruction, the Reader_Failures/DCR campaign is paused at a resumable point while CR-v1 runs,
+  and resumed afterwards by `common_reader_v1/run_cr_then_resume_dcr.sh` (orchestration only).
+- **CR-v1 v1.0 stopped; v1.1 frozen (2026-10-21 05:19 UTC).** The v1.0 run stopped at its cache-isolation smoke gate
+  (03:07 UTC, before any main execution; v1.0 files kept unchanged, `_smoke_v1.0/`, `STOPPED_SMOKE_v1.0`). On the
+  author's decision, v1.1 accepts prompt caching and reports it: the flush, the cache probe and the cache gate are
+  removed; latency is labelled shared-server latency with caching enabled; the Ollama version and settings, and
+  cached-token counts when returned, are recorded; the schedule claim is corrected to per-execution balance; the 140 h
+  stop has a mock test. The reader, prompts, policies, questions, selection, decoding, contrasts, repetitions and
+  decision rules are unchanged. Protocol `common_reader_v1/PROTOCOL.md` v1.1, sha256 6df4ceb3d70da1ce6617f8307817bbacf8894f7377da9233dea29cfa44c6ee98.
+  Code (sha256, first 16 hex): cr_runner.py 0f6d280f1199d48e, run_common_reader.sh d98fee3dd4c2c9e2,
+  smoke_check.py f4e451bef459d66f, analyze_common_reader.py 9741e47b1ed17a2f, schedule_check.py
+  61b89e576d7b5d6f; smoke list 3267a9e51f35efd1. CPU tests: runner 35/35, analysis
+  26/26, driver 4/4 scenarios. DCR stays stopped with no automatic resumption (the auto-resume wrapper is retired);
+  the driver is launched directly.
+
+## Amendment 6, 2026-10-26: post-freeze scoring update (official 2WikiMultihopQA aliases and demonyms)
+- The revised manuscript scores 2WikiMultihopQA against its answer plus the official aliases and demonyms
+  (`id_aliases.json`, joined on `answer_id`) for every experiment.
+  - **B** (primary normaliser, alias references) is the manuscript scoring.
+  - **D** (alternative normaliser, alias references) is an alternative-normalisation sensitivity analysis.
+  - **A** and **C** (single 2Wiki answer, primary and alternative normalisers) remain the original frozen scoring and
+    are kept unchanged.
+  - HotpotQA and MuSiQue references are unchanged.
+- **Completed results:** rescored post hoc from saved predictions in `alias_sensitivity_v1` (reports r1, r2, r3).
+  - 17 of 972 contrasts change sign or zero exclusion; r3 corrects r2's count of 15 of 791.
+  - The main aggregate F1 comparisons and all 24 adjusted S17 conclusions are unchanged.
+- **CR-v1:** rescored under B and D as a scoring update recorded before rescoring
+  (`common_reader_v1_alias_scoring/SCORING_UPDATE.md`, sha256 c54cafb7a360625941540582764a3dc3c2f96c313cdf7cf8272c9f8451fa4af9).
+  - The frozen analysis reproduces byte for byte with the original references.
+  - None of the 144 accuracy contrasts changes sign, zero exclusion or decision.
+  - One of 216 per-execution contrasts changes: run c101_e2, LER - Top-8 EM, has a 97.5% lower bound of 0.
+  - The resource outputs are identical.
+  - Protocol v1.1, the predictions and the frozen A/C outputs are unchanged.
+- No model inference was run. DCR stays stopped.

@@ -1,0 +1,60 @@
+{
+ "cohort": "101",
+ "selection": "cohort 101, file order, per dataset: first primary abstention, first answered, first edge case",
+ "questions": {
+  "hotpotqa:5a73250a5542991f9a20c643": {
+   "rule": "first primary abstention",
+   "primary_trigger": true,
+   "pool": 10,
+   "clipped_top8": false
+  },
+  "hotpotqa:5a71148b5542994082a3e567": {
+   "rule": "first answered",
+   "primary_trigger": false,
+   "pool": 10,
+   "clipped_top8": false
+  },
+  "hotpotqa:5a73595055429901807dafd6": {
+   "rule": "first pool < 4 (else < 8)",
+   "primary_trigger": false,
+   "pool": 2,
+   "clipped_top8": false
+  },
+  "2wiki:00fe8ebc08e311ebbda4ac1f6bf848b6": {
+   "rule": "first primary abstention",
+   "primary_trigger": true,
+   "pool": 10,
+   "clipped_top8": false
+  },
+  "2wiki:057eb1db08f711ebbdaaac1f6bf848b6": {
+   "rule": "first answered",
+   "primary_trigger": false,
+   "pool": 10,
+   "clipped_top8": false
+  },
+  "2wiki:05e86fb20bde11eba7f7acde48001122": {
+   "rule": "first with a clipped top-8 passage",
+   "primary_trigger": false,
+   "pool": 10,
+   "clipped_top8": true
+  },
+  "musique:2hop__10620_49084": {
+   "rule": "first primary abstention",
+   "primary_trigger": true,
+   "pool": 20,
+   "clipped_top8": false
+  },
+  "musique:2hop__107601_110222": {
+   "rule": "first answered",
+   "primary_trigger": false,
+   "pool": 20,
+   "clipped_top8": false
+  },
+  "musique:2hop__21103_16335": {
+   "rule": "first with a clipped top-8 passage or pool < 20",
+   "primary_trigger": false,
+   "pool": 20,
+   "clipped_top8": true
+  }
+ }
+}

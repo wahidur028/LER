@@ -1,0 +1,11 @@
+{
+ "files_identical": {
+  "resources.csv": true,
+  "cache.csv": true,
+  "memory.csv": true,
+  "displayed_passages.csv": true
+ },
+ "resource_contrast_rows": 70,
+ "resource_contrast_rows_identical": true,
+ "pass": true
+}

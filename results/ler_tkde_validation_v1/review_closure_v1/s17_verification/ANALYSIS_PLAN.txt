@@ -1,0 +1,67 @@
+LER submission readiness: saved-data analysis plan
+Recorded 21 October 2026 before running the new saved-data calculations.
+
+This is an exploratory, post hoc reanalysis. Earlier manuscript results and
+the review concerns are already known. It is not a preregistration or an
+amendment to the ongoing common-reader experiment. No ongoing-study outputs,
+new inference, new retrieval, or server operations are used.
+
+Inputs
+1. Complete four-policy package: one fresh repair execution per cohort,
+   4,500 questions, recorded initial answers and 1,462 frozen triggers.
+2. Question-type map and completed exclusion-analysis package.
+3. Older review-closure package, with its own cohort-1 mechanism diagnostics
+   and original-run accounting. These executions remain separate.
+4. Current main manuscript and the unchanged updated supplementary source.
+
+Analyses fixed for this reanalysis
+A. Validate identities, unique keys, 18,000 policy-score rows, 5,848 repair
+   rows, 9,603 request rows, non-trigger preservation, and ledger accounting.
+   Reconstruct the initial baseline only from explicitly recorded non-trigger
+   answers and the known NOT_FOUND status of the frozen triggers.
+B. For each policy compute coverage, benchmark exact accuracy among answers,
+   exact/non-exact new answers, and the baseline error population. Scores are
+   benchmark proxies, not adjudicated semantic correctness or entailment.
+C. Penalized score: +1 for exact, -c for a non-exact admitted answer, 0 for
+   abstention, c in {0.5, 1, 2}. Compare LER with baseline, Append two, Append
+   four, Title only on (i) all 4,500 questions and (ii) the 4,171 questions
+   remaining after excluding the 329 2Wiki bridge_comparison items. Keep
+   equal 1/9 weights on the nine cohort-by-dataset strata in both populations.
+   Report all 24 contrasts, not a selected favorable penalty or population.
+D. Use 20,000 paired stratified question bootstrap replicates, seed 20261021
+   for the full population and 20261022 for exclusion. Resample joint outcome
+   categories within strata; this is distributionally identical to resampling
+   question rows for these categorical statistics. Report 95% intervals and
+   Bonferroni 99.7916667% intervals for the 24 exploratory penalty contrasts.
+   All intervals condition on saved executions. They do not measure execution
+   variance or turn this post hoc analysis into a confirmatory study.
+E. Apply the already-recorded strict_admit flag retrospectively to each
+   policy's new repair answers only. Rejected answers become NOT_FOUND with
+   no new retries. Report retained/dropped exact/non-exact answers, macro F1,
+   coverage and exact-answer precision. This is a filter of saved responses,
+   not a newly executed strict reader or a human-validated grounding test.
+F. From the separate cohort-1 title diagnostics report trigger-level match
+   prevalence and candidate-level annotated-gold precision by dataset,
+   number of linked candidates, and missing-support population. Do not call
+   these causal effects or title-masking results. Preserve this study's scope.
+G. Reconcile measured selection/CE/request times and tokens within the fresh
+   four-policy execution. Keep original whole-pool accounting separate.
+   Reconstructed whole-policy times remain accounting sums. No cache-free,
+   isolated GPU-memory, or deployment-throughput claim is made.
+H. Audit existing judge disagreement counts and provenance disclosures.
+   Prepare a deterministic stratified manifest for 200 paired LER/Append-two
+   repair questions (all three datasets and exact/partial/zero/abstained
+   outcomes). It is preparation for human review, not new human labels.
+
+Deliverables
+Prioritized issue register separating new experiments, new human validation,
+and saved-data work; reproducible Python; input hashes and validation; all
+numerical results; concise findings; exact manual manuscript-edit instructions.
+The author's manuscript, supplement and frozen experiment remain unchanged.
+
+Implementation note, before bootstrapping: the first validation pass stopped
+on an overly strong assertion that project and official EM must agree. They
+have four disagreements per policy, all on unchanged initial answers. This
+is a normalizer difference, not a failed data-integrity check. The script now
+exports these disagreements and verifies that their effect cancels exactly
+in every planned contrast. The specified project-EM outcome is unchanged.

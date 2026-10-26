@@ -1,0 +1,33 @@
+{
+ "version": {
+  "version": "0.34.2"
+ },
+ "ps": {
+  "models": [
+   {
+    "name": "gemma4:latest",
+    "model": "gemma4:latest",
+    "size": 3418252901,
+    "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "gemma4",
+     "families": [
+      "gemma4"
+     ],
+     "parameter_size": "8.0B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2319-01-31T05:19:11.063873083Z",
+    "size_vram": 3418252901,
+    "context_length": 32768
+   }
+  ]
+ },
+ "server_pid": "3862",
+ "server_env_OLLAMA": {
+  "OLLAMA_KEEP_ALIVE": "-1",
+  "OLLAMA_NUM_PARALLEL": "1"
+ }
+}

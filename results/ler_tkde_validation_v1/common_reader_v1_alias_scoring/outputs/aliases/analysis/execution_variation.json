@@ -1,0 +1,130 @@
+[
+  {
+    "contrast": "LER - TOP6",
+    "metric": "f1",
+    "cohort": "101",
+    "deltas_e1_e2_e3": [
+      0.057063658128364,
+      0.056727128427128425,
+      0.0610018352018352
+    ],
+    "sd_ddof1": 0.0023768189144159273,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "contrast": "LER - TOP6",
+    "metric": "f1",
+    "cohort": "102",
+    "deltas_e1_e2_e3": [
+      0.07147625157580738,
+      0.0654020682318595,
+      0.061284771072260553
+    ],
+    "sd_ddof1": 0.005126956765478433,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "contrast": "LER - TOP6",
+    "metric": "f1",
+    "cohort": "103",
+    "deltas_e1_e2_e3": [
+      0.0850261609735294,
+      0.08317975971397024,
+      0.08820580589001642
+    ],
+    "sd_ddof1": 0.0025423243816762083,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "contrast": "LER - TOP8",
+    "metric": "f1",
+    "cohort": "101",
+    "deltas_e1_e2_e3": [
+      0.02282651466180878,
+      0.022157905057905058,
+      0.02004824064824065
+    ],
+    "sd_ddof1": 0.0014500878834462028,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "contrast": "LER - TOP8",
+    "metric": "f1",
+    "cohort": "102",
+    "deltas_e1_e2_e3": [
+      0.01996173391825566,
+      0.012405377508825784,
+      0.010471678788200526
+    ],
+    "sd_ddof1": 0.005014958612324492,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "contrast": "LER - TOP8",
+    "metric": "f1",
+    "cohort": "103",
+    "deltas_e1_e2_e3": [
+      0.04345659029080082,
+      0.03487410795831848,
+      0.048414367698578216
+    ],
+    "sd_ddof1": 0.006850513285466742,
+    "positive": 3,
+    "negative": 0
+  },
+  {
+    "policy": "TOP4",
+    "answer_identical_in_all_three_executions": 3927,
+    "questions": 4500
+  },
+  {
+    "policy": "TOP6",
+    "answer_identical_in_all_three_executions": 3852,
+    "questions": 4500
+  },
+  {
+    "policy": "TOP8",
+    "answer_identical_in_all_three_executions": 3847,
+    "questions": 4500
+  },
+  {
+    "policy": "LER",
+    "answer_identical_in_all_three_executions": 3860,
+    "questions": 4500
+  },
+  {
+    "contrast": "LER - TOP6",
+    "metric": "f1",
+    "two_stage_bootstrap_replicates": 5000,
+    "seed": 20261003,
+    "ci95": [
+      0.06085122546707041,
+      0.07856414995207742
+    ],
+    "ci97.5": [
+      0.059719017961185096,
+      0.07998825200901899
+    ],
+    "role": "exploratory"
+  },
+  {
+    "contrast": "LER - TOP8",
+    "metric": "f1",
+    "two_stage_bootstrap_replicates": 5000,
+    "seed": 20261003,
+    "ci95": [
+      0.0176269252451227,
+      0.034219272159655305
+    ],
+    "ci97.5": [
+      0.016618418216161297,
+      0.03542453837704634
+    ],
+    "role": "exploratory"
+  }
+]

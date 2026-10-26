@@ -1,0 +1,56 @@
+{
+ "files": {
+  "cache.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "displayed_passages.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "execution_variation.json": {
+   "identical": true,
+   "pass": true
+  },
+  "memory.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "paired_contrasts.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "per_execution_contrasts.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "policy_levels.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "policy_scores.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "resources.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "transitions_vs_top4.csv": {
+   "identical": true,
+   "pass": true
+  },
+  "validation.json": {
+   "differing_keys": [
+    "runtime_s"
+   ],
+   "pass": true
+  }
+ },
+ "pass": true,
+ "aliases_validation": {
+  "status": "PASS",
+  "checks_passed": 31,
+  "checks": 31
+ }
+}

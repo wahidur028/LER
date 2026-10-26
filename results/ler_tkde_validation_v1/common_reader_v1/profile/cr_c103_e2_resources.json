@@ -1,0 +1,40 @@
+{
+  "label": "cr_c103_e2",
+  "returncode": 0,
+  "elapsed_s": 40505.78275216743,
+  "samples": 14960,
+  "interval_s": 2.0,
+  "baseline_device_gpu_mb": 5333.0,
+  "baseline_ollama_gpu_mb": 0,
+  "peak": {
+    "device_gpu_mb": 8867.0,
+    "runner_gpu_mb": 0.0,
+    "ollama_gpu_mb": 0.0,
+    "runner_rss_mb": 2392.1640625,
+    "ollama_rss_mb": 12627.65234375,
+    "system_used_gb": 394.89804458618164
+  },
+  "peak_gpu_above_baseline_mb": 3534.0,
+  "command": [
+    "/home/jovyan/anaconda3/envs/care/bin/python",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/common_reader_v1/cr_runner.py",
+    "--root",
+    ".",
+    "--cohort",
+    "103",
+    "--execution",
+    "2",
+    "--backbone-run",
+    "reports/ler_tkde_validation_v1/AV2_AV3/cohort103",
+    "--dataset-file",
+    "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+    "--dataset-file",
+    "2wiki=reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+    "--dataset-file",
+    "musique=reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+    "--protocol",
+    "reports/ler_tkde_validation_v1/common_reader_v1/PROTOCOL.md",
+    "--out",
+    "reports/ler_tkde_validation_v1/common_reader_v1/c103_e2"
+  ]
+}

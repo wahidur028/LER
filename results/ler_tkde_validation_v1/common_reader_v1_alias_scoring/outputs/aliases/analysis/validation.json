@@ -1,0 +1,302 @@
+{
+  "study": "CR-v1",
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "all nine executions present and STATUS=COMPLETE",
+      "pass": true,
+      "detail": {
+        "c101_e1": "STATUS=COMPLETE",
+        "c101_e2": "STATUS=COMPLETE",
+        "c101_e3": "STATUS=COMPLETE",
+        "c102_e1": "STATUS=COMPLETE",
+        "c102_e2": "STATUS=COMPLETE",
+        "c102_e3": "STATUS=COMPLETE",
+        "c103_e1": "STATUS=COMPLETE",
+        "c103_e2": "STATUS=COMPLETE",
+        "c103_e3": "STATUS=COMPLETE"
+      }
+    },
+    {
+      "check": "no limited execution (functional tests excepted)",
+      "pass": true,
+      "detail": {
+        "limited": false
+      }
+    },
+    {
+      "check": "one Ollama version across executions",
+      "pass": true,
+      "detail": [
+        "0.34.2"
+      ]
+    },
+    {
+      "check": "one model digest across executions",
+      "pass": true,
+      "detail": [
+        "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb"
+      ]
+    },
+    {
+      "check": "identical code hashes across executions",
+      "pass": true
+    },
+    {
+      "check": "one protocol hash across executions",
+      "pass": true
+    },
+    {
+      "check": "identical fixed configuration across executions",
+      "pass": true
+    },
+    {
+      "check": "c101: backbone hash matches the frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "c102: backbone hash matches the frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "c103: backbone hash matches the frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "unique question per execution",
+      "pass": true
+    },
+    {
+      "check": "question set identical across a cohort's executions",
+      "pass": true
+    },
+    {
+      "check": "1,500 questions per execution",
+      "pass": true
+    },
+    {
+      "check": "TOP-K displayed = recorded ranking[:K], count min(K, pool)",
+      "pass": true
+    },
+    {
+      "check": "repair iff TOP4 final answer is NOT_FOUND",
+      "pass": true
+    },
+    {
+      "check": "LER answer = TOP4 answer when not triggered",
+      "pass": true
+    },
+    {
+      "check": "schedule: order index and order as frozen",
+      "pass": true
+    },
+    {
+      "check": "unit positions match the order",
+      "pass": true
+    },
+    {
+      "check": "unit clocks positive; LER unit covers its TOP4",
+      "pass": true
+    },
+    {
+      "check": "reader calls = 1 or 2 per read",
+      "pass": true
+    },
+    {
+      "check": "repair evidence = E0 first + <=2 added outside E0",
+      "pass": true
+    },
+    {
+      "check": "LER answer = repair answer when triggered",
+      "pass": true
+    },
+    {
+      "check": "every referenced request exists, referenced once",
+      "pass": true
+    },
+    {
+      "check": "referenced requests: no error",
+      "pass": true
+    },
+    {
+      "check": "referenced requests: server metadata recorded",
+      "pass": true
+    },
+    {
+      "check": "referenced requests: done_reason stop",
+      "pass": true
+    },
+    {
+      "check": "referenced requests: no context-overflow risk",
+      "pass": true
+    },
+    {
+      "check": "row tokens reconcile with the request log",
+      "pass": true
+    },
+    {
+      "check": "no unit flush in scored executions (protocol v1.1)",
+      "pass": true
+    },
+    {
+      "check": "LER selection agrees with the four-policy LER_k2 where both selected",
+      "pass": true,
+      "detail": {
+        "agree": 3895,
+        "compared": 3895
+      }
+    },
+    {
+      "check": "bridge_comparison sensitivity computable (no empty stratum)",
+      "pass": true
+    }
+  ],
+  "details": {
+    "c101_e1_discarded_requests": 0,
+    "c101_e1_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c101_e1_qrank_order_agreement": 1500,
+    "c101_e1_qrank_top8_agreement": 1500,
+    "c101_e2_discarded_requests": 0,
+    "c101_e2_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c101_e2_qrank_order_agreement": 1500,
+    "c101_e2_qrank_top8_agreement": 1500,
+    "c101_e3_discarded_requests": 0,
+    "c101_e3_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c101_e3_qrank_order_agreement": 1500,
+    "c101_e3_qrank_top8_agreement": 1500,
+    "c102_e1_discarded_requests": 0,
+    "c102_e1_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c102_e1_qrank_order_agreement": 1500,
+    "c102_e1_qrank_top8_agreement": 1500,
+    "c102_e2_discarded_requests": 0,
+    "c102_e2_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c102_e2_qrank_order_agreement": 1500,
+    "c102_e2_qrank_top8_agreement": 1500,
+    "c102_e3_discarded_requests": 0,
+    "c102_e3_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c102_e3_qrank_order_agreement": 1500,
+    "c102_e3_qrank_top8_agreement": 1500,
+    "c103_e1_discarded_requests": 0,
+    "c103_e1_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c103_e1_qrank_order_agreement": 1500,
+    "c103_e1_qrank_top8_agreement": 1500,
+    "c103_e2_discarded_requests": 0,
+    "c103_e2_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c103_e2_qrank_order_agreement": 1500,
+    "c103_e2_qrank_top8_agreement": 1500,
+    "c103_e3_discarded_requests": 0,
+    "c103_e3_order_use": {
+      "0": 250,
+      "1": 250,
+      "2": 250,
+      "3": 250,
+      "4": 250,
+      "5": 250
+    },
+    "c103_e3_qrank_order_agreement": 1500,
+    "c103_e3_qrank_top8_agreement": 1500
+  },
+  "replicates": 20000,
+  "seed": 20261002,
+  "two_stage": {
+    "replicates": 5000,
+    "seed": 20261003
+  },
+  "limited_test_mode": false,
+  "script_sha256": "9741e47b1ed17a2fbbfc2eeffc259b31461a9b377eae9e571999c92843965c23",
+  "inputs": {
+    "c101_e1": {
+      "rows": "98fbe1f9b0d8f20292ad791b3ceddd9b765565c51db653dfdbfebda5672b4716",
+      "requests": "229a8be3c6c64e9dfb35839ec1e0e16d09be0849008f166ed032aff852f16ad5"
+    },
+    "c101_e2": {
+      "rows": "e551f037642c2283a7b26f6bbbaac4878ae4a89efcbc82abb908311301d0d47d",
+      "requests": "d0a784eda2543acefa2d7a7695e2eda243efa473dcb0fafb7e8163a949a41ad6"
+    },
+    "c101_e3": {
+      "rows": "879f8f4ef5fc3be71e1b108f1d3a74ff3b71e5eaca5f74e43ed517ceb37cdbe8",
+      "requests": "22efa15ad04deec1940cf75e8876352f2563c4d528c15cd687eabe09762b81cf"
+    },
+    "c102_e1": {
+      "rows": "eac4dc906b67afcd0a6705ae48320010a198a749e53909a5bf6e3d0b13d6e22a",
+      "requests": "d4d39acd460f51219d708aeeb87f06bb5977877019717b424fd94817c2083916"
+    },
+    "c102_e2": {
+      "rows": "c6721b3c9cd68c80ac4e40b2c8ad6cbc2a882998b74fa2f56f36c3b9d5d0ff96",
+      "requests": "b3b0eb7d33a5daaabfa7cab4731da82003afbe7a6c7be28b4f8185216e8d11ae"
+    },
+    "c102_e3": {
+      "rows": "505fe263addd05cbca8b51ec5eb34e2f536b76510872a45a61f3bd3ec5190682",
+      "requests": "5635d6555ee66d005e8464b14dc23af767da0a9f6781ca8a7d6416b548d79478"
+    },
+    "c103_e1": {
+      "rows": "5175dc8bc8d9c214c8c34e3ed619e354208c8cfe077cea8f86d0f95b759cfca4",
+      "requests": "84aad27d7d02c83c6005824764cf5ea2a6c1bb5516804532a1d4e6af97dcb700"
+    },
+    "c103_e2": {
+      "rows": "a0b2d47da510a5196cb4d3f394a9cb83f3a12a88907441242f445887e975945e",
+      "requests": "406298a11026d29730c3dff9848fb3702320da3c265ca62036d79d53c934e6aa"
+    },
+    "c103_e3": {
+      "rows": "c509c1d8fa048017f57b6985ca919d034cfe642a404679a79dfa1494eb558261",
+      "requests": "cd463ca9847d0d4c0165bfb7ceadd7047b56abf4367803d432c7449586897ab8"
+    }
+  },
+  "runtime_s": 393.1020841598511
+}

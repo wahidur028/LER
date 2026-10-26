@@ -1,0 +1,43 @@
+{
+ "accuracy_contrasts": 144,
+ "with_any_change": 0,
+ "changes": [],
+ "primary": [
+  {
+   "contrast": "LER - TOP6",
+   "delta_before": 0.06981275752912774,
+   "delta_after": 0.0699297154683079,
+   "ci97.5_before": "[+0.0603, +0.0794]",
+   "ci97.5_after": "[+0.0605, +0.0796]",
+   "decision_before": "LER higher",
+   "decision_after": "LER higher"
+  },
+  {
+   "contrast": "LER - TOP8",
+   "delta_before": 0.026101616047662438,
+   "delta_after": 0.026068501836770442,
+   "ci97.5_before": "[+0.0175, +0.0346]",
+   "ci97.5_after": "[+0.0175, +0.0345]",
+   "decision_before": "LER higher",
+   "decision_after": "LER higher"
+  }
+ ],
+ "per_execution_contrasts": 216,
+ "per_execution_with_change": [
+  {
+   "contrast": "LER - TOP8",
+   "metric": "em",
+   "cohort": "101",
+   "execution": "2",
+   "variants": "A->B",
+   "delta_before": 0.01933333333333333,
+   "delta_after": 0.018,
+   "ci95_before": "[+0.0033, +0.0347]",
+   "ci95_after": "[+0.0020, +0.0340]",
+   "changed": "97.5% status"
+  }
+ ],
+ "execution_variation_fields_changed": 16,
+ "policy_level_cells_changed": 224,
+ "transition_cells_changed": 110
+}

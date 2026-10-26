@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "status COMPLETE": true,
+    "rows = fixed smoke list": true,
+    "displayed passages = recorded ranking[:K]": true,
+    "repair iff TOP4 final NOT_FOUND": true,
+    "repair evidence = E0 + <=2 added": true,
+    "LER preserves TOP4 answers": true,
+    "every scored request referenced once": true,
+    "no request error": true,
+    "every scored request done_reason stop": true,
+    "no context-overflow risk": true,
+    "three flushes per question": true,
+    "warm-up requests logged": true,
+    "flush clears prefix reuse (only tested when reuse is detected)": false
+  },
+  "all_engineering_checks_pass": false,
+  "questions": 9,
+  "seconds_per_question_mean": 21.054672895206345,
+  "reader_calls_per_question_mean": 3.6666666666666665,
+  "estimated_hours_for_campaign": 78.95502335702379,
+  "question_executions": 13500,
+  "max_hours": 140.0,
+  "cache_probe": {
+    "mean_prompt_eval_s": {
+      "cold": 0.09394833333333333,
+      "warm": 0.024808555555555556,
+      "cold_after_flush": 0.03111388888888889
+    },
+    "warm_over_cold": 0.2640659464126263,
+    "cold_after_flush_over_cold": 0.3311808499943823,
+    "reading": "prefix reuse acts if warm/cold is well below 1; the flush clears it if cold_after_flush/cold is near 1",
+    "prefix_reuse_detected": true
+  },
+  "note": "engineering record only; no answer is scored"
+}

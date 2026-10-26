@@ -1,0 +1,8 @@
+{
+ "1_reproduction": true,
+ "2_resources": true,
+ "3_independent": true,
+ "4_evaluator": true,
+ "5_timing": true,
+ "all_pass": true
+}

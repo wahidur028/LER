@@ -1,0 +1,49 @@
+{
+ "cells": 69,
+ "A_matches_manuscript": 69,
+ "B_matches_harness": 30,
+ "B_harness_comparisons": 30,
+ "class_B_triggers": 1056,
+ "per_cohort_triggers": {
+  "101": 473,
+  "102": 496,
+  "103": 493
+ },
+ "per_cohort_completion": {
+  "101|Append two": 111,
+  "101|Title only": 159,
+  "101|LER": 190,
+  "102|Append two": 112,
+  "102|Title only": 187,
+  "102|LER": 214,
+  "103|Append two": 120,
+  "103|Title only": 186,
+  "103|LER": 242
+ },
+ "failures": [],
+ "all_pass": true,
+ "inputs_sha256": {
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/scores/evidence_transitions.csv": "7d85da4cb92d9bc24dced6419dfc74f0df2e58fe80090b704397ef72e05be83c",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/scores/evidence_transitions.csv": "12c27c825265de99dc0d4c5eb65a77779ce4622d30fc18a694e85b453765b0f6",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/scores/evidence_transitions.csv": "5936f0f7ce3c899095e05d4db709bb5efdc213bb1e4dd6c909487a89ad5e1942",
+  "reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+  "reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+  "reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/aliases/E5/ablations_c101/scores_arms.json": "fe672493b8e4d4ee3f8726ef98fca6811c0899cb79e7fe19ca25bbe659355d56",
+  "reports/ler_tkde_validation_v1/alias_sensitivity_v1/outputs/aliases/E7/review_closure_v1/confirm/confirmation_comparison.json": "18c733f40998427ae5de4c8f3a15f43c8770b88fb26431f27efb2701aa0a5dfd",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block1/repair.jsonl": "ba27fee9481c565121b7a263f4356300dfb538f3d89581c77fe6d5b2712ff041",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block2/repair.jsonl": "aa909f23baed8c78fd7ae30821259a35c6e7252f89dab7df36748b856455f867",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block3/repair.jsonl": "cf1f9c6e241d899795060e5c79e37f9c1475c7df6d87fada1fb6c31a024dbf3d",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block1/repair.jsonl": "018b059961272adf3276652691a9741f23ef0504a1f6bdda10cb133662d91b3a",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block2/repair.jsonl": "18c2b319ede628944b222a88aff0eaf2808351d646c83e1d151418b95909743d",
+  "reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block3/repair.jsonl": "7f63ed9ce27a5a50e6b194699c8c7c3c2463bce476d324cffbc5a34c4ba04cdf",
+  "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+  "reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+  "reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+  "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+  "reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+  "reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+  "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+  "reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+  "reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+ }
+}

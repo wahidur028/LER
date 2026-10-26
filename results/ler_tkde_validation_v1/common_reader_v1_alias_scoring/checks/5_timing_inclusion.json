@@ -1,0 +1,12 @@
+{
+ "triggered_question_executions": 5127,
+ "violations": 0,
+ "first_violation": null,
+ "residual_s (LER unit - TOP4 unit - selection - repair read)": {
+  "min": 0.0016188789159059525,
+  "median": 0.006657078862190247,
+  "max": 0.2065058797597885
+ },
+ "statement": "LER's measured unit time starts at TOP4's first request and ends at its final answer; it contains TOP4, the transition, ler_select (selection_s, which contains the cross-encoder time ce_score_s) and the repair read.",
+ "pass": true
+}

@@ -1,0 +1,41 @@
+{
+ "supplement": "LER_supplementary_oct-26.tex",
+ "supplement_sha256": "0fc53178942d9b68979fc0eda4120c853851e725961c2c2bf409e8a39b78a885",
+ "numbers": 5643,
+ "status": {
+  "SMALL_INT_NOT_CHECKED": 435,
+  "UNCHANGED_INDEPENDENT": 974,
+  "UNCHANGED": 1444,
+  "CONSTANT": 121,
+  "STALE_A": 967,
+  "UPDATED_B": 40,
+  "HISTORICAL": 1662
+ },
+ "replacements": 967,
+ "replacement_basis": {
+  "explicit mapping": 306,
+  "unique": 521,
+  "structural selection": 140
+ },
+ "already_B_in_supplement": 40,
+ "explicit_overrides_applied": 431,
+ "override_problems": [],
+ "unresolved": 0,
+ "historical_locations": 65,
+ "text_and_status_changes": 5,
+ "file_sha256": {
+  "SUPPLEMENT_VARIANT_B_REPORT.md": "99b79517b880cd480055ff3affc58d0b9a2b43a0702460af6550cf9b4de6364b",
+  "supp_already_B.csv": "78546f6fd31dcc390d7c65b8088a9f8ac21f7a1b419666b38726546b79705be0",
+  "supp_classify.py": "d54aeda1bc881bc62d6454096a4545557e7a358e6b9631be126bd8df33ddf55f",
+  "supp_export.py": "b6db7f370f44b2e3507a215d155e8fd0f54e10d80d943d8ae9189acc7b0c0463",
+  "supp_historical_retained.csv": "07d67e445a755ed2f1ea73c5f8bebc415b67787b11f300bd411099b709582132",
+  "supp_index.py": "c0a6ed70b7f64bfa7507b211a63b2fcf4b3150b2e1849d2b85862a6de3ba6c75",
+  "supp_override_log.json": "4104b0cbd8cb3e1d9334fce957bdb2ae7fe9d461e279cd63b1f54b00792c0a8a",
+  "supp_overrides.py": "42a79fc9ce58fcf5fc74382e800beec866ae2e5828bb8270d2d81ebba6d4872d",
+  "supp_replacements.csv": "aa92d0a88509e600d6b7807bacac2c5ddec0add6010e0b7a3b5448f3acbca6ef",
+  "supp_summary.json": "415db5b17d0f8608eb568187d97723c14801cb7237a9d47d8c7b64aeed2cec3b",
+  "supp_summary_by_location.csv": "f2f5e72050c3f0a6988dd918ed99beff216c5ba4d1112a4935335e73ef8662e5",
+  "supp_text_and_status_changes.csv": "892982e58b28085b23ac1ea89be8c63cf5d6b235e5582a7114bfd25b1ca8e260",
+  "supp_values.csv": "c62e78fd8fd3b4c94c3dc38efaa290879c28e555b84f4eb04d44a0f4d37c0d78"
+ }
+}

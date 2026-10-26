@@ -1,0 +1,285 @@
+{
+ "orders": [
+  [
+   "LER_UNIT",
+   "TOP6",
+   "TOP8"
+  ],
+  [
+   "LER_UNIT",
+   "TOP8",
+   "TOP6"
+  ],
+  [
+   "TOP6",
+   "LER_UNIT",
+   "TOP8"
+  ],
+  [
+   "TOP6",
+   "TOP8",
+   "LER_UNIT"
+  ],
+  [
+   "TOP8",
+   "LER_UNIT",
+   "TOP6"
+  ],
+  [
+   "TOP8",
+   "TOP6",
+   "LER_UNIT"
+  ]
+ ],
+ "formula": "order index = (position + 2*(execution-1)) mod 6; position from the execution's own shuffle",
+ "cohort_101": {
+  "execution_1": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 163,
+    "2wiki|TOP6": 181,
+    "2wiki|TOP8": 156,
+    "hotpotqa|LER_UNIT": 168,
+    "hotpotqa|TOP6": 168,
+    "hotpotqa|TOP8": 164,
+    "musique|LER_UNIT": 169,
+    "musique|TOP6": 151,
+    "musique|TOP8": 180
+   }
+  },
+  "execution_2": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 161,
+    "2wiki|TOP6": 159,
+    "2wiki|TOP8": 180,
+    "hotpotqa|LER_UNIT": 186,
+    "hotpotqa|TOP6": 169,
+    "hotpotqa|TOP8": 145,
+    "musique|LER_UNIT": 153,
+    "musique|TOP6": 172,
+    "musique|TOP8": 175
+   }
+  },
+  "execution_3": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 179,
+    "2wiki|TOP6": 164,
+    "2wiki|TOP8": 157,
+    "hotpotqa|LER_UNIT": 163,
+    "hotpotqa|TOP6": 158,
+    "hotpotqa|TOP8": 179,
+    "musique|LER_UNIT": 158,
+    "musique|TOP6": 178,
+    "musique|TOP8": 164
+   }
+  },
+  "per_question_across_executions": {
+   "questions_by_number_of_distinct_orders": {
+    "1": 52,
+    "2": 605,
+    "3": 843
+   },
+   "questions_with_LER_UNIT_in_all_three_positions": 352,
+   "note": "not guaranteed: positions come from independent shuffles; reported, not claimed"
+  }
+ },
+ "cohort_102": {
+  "execution_1": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 158,
+    "2wiki|TOP6": 171,
+    "2wiki|TOP8": 171,
+    "hotpotqa|LER_UNIT": 186,
+    "hotpotqa|TOP6": 157,
+    "hotpotqa|TOP8": 157,
+    "musique|LER_UNIT": 156,
+    "musique|TOP6": 172,
+    "musique|TOP8": 172
+   }
+  },
+  "execution_2": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 164,
+    "2wiki|TOP6": 179,
+    "2wiki|TOP8": 157,
+    "hotpotqa|LER_UNIT": 157,
+    "hotpotqa|TOP6": 169,
+    "hotpotqa|TOP8": 174,
+    "musique|LER_UNIT": 179,
+    "musique|TOP6": 152,
+    "musique|TOP8": 169
+   }
+  },
+  "execution_3": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 177,
+    "2wiki|TOP6": 176,
+    "2wiki|TOP8": 147,
+    "hotpotqa|LER_UNIT": 155,
+    "hotpotqa|TOP6": 172,
+    "hotpotqa|TOP8": 173,
+    "musique|LER_UNIT": 168,
+    "musique|TOP6": 152,
+    "musique|TOP8": 180
+   }
+  },
+  "per_question_across_executions": {
+   "questions_by_number_of_distinct_orders": {
+    "1": 45,
+    "2": 607,
+    "3": 848
+   },
+   "questions_with_LER_UNIT_in_all_three_positions": 347,
+   "note": "not guaranteed: positions come from independent shuffles; reported, not claimed"
+  }
+ },
+ "cohort_103": {
+  "execution_1": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 170,
+    "2wiki|TOP6": 164,
+    "2wiki|TOP8": 166,
+    "hotpotqa|LER_UNIT": 174,
+    "hotpotqa|TOP6": 161,
+    "hotpotqa|TOP8": 165,
+    "musique|LER_UNIT": 156,
+    "musique|TOP6": 175,
+    "musique|TOP8": 169
+   }
+  },
+  "execution_2": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 164,
+    "2wiki|TOP6": 175,
+    "2wiki|TOP8": 161,
+    "hotpotqa|LER_UNIT": 172,
+    "hotpotqa|TOP6": 157,
+    "hotpotqa|TOP8": 171,
+    "musique|LER_UNIT": 164,
+    "musique|TOP6": 168,
+    "musique|TOP8": 168
+   }
+  },
+  "execution_3": {
+   "order_uses": {
+    "0": 250,
+    "1": 250,
+    "2": 250,
+    "3": 250,
+    "4": 250,
+    "5": 250
+   },
+   "each_order_250": true,
+   "unit_position_counts_equal": true,
+   "ordered_adjacent_pairs_equal": true,
+   "first_unit_by_dataset (descriptive)": {
+    "2wiki|LER_UNIT": 151,
+    "2wiki|TOP6": 171,
+    "2wiki|TOP8": 178,
+    "hotpotqa|LER_UNIT": 183,
+    "hotpotqa|TOP6": 157,
+    "hotpotqa|TOP8": 160,
+    "musique|LER_UNIT": 166,
+    "musique|TOP6": 172,
+    "musique|TOP8": 162
+   }
+  },
+  "per_question_across_executions": {
+   "questions_by_number_of_distinct_orders": {
+    "1": 44,
+    "2": 637,
+    "3": 819
+   },
+   "questions_with_LER_UNIT_in_all_three_positions": 317,
+   "note": "not guaranteed: positions come from independent shuffles; reported, not claimed"
+  }
+ },
+ "per_execution_balance_holds": true
+}

@@ -1,0 +1,7 @@
+{
+ "refs": "aliases",
+ "returncode": 0,
+ "analysis_script_sha256": "9741e47b1ed17a2fbbfc2eeffc259b31461a9b377eae9e571999c92843965c23",
+ "alias_patch_sha256": "29a5addeac5bb50b7f7e9bf7eb0f1cb9f2c7f44e342d9f30cd07607686f5536a",
+ "alias_refs_sha256": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda"
+}

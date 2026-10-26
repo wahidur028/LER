@@ -1,0 +1,591 @@
+{
+  "definition": "Review closure, section 3 (accounting) and AV6 item \"duplicate-probe policy accounting\": reconcile every request of\nthe main evaluation (AV2_AV3 cohorts 101/102/103) against the cost objects and the published totals. CPU only.\n\nChecks (per cohort): unique request ids; every cost reference resolves; each request referenced exactly once; the\nreferencing row's key and role match the request's own key and role; policy partitions (backbone, LER_MATCHED,\nPOOL_MATCHED, duplicate_probe) are disjoint; no missing token counts. Recomputes calls, prompt/completion tokens and\nsummed request latency by role with v2_common.summarize_requests; adds cross-encoder pairs/time from the saved rows\n(published latencies = request time + cross-encoder time, the campaign convention);\ncompares with scores.json (per arm and per policy). Policy cost = backbone (all questions) + one arm on the triggers;\nprobes are a separate execution-overhead category, never charged to a policy. Also counts probes, matched probe pairs\n(probe prompt hash equal to an earlier non-probe request, the post_queue_analysis definition) and retries.\n\n    python tkde_validation/review_closure_v1/reconcile_request_ledger.py\n",
+  "status": "PASS",
+  "problems": [],
+  "cohorts": {
+    "cohort101": {
+      "requests": 3508,
+      "by_role_calls": {
+        "backbone": 1986,
+        "LER_MATCHED": 768,
+        "POOL_MATCHED": 727,
+        "duplicate_probe": 27
+      },
+      "role_totals": {
+        "backbone": {
+          "generation_calls": 1986,
+          "prompt_tokens": 1515010,
+          "completion_tokens": 1067639,
+          "summed_request_latency_s": 9946.050087795593
+        },
+        "LER_MATCHED": {
+          "generation_calls": 768,
+          "prompt_tokens": 772352,
+          "completion_tokens": 541425,
+          "summed_request_latency_s": 5036.194763769396
+        },
+        "POOL_MATCHED": {
+          "generation_calls": 727,
+          "prompt_tokens": 1570958,
+          "completion_tokens": 575533,
+          "summed_request_latency_s": 5568.913232478313
+        },
+        "duplicate_probe": {
+          "generation_calls": 27,
+          "prompt_tokens": 27573,
+          "completion_tokens": 18511,
+          "summed_request_latency_s": 160.93015021830797
+        }
+      },
+      "cross_encoder": {
+        "backbone": 19968,
+        "backbone_ce_s": 260.6347196372226,
+        "LER_MATCHED": 5276,
+        "LER_MATCHED_ce_s": 108.37980602588505,
+        "POOL_MATCHED": 0
+      },
+      "published_vs_recomputed_per_arm": {
+        "BACKBONE": {
+          "generation_calls": {
+            "published": 1986,
+            "recomputed": 1986,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1515010,
+            "recomputed": 1515010,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1067639,
+            "recomputed": 1067639,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 10206.684807432815,
+            "recomputed": 10206.684807432815,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 19968,
+            "recomputed": 19968,
+            "equal": true
+          }
+        },
+        "LER_MATCHED": {
+          "generation_calls": {
+            "published": 768,
+            "recomputed": 768,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 772352,
+            "recomputed": 772352,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 541425,
+            "recomputed": 541425,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5144.574569795281,
+            "recomputed": 5144.574569795281,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 5276,
+            "recomputed": 5276,
+            "equal": true
+          }
+        },
+        "POOL_MATCHED": {
+          "generation_calls": {
+            "published": 727,
+            "recomputed": 727,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1570958,
+            "recomputed": 1570958,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 575533,
+            "recomputed": 575533,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5568.913232478313,
+            "recomputed": 5568.913232478313,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 0,
+            "recomputed": 0,
+            "equal": true
+          }
+        }
+      },
+      "published_vs_recomputed_per_policy": {
+        "LER": {
+          "generation_calls": {
+            "published": 2754,
+            "recomputed": 2754,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 2287362,
+            "recomputed": 2287362,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1609064,
+            "recomputed": 1609064,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 3896426,
+            "recomputed": 3896426,
+            "equal": true
+          }
+        },
+        "POOL": {
+          "generation_calls": {
+            "published": 2713,
+            "recomputed": 2713,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 3085968,
+            "recomputed": 3085968,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1643172,
+            "recomputed": 1643172,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 4729140,
+            "recomputed": 4729140,
+            "equal": true
+          }
+        }
+      },
+      "probes": {
+        "probe_requests": 27,
+        "probe_questions": 20,
+        "probe_requests_matching_an_earlier_nonprobe_prompt": 27,
+        "unmatched_probe_requests": 0,
+        "matched_identical_raw": 17,
+        "published_determinism_probe": {
+          "n": 20,
+          "same_answer": 19
+        }
+      },
+      "retries_beyond_first_call": {
+        "LER_MATCHED": 295,
+        "POOL_MATCHED": 254
+      },
+      "problems": [],
+      "inputs_sha256": {
+        "requests.jsonl": "b5181c8b82a0803d8b4b0351f9684cf7a5dc86e52af5cbf06beafba274e99af3",
+        "backbone.jsonl": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+        "repair.jsonl": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+        "scores/scores.json": "d1939d325453df705c375d8422fa44eeb8f806a22de7e84ae7087f9b18bcd173"
+      }
+    },
+    "cohort102": {
+      "requests": 3549,
+      "by_role_calls": {
+        "backbone": 1989,
+        "LER_MATCHED": 777,
+        "POOL_MATCHED": 754,
+        "duplicate_probe": 29
+      },
+      "role_totals": {
+        "backbone": {
+          "generation_calls": 1989,
+          "prompt_tokens": 1520195,
+          "completion_tokens": 1081716,
+          "summed_request_latency_s": 9904.328999885358
+        },
+        "LER_MATCHED": {
+          "generation_calls": 777,
+          "prompt_tokens": 789335,
+          "completion_tokens": 559091,
+          "summed_request_latency_s": 5032.667265559547
+        },
+        "POOL_MATCHED": {
+          "generation_calls": 754,
+          "prompt_tokens": 1560392,
+          "completion_tokens": 601375,
+          "summed_request_latency_s": 5634.194080094807
+        },
+        "duplicate_probe": {
+          "generation_calls": 29,
+          "prompt_tokens": 30564,
+          "completion_tokens": 20384,
+          "summed_request_latency_s": 186.6836838191375
+        }
+      },
+      "cross_encoder": {
+        "backbone": 19961,
+        "backbone_ce_s": 257.9716848684475,
+        "LER_MATCHED": 5225,
+        "LER_MATCHED_ce_s": 107.59583813231438,
+        "POOL_MATCHED": 0
+      },
+      "published_vs_recomputed_per_arm": {
+        "BACKBONE": {
+          "generation_calls": {
+            "published": 1989,
+            "recomputed": 1989,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1520195,
+            "recomputed": 1520195,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1081716,
+            "recomputed": 1081716,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 10162.300684753805,
+            "recomputed": 10162.300684753805,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 19961,
+            "recomputed": 19961,
+            "equal": true
+          }
+        },
+        "LER_MATCHED": {
+          "generation_calls": {
+            "published": 777,
+            "recomputed": 777,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 789335,
+            "recomputed": 789335,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 559091,
+            "recomputed": 559091,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5140.263103691861,
+            "recomputed": 5140.263103691861,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 5225,
+            "recomputed": 5225,
+            "equal": true
+          }
+        },
+        "POOL_MATCHED": {
+          "generation_calls": {
+            "published": 754,
+            "recomputed": 754,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1560392,
+            "recomputed": 1560392,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 601375,
+            "recomputed": 601375,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5634.194080094807,
+            "recomputed": 5634.194080094807,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 0,
+            "recomputed": 0,
+            "equal": true
+          }
+        }
+      },
+      "published_vs_recomputed_per_policy": {
+        "LER": {
+          "generation_calls": {
+            "published": 2766,
+            "recomputed": 2766,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 2309530,
+            "recomputed": 2309530,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1640807,
+            "recomputed": 1640807,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 3950337,
+            "recomputed": 3950337,
+            "equal": true
+          }
+        },
+        "POOL": {
+          "generation_calls": {
+            "published": 2743,
+            "recomputed": 2743,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 3080587,
+            "recomputed": 3080587,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1683091,
+            "recomputed": 1683091,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 4763678,
+            "recomputed": 4763678,
+            "equal": true
+          }
+        }
+      },
+      "probes": {
+        "probe_requests": 29,
+        "probe_questions": 20,
+        "probe_requests_matching_an_earlier_nonprobe_prompt": 29,
+        "unmatched_probe_requests": 0,
+        "matched_identical_raw": 19,
+        "published_determinism_probe": {
+          "n": 20,
+          "same_answer": 20
+        }
+      },
+      "retries_beyond_first_call": {
+        "LER_MATCHED": 281,
+        "POOL_MATCHED": 258
+      },
+      "problems": [],
+      "inputs_sha256": {
+        "requests.jsonl": "2430c64c2b69fbf7980a74ff96909a9bd1ed4ae0d5f7d6b4232a01bd607773c2",
+        "backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+        "repair.jsonl": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+        "scores/scores.json": "34386e8c4e0d5d72d053838c793735ca359828162adaac33d02ee81143894730"
+      }
+    },
+    "cohort103": {
+      "requests": 3541,
+      "by_role_calls": {
+        "backbone": 2006,
+        "LER_MATCHED": 767,
+        "POOL_MATCHED": 739,
+        "duplicate_probe": 29
+      },
+      "role_totals": {
+        "backbone": {
+          "generation_calls": 2006,
+          "prompt_tokens": 1524914,
+          "completion_tokens": 1069975,
+          "summed_request_latency_s": 9842.425207640044
+        },
+        "LER_MATCHED": {
+          "generation_calls": 767,
+          "prompt_tokens": 771372,
+          "completion_tokens": 548010,
+          "summed_request_latency_s": 5050.5047414992005
+        },
+        "POOL_MATCHED": {
+          "generation_calls": 739,
+          "prompt_tokens": 1590006,
+          "completion_tokens": 587596,
+          "summed_request_latency_s": 5655.521687749773
+        },
+        "duplicate_probe": {
+          "generation_calls": 29,
+          "prompt_tokens": 29670,
+          "completion_tokens": 22685,
+          "summed_request_latency_s": 197.29803039412946
+        }
+      },
+      "cross_encoder": {
+        "backbone": 19984,
+        "backbone_ce_s": 261.339524875395,
+        "LER_MATCHED": 5424,
+        "LER_MATCHED_ce_s": 111.44075592886657,
+        "POOL_MATCHED": 0
+      },
+      "published_vs_recomputed_per_arm": {
+        "BACKBONE": {
+          "generation_calls": {
+            "published": 2006,
+            "recomputed": 2006,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1524914,
+            "recomputed": 1524914,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1069975,
+            "recomputed": 1069975,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 10103.76473251544,
+            "recomputed": 10103.76473251544,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 19984,
+            "recomputed": 19984,
+            "equal": true
+          }
+        },
+        "LER_MATCHED": {
+          "generation_calls": {
+            "published": 767,
+            "recomputed": 767,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 771372,
+            "recomputed": 771372,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 548010,
+            "recomputed": 548010,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5161.945497428067,
+            "recomputed": 5161.945497428067,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 5424,
+            "recomputed": 5424,
+            "equal": true
+          }
+        },
+        "POOL_MATCHED": {
+          "generation_calls": {
+            "published": 739,
+            "recomputed": 739,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 1590006,
+            "recomputed": 1590006,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 587596,
+            "recomputed": 587596,
+            "equal": true
+          },
+          "summed_request_latency_s": {
+            "published": 5655.521687749773,
+            "recomputed": 5655.521687749773,
+            "equal": true
+          },
+          "ce_pairs": {
+            "published": 0,
+            "recomputed": 0,
+            "equal": true
+          }
+        }
+      },
+      "published_vs_recomputed_per_policy": {
+        "LER": {
+          "generation_calls": {
+            "published": 2773,
+            "recomputed": 2773,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 2296286,
+            "recomputed": 2296286,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1617985,
+            "recomputed": 1617985,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 3914271,
+            "recomputed": 3914271,
+            "equal": true
+          }
+        },
+        "POOL": {
+          "generation_calls": {
+            "published": 2745,
+            "recomputed": 2745,
+            "equal": true
+          },
+          "prompt_tokens": {
+            "published": 3114920,
+            "recomputed": 3114920,
+            "equal": true
+          },
+          "completion_tokens": {
+            "published": 1657571,
+            "recomputed": 1657571,
+            "equal": true
+          },
+          "total_tokens": {
+            "published": 4772491,
+            "recomputed": 4772491,
+            "equal": true
+          }
+        }
+      },
+      "probes": {
+        "probe_requests": 29,
+        "probe_questions": 20,
+        "probe_requests_matching_an_earlier_nonprobe_prompt": 28,
+        "unmatched_probe_requests": 1,
+        "matched_identical_raw": 15,
+        "published_determinism_probe": {
+          "n": 20,
+          "same_answer": 18
+        }
+      },
+      "retries_beyond_first_call": {
+        "LER_MATCHED": 274,
+        "POOL_MATCHED": 246
+      },
+      "problems": [],
+      "inputs_sha256": {
+        "requests.jsonl": "cf5a2c4af0339da1ab20a4033a7e74d2fc2455a8a85dcb07f4379affe63fef1b",
+        "backbone.jsonl": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+        "repair.jsonl": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+        "scores/scores.json": "1c68d099127893db9c51a4d1dcef6ff714e2f5d382ce0d3b5cb28fa729ad8ebe"
+      }
+    }
+  },
+  "probe_summary": {
+    "probe_requests": 85,
+    "matched_pairs": 84,
+    "note": "Probe requests are execution overhead outside every policy total; the published policy totals are backbone + one arm and exclude them."
+  }
+}

@@ -1,0 +1,5 @@
+policy,mean_displayed_initial,question_executions_below_K,clipped_share_of_displayed,max_prompt_tokens,mean_displayed_repair,repairs_with_fewer_than_2_added
+TOP4,3.998,15,0.01534100383525096,1855,,
+TOP6,5.994666666666666,27,0.013122775800711743,2531,,
+TOP8,7.9895555555555555,36,0.012015687147108725,2951,,
+LER,3.998,15,0.01534100383525096,2337,5.996489174956115,6

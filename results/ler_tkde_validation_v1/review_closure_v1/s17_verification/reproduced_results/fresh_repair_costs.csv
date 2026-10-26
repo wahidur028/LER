@@ -1,0 +1,5 @@
+policy,triggers,prompt_tokens_per_trigger,output_tokens_per_trigger,calls_per_trigger,selection_s_per_trigger,ce_s_per_trigger,reader_s_per_trigger,measured_repair_s_per_trigger,ce_share_of_measured_repair_time,timing_scope,mean_separate_timer_gap_s
+Append four,1462,2070.7681258549933,1210.7701778385772,1.6196990424076607,0.0,0.0,10.638437871400791,10.646584794882088,0.0,fresh interleaved repair; caching not isolated; shared preparation excluded,3.459860307003234e-05
+Append two,1462,1787.422024623803,1226.516415868673,1.7284541723666211,0.0,0.0,10.686302820940421,10.693452128599029,0.0,fresh interleaved repair; caching not isolated; shared preparation excluded,3.4463246609050636e-05
+LER,1462,1599.8057455540356,1132.5191518467852,1.5834473324213407,0.2240874796402515,0.22221040384647697,9.835213779884603,10.066367138656195,0.022074537992277207,fresh interleaved repair; caching not isolated; shared preparation excluded,3.233562935825596e-05
+Title only,1462,1674.093023255814,1173.9562243502053,1.636798905608755,0.0,0.0,10.230789656735569,10.237957065879137,0.0,fresh interleaved repair; caching not isolated; shared preparation excluded,3.4052047944747455e-05

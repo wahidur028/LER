@@ -1,0 +1,111 @@
+policy,unit,category,before,after,change
+TOP6,c101_e1,abstain -> exact,104,106,2
+TOP6,c101_e1,abstain -> partial,21,19,-2
+TOP6,c101_e1,"changed, same F1",21,22,1
+TOP6,c101_e1,exact -> non-exact,22,21,-1
+TOP6,c101_e2,abstain -> exact,99,100,1
+TOP6,c101_e2,abstain -> partial,27,26,-1
+TOP6,c101_e2,"changed, same F1",26,27,1
+TOP6,c101_e2,"changed, F1 down",7,6,-1
+TOP6,c101_e3,abstain -> exact,92,93,1
+TOP6,c101_e3,abstain -> partial,18,17,-1
+TOP6,c102_e1,"changed, same F1",26,27,1
+TOP6,c102_e1,"changed, F1 up",6,5,-1
+TOP6,c102_e2,abstain -> zero-overlap,22,21,-1
+TOP6,c102_e2,abstain -> partial,20,21,1
+TOP6,c102_e2,"changed, same F1",28,29,1
+TOP6,c102_e2,exact -> non-exact,26,25,-1
+TOP6,c102_e3,abstain -> exact,100,101,1
+TOP6,c102_e3,abstain -> partial,22,21,-1
+TOP6,c102_e3,"changed, same F1",22,23,1
+TOP6,c102_e3,exact -> non-exact,27,26,-1
+TOP6,c103_e1,abstain -> exact,100,102,2
+TOP6,c103_e1,abstain -> zero-overlap,23,21,-2
+TOP6,c103_e1,exact -> abstain,24,25,1
+TOP6,c103_e1,non-exact -> abstain,25,24,-1
+TOP6,c103_e2,abstain -> exact,102,104,2
+TOP6,c103_e2,abstain -> zero-overlap,25,24,-1
+TOP6,c103_e2,abstain -> partial,18,17,-1
+TOP6,c103_e2,"changed, same F1",17,18,1
+TOP6,c103_e2,non-exact -> exact,23,22,-1
+TOP6,c103_e3,abstain -> exact,102,104,2
+TOP6,c103_e3,abstain -> zero-overlap,21,19,-2
+TOP6,c103_e3,exact -> abstain,27,28,1
+TOP6,c103_e3,non-exact -> abstain,17,16,-1
+TOP6,sum over executions,abstain -> exact,898,909,11
+TOP6,sum over executions,abstain -> zero-overlap,192,186,-6
+TOP6,sum over executions,exact -> abstain,202,204,2
+TOP6,sum over executions,abstain -> partial,200,195,-5
+TOP6,sum over executions,"changed, same F1",210,216,6
+TOP6,sum over executions,non-exact -> abstain,205,203,-2
+TOP6,sum over executions,non-exact -> exact,186,185,-1
+TOP6,sum over executions,"changed, F1 up",71,70,-1
+TOP6,sum over executions,exact -> non-exact,211,208,-3
+TOP6,sum over executions,"changed, F1 down",68,67,-1
+TOP8,c101_e1,abstain -> exact,143,145,2
+TOP8,c101_e1,abstain -> partial,25,23,-2
+TOP8,c101_e1,"changed, same F1",24,25,1
+TOP8,c101_e1,exact -> non-exact,21,20,-1
+TOP8,c101_e2,abstain -> exact,147,148,1
+TOP8,c101_e2,abstain -> partial,25,24,-1
+TOP8,c101_e2,"changed, same F1",25,26,1
+TOP8,c101_e2,non-exact -> exact,30,31,1
+TOP8,c101_e2,"changed, F1 up",8,7,-1
+TOP8,c101_e2,exact -> non-exact,20,19,-1
+TOP8,c101_e3,abstain -> exact,140,142,2
+TOP8,c101_e3,abstain -> partial,25,23,-2
+TOP8,c101_e3,non-exact -> exact,26,27,1
+TOP8,c101_e3,"changed, F1 up",13,12,-1
+TOP8,c102_e1,"changed, F1 up",4,3,-1
+TOP8,c102_e1,exact -> non-exact,18,19,1
+TOP8,c102_e2,"changed, same F1",29,30,1
+TOP8,c102_e2,exact -> non-exact,24,23,-1
+TOP8,c102_e3,"changed, same F1",22,24,2
+TOP8,c102_e3,non-exact -> exact,20,19,-1
+TOP8,c102_e3,"changed, F1 up",7,8,1
+TOP8,c102_e3,exact -> non-exact,24,23,-1
+TOP8,c102_e3,"changed, F1 down",7,6,-1
+TOP8,c103_e1,abstain -> exact,169,172,3
+TOP8,c103_e1,abstain -> zero-overlap,29,27,-2
+TOP8,c103_e1,abstain -> partial,26,25,-1
+TOP8,c103_e1,"changed, same F1",24,25,1
+TOP8,c103_e1,exact -> non-exact,25,24,-1
+TOP8,c103_e2,abstain -> exact,167,169,2
+TOP8,c103_e2,abstain -> zero-overlap,23,22,-1
+TOP8,c103_e2,abstain -> partial,25,24,-1
+TOP8,c103_e3,abstain -> exact,170,174,4
+TOP8,c103_e3,abstain -> zero-overlap,27,25,-2
+TOP8,c103_e3,exact -> abstain,31,32,1
+TOP8,c103_e3,abstain -> partial,28,26,-2
+TOP8,c103_e3,non-exact -> abstain,20,19,-1
+TOP8,sum over executions,abstain -> exact,1450,1464,14
+TOP8,sum over executions,abstain -> zero-overlap,258,253,-5
+TOP8,sum over executions,exact -> abstain,210,211,1
+TOP8,sum over executions,abstain -> partial,243,234,-9
+TOP8,sum over executions,"changed, same F1",204,210,6
+TOP8,sum over executions,non-exact -> abstain,174,173,-1
+TOP8,sum over executions,non-exact -> exact,205,206,1
+TOP8,sum over executions,"changed, F1 up",78,76,-2
+TOP8,sum over executions,exact -> non-exact,193,189,-4
+TOP8,sum over executions,"changed, F1 down",67,66,-1
+LER,c101_e1,abstain -> exact,156,158,2
+LER,c101_e1,abstain -> partial,29,27,-2
+LER,c101_e2,abstain -> exact,166,167,1
+LER,c101_e2,abstain -> partial,24,23,-1
+LER,c101_e3,abstain -> exact,159,161,2
+LER,c101_e3,abstain -> partial,22,20,-2
+LER,c102_e1,abstain -> zero-overlap,26,25,-1
+LER,c102_e1,abstain -> partial,22,23,1
+LER,c102_e2,abstain -> zero-overlap,26,25,-1
+LER,c102_e2,abstain -> partial,33,34,1
+LER,c103_e1,abstain -> exact,187,189,2
+LER,c103_e1,abstain -> zero-overlap,31,29,-2
+LER,c103_e2,abstain -> exact,179,182,3
+LER,c103_e2,abstain -> zero-overlap,32,30,-2
+LER,c103_e2,abstain -> partial,35,34,-1
+LER,c103_e3,abstain -> exact,201,204,3
+LER,c103_e3,abstain -> zero-overlap,27,25,-2
+LER,c103_e3,abstain -> partial,32,31,-1
+LER,sum over executions,abstain -> exact,1549,1562,13
+LER,sum over executions,abstain -> zero-overlap,234,226,-8
+LER,sum over executions,abstain -> partial,260,255,-5

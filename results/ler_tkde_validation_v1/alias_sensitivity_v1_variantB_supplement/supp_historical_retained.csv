@@ -1,0 +1,66 @@
+location,numbers,rule
+Closed-pool evaluation and ablations › Historical cohort scores and costs,19,historical audit record: keeps its original (single-answer) scoring
+tab:perseed-hist,36,historical audit record: keeps its original (single-answer) scoring
+tab:costseed-hist,27,historical audit record: keeps its original (single-answer) scoring
+tab:tax3-hist,31,historical audit record: keeps its original (single-answer) scoring
+tab:coverage-hist,21,historical audit record: keeps its original (single-answer) scoring
+Closed-pool evaluation and ablations › Earlier ranking comparison across three cohorts,8,historical audit record: keeps its original (single-answer) scoring
+Closed-pool evaluation and ablations › Complete ablation,28,historical audit record: keeps its original (single-answer) scoring
+tab:ablation-hist,30,historical audit record: keeps its original (single-answer) scoring
+tab:ablfull-hist,101,historical audit record: keeps its original (single-answer) scoring
+tab:ablfull-hist-resources,72,historical audit record: keeps its original (single-answer) scoring
+tab:abldeltas-hist,52,historical audit record: keeps its original (single-answer) scoring
+tab:factorial-hist,17,historical audit record: keeps its original (single-answer) scoring
+Closed-pool evaluation and ablations › Question-type results,2,historical audit record: keeps its original (single-answer) scoring
+tab:qtype-hist,48,historical audit record: keeps its original (single-answer) scoring
+Closed-pool evaluation and ablations › Historical admitted-answer categories,11,historical audit record: keeps its original (single-answer) scoring
+Repair-budget studies › Development-fixed budget and its replication,21,historical audit record: keeps its original (single-answer) scoring
+tab:ksweep-hist,32,historical audit record: keeps its original (single-answer) scoring
+Repair-budget studies › The failed adaptive budget,33,historical audit record: keeps its original (single-answer) scoring
+Adapted baselines in full › Primary passage-faithful matched comparison,5,historical audit record: keeps its original (single-answer) scoring
+Adapted baselines in full › Historical implementation,27,historical audit record: keeps its original (single-answer) scoring
+tab:baselines-hist,25,historical audit record: keeps its original (single-answer) scoring
+tab:e4ds-hist,21,historical audit record: keeps its original (single-answer) scoring
+tab:e4cost-hist,33,historical audit record: keeps its original (single-answer) scoring
+Second-reader study › Primary passage-faithful evaluation,7,historical audit record: keeps its original (single-answer) scoring
+Second-reader study › Historical implementation,35,historical audit record: keeps its original (single-answer) scoring
+tab:qwends-hist,22,historical audit record: keeps its original (single-answer) scoring
+Open-domain protocols and results › Primary passage-faithful protocol and results,29,historical audit record: keeps its original (single-answer) scoring
+Open-domain protocols and results › Historical protocol and outcomes,63,historical audit record: keeps its original (single-answer) scoring
+tab:opendomain-hist,30,historical audit record: keeps its original (single-answer) scoring
+tab:e3tax-hist,18,historical audit record: keeps its original (single-answer) scoring
+tab:e3ds-hist,52,historical audit record: keeps its original (single-answer) scoring
+Model-judge audit › Primary passage-faithful evaluation,10,historical audit record: keeps its original (single-answer) scoring
+Model-judge audit › Historical implementation,21,historical audit record: keeps its original (single-answer) scoring
+tab:judgematrix-hist,13,historical audit record: keeps its original (single-answer) scoring
+tab:judgefn-hist,14,historical audit record: keeps its original (single-answer) scoring
+Matched selection and initial-context controls › Complete four-policy matched-selection comparison,37,historical audit record: keeps its original (single-answer) scoring
+Matched selection and initial-context controls › Historical implementation,10,historical audit record: keeps its original (single-answer) scoring
+tab:window-hist,15,historical audit record: keeps its original (single-answer) scoring
+tab:constraints-hist,28,historical audit record: keeps its original (single-answer) scoring
+tab:position-hist,12,historical audit record: keeps its original (single-answer) scoring
+tab:ksweepclean-hist,28,historical audit record: keeps its original (single-answer) scoring
+Cost in full › Passage-faithful matched costs,9,historical audit record: keeps its original (single-answer) scoring
+Cost in full › Context budget as shipped,1,historical audit record: keeps its original (single-answer) scoring
+tab:e1-hist,60,historical audit record: keeps its original (single-answer) scoring
+Cost in full › Aggregate cost on 300 questions,22,historical audit record: keeps its original (single-answer) scoring
+tab:aggregate-hist,91,historical audit record: keeps its original (single-answer) scoring
+tab:microlen-hist,30,historical audit record: keeps its original (single-answer) scoring
+Cost in full › Prompt-token micro-benchmark,4,historical audit record: keeps its original (single-answer) scoring
+tab:microctx-hist,19,historical audit record: keeps its original (single-answer) scoring
+Resource provisioning › Fresh four-policy execution blocks,6,historical audit record: keeps its original (single-answer) scoring
+Resource provisioning › Historical implementation,8,historical audit record: keeps its original (single-answer) scoring
+tab:resources-hist,17,historical audit record: keeps its original (single-answer) scoring
+Historical development-phase evidence,8,historical audit record: keeps its original (single-answer) scoring
+Historical development-phase evidence › Three development cohorts,13,historical audit record: keeps its original (single-answer) scoring
+tab:dev3-hist,31,historical audit record: keeps its original (single-answer) scoring
+Historical development-phase evidence › Against the prior global-search system and matched controls,13,historical audit record: keeps its original (single-answer) scoring
+tab:controls-hist,28,historical audit record: keeps its original (single-answer) scoring
+tab:devbaselines-hist,18,historical audit record: keeps its original (single-answer) scoring
+Historical development-phase evidence › Why the design is conditional,4,historical audit record: keeps its original (single-answer) scoring
+Reproducibility and artifacts,1,historical audit record: keeps its original (single-answer) scoring
+tab:trace-hist,1,historical audit record: keeps its original (single-answer) scoring
+Implementation checks and reproducibility limits › Historical evidence-path defects,50,historical audit record: keeps its original (single-answer) scoring
+tab:hist-new-main,30,historical audit record: keeps its original (single-answer) scoring
+Implementation checks and reproducibility limits › Historical versus passage-faithful outcomes,27,historical audit record: keeps its original (single-answer) scoring
+tab:hist-new-states,27,historical audit record: keeps its original (single-answer) scoring
