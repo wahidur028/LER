@@ -1,0 +1,320 @@
+{
+ "live94": {
+  "recorded": {
+   "source": "results/live94_grounded_scores.txt (2026-09-23 scoring); RESULTS_DEV300 \u00a72",
+   "cascade_final": {
+    "answered": 43,
+    "exact": 32,
+    "zero_f1": 2,
+    "macro_f1": 0.4376
+   },
+   "current_recover": {
+    "answered": 16,
+    "exact": 6,
+    "zero_f1": 5,
+    "macro_f1": 0.1429
+   },
+   "delta_ci95": [
+    0.1894,
+    0.4027
+   ],
+   "incumbent_full": 30,
+   "incumbent_partial": 64
+  },
+  "recomputed": {
+   "cascade_final": {
+    "answered": 43,
+    "exact": 32,
+    "partial": 9,
+    "zero_f1": 2,
+    "macro_f1": 0.4376,
+    "macro_em": 0.3211
+   },
+   "current_recover": {
+    "answered": 16,
+    "exact": 6,
+    "partial": 5,
+    "zero_f1": 5,
+    "macro_f1": 0.1429,
+    "macro_em": 0.0739
+   },
+   "live94_stage2only": {
+    "answered": 39,
+    "exact": 33,
+    "partial": 6,
+    "zero_f1": 0,
+    "macro_f1": 0.4367,
+    "macro_em": 0.3517
+   },
+   "live94_noretry": {
+    "answered": 43,
+    "exact": 31,
+    "partial": 9,
+    "zero_f1": 3,
+    "macro_f1": 0.4306,
+    "macro_em": 0.3141
+   },
+   "live94_k1": {
+    "answered": 32,
+    "exact": 21,
+    "partial": 8,
+    "zero_f1": 3,
+    "macro_f1": 0.3382,
+    "macro_em": 0.2455
+   },
+   "live94_nolink": {
+    "answered": 37,
+    "exact": 26,
+    "partial": 9,
+    "zero_f1": 2,
+    "macro_f1": 0.3816,
+    "macro_em": 0.2651
+   },
+   "live94_verify": {
+    "answered": 20,
+    "exact": 14,
+    "partial": 5,
+    "zero_f1": 1,
+    "macro_f1": 0.2143,
+    "macro_em": 0.1532
+   },
+   "live94_legacy": {
+    "answered": 45,
+    "exact": 32,
+    "partial": 11,
+    "zero_f1": 2,
+    "macro_f1": 0.4655,
+    "macro_em": 0.3391
+   },
+   "delta_cascade_minus_recover": {
+    "delta": 0.2947,
+    "ci95": [
+     0.1894,
+     0.4027
+    ]
+   }
+  }
+ },
+ "hist302": {
+  "recorded": {
+   "source": "results/hist302_grounded_scores.txt; RESULTS_DEV300 \u00a72",
+   "cascade_final": {
+    "answered": 106,
+    "exact": 78,
+    "zero_f1": 13,
+    "macro_f1": 0.3895
+   },
+   "current_recover": {
+    "answered": 59,
+    "exact": 34,
+    "zero_f1": 11,
+    "macro_f1": 0.1891
+   },
+   "query_rewrite_bge": {
+    "answered": 38,
+    "exact": 21,
+    "macro_f1": 0.1005
+   },
+   "larger_bge_pool": {
+    "answered": 17,
+    "exact": 9,
+    "macro_f1": 0.0618
+   },
+   "same_evidence_retry": {
+    "answered": 17,
+    "exact": 9,
+    "macro_f1": 0.0618
+   },
+   "bge_evidence_learned_context": {
+    "answered": 19,
+    "exact": 8,
+    "macro_f1": 0.0685
+   },
+   "delta_ci95": [
+    0.1208,
+    0.2765
+   ],
+   "incumbent_full": 84,
+   "incumbent_partial": 200,
+   "incumbent_none_scores_txt": 18,
+   "incumbent_none_diagnostic_20260922": 14
+  },
+  "recomputed": {
+   "cascade_final": {
+    "answered": 106,
+    "exact": 78,
+    "partial": 15,
+    "zero_f1": 13,
+    "macro_f1": 0.3895,
+    "macro_em": 0.3218
+   },
+   "same_evidence_retry": {
+    "answered": 17,
+    "exact": 9,
+    "partial": 4,
+    "zero_f1": 4,
+    "macro_f1": 0.0618,
+    "macro_em": 0.0455
+   },
+   "bge_evidence_learned_context": {
+    "answered": 19,
+    "exact": 8,
+    "partial": 7,
+    "zero_f1": 4,
+    "macro_f1": 0.0685,
+    "macro_em": 0.0426
+   },
+   "larger_bge_pool": {
+    "answered": 17,
+    "exact": 9,
+    "partial": 4,
+    "zero_f1": 4,
+    "macro_f1": 0.0618,
+    "macro_em": 0.0455
+   },
+   "query_rewrite_bge": {
+    "answered": 38,
+    "exact": 21,
+    "partial": 7,
+    "zero_f1": 10,
+    "macro_f1": 0.1005,
+    "macro_em": 0.0862
+   },
+   "current_recover": {
+    "answered": 59,
+    "exact": 34,
+    "partial": 14,
+    "zero_f1": 11,
+    "macro_f1": 0.1891,
+    "macro_em": 0.1466
+   },
+   "delta_cascade_minus_recover": {
+    "delta": 0.2004,
+    "ci95": [
+     0.1208,
+     0.2765
+    ]
+   }
+  }
+ },
+ "end_to_end": {
+  "live300": {
+   "recorded": {
+    "backbone": 0.5326,
+    "cascade": 0.6596,
+    "delta": 0.127,
+    "ci95": [
+     0.0918,
+     0.1638
+    ],
+    "prior_recover": 0.5641
+   },
+   "recomputed": {
+    "backbone": 0.5326,
+    "cascade": 0.6596,
+    "delta": 0.127,
+    "ci95": [
+     0.0918,
+     0.1638
+    ],
+    "prior_recover": 0.5641,
+    "abstentions_backbone": 94,
+    "abstentions_after_cascade": 51
+   }
+  },
+  "dev300_seed42": {
+   "recorded": {
+    "backbone": 0.5097,
+    "cascade": 0.6071,
+    "delta": 0.0974,
+    "ci95": [
+     0.079,
+     0.1164
+    ],
+    "prior_recover": 0.5567
+   },
+   "recomputed": {
+    "backbone": 0.5097,
+    "cascade": 0.6071,
+    "delta": 0.0974,
+    "ci95": [
+     0.079,
+     0.1164
+    ],
+    "prior_recover": 0.5567,
+    "abstentions_backbone": 302,
+    "abstentions_after_cascade": 196
+   }
+  },
+  "dev300_seed43": {
+   "recorded": {
+    "backbone": 0.5099,
+    "cascade": 0.6303,
+    "delta": 0.1204,
+    "ci95": [
+     0.1005,
+     0.1411
+    ]
+   },
+   "recomputed": {
+    "backbone": 0.5099,
+    "cascade": 0.6303,
+    "delta": 0.1204,
+    "ci95": [
+     0.1005,
+     0.1411
+    ],
+    "abstentions_backbone": 280,
+    "abstentions_after_cascade": 150
+   }
+  },
+  "dev300_seed44": {
+   "recorded": {
+    "backbone": 0.4953,
+    "cascade": 0.6138,
+    "delta": 0.1185,
+    "ci95": [
+     0.0987,
+     0.1386
+    ]
+   },
+   "recomputed": {
+    "backbone": 0.4953,
+    "cascade": 0.6138,
+    "delta": 0.1185,
+    "ci95": [
+     0.0987,
+     0.1386
+    ],
+    "abstentions_backbone": 306,
+    "abstentions_after_cascade": 171
+   }
+  }
+ },
+ "title_link_oracle": {
+  "recorded": {
+   "source": "diagnostics/edit_oracle.output.txt (2026-09-22)",
+   "live": {
+    "n": 64,
+    "contains_a_missing_gold": 32,
+    "contains_all_missing_gold": 29
+   },
+   "hist302": {
+    "n": 200,
+    "contains_all_missing_gold": 64
+   }
+  },
+  "recomputed": {
+   "live": {
+    "partial_coverage_triggers": 64,
+    "link_contains_a_missing_gold": 32,
+    "link_contains_all_missing_gold": 29
+   },
+   "hist302": {
+    "partial_coverage_triggers": 202,
+    "link_contains_a_missing_gold": 97,
+    "link_contains_all_missing_gold": 81
+   }
+  }
+ }
+}
