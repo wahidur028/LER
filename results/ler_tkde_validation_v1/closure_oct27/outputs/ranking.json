@@ -1,0 +1,694 @@
+{
+ "definition": "Closure item 1(c), earlier ranking executions: recompute supplement tab:ranking-three-cohort, tab:ranking-three-cohort-contrasts\nand the completion counts in the following paragraph from the correct original executions: cohort 1 = the 17-arm ablation\nexecution FULL_V2/ablations_c101 (arms Q_NOLINK = Append 2, LINK_ONLY = Title only, LER_k2 = LER); cohorts 2-3 = the three\ncounterbalanced confirmation blocks review_closure_v1/confirm/cohort10{2,3}/block{1,2,3} (per-question scores averaged over the\nthree blocks before dataset macros; generations per trigger averaged over blocks). Scoring: variant B. Paired intervals:\ncampaign replica (20,000, seed 20261002, dataset strata) on block-averaged trigger F1 (cohorts 2-3) or the single execution\n(cohort 1). Mean +/- SD: sample SD across the three cohort estimates. Annotated-support completion: Class-B triggers whose\nselected evidence (recorded selection, identical across blocks) covers every annotated support group; counted once per question.\n\n    python verify_ranking.py [--root ROOT] -> outputs/ranking.json, outputs/rows/ranking_rows.csv\n",
+ "cohorts": {
+  "101": {
+   "triggers": 473,
+   "blocks": 1,
+   "class_B": 334,
+   "policies": {
+    "Append 2": {
+     "trigger_macro_f1": 0.2759374909648134,
+     "trigger_macro_em": 0.22524720270621912,
+     "gen_per_trigger": 1.73784355179704,
+     "per_block_macro_f1": [
+      0.2759374909648134
+     ],
+     "completion_class_B": 111
+    },
+    "Title only": {
+     "trigger_macro_f1": 0.37987778044374454,
+     "trigger_macro_em": 0.31892401769450945,
+     "gen_per_trigger": 1.657505285412262,
+     "per_block_macro_f1": [
+      0.37987778044374454
+     ],
+     "completion_class_B": 159
+    },
+    "LER": {
+     "trigger_macro_f1": 0.4155383832491561,
+     "trigger_macro_em": 0.33791959406713507,
+     "gen_per_trigger": 1.6236786469344608,
+     "per_block_macro_f1": [
+      0.4155383832491561
+     ],
+     "completion_class_B": 190
+    }
+   },
+   "contrasts": {
+    "LER - Append 2": {
+     "delta": 0.13960089228434272,
+     "ci95": [
+      0.09744632553961204,
+      0.18283367361236214
+     ],
+     "n": 473,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      168,
+      61,
+      244
+     ]
+    },
+    "LER - Title only": {
+     "delta": 0.03566060280541155,
+     "ci95": [
+      -0.0029147790076751827,
+      0.07494920835084769
+     ],
+     "n": 473,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      168,
+      61,
+      244
+     ]
+    }
+   }
+  },
+  "102": {
+   "triggers": 496,
+   "blocks": 3,
+   "class_B": 351,
+   "policies": {
+    "Append 2": {
+     "trigger_macro_f1": 0.2537367087373396,
+     "trigger_macro_em": 0.20787213647674843,
+     "gen_per_trigger": 1.7137096774193548,
+     "per_block_macro_f1": [
+      0.2594159783763392,
+      0.25364989813353395,
+      0.24814424970214574
+     ],
+     "completion_class_B": 112
+    },
+    "Title only": {
+     "trigger_macro_f1": 0.3564807272819861,
+     "trigger_macro_em": 0.30440767376625166,
+     "gen_per_trigger": 1.6256720430107527,
+     "per_block_macro_f1": [
+      0.36261226435219696,
+      0.35123606168735266,
+      0.3555938558064085
+     ],
+     "completion_class_B": 187
+    },
+    "LER": {
+     "trigger_macro_f1": 0.4004736686971277,
+     "trigger_macro_em": 0.34323940985020696,
+     "gen_per_trigger": 1.571236559139785,
+     "per_block_macro_f1": [
+      0.39453422719682746,
+      0.4063911561413946,
+      0.40049562275316103
+     ],
+     "completion_class_B": 214
+    }
+   },
+   "contrasts": {
+    "LER - Append 2": {
+     "delta": 0.14673695995978808,
+     "ci95": [
+      0.10878156631115972,
+      0.18551486549991925
+     ],
+     "n": 496,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      203,
+      67,
+      226
+     ]
+    },
+    "LER - Title only": {
+     "delta": 0.04399294141514167,
+     "ci95": [
+      0.011609020303494227,
+      0.07800493329003537
+     ],
+     "n": 496,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      203,
+      67,
+      226
+     ]
+    }
+   }
+  },
+  "103": {
+   "triggers": 493,
+   "blocks": 3,
+   "class_B": 371,
+   "policies": {
+    "Append 2": {
+     "trigger_macro_f1": 0.2782387573972879,
+     "trigger_macro_em": 0.2367524357170604,
+     "gen_per_trigger": 1.7153482082488167,
+     "per_block_macro_f1": [
+      0.2656255937918896,
+      0.27641858689722093,
+      0.29267209150275314
+     ],
+     "completion_class_B": 120
+    },
+    "Title only": {
+     "trigger_macro_f1": 0.36933366478376545,
+     "trigger_macro_em": 0.32374030631148837,
+     "gen_per_trigger": 1.618661257606491,
+     "per_block_macro_f1": [
+      0.3639430178774441,
+      0.37497840937012633,
+      0.36907956710372586
+     ],
+     "completion_class_B": 186
+    },
+    "LER": {
+     "trigger_macro_f1": 0.4348335429813715,
+     "trigger_macro_em": 0.38069057309782073,
+     "gen_per_trigger": 1.5524002704530087,
+     "per_block_macro_f1": [
+      0.4380627580455018,
+      0.43711217767300603,
+      0.42932569322560693
+     ],
+     "completion_class_B": 242
+    }
+   },
+   "contrasts": {
+    "LER - Append 2": {
+     "delta": 0.15659478558408368,
+     "ci95": [
+      0.1162893513856988,
+      0.19713280287383794
+     ],
+     "n": 493,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      185,
+      61,
+      247
+     ]
+    },
+    "LER - Title only": {
+     "delta": 0.06549987819760612,
+     "ci95": [
+      0.02931841150132781,
+      0.10347195813114711
+     ],
+     "n": 493,
+     "strata_order": [
+      "2wiki",
+      "hotpotqa",
+      "musique"
+     ],
+     "strata_n": [
+      185,
+      61,
+      247
+     ]
+    }
+   }
+  }
+ },
+ "mean_sd": {
+  "Append 2": {
+   "f1": [
+    0.26930431903314694,
+    0.01353095800525239
+   ],
+   "em": [
+    0.22329059163334264,
+    0.014539228529064672
+   ],
+   "gen": [
+    1.7223004791550707,
+    0.013485604405621993
+   ]
+  },
+  "Title only": {
+   "f1": [
+    0.3685640575031654,
+    0.011717497415758288
+   ],
+   "em": [
+    0.3156906659240832,
+    0.010063726597825255
+   ],
+   "gen": [
+    1.6339461953431684,
+    0.0207017105974095
+   ]
+  },
+  "LER": {
+   "f1": [
+    0.4169485316425518,
+    0.01722328740617792
+   ],
+   "em": [
+    0.35394985900505427,
+    0.023310393661085282
+   ],
+   "gen": [
+    1.5824384921757515,
+    0.03693594748026125
+   ]
+  }
+ },
+ "completion": {
+  "Append 2": {
+   "per_cohort": [
+    111,
+    112,
+    120
+   ],
+   "pooled": 343,
+   "class_B_total": 1056,
+   "pct": 32.48106060606061
+  },
+  "Title only": {
+   "per_cohort": [
+    159,
+    187,
+    186
+   ],
+   "pooled": 532,
+   "class_B_total": 1056,
+   "pct": 50.378787878787875
+  },
+  "LER": {
+   "per_cohort": [
+    190,
+    214,
+    242
+   ],
+   "pooled": 646,
+   "class_B_total": 1056,
+   "pct": 61.17424242424242
+  }
+ },
+ "comparison_with_printed": {
+  "tab:ranking-three-cohort": {
+   "1 | Append 2": [
+    [
+     "0.2759",
+     "0.2252",
+     "1.74"
+    ],
+    [
+     "0.2759",
+     "0.2252",
+     "1.74"
+    ],
+    true
+   ],
+   "1 | Title only": [
+    [
+     "0.3799",
+     "0.3189",
+     "1.66"
+    ],
+    [
+     "0.3799",
+     "0.3189",
+     "1.66"
+    ],
+    true
+   ],
+   "1 | LER": [
+    [
+     "0.4155",
+     "0.3379",
+     "1.62"
+    ],
+    [
+     "0.4155",
+     "0.3379",
+     "1.62"
+    ],
+    true
+   ],
+   "2 | Append 2": [
+    [
+     "0.2537",
+     "0.2079",
+     "1.71"
+    ],
+    [
+     "0.2537",
+     "0.2079",
+     "1.71"
+    ],
+    true
+   ],
+   "2 | Title only": [
+    [
+     "0.3565",
+     "0.3044",
+     "1.63"
+    ],
+    [
+     "0.3565",
+     "0.3044",
+     "1.63"
+    ],
+    true
+   ],
+   "2 | LER": [
+    [
+     "0.4005",
+     "0.3432",
+     "1.57"
+    ],
+    [
+     "0.4005",
+     "0.3432",
+     "1.57"
+    ],
+    true
+   ],
+   "3 | Append 2": [
+    [
+     "0.2782",
+     "0.2368",
+     "1.72"
+    ],
+    [
+     "0.2782",
+     "0.2368",
+     "1.72"
+    ],
+    true
+   ],
+   "3 | Title only": [
+    [
+     "0.3693",
+     "0.3237",
+     "1.62"
+    ],
+    [
+     "0.3693",
+     "0.3237",
+     "1.62"
+    ],
+    true
+   ],
+   "3 | LER": [
+    [
+     "0.4348",
+     "0.3807",
+     "1.55"
+    ],
+    [
+     "0.4348",
+     "0.3807",
+     "1.55"
+    ],
+    true
+   ],
+   "Mean | Append 2": [
+    [
+     "0.2693",
+     "0.2233",
+     "1.72"
+    ],
+    [
+     "0.2693",
+     "0.2233",
+     "1.72"
+    ],
+    true
+   ],
+   "Mean | Title only": [
+    [
+     "0.3686",
+     "0.3157",
+     "1.63"
+    ],
+    [
+     "0.3686",
+     "0.3157",
+     "1.63"
+    ],
+    true
+   ],
+   "Mean | LER": [
+    [
+     "0.4169",
+     "0.3539",
+     "1.58"
+    ],
+    [
+     "0.4169",
+     "0.3539",
+     "1.58"
+    ],
+    true
+   ],
+   "SD | Append 2": [
+    [
+     "0.0135",
+     "0.0145",
+     "0.01"
+    ],
+    [
+     "0.0135",
+     "0.0145",
+     "0.01"
+    ],
+    true
+   ],
+   "SD | Title only": [
+    [
+     "0.0117",
+     "0.0101",
+     "0.02"
+    ],
+    [
+     "0.0117",
+     "0.0101",
+     "0.02"
+    ],
+    true
+   ],
+   "SD | LER": [
+    [
+     "0.0172",
+     "0.0233",
+     "0.04"
+    ],
+    [
+     "0.0172",
+     "0.0233",
+     "0.04"
+    ],
+    true
+   ]
+  },
+  "tab:ranking-three-cohort-contrasts": {
+   "1 | LER - Append 2": [
+    [
+     "+0.1396",
+     "+0.0974",
+     "+0.1828"
+    ],
+    [
+     "+0.1396",
+     "+0.0974",
+     "+0.1828"
+    ],
+    true
+   ],
+   "2 | LER - Append 2": [
+    [
+     "+0.1467",
+     "+0.1088",
+     "+0.1855"
+    ],
+    [
+     "+0.1467",
+     "+0.1088",
+     "+0.1855"
+    ],
+    true
+   ],
+   "3 | LER - Append 2": [
+    [
+     "+0.1566",
+     "+0.1163",
+     "+0.1971"
+    ],
+    [
+     "+0.1566",
+     "+0.1163",
+     "+0.1971"
+    ],
+    true
+   ],
+   "1 | LER - Title only": [
+    [
+     "+0.0357",
+     "-0.0029",
+     "+0.0749"
+    ],
+    [
+     "+0.0357",
+     "-0.0029",
+     "+0.0749"
+    ],
+    true
+   ],
+   "2 | LER - Title only": [
+    [
+     "+0.0440",
+     "+0.0116",
+     "+0.0780"
+    ],
+    [
+     "+0.0440",
+     "+0.0116",
+     "+0.0780"
+    ],
+    true
+   ],
+   "3 | LER - Title only": [
+    [
+     "+0.0655",
+     "+0.0293",
+     "+0.1035"
+    ],
+    [
+     "+0.0655",
+     "+0.0293",
+     "+0.1035"
+    ],
+    true
+   ]
+  },
+  "completion": {
+   "Title only": [
+    [
+     [
+      159,
+      187,
+      186
+     ],
+     532,
+     "50.4"
+    ],
+    [
+     [
+      159,
+      187,
+      186
+     ],
+     532,
+     "50.4"
+    ],
+    true
+   ],
+   "Append 2": [
+    [
+     [
+      111,
+      112,
+      120
+     ],
+     343,
+     "32.5"
+    ],
+    [
+     [
+      111,
+      112,
+      120
+     ],
+     343,
+     "32.5"
+    ],
+    true
+   ],
+   "LER": [
+    [
+     [
+      190,
+      214,
+      242
+     ],
+     646,
+     "61.2"
+    ],
+    [
+     [
+      190,
+      214,
+      242
+     ],
+     646,
+     "61.2"
+    ],
+    true
+   ]
+  },
+  "class_B_per_cohort (334/351/371)": [
+   334,
+   351,
+   371
+  ]
+ },
+ "settings": {
+  "replicates": 20000,
+  "seed": 20261002,
+  "scoring": "variant B",
+  "strata": "dataset",
+  "question_key_order": "sorted"
+ },
+ "meta": {
+  "script": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/work/verify_ranking.py",
+  "script_sha256": "3512c39cd49db3b745f0479427ad8ac21257035e57b1fc9b838340dc8f9633f7",
+  "python": "3.10.19",
+  "utc": "2026-10-27T02:17:23Z",
+  "inputs_sha256": {
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort103/backbone.jsonl": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block1/repair.jsonl": "ba27fee9481c565121b7a263f4356300dfb538f3d89581c77fe6d5b2712ff041",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block2/repair.jsonl": "aa909f23baed8c78fd7ae30821259a35c6e7252f89dab7df36748b856455f867",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block3/repair.jsonl": "cf1f9c6e241d899795060e5c79e37f9c1475c7df6d87fada1fb6c31a024dbf3d",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block1/repair.jsonl": "018b059961272adf3276652691a9741f23ef0504a1f6bdda10cb133662d91b3a",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block2/repair.jsonl": "18c2b319ede628944b222a88aff0eaf2808351d646c83e1d151418b95909743d",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block3/repair.jsonl": "7f63ed9ce27a5a50e6b194699c8c7c3c2463bce476d324cffbc5a34c4ba04cdf",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9"
+  }
+ }
+}

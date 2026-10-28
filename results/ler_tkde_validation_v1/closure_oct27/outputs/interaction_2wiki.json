@@ -1,0 +1,219 @@
+{
+ "definition": "Closure item 1(a): recompute the exploratory factorial interaction contrast and its 2WikiMultihopQA subgroup\nfrom the original factorial population (FULL_V2/ablations_c101: cohort 1, 473 RAG-baseline abstentions, one interleaved\nexecution; arms Q_NOLINK, Q_LINK, COND_NOLINK, LER_k2), the original response records, the original contrast definition\n    I_q = F1(LER_k2) - F1(COND_NOLINK) - F1(Q_LINK) + F1(Q_NOLINK)      (trigger F1; NOT_FOUND scores 0)\nand the original bootstrap settings (paired question bootstrap, 20,000 replicates, random.Random(20261002), index quantiles).\nMacro: equal weights over the three dataset strata (2wiki, hotpotqa, musique in sorted-key order). Subgroup: one stratum.\nScoring: variant B (project normaliser + official 2Wiki aliases/demonyms) = the primary manuscript scoring; variant A for reference.\n\n    python verify_interaction_2wiki.py [--root ROOT]  -> outputs/interaction_2wiki.json, outputs/rows/interaction_rows.csv\n",
+ "triggers": 473,
+ "per_dataset_n": {
+  "hotpotqa": 61,
+  "2wiki": 168,
+  "musique": 244
+ },
+ "variants": {
+  "B": {
+   "macro": {
+    "delta": -0.03831855505352772,
+    "ci95": [
+     -0.08149771196219284,
+     0.005774601334710627
+    ],
+    "n": 473,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     168,
+     61,
+     244
+    ]
+   },
+   "hotpotqa": {
+    "delta": -0.03251366120218579,
+    "ci95": [
+     -0.1284153005464481,
+     0.06721311475409837
+    ],
+    "n": 61,
+    "strata_order": [
+     "hotpotqa"
+    ],
+    "strata_n": [
+     61
+    ]
+   },
+   "2wiki": {
+    "delta": -0.10329485329485329,
+    "ci95": [
+     -0.17893217893217891,
+     -0.028890091390091393
+    ],
+    "n": 168,
+    "strata_order": [
+     "2wiki"
+    ],
+    "strata_n": [
+     168
+    ]
+   },
+   "musique": {
+    "delta": 0.020852849336455898,
+    "ci95": [
+     -0.02625878220140515,
+     0.06854996096799376
+    ],
+    "n": 244,
+    "strata_order": [
+     "musique"
+    ],
+    "strata_n": [
+     244
+    ]
+   },
+   "arm_trigger_macro_f1": {
+    "Q_NOLINK": 0.2759374909648134,
+    "Q_LINK": 0.37535368179396283,
+    "COND_NOLINK": 0.3544407474735343,
+    "LER_k2": 0.4155383832491561
+   },
+   "arm_2wiki_mean_f1": {
+    "Q_NOLINK": 0.33366402116402116,
+    "Q_LINK": 0.5432513914656771,
+    "COND_NOLINK": 0.4310064935064935,
+    "LER_k2": 0.5372990105132962
+   }
+  },
+  "A": {
+   "macro": {
+    "delta": -0.03831855505352772,
+    "ci95": [
+     -0.08149771196219284,
+     0.005774601334710627
+    ],
+    "n": 473,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     168,
+     61,
+     244
+    ]
+   },
+   "hotpotqa": {
+    "delta": -0.03251366120218579,
+    "ci95": [
+     -0.1284153005464481,
+     0.06721311475409837
+    ],
+    "n": 61,
+    "strata_order": [
+     "hotpotqa"
+    ],
+    "strata_n": [
+     61
+    ]
+   },
+   "2wiki": {
+    "delta": -0.10329485329485329,
+    "ci95": [
+     -0.17893217893217891,
+     -0.028890091390091393
+    ],
+    "n": 168,
+    "strata_order": [
+     "2wiki"
+    ],
+    "strata_n": [
+     168
+    ]
+   },
+   "musique": {
+    "delta": 0.020852849336455898,
+    "ci95": [
+     -0.02625878220140515,
+     0.06854996096799376
+    ],
+    "n": 244,
+    "strata_order": [
+     "musique"
+    ],
+    "strata_n": [
+     244
+    ]
+   },
+   "arm_trigger_macro_f1": {
+    "Q_NOLINK": 0.27508715082875895,
+    "Q_LINK": 0.3745033416579084,
+    "COND_NOLINK": 0.35359040733748,
+    "LER_k2": 0.4146880431131017
+   },
+   "arm_2wiki_mean_f1": {
+    "Q_NOLINK": 0.3311130007558579,
+    "Q_LINK": 0.5407003710575139,
+    "COND_NOLINK": 0.4284554730983302,
+    "LER_k2": 0.534747990105133
+   }
+  }
+ },
+ "comparison_with_supplement_L1467_1469": {
+  "macro": {
+   "printed": [
+    "-0.0383",
+    "-0.0815",
+    "+0.0058"
+   ],
+   "recomputed_B": [
+    "-0.0383",
+    "-0.0815",
+    "+0.0058"
+   ]
+  },
+  "2wiki": {
+   "printed": [
+    "-0.1033",
+    "-0.1789",
+    "-0.0289"
+   ],
+   "recomputed_B": [
+    "-0.1033",
+    "-0.1789",
+    "-0.0289"
+   ]
+  }
+ },
+ "A_equals_B": {
+  "macro": true,
+  "2wiki": true,
+  "hotpotqa": true,
+  "musique": true
+ },
+ "2wiki_questions_with_any_arm_score_change_A_to_B": 1,
+ "2wiki_questions_with_interaction_change_A_to_B": 0,
+ "settings": {
+  "replicates": 20000,
+  "seed": 20261002,
+  "confidence": "95% (unadjusted, exploratory)",
+  "quantile_rule": "index int(0.025*(n-1)), int(0.975*(n-1)) on sorted replicates",
+  "question_key_order": "sorted (dataset, example_id)",
+  "stratum_weights": {
+   "macro": "equal over 3 datasets",
+   "2wiki": "single stratum"
+  },
+  "scoring": "score_v2.GoldV2.score(project) + alias_refs.json (variant B)"
+ },
+ "meta": {
+  "script": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/work/verify_interaction_2wiki.py",
+  "script_sha256": "1a67f5159c873d2b1f816cb1bd6a7b4c396bf13df56b66720c41c8e6dc2de63f",
+  "python": "3.10.19",
+  "utc": "2026-10-27T02:03:07Z",
+  "inputs_sha256": {
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9"
+  }
+ }
+}

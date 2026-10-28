@@ -1,0 +1,28 @@
+{
+ "main": {
+  "numbers": 852,
+  "tags": {
+   "unverified": 318,
+   "export_consistent": 235,
+   "new_2026-10-27": 11,
+   "verified_2026-10-26": 270,
+   "recomputed_2026-10-27": 18
+  },
+  "lines_changed_since_oct26_with_numbers": 14
+ },
+ "supp": {
+  "numbers": 6368,
+  "tags": {
+   "unverified": 663,
+   "export_consistent": 1955,
+   "constant": 124,
+   "verified_2026-10-26": 1332,
+   "author_fix_confirmed": 26,
+   "recomputed_2026-10-27": 680,
+   "historical": 1583,
+   "new_2026-10-27": 5
+  },
+  "lines_changed_since_oct26_with_numbers": 196
+ },
+ "rules": "Reproducible numeric inventory with provenance tags (closure item 5).\nExtraction: inventory.py (method 1 = every printed number outside comments, with line/label/section/table context;\nmethod 2 = independent decimal scan as a coverage check; counts in *.stderr). Tagging rules, applied in order:\n  1 'historical'            -> number sits in a table/section the inventory marks historical (label suffix -hist or S12 development evidence)\n  2 'recomputed_2026-10-27' -> number sits in a table or passage recomputed from raw records in this task (RECOMPUTED set)\n  3 'verified_2026-10-26'   -> number sits in a table/passage verified by the Oct-26 audit (labels/lines of VERIFIED ledger rows)\n                               AND the containing line's text is unchanged between the Oct-26 and Oct-27 sources (difflib line map)\n  4 'author_fix_confirmed'  -> line changed since Oct-26 and the new value was re-derived in this task (A-1, A-2, A-4 cells)\n  5 'new_2026-10-27'        -> line added/changed since Oct-26 and checked in this task (Class-A/B section, disclosure sentences)\n  6 'export_consistent'     -> the printed value equals the variant-B value exported from the archived scorer outputs for that cell\n                               (supplement: classify/supp_values.csv status UPDATED_B / UNCHANGED / UNCHANGED_INDEPENDENT with a source,\n                               or STALE_A reviewed today as a coincidental match; main: main_oct27_stale_check.csv status B_consistent);\n                               provenance checked against exports, not independently recomputed\n  7 'constant'              -> design constant or protocol setting (classification CONSTANT)\n  8 'unverified'            -> everything else (small integers, ambiguous or unmatched prose counts)\n    python tag_inventory.py -> outputs/inventory_{main,supp}_oct27_tagged.csv, outputs/INVENTORY_SUMMARY.json"
+}

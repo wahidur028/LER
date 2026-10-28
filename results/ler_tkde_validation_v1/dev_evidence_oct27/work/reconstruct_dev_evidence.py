@@ -193,7 +193,9 @@ def table(rows, label):
     return t
 T2 = []
 for pop in pops: T2 += table([r for r in rows_out if r["cohort"] == pop], pop)
-# pooled over question-executions (repeats counted) and pooled unique (earliest execution: live300 2026-09-11 reference? no: seed42 reference answers 2026-09-07 precede the live run) -> order seed42 (2026-09-07), live300 (2026-09-11), seed43, seed44 (cached June backbones; cascade 2026-09-23)
+# pooled over question-executions (repeats counted) and pooled unique: one record per question chosen by the FIXED
+# record-selection priority seed42 > live300 > seed43 > seed44. This is a selection rule, not chronological order
+# (seeds 43/44 reuse cached June 2026 backbone answers, which predate the seed-42 reference answers of 2026-09-07).
 T2 += table(rows_out, "ALL question-executions (repeats counted)")
 order = ["dev300_seed42", "live300", "dev300_seed43", "dev300_seed44"]; seen = set(); uniq = []; conflicts = 0
 for pop in order:
@@ -205,7 +207,7 @@ for pop in order:
 byk = defaultdict(list)
 for r in rows_out: byk[(r["dataset"], r["example_id"])].append(r)
 multi = {k: v for k, v in byk.items() if len(v) > 1}; conflicts = sum(1 for v in multi.values() if len({r["initial_abstention"] for r in v}) > 1); cls_conf = sum(1 for v in multi.values() if len({r["class"] for r in v if r["initial_abstention"]}) > 1)
-T2 += table(uniq, "UNIQUE questions (first execution in order seed42, live300, seed43, seed44)")
+T2 += table(uniq, "UNIQUE questions (fixed record-selection priority seed42 > live300 > seed43 > seed44)")
 with open(OUT / "T2_classes_by_cohort_dataset.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(T2[0])); w.writeheader(); w.writerows(T2)
 V["unique_questions"] = {"total": len(uniq), "in_more_than_one_cohort": len(multi), "abstention_status_differs_between_executions": conflicts, "class_differs_between_executions": cls_conf}

@@ -1,0 +1,830 @@
+{
+ "numbers": 6368,
+ "status": {
+  "SMALL_INT_NOT_CHECKED": 608,
+  "UNCHANGED_INDEPENDENT": 762,
+  "AMBIGUOUS": 164,
+  "UNCHANGED": 1699,
+  "UNMATCHED": 194,
+  "CONSTANT": 156,
+  "STALE_A": 33,
+  "UPDATED_B": 1161,
+  "HISTORICAL": 1583,
+  "INTENTIONAL_A_COLUMN": 8
+ },
+ "by_label": {
+  "text:": {
+   "SMALL_INT_NOT_CHECKED": 9,
+   "HISTORICAL": 8,
+   "AMBIGUOUS": 3,
+   "UNCHANGED": 3,
+   "UNMATCHED": 1
+  },
+  "tab:evidence-guide": {
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "tab:components": {
+   "UNCHANGED_INDEPENDENT": 7,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "text:Components and serving": {
+   "SMALL_INT_NOT_CHECKED": 6,
+   "AMBIGUOUS": 7,
+   "UNCHANGED_INDEPENDENT": 7,
+   "UNCHANGED": 4,
+   "UNMATCHED": 6,
+   "CONSTANT": 1
+  },
+  "text:Passage identity and ranking": {
+   "SMALL_INT_NOT_CHECKED": 4,
+   "AMBIGUOUS": 3,
+   "UNCHANGED": 2,
+   "CONSTANT": 1
+  },
+  "text:The retained permissive admission policy": {
+   "CONSTANT": 2,
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UNCHANGED_INDEPENDENT": 4,
+   "AMBIGUOUS": 6,
+   "UNCHANGED": 2,
+   "STALE_A": 1
+  },
+  "text:Inherited reading and historical defects": {
+   "AMBIGUOUS": 4,
+   "UNCHANGED": 7,
+   "UNCHANGED_INDEPENDENT": 3,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "text:Study populations and units of analysis": {
+   "UPDATED_B": 2,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "tab:study-registry": {
+   "SMALL_INT_NOT_CHECKED": 18,
+   "UNCHANGED_INDEPENDENT": 36
+  },
+  "text:Exposure registry and cohort construction": {
+   "SMALL_INT_NOT_CHECKED": 5,
+   "AMBIGUOUS": 4,
+   "UNCHANGED": 5,
+   "UNMATCHED": 2,
+   "CONSTANT": 1
+  },
+  "text:Dataset characterization": {
+   "CONSTANT": 2,
+   "UNCHANGED_INDEPENDENT": 1,
+   "SMALL_INT_NOT_CHECKED": 4,
+   "AMBIGUOUS": 1
+  },
+  "tab:supp-dataset-statistics": {
+   "UNCHANGED_INDEPENDENT": 27,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "text:Exposure disclosure in full": {
+   "UNMATCHED": 1
+  },
+  "text:Answer-recovery and whole-pool protocol": {
+   "SMALL_INT_NOT_CHECKED": 15,
+   "UNCHANGED": 2,
+   "CONSTANT": 1,
+   "UNCHANGED_INDEPENDENT": 2,
+   "AMBIGUOUS": 4,
+   "UNMATCHED": 4
+  },
+  "text:Complete four-policy selection protocol": {
+   "SMALL_INT_NOT_CHECKED": 19,
+   "UNCHANGED": 2,
+   "AMBIGUOUS": 5,
+   "CONSTANT": 1,
+   "UNMATCHED": 3
+  },
+  "text:Open-domain protocols": {
+   "UNCHANGED_INDEPENDENT": 4,
+   "UNMATCHED": 2,
+   "AMBIGUOUS": 1,
+   "CONSTANT": 1
+  },
+  "text:Statistics and metric provenance": {
+   "SMALL_INT_NOT_CHECKED": 43,
+   "UNCHANGED_INDEPENDENT": 6,
+   "CONSTANT": 16,
+   "UNCHANGED": 2,
+   "AMBIGUOUS": 6,
+   "UPDATED_B": 1,
+   "UNMATCHED": 2
+  },
+  "text:Model-judge protocol": {
+   "AMBIGUOUS": 5,
+   "SMALL_INT_NOT_CHECKED": 2,
+   "CONSTANT": 1
+  },
+  "text:Passage-faithful re-evaluation: scores and admissions": {
+   "UNCHANGED": 5,
+   "CONSTANT": 3,
+   "UPDATED_B": 5,
+   "SMALL_INT_NOT_CHECKED": 5,
+   "UNMATCHED": 1,
+   "AMBIGUOUS": 1
+  },
+  "tab:v2-overall": {
+   "SMALL_INT_NOT_CHECKED": 7,
+   "UPDATED_B": 36,
+   "UNCHANGED": 14
+  },
+  "tab:v2-datasets": {
+   "SMALL_INT_NOT_CHECKED": 12,
+   "UNCHANGED": 37,
+   "UPDATED_B": 17
+  },
+  "tab:v2-contrasts": {
+   "SMALL_INT_NOT_CHECKED": 9,
+   "UPDATED_B": 78,
+   "UNCHANGED": 3
+  },
+  "tab:dataset-wholepool-contrasts": {
+   "UNCHANGED": 21,
+   "UPDATED_B": 9,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "text:Passage-level taxonomy and visibility": {
+   "SMALL_INT_NOT_CHECKED": 5,
+   "UNCHANGED": 11,
+   "CONSTANT": 1
+  },
+  "tab:v2-taxonomy": {
+   "UNCHANGED_INDEPENDENT": 35,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "tab:v2-taxonomy-ds": {
+   "UNCHANGED_INDEPENDENT": 15,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "tab:v2-visibility": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED_INDEPENDENT": 25
+  },
+  "tab:visibility-outcomes": {
+   "UNMATCHED": 2,
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UPDATED_B": 4,
+   "UNCHANGED": 10
+  },
+  "tab:v2-admissions": {
+   "UNCHANGED": 13,
+   "UPDATED_B": 33,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "text:New admissions and exploratory evidence-class outcomes": {
+   "UNCHANGED": 11,
+   "UPDATED_B": 15,
+   "SMALL_INT_NOT_CHECKED": 5,
+   "AMBIGUOUS": 4,
+   "CONSTANT": 1
+  },
+  "tab:v2-class-outcomes": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED": 28,
+   "UPDATED_B": 12,
+   "STALE_A": 1
+  },
+  "tab:v2-filter": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED": 8,
+   "UPDATED_B": 5
+  },
+  "text:Selection-level mechanism diagnostic": {
+   "UNCHANGED": 3
+  },
+  "tab:v2-mechanism": {
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED_INDEPENDENT": 46
+  },
+  "text:Historical cohort scores and costs": {
+   "HISTORICAL": 20
+  },
+  "tab:perseed-hist": {
+   "HISTORICAL": 39
+  },
+  "tab:costseed-hist": {
+   "HISTORICAL": 27
+  },
+  "tab:tax3-hist": {
+   "HISTORICAL": 31
+  },
+  "tab:coverage-hist": {
+   "HISTORICAL": 24
+  },
+  "text:Earlier ranking comparison across three cohorts": {
+   "SMALL_INT_NOT_CHECKED": 18,
+   "UNCHANGED": 15,
+   "CONSTANT": 7,
+   "UNMATCHED": 11,
+   "STALE_A": 2
+  },
+  "tab:ranking-three-cohort": {
+   "UNCHANGED": 34,
+   "UPDATED_B": 30,
+   "AMBIGUOUS": 1,
+   "STALE_A": 2
+  },
+  "tab:ranking-three-cohort-contrasts": {
+   "UNCHANGED": 6,
+   "UNCHANGED_INDEPENDENT": 19,
+   "UPDATED_B": 3
+  },
+  "text:Complete ablation": {
+   "SMALL_INT_NOT_CHECKED": 32,
+   "UNCHANGED": 55,
+   "CONSTANT": 5,
+   "UPDATED_B": 13,
+   "HISTORICAL": 28
+  },
+  "tab:ablfull": {
+   "UNCHANGED": 51,
+   "UPDATED_B": 77,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "tab:ablfull-resources": {
+   "UNCHANGED": 77,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "tab:abldeltas": {
+   "UNCHANGED": 44,
+   "UPDATED_B": 21,
+   "SMALL_INT_NOT_CHECKED": 6
+  },
+  "tab:factorial": {
+   "UNCHANGED": 13,
+   "CONSTANT": 3
+  },
+  "tab:factorial-dataset": {
+   "UNCHANGED": 10,
+   "UPDATED_B": 8
+  },
+  "tab:factorial-dataset-contrasts": {
+   "UNCHANGED": 66
+  },
+  "tab:ablation-hist": {
+   "HISTORICAL": 30
+  },
+  "tab:ablfull-hist": {
+   "HISTORICAL": 104
+  },
+  "tab:ablfull-hist-resources": {
+   "HISTORICAL": 72
+  },
+  "tab:abldeltas-hist": {
+   "HISTORICAL": 52
+  },
+  "tab:factorial-hist": {
+   "HISTORICAL": 17
+  },
+  "text:Question-type results": {
+   "CONSTANT": 1,
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UNCHANGED": 7,
+   "HISTORICAL": 3
+  },
+  "tab:qtype": {
+   "UNCHANGED": 83,
+   "UPDATED_B": 4
+  },
+  "tab:qtype-scores": {
+   "UNCHANGED": 42,
+   "UPDATED_B": 9
+  },
+  "tab:qtype-hist": {
+   "HISTORICAL": 52
+  },
+  "text:Historical admitted-answer categories": {
+   "HISTORICAL": 11
+  },
+  "text:Development-fixed budget and its replication": {
+   "SMALL_INT_NOT_CHECKED": 24,
+   "UNCHANGED": 12,
+   "UPDATED_B": 17,
+   "UNMATCHED": 3,
+   "AMBIGUOUS": 4,
+   "STALE_A": 1,
+   "CONSTANT": 2,
+   "HISTORICAL": 21
+  },
+  "tab:ksweep": {
+   "UNCHANGED": 14,
+   "UPDATED_B": 17,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "tab:ksweep-hist": {
+   "HISTORICAL": 32
+  },
+  "text:The failed adaptive budget": {
+   "SMALL_INT_NOT_CHECKED": 5,
+   "UPDATED_B": 1,
+   "AMBIGUOUS": 6,
+   "HISTORICAL": 21
+  },
+  "text:Primary passage-faithful matched comparison": {
+   "UNCHANGED": 29,
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UPDATED_B": 28,
+   "CONSTANT": 2,
+   "UNMATCHED": 5,
+   "STALE_A": 3
+  },
+  "tab:e4ds": {
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED": 30,
+   "UPDATED_B": 6
+  },
+  "tab:e4cost": {
+   "UNCHANGED_INDEPENDENT": 50
+  },
+  "text:Shared components and policy-specific contracts": {
+   "UNCHANGED": 2,
+   "UNCHANGED_INDEPENDENT": 2,
+   "AMBIGUOUS": 1,
+   "CONSTANT": 1,
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "tab:baseline-contract": {
+   "UNCHANGED_INDEPENDENT": 5
+  },
+  "text:Search-o1 protocol and execution checks": {
+   "SMALL_INT_NOT_CHECKED": 7,
+   "UNCHANGED": 13,
+   "CONSTANT": 2,
+   "UNMATCHED": 6
+  },
+  "text:THOR protocol and execution checks": {
+   "CONSTANT": 1,
+   "UNCHANGED": 10,
+   "UNMATCHED": 8,
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UPDATED_B": 3
+  },
+  "text:Historical implementation": {
+   "HISTORICAL": 103
+  },
+  "tab:baselines-hist": {
+   "HISTORICAL": 28
+  },
+  "tab:e4ds-hist": {
+   "HISTORICAL": 25
+  },
+  "tab:e4cost-hist": {
+   "HISTORICAL": 33
+  },
+  "text:Primary passage-faithful evaluation": {
+   "UNMATCHED": 7,
+   "SMALL_INT_NOT_CHECKED": 13,
+   "CONSTANT": 3,
+   "UNCHANGED": 18,
+   "UPDATED_B": 14
+  },
+  "tab:qwends": {
+   "UNCHANGED": 15,
+   "UPDATED_B": 8
+  },
+  "tab:qwends-hist": {
+   "HISTORICAL": 23
+  },
+  "text:Primary passage-faithful protocol and results": {
+   "SMALL_INT_NOT_CHECKED": 7,
+   "UNCHANGED": 66,
+   "UNMATCHED": 22,
+   "CONSTANT": 1,
+   "UPDATED_B": 17
+  },
+  "tab:e3tax": {
+   "UNCHANGED_INDEPENDENT": 21
+  },
+  "tab:e3ds": {
+   "UNCHANGED": 31,
+   "UNMATCHED": 9,
+   "UPDATED_B": 12,
+   "UNCHANGED_INDEPENDENT": 2
+  },
+  "text:Historical protocol and outcomes": {
+   "HISTORICAL": 64
+  },
+  "tab:opendomain-hist": {
+   "HISTORICAL": 30
+  },
+  "tab:e3tax-hist": {
+   "HISTORICAL": 19
+  },
+  "tab:e3ds-hist": {
+   "HISTORICAL": 54
+  },
+  "tab:judgematrix": {
+   "UPDATED_B": 4,
+   "UNCHANGED": 10,
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "tab:judgefn": {
+   "UNCHANGED_INDEPENDENT": 13,
+   "SMALL_INT_NOT_CHECKED": 4
+  },
+  "tab:judgeexact": {
+   "UNCHANGED_INDEPENDENT": 4,
+   "SMALL_INT_NOT_CHECKED": 2
+  },
+  "tab:judgematrix-hist": {
+   "HISTORICAL": 13
+  },
+  "tab:judgefn-hist": {
+   "HISTORICAL": 14
+  },
+  "text:Complete four-policy matched-selection comparison": {
+   "UNCHANGED": 37,
+   "AMBIGUOUS": 12,
+   "UPDATED_B": 10,
+   "STALE_A": 2,
+   "SMALL_INT_NOT_CHECKED": 45,
+   "UNMATCHED": 22,
+   "CONSTANT": 15
+  },
+  "tab:four-policy-accuracy": {
+   "UNCHANGED": 6,
+   "SMALL_INT_NOT_CHECKED": 14,
+   "UPDATED_B": 95,
+   "CONSTANT": 5
+  },
+  "tab:four-policy-aggregate": {
+   "CONSTANT": 3,
+   "UNCHANGED": 8,
+   "UPDATED_B": 20,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "tab:four-policy-cohort-contrasts": {
+   "CONSTANT": 3,
+   "UNCHANGED": 33,
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UPDATED_B": 51
+  },
+  "tab:four-policy-datasets": {
+   "UNCHANGED": 50,
+   "SMALL_INT_NOT_CHECKED": 10,
+   "UPDATED_B": 24
+  },
+  "tab:four-policy-dataset-contrasts": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED": 75,
+   "UPDATED_B": 18
+  },
+  "tab:four-policy-outcomes": {
+   "UNCHANGED": 30,
+   "SMALL_INT_NOT_CHECKED": 10,
+   "UPDATED_B": 26
+  },
+  "tab:four-policy-resources": {
+   "UNCHANGED_INDEPENDENT": 97,
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "tab:four-policy-timing": {
+   "UNCHANGED_INDEPENDENT": 74,
+   "CONSTANT": 6,
+   "SMALL_INT_NOT_CHECKED": 4
+  },
+  "tab:four-policy-full-cost": {
+   "UNCHANGED_INDEPENDENT": 83,
+   "SMALL_INT_NOT_CHECKED": 7
+  },
+  "tab:classab-outcomes": {
+   "AMBIGUOUS": 13,
+   "UNCHANGED": 11,
+   "UNMATCHED": 11,
+   "UPDATED_B": 4,
+   "STALE_A": 1
+  },
+  "tab:classab-contrasts": {
+   "CONSTANT": 3,
+   "AMBIGUOUS": 26,
+   "UNMATCHED": 11,
+   "UNCHANGED": 2,
+   "STALE_A": 6,
+   "UPDATED_B": 3
+  },
+  "tab:classab-contributions": {
+   "UNMATCHED": 8,
+   "UPDATED_B": 2,
+   "STALE_A": 2,
+   "AMBIGUOUS": 3,
+   "UNCHANGED": 1
+  },
+  "tab:question-type-sensitivity": {
+   "CONSTANT": 3,
+   "UPDATED_B": 19,
+   "UNCHANGED": 1
+  },
+  "text:Separate uniform initial-context audit": {
+   "CONSTANT": 2,
+   "UNCHANGED": 7,
+   "SMALL_INT_NOT_CHECKED": 18,
+   "UPDATED_B": 11,
+   "UNMATCHED": 2
+  },
+  "tab:window": {
+   "CONSTANT": 3,
+   "UPDATED_B": 6,
+   "UNCHANGED": 6
+  },
+  "tab:constraints": {
+   "UNCHANGED": 19,
+   "UPDATED_B": 13
+  },
+  "tab:position": {
+   "UPDATED_B": 8,
+   "UNCHANGED": 3,
+   "CONSTANT": 1
+  },
+  "tab:ksweepclean": {
+   "UNCHANGED": 21,
+   "UPDATED_B": 14
+  },
+  "text:Paired uniform top-eight comparison": {
+   "CONSTANT": 5,
+   "SMALL_INT_NOT_CHECKED": 11,
+   "UPDATED_B": 10,
+   "UNCHANGED": 20,
+   "STALE_A": 1,
+   "AMBIGUOUS": 1
+  },
+  "text:Earlier three-policy conditional-expansion execution": {
+   "SMALL_INT_NOT_CHECKED": 6,
+   "UNCHANGED": 33,
+   "CONSTANT": 9
+  },
+  "tab:conditional-expansion": {
+   "UNCHANGED": 47,
+   "UPDATED_B": 17,
+   "STALE_A": 1,
+   "UNMATCHED": 2
+  },
+  "tab:conditional-expansion-contrasts": {
+   "UPDATED_B": 1,
+   "UNCHANGED": 18,
+   "UNCHANGED_INDEPENDENT": 7
+  },
+  "tab:window-hist": {
+   "HISTORICAL": 15
+  },
+  "tab:constraints-hist": {
+   "HISTORICAL": 29
+  },
+  "tab:position-hist": {
+   "HISTORICAL": 12
+  },
+  "tab:ksweepclean-hist": {
+   "HISTORICAL": 29
+  },
+  "text:Passage-faithful matched costs": {
+   "UPDATED_B": 8,
+   "UNMATCHED": 11,
+   "STALE_A": 3,
+   "AMBIGUOUS": 4,
+   "UNCHANGED": 8,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "tab:v2-costs": {
+   "UNCHANGED_INDEPENDENT": 33
+  },
+  "tab:v2-cost-totals": {
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UNCHANGED_INDEPENDENT": 18,
+   "UPDATED_B": 9
+  },
+  "tab:v2-marginal": {
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UPDATED_B": 6
+  },
+  "text:Context budget as shipped": {
+   "CONSTANT": 2,
+   "SMALL_INT_NOT_CHECKED": 10,
+   "UNCHANGED": 2,
+   "UPDATED_B": 9,
+   "HISTORICAL": 1
+  },
+  "tab:e1": {
+   "UPDATED_B": 15,
+   "UNCHANGED": 48
+  },
+  "tab:e1-hist": {
+   "HISTORICAL": 63
+  },
+  "text:Aggregate cost on 300 questions": {
+   "CONSTANT": 2,
+   "UNCHANGED_INDEPENDENT": 1,
+   "SMALL_INT_NOT_CHECKED": 18,
+   "UNCHANGED": 11,
+   "UPDATED_B": 14,
+   "UNMATCHED": 5,
+   "HISTORICAL": 20
+  },
+  "tab:aggregate": {
+   "UPDATED_B": 27,
+   "UNCHANGED": 50,
+   "UNMATCHED": 13,
+   "AMBIGUOUS": 3
+  },
+  "tab:aggregate-hist": {
+   "HISTORICAL": 93
+  },
+  "tab:microlen": {
+   "UNCHANGED_INDEPENDENT": 30
+  },
+  "text:Prompt-token micro-benchmark": {
+   "AMBIGUOUS": 2,
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED": 1,
+   "UNMATCHED": 1,
+   "HISTORICAL": 5
+  },
+  "tab:microctx": {
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED_INDEPENDENT": 19
+  },
+  "tab:microlen-hist": {
+   "HISTORICAL": 30
+  },
+  "tab:microctx-hist": {
+   "HISTORICAL": 20
+  },
+  "text:Fresh four-policy execution blocks": {
+   "SMALL_INT_NOT_CHECKED": 4,
+   "AMBIGUOUS": 4
+  },
+  "tab:four-policy-profiles": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED_INDEPENDENT": 16
+  },
+  "text:Earlier passage-faithful profiles": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "CONSTANT": 2,
+   "AMBIGUOUS": 3,
+   "UNCHANGED": 1,
+   "UNMATCHED": 3
+  },
+  "tab:resources": {
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UNCHANGED_INDEPENDENT": 20
+  },
+  "tab:resources-hist": {
+   "HISTORICAL": 18
+  },
+  "text:Three development cohorts": {
+   "HISTORICAL": 13
+  },
+  "tab:dev3-hist": {
+   "HISTORICAL": 31
+  },
+  "text:Against the prior global-search system and matched controls": {
+   "HISTORICAL": 13
+  },
+  "tab:controls-hist": {
+   "HISTORICAL": 32
+  },
+  "tab:devbaselines-hist": {
+   "HISTORICAL": 20
+  },
+  "text:Why the design is conditional": {
+   "HISTORICAL": 4
+  },
+  "tab:trace-hist": {
+   "HISTORICAL": 1
+  },
+  "tab:v2-trace": {
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED_INDEPENDENT": 3
+  },
+  "tab:four-policy-trace": {
+   "SMALL_INT_NOT_CHECKED": 6,
+   "UNCHANGED_INDEPENDENT": 5
+  },
+  "tab:four-policy-raw-trace": {
+   "SMALL_INT_NOT_CHECKED": 9,
+   "UNCHANGED_INDEPENDENT": 20
+  },
+  "text:Recorded manifests and the reproduction boundary": {
+   "AMBIGUOUS": 2,
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "text:Retained records and coverage limits": {
+   "AMBIGUOUS": 1,
+   "UNMATCHED": 2
+  },
+  "text:Historical evidence-path defects": {
+   "HISTORICAL": 52
+  },
+  "tab:hist-new-main": {
+   "HISTORICAL": 30
+  },
+  "text:Historical versus passage-faithful outcomes": {
+   "HISTORICAL": 27
+  },
+  "tab:hist-new-states": {
+   "HISTORICAL": 27
+  },
+  "text:Validation scope and reproducibility limits": {
+   "UNCHANGED": 11,
+   "AMBIGUOUS": 8,
+   "CONSTANT": 1,
+   "UNMATCHED": 2,
+   "SMALL_INT_NOT_CHECKED": 3
+  },
+  "tab:reader-contract": {
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UNCHANGED_INDEPENDENT": 1
+  },
+  "text:The complete grounded-reader template": {
+   "CONSTANT": 2
+  },
+  "tab:related": {
+   "SMALL_INT_NOT_CHECKED": 5,
+   "UNCHANGED_INDEPENDENT": 1
+  },
+  "text:Error-penalty analysis": {
+   "SMALL_INT_NOT_CHECKED": 8,
+   "CONSTANT": 14,
+   "UPDATED_B": 2,
+   "UNCHANGED": 9
+  },
+  "tab:penalty-coverage": {
+   "UNCHANGED": 11,
+   "UPDATED_B": 9
+  },
+  "tab:penalty-full": {
+   "UNCHANGED": 11,
+   "UPDATED_B": 28
+  },
+  "tab:penalty-excluded": {
+   "UNCHANGED": 7,
+   "SMALL_INT_NOT_CHECKED": 2,
+   "UPDATED_B": 30
+  },
+  "tab:penalty-p2": {
+   "UNCHANGED": 4,
+   "UPDATED_B": 12
+  },
+  "text:Retrospective acceptance sensitivity": {
+   "UPDATED_B": 8,
+   "UNCHANGED": 2
+  },
+  "text:Design and reader contract": {
+   "SMALL_INT_NOT_CHECKED": 12,
+   "UNCHANGED": 3,
+   "CONSTANT": 4,
+   "AMBIGUOUS": 2,
+   "UNMATCHED": 1
+  },
+  "text:Scoring and statistical analysis": {
+   "SMALL_INT_NOT_CHECKED": 4,
+   "CONSTANT": 5,
+   "UNCHANGED": 4,
+   "AMBIGUOUS": 1,
+   "UNMATCHED": 1
+  },
+  "tab:cr-accuracy": {
+   "SMALL_INT_NOT_CHECKED": 3,
+   "INTENTIONAL_A_COLUMN": 8,
+   "UPDATED_B": 12,
+   "UNCHANGED": 4
+  },
+  "text:Accuracy, execution variation and answer changes": {
+   "SMALL_INT_NOT_CHECKED": 15,
+   "AMBIGUOUS": 2,
+   "UNCHANGED": 12,
+   "CONSTANT": 5,
+   "UPDATED_B": 20,
+   "UNMATCHED": 1
+  },
+  "tab:cr-populations": {
+   "UNCHANGED": 48,
+   "CONSTANT": 1,
+   "UPDATED_B": 47,
+   "SMALL_INT_NOT_CHECKED": 9,
+   "STALE_A": 1
+  },
+  "tab:cr-executions": {
+   "SMALL_INT_NOT_CHECKED": 3,
+   "UNCHANGED": 20,
+   "UPDATED_B": 44,
+   "STALE_A": 6,
+   "AMBIGUOUS": 3
+  },
+  "text:Resource accounting and serving conditions": {
+   "UNCHANGED": 23,
+   "SMALL_INT_NOT_CHECKED": 6,
+   "AMBIGUOUS": 8
+  },
+  "tab:cr-resources": {
+   "UNCHANGED": 34,
+   "SMALL_INT_NOT_CHECKED": 1
+  },
+  "text:Validation and retained records": {
+   "UNMATCHED": 3,
+   "SMALL_INT_NOT_CHECKED": 1,
+   "UNCHANGED": 1
+  }
+ }
+}

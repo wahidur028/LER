@@ -1,0 +1,593 @@
+{
+ "definition": "Closure item 1(c), primary matched costs: recompute supplement tab:v2-costs, tab:v2-cost-totals, tab:v2-marginal and\ntheir prose from the primary answer-recovery executions AV2_AV3/cohort{101,102,103}/{backbone,repair}.jsonl (arms\nLER_MATCHED / POOL_MATCHED). Per-trigger means include retries; \"request + scorer time\" = summed request latency + the\narm's logged cross-encoder time (ce_s; zero extra pairs for whole pool); scorer total pairs = sum of LER ce_pairs.\nTotals over 1,500 questions per cohort: tokens = prompt + completion; exact answers under variant B scoring (baseline,\nbaseline composed with LER, baseline composed with whole pool); extra tokens per question exclude the baseline.\nMarginal tokens = repair tokens / (exact_policy - exact_baseline).\n\n    python verify_v2_costs.py [--root ROOT] -> outputs/v2_costs.json, outputs/rows/v2_costs_rows.csv\n",
+ "cohorts": {
+  "101": {
+   "triggers": 473,
+   "cells": {
+    "L": {
+     "prompt": 1632.8794926004227,
+     "total": 2777.5412262156447,
+     "gen": 1.6236786469344608,
+     "time": 10.876479005909685,
+     "ce_pairs": 5276
+    },
+    "W": {
+     "prompt": 3321.264270613108,
+     "total": 4538.035940803383,
+     "gen": 1.5369978858350952,
+     "time": 11.773600914330471,
+     "ce_pairs": 0
+    }
+   },
+   "baseline_tokens": 2582649,
+   "baseline_plus": {
+    "L": 3896426,
+    "W": 4729140
+   },
+   "exact": {
+    "B": 644,
+    "L": 797,
+    "W": 812
+   },
+   "extra_tokens_per_q": {
+    "L": 875.8513333333333,
+    "W": 1430.994
+   },
+   "baseline_calls_per_q": 1.324,
+   "macro_f1": {
+    "B": 0.5172917603690849,
+    "L": 0.6296600106373351,
+    "W": 0.6426823254790048
+   },
+   "marginal": {
+    "L": 8586.777777777777,
+    "W": 12776.732142857143
+   },
+   "RAG_tokens_per_q": 1721.766,
+   "comparison": {
+    "triggers": [
+     473,
+     473
+    ],
+    "prompt L/W": [
+     [
+      1633,
+      3321
+     ],
+     [
+      1633,
+      3321
+     ]
+    ],
+    "total L/W": [
+     [
+      2778,
+      4538
+     ],
+     [
+      2778,
+      4538
+     ]
+    ],
+    "gen L/W": [
+     [
+      "1.62",
+      "1.54"
+     ],
+     [
+      "1.62",
+      "1.54"
+     ]
+    ],
+    "time L/W": [
+     [
+      "10.9",
+      "11.8"
+     ],
+     [
+      "10.9",
+      "11.8"
+     ]
+    ],
+    "LER scorer pairs": [
+     5276,
+     5276
+    ],
+    "RAG tokens": [
+     2582649,
+     2582649
+    ],
+    "RAG+LER": [
+     3896426,
+     3896426
+    ],
+    "RAG+W": [
+     4729140,
+     4729140
+    ],
+    "exact B/L/W": [
+     [
+      644,
+      797,
+      812
+     ],
+     [
+      644,
+      797,
+      812
+     ]
+    ],
+    "extra tok/q L/W": [
+     [
+      876,
+      1431
+     ],
+     [
+      876,
+      1431
+     ]
+    ],
+    "baseline calls/q": [
+     "1.32",
+     "1.32"
+    ],
+    "marginal L/W": [
+     [
+      8587,
+      12777
+     ],
+     [
+      8587,
+      12777
+     ]
+    ],
+    "RAG tokens/q": [
+     1722,
+     1722
+    ]
+   }
+  },
+  "102": {
+   "triggers": 496,
+   "cells": {
+    "L": {
+     "prompt": 1591.4012096774193,
+     "total": 2718.6008064516127,
+     "gen": 1.5665322580645162,
+     "time": 10.363433676798106,
+     "ce_pairs": 5225
+    },
+    "W": {
+     "prompt": 3145.951612903226,
+     "total": 4358.4012096774195,
+     "gen": 1.5201612903225807,
+     "time": 11.35926225825566,
+     "ce_pairs": 0
+    }
+   },
+   "baseline_tokens": 2601911,
+   "baseline_plus": {
+    "L": 3950337,
+    "W": 4763678
+   },
+   "exact": {
+    "B": 632,
+    "L": 800,
+    "W": 822
+   },
+   "extra_tokens_per_q": {
+    "L": 898.9506666666666,
+    "W": 1441.178
+   },
+   "baseline_calls_per_q": 1.326,
+   "macro_f1": {
+    "B": 0.5030971898550373,
+    "L": 0.6287864746443219,
+    "W": 0.6466926257628143
+   },
+   "marginal": {
+    "L": 8026.3452380952385,
+    "W": 11377.72105263158
+   },
+   "RAG_tokens_per_q": 1734.6073333333334,
+   "comparison": {
+    "triggers": [
+     496,
+     496
+    ],
+    "prompt L/W": [
+     [
+      1591,
+      3146
+     ],
+     [
+      1591,
+      3146
+     ]
+    ],
+    "total L/W": [
+     [
+      2719,
+      4358
+     ],
+     [
+      2719,
+      4358
+     ]
+    ],
+    "gen L/W": [
+     [
+      "1.57",
+      "1.52"
+     ],
+     [
+      "1.57",
+      "1.52"
+     ]
+    ],
+    "time L/W": [
+     [
+      "10.4",
+      "11.4"
+     ],
+     [
+      "10.4",
+      "11.4"
+     ]
+    ],
+    "LER scorer pairs": [
+     5225,
+     5225
+    ],
+    "RAG tokens": [
+     2601911,
+     2601911
+    ],
+    "RAG+LER": [
+     3950337,
+     3950337
+    ],
+    "RAG+W": [
+     4763678,
+     4763678
+    ],
+    "exact B/L/W": [
+     [
+      632,
+      800,
+      822
+     ],
+     [
+      632,
+      800,
+      822
+     ]
+    ],
+    "extra tok/q L/W": [
+     [
+      899,
+      1441
+     ],
+     [
+      899,
+      1441
+     ]
+    ],
+    "baseline calls/q": [
+     "1.33",
+     "1.33"
+    ],
+    "marginal L/W": [
+     [
+      8026,
+      11378
+     ],
+     [
+      8026,
+      11378
+     ]
+    ],
+    "RAG tokens/q": [
+     1735,
+     1735
+    ]
+   }
+  },
+  "103": {
+   "triggers": 493,
+   "cells": {
+    "L": {
+     "prompt": 1564.6490872210954,
+     "total": 2676.2312373225154,
+     "gen": 1.5557809330628802,
+     "time": 10.470477682409872,
+     "ce_pairs": 5424
+    },
+    "W": {
+     "prompt": 3225.16430020284,
+     "total": 4417.042596348884,
+     "gen": 1.4989858012170385,
+     "time": 11.47164642545593,
+     "ce_pairs": 0
+    }
+   },
+   "baseline_tokens": 2594889,
+   "baseline_plus": {
+    "L": 3914271,
+    "W": 4772491
+   },
+   "exact": {
+    "B": 646,
+    "L": 826,
+    "W": 847
+   },
+   "extra_tokens_per_q": {
+    "L": 879.588,
+    "W": 1451.7346666666667
+   },
+   "baseline_calls_per_q": 1.3373333333333333,
+   "macro_f1": {
+    "B": 0.5138979139711338,
+    "L": 0.6486697754429952,
+    "W": 0.6602460874350967
+   },
+   "marginal": {
+    "L": 7329.9,
+    "W": 10833.8407960199
+   },
+   "RAG_tokens_per_q": 1729.926,
+   "comparison": {
+    "triggers": [
+     493,
+     493
+    ],
+    "prompt L/W": [
+     [
+      1565,
+      3225
+     ],
+     [
+      1565,
+      3225
+     ]
+    ],
+    "total L/W": [
+     [
+      2676,
+      4417
+     ],
+     [
+      2676,
+      4417
+     ]
+    ],
+    "gen L/W": [
+     [
+      "1.56",
+      "1.50"
+     ],
+     [
+      "1.56",
+      "1.50"
+     ]
+    ],
+    "time L/W": [
+     [
+      "10.5",
+      "11.5"
+     ],
+     [
+      "10.5",
+      "11.5"
+     ]
+    ],
+    "LER scorer pairs": [
+     5424,
+     5424
+    ],
+    "RAG tokens": [
+     2594889,
+     2594889
+    ],
+    "RAG+LER": [
+     3914271,
+     3914271
+    ],
+    "RAG+W": [
+     4772491,
+     4772491
+    ],
+    "exact B/L/W": [
+     [
+      646,
+      826,
+      847
+     ],
+     [
+      646,
+      826,
+      847
+     ]
+    ],
+    "extra tok/q L/W": [
+     [
+      880,
+      1452
+     ],
+     [
+      880,
+      1452
+     ]
+    ],
+    "baseline calls/q": [
+     "1.34",
+     "1.34"
+    ],
+    "marginal L/W": [
+     [
+      7330,
+      10834
+     ],
+     [
+      7330,
+      10834
+     ]
+    ],
+    "RAG tokens/q": [
+     1730,
+     1730
+    ]
+   }
+  }
+ },
+ "pooled": {
+  "L": {
+   "prompt": 1595.7995896032833,
+   "total": 2723.3823529411766,
+   "gen": 1.5813953488372092,
+   "time": 10.565515164784685
+  },
+  "W": {
+   "prompt": 3229.3816689466485,
+   "total": 4436.292749658002,
+   "gen": 1.518467852257182,
+   "time": 11.531209986540967
+  }
+ },
+ "sums": {
+  "B": 7779449,
+  "L": 11761034,
+  "W": 14265309
+ },
+ "prose_comparison": {
+  "pooled prompt L/W": [
+   [
+    1596,
+    3229
+   ],
+   [
+    1596,
+    3229
+   ]
+  ],
+  "pooled total L/W": [
+   [
+    2723,
+    4436
+   ],
+   [
+    2723,
+    4436
+   ]
+  ],
+  "pooled gen L/W": [
+   [
+    "1.58",
+    "1.52"
+   ],
+   [
+    "1.58",
+    "1.52"
+   ]
+  ],
+  "pooled time L/W": [
+   [
+    "10.6",
+    "11.5"
+   ],
+   [
+    "10.6",
+    "11.5"
+   ]
+  ],
+  "prompt saving %": [
+   "50.6",
+   "50.6"
+  ],
+  "total-token saving %": [
+   "38.6",
+   "38.6"
+  ],
+  "time lower %": [
+   "about 8",
+   "8.4"
+  ],
+  "sum RAG": [
+   7779449,
+   7779449
+  ],
+  "sum RAG+LER": [
+   11761034,
+   11761034
+  ],
+  "sum RAG+W": [
+   14265309,
+   14265309
+  ],
+  "repair L": [
+   3981585,
+   3981585
+  ],
+  "repair W": [
+   6485860,
+   6485860
+  ],
+  "repair-stage reduction %": [
+   "38.6",
+   "38.6"
+  ],
+  "full-workload reduction %": [
+   "17.6",
+   "17.6"
+  ],
+  "macro F1 B/L/W": [
+   [
+    "0.5114",
+    "0.6357",
+    "0.6499"
+   ],
+   [
+    "0.5114",
+    "0.6357",
+    "0.6499"
+   ]
+  ],
+  "retention %": [
+   "89.8",
+   "89.8"
+  ],
+  "marginal ratio %": [
+   "67-71",
+   [
+    "67.2",
+    "70.5",
+    "67.7"
+   ]
+  ]
+ },
+ "meta": {
+  "script": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/work/verify_v2_costs.py",
+  "script_sha256": "1429893ab3d2ab23e2ad422ffb8deb690913ea5fe0e766933ecf62181fd0f1b5",
+  "python": "3.10.19",
+  "utc": "2026-10-27T02:08:20Z",
+  "inputs_sha256": {
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/repair.jsonl": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort103/backbone.jsonl": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort103/repair.jsonl": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9"
+  }
+ }
+}

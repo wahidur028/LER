@@ -1,0 +1,9 @@
+ .gitignore                         |   15 +
+ README.md                          |   45 +-
+ manuscript/MANUSCRIPT_PATCH_MAP.md |   53 --
+ manuscript/README.md               |  139 ----
+ manuscript/manuscript.tex          | 1564 ------------------------------------
+ manuscript/references.bib          |   43 +-
+ manuscript/stub_compile_check.py   |   69 --
+ manuscript/supplementary.tex       | 1084 -------------------------
+ 8 files changed, 94 insertions(+), 2918 deletions(-)

@@ -21,7 +21,7 @@ See `outputs/T1_populations.md` for sources. Summary:
 | dev300_seed42 | 900 (300 each) | 302 (33 / 114 / 155) | 33.6 % | reference answers of 2026-09-07 | cohort sampled 2026-06-13 |
 | dev300_seed43 | 900 | 280 (32 / 114 / 134) | 31.1 % | cached June baseline rows | sampled June 2026 (metadata 06-16) |
 | dev300_seed44 | 900 | 306 (38 / 114 / 154) | 34.0 % | cached June baseline rows | sampled June 2026 (metadata 06-17) |
-| unique | 2,775 | 896 (111 / 367 / 418) | — | first execution per question | — |
+| unique | 2,775 | 896 (111 / 367 / 418) under the fixed record-selection priority; 900 abstain in at least one execution | — | one record per question: seed42 > live300 > seed43 > seed44 (selection rule, not chronology) | — |
 
 Repeated executions of the same questions (`outputs/T4_repeated_executions.csv`): the 94 live abstentions were run 8 times (prior RECOVER branch + 7 cascade variants including the legacy-reader arm), the 302 seed-42 abstentions 7 times (4 controls + prior branch + 2 cascade variants), the seed-43/44 abstentions twice each (grounded, stage-2-only). Per unique abstention the cascade alone was executed 2 to 11 times. None of these repeats adds questions; every table counts questions, not executions.
 
@@ -73,7 +73,7 @@ Exposure: the 4,500 evaluation questions share no question with the 2,775 develo
 | 29 / 64 / 1 (A / B / undetermined) on the same 94 | retrospective 2026-10-27, passage-aware | this report, T2 |
 | 302 abstentions of 900 (seed 42); 100 / 199 / 3 title-level; 71 / 202 / 29 passage-aware | retrospective (corrected); the recorded 84 / 200 / 14 must not be cited without the reconstruction caveat | T2; §4 |
 | 280 / 306 abstentions of 900 (seeds 43 / 44); 83 / 179 / 18 and 87 / 196 / 23 | retrospective | T2 |
-| 2,775 unique development questions; 896 unique abstentions; A 252 (28.1 %), B 585 (65.3 %), C 0, undetermined 59 (6.6 %) | retrospective, unique-question rule stated in T2 | T2 |
+| 2,775 unique development questions; 896 abstentions under the fixed record-selection priority (seed42 > live300 > seed43 > seed44); A 252 (28.1 %), B 585 (65.3 %), C 0, undetermined 59 (6.6 %); 900 distinct questions abstain in at least one execution | retrospective; the priority is a selection rule, not chronological order | T2 |
 | cascade vs prior branch on 94 and 302 abstentions; three-seed end-to-end +0.112 mean | recorded 2026-09-23 (development; seed-42 run with the incumbent defect) | `RESULTS_DEV300_THREE_SEEDS.md`; T6 |
 | 1,462 abstentions, 406 A / 1,056 B (72.2 %) | **evaluation**, 2026-10-02 passage-faithful run on the 4,500 questions | manuscript; `AV2_AV3` |
 

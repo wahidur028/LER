@@ -1,0 +1,1524 @@
+{
+ "class_outcomes_recovery": [
+  {
+   "study": "recovery",
+   "class": "A",
+   "policy": "LER",
+   "initial_abstentions": 406,
+   "new_answers": 143,
+   "remaining_abstentions": 263,
+   "exact": 86,
+   "partial": 34,
+   "zero": 23,
+   "F1_pooled": 0.2686,
+   "EM_pooled": 0.2118,
+   "F1_macro9": 0.2761,
+   "EM_macro9": 0.2146,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.41637426900584795,
+     "em": 0.2631578947368421
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.14906832298136646,
+     "em": 0.13043478260869565
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.2909090909090909,
+     "em": 0.2909090909090909
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.4155952380952381,
+     "em": 0.275
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.1272246272246272,
+     "em": 0.09259259259259259
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.2643539467068879,
+     "em": 0.21568627450980393
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.29115646258503397,
+     "em": 0.22857142857142856
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.30230078563411894,
+     "em": 0.24444444444444444
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.2281746031746032,
+     "em": 0.19047619047619047
+    }
+   },
+   "cohort101_n/answered/exact": "139/46/32",
+   "cohort102_n/answered/exact": "145/53/27",
+   "cohort103_n/answered/exact": "122/44/27"
+  },
+  {
+   "study": "recovery",
+   "class": "A",
+   "policy": "Whole pool",
+   "initial_abstentions": 406,
+   "new_answers": 140,
+   "remaining_abstentions": 266,
+   "exact": 75,
+   "partial": 34,
+   "zero": 31,
+   "F1_pooled": 0.2393,
+   "EM_pooled": 0.1847,
+   "F1_macro9": 0.2456,
+   "EM_macro9": 0.1863,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.3769005847953217,
+     "em": 0.21052631578947367
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.14906832298136646,
+     "em": 0.13043478260869565
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.21038961038961038,
+     "em": 0.2
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.32392857142857145,
+     "em": 0.2
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.1424162257495591,
+     "em": 0.1111111111111111
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.2814561759367994,
+     "em": 0.23529411764705882
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.27401360544217684,
+     "em": 0.2
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.2697530864197531,
+     "em": 0.2222222222222222
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.18253968253968256,
+     "em": 0.16666666666666666
+    }
+   },
+   "cohort101_n/answered/exact": "139/44/25",
+   "cohort102_n/answered/exact": "145/55/26",
+   "cohort103_n/answered/exact": "122/41/24"
+  },
+  {
+   "study": "recovery",
+   "class": "B",
+   "policy": "LER",
+   "initial_abstentions": 1056,
+   "new_answers": 515,
+   "remaining_abstentions": 541,
+   "exact": 415,
+   "partial": 62,
+   "zero": 38,
+   "F1_pooled": 0.4263,
+   "EM_pooled": 0.393,
+   "F1_macro9": 0.5047,
+   "EM_macro9": 0.4459,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.6091973244147156,
+     "em": 0.43478260869565216
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.6918777943368107,
+     "em": 0.680327868852459
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.16641471403376165,
+     "em": 0.14814814814814814
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.5485008818342152,
+     "em": 0.48148148148148145
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.7340654870856214,
+     "em": 0.7046979865771812
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.15641517212945782,
+     "em": 0.13142857142857142
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.629059829059829,
+     "em": 0.5
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.8295408163265307,
+     "em": 0.7857142857142857
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.17702037799598774,
+     "em": 0.14634146341463414
+    }
+   },
+   "cohort101_n/answered/exact": "334/146/121",
+   "cohort102_n/answered/exact": "351/174/141",
+   "cohort103_n/answered/exact": "371/195/153"
+  },
+  {
+   "study": "recovery",
+   "class": "B",
+   "policy": "Whole pool",
+   "initial_abstentions": 1056,
+   "new_answers": 607,
+   "remaining_abstentions": 449,
+   "exact": 484,
+   "partial": 70,
+   "zero": 53,
+   "F1_pooled": 0.498,
+   "EM_pooled": 0.4583,
+   "F1_macro9": 0.5741,
+   "EM_macro9": 0.5071,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.6903567447045708,
+     "em": 0.5217391304347826
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.7615499254843517,
+     "em": 0.7459016393442623
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.24628443373963088,
+     "em": 0.21164021164021163
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.5978835978835979,
+     "em": 0.48148148148148145
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.7526337197478137,
+     "em": 0.7114093959731543
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.2977485054627912,
+     "em": 0.2571428571428571
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.7059829059829059,
+     "em": 0.5769230769230769
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.8720408163265306,
+     "em": 0.8428571428571429
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.24236565174947716,
+     "em": 0.2146341463414634
+    }
+   },
+   "cohort101_n/answered/exact": "334/186/143",
+   "cohort102_n/answered/exact": "351/205/164",
+   "cohort103_n/answered/exact": "371/216/177"
+  }
+ ],
+ "class_outcomes_fourpolicy": [
+  {
+   "study": "fourpol",
+   "class": "A",
+   "policy": "LER",
+   "initial_abstentions": 406,
+   "new_answers": 137,
+   "remaining_abstentions": 269,
+   "exact": 82,
+   "partial": 33,
+   "zero": 22,
+   "F1_pooled": 0.2579,
+   "EM_pooled": 0.202,
+   "F1_macro9": 0.2656,
+   "EM_macro9": 0.2056,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.4470760233918128,
+     "em": 0.3157894736842105
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.14906832298136646,
+     "em": 0.13043478260869565
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.2303030303030303,
+     "em": 0.21818181818181817
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.4155952380952381,
+     "em": 0.275
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.14045214045214044,
+     "em": 0.1111111111111111
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.2708634330925353,
+     "em": 0.21568627450980393
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.22857142857142856,
+     "em": 0.17142857142857143
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.28007856341189674,
+     "em": 0.2222222222222222
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.2281746031746032,
+     "em": 0.19047619047619047
+    }
+   },
+   "cohort101_n/answered/exact": "139/45/30",
+   "cohort102_n/answered/exact": "145/50/28",
+   "cohort103_n/answered/exact": "122/42/24"
+  },
+  {
+   "study": "fourpol",
+   "class": "A",
+   "policy": "Append two",
+   "initial_abstentions": 406,
+   "new_answers": 123,
+   "remaining_abstentions": 283,
+   "exact": 73,
+   "partial": 35,
+   "zero": 15,
+   "F1_pooled": 0.2376,
+   "EM_pooled": 0.1798,
+   "F1_macro9": 0.2457,
+   "EM_macro9": 0.1832,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.41198830409356724,
+     "em": 0.2631578947368421
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.10869565217391304,
+     "em": 0.10869565217391304
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.21038961038961038,
+     "em": 0.2
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.30666666666666664,
+     "em": 0.175
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.14045214045214044,
+     "em": 0.1111111111111111
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.2567860072504035,
+     "em": 0.17647058823529413
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.2930612244897959,
+     "em": 0.2
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.23765432098765432,
+     "em": 0.2
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.24603174603174605,
+     "em": 0.21428571428571427
+    }
+   },
+   "cohort101_n/answered/exact": "139/40/26",
+   "cohort102_n/answered/exact": "145/43/22",
+   "cohort103_n/answered/exact": "122/40/25"
+  },
+  {
+   "study": "fourpol",
+   "class": "A",
+   "policy": "Append four",
+   "initial_abstentions": 406,
+   "new_answers": 139,
+   "remaining_abstentions": 267,
+   "exact": 81,
+   "partial": 32,
+   "zero": 26,
+   "F1_pooled": 0.2519,
+   "EM_pooled": 0.1995,
+   "F1_macro9": 0.2562,
+   "EM_macro9": 0.198,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.42076023391812867,
+     "em": 0.23684210526315788
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.13043478260869565,
+     "em": 0.13043478260869565
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.2727272727272727,
+     "em": 0.2727272727272727
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.3977380952380952,
+     "em": 0.275
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.12193362193362194,
+     "em": 0.09259259259259259
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.3111111111111111,
+     "em": 0.27450980392156865
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.16734693877551018,
+     "em": 0.08571428571428572
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.24797979797979797,
+     "em": 0.2
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.2361111111111111,
+     "em": 0.21428571428571427
+    }
+   },
+   "cohort101_n/answered/exact": "139/47/30",
+   "cohort102_n/answered/exact": "145/52/30",
+   "cohort103_n/answered/exact": "122/40/21"
+  },
+  {
+   "study": "fourpol",
+   "class": "A",
+   "policy": "Title only",
+   "initial_abstentions": 406,
+   "new_answers": 127,
+   "remaining_abstentions": 279,
+   "exact": 73,
+   "partial": 33,
+   "zero": 21,
+   "F1_pooled": 0.2338,
+   "EM_pooled": 0.1798,
+   "F1_macro9": 0.242,
+   "EM_macro9": 0.1831,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 38,46,55,40,54,51,35,45,42)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 38,
+     "f1": 0.4845029239766082,
+     "em": 0.3157894736842105
+    },
+    "101|2wiki": {
+     "n": 46,
+     "f1": 0.16304347826086957,
+     "em": 0.15217391304347827
+    },
+    "101|musique": {
+     "n": 55,
+     "f1": 0.2,
+     "em": 0.2
+    },
+    "102|hotpotqa": {
+     "n": 40,
+     "f1": 0.3025,
+     "em": 0.2
+    },
+    "102|2wiki": {
+     "n": 54,
+     "f1": 0.14045214045214044,
+     "em": 0.1111111111111111
+    },
+    "102|musique": {
+     "n": 51,
+     "f1": 0.2261437908496732,
+     "em": 0.17647058823529413
+    },
+    "103|hotpotqa": {
+     "n": 35,
+     "f1": 0.2454421768707483,
+     "em": 0.17142857142857143
+    },
+    "103|2wiki": {
+     "n": 45,
+     "f1": 0.2356341189674523,
+     "em": 0.17777777777777778
+    },
+    "103|musique": {
+     "n": 42,
+     "f1": 0.18055555555555555,
+     "em": 0.14285714285714285
+    }
+   },
+   "cohort101_n/answered/exact": "139/44/30",
+   "cohort102_n/answered/exact": "145/44/23",
+   "cohort103_n/answered/exact": "122/39/20"
+  },
+  {
+   "study": "fourpol",
+   "class": "B",
+   "policy": "LER",
+   "initial_abstentions": 1056,
+   "new_answers": 509,
+   "remaining_abstentions": 547,
+   "exact": 407,
+   "partial": 65,
+   "zero": 37,
+   "F1_pooled": 0.4197,
+   "EM_pooled": 0.3854,
+   "F1_macro9": 0.4997,
+   "EM_macro9": 0.433,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.5947045707915273,
+     "em": 0.391304347826087
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.7082712369597616,
+     "em": 0.6967213114754098
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.17180650037792897,
+     "em": 0.15873015873015872
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.5670194003527337,
+     "em": 0.48148148148148145
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.7071995118974985,
+     "em": 0.6644295302013423
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.14774199851218486,
+     "em": 0.12571428571428572
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.6162393162393163,
+     "em": 0.46153846153846156
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.8262074829931972,
+     "em": 0.7857142857142857
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.15787421250835884,
+     "em": 0.13170731707317074
+    }
+   },
+   "cohort101_n/answered/exact": "334/150/124",
+   "cohort102_n/answered/exact": "351/169/134",
+   "cohort103_n/answered/exact": "371/190/149"
+  },
+  {
+   "study": "fourpol",
+   "class": "B",
+   "policy": "Append two",
+   "initial_abstentions": 1056,
+   "new_answers": 295,
+   "remaining_abstentions": 761,
+   "exact": 226,
+   "partial": 36,
+   "zero": 33,
+   "F1_pooled": 0.2334,
+   "EM_pooled": 0.214,
+   "F1_macro9": 0.2822,
+   "EM_macro9": 0.2451,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.3355072463768116,
+     "em": 0.21739130434782608
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.41114008941877794,
+     "em": 0.39344262295081966
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.10531620055429579,
+     "em": 0.09523809523809523
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.3037037037037037,
+     "em": 0.2962962962962963
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.34739287558079507,
+     "em": 0.3221476510067114
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.12771428571428572,
+     "em": 0.11428571428571428
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.4239316239316239,
+     "em": 0.3076923076923077
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.37210884353741497,
+     "em": 0.35714285714285715
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.11335656213704993,
+     "em": 0.1024390243902439
+    }
+   },
+   "cohort101_n/answered/exact": "334/92/71",
+   "cohort102_n/answered/exact": "351/99/76",
+   "cohort103_n/answered/exact": "371/104/79"
+  },
+  {
+   "study": "fourpol",
+   "class": "B",
+   "policy": "Append four",
+   "initial_abstentions": 1056,
+   "new_answers": 464,
+   "remaining_abstentions": 592,
+   "exact": 376,
+   "partial": 48,
+   "zero": 40,
+   "F1_pooled": 0.3831,
+   "EM_pooled": 0.3561,
+   "F1_macro9": 0.4612,
+   "EM_macro9": 0.4138,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.5398550724637681,
+     "em": 0.391304347826087
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.6407103825136612,
+     "em": 0.6311475409836066
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.15910808767951626,
+     "em": 0.15343915343915343
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.6299823633156967,
+     "em": 0.5555555555555556
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.62306910092145,
+     "em": 0.5906040268456376
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.18428571428571427,
+     "em": 0.1657142857142857
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.5393162393162393,
+     "em": 0.46153846153846156
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.666156462585034,
+     "em": 0.6428571428571429
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.16856598258395436,
+     "em": 0.13170731707317074
+    }
+   },
+   "cohort101_n/answered/exact": "334/137/115",
+   "cohort102_n/answered/exact": "351/161/132",
+   "cohort103_n/answered/exact": "371/166/129"
+  },
+  {
+   "study": "fourpol",
+   "class": "B",
+   "policy": "Title only",
+   "initial_abstentions": 1056,
+   "new_answers": 426,
+   "remaining_abstentions": 630,
+   "exact": 351,
+   "partial": 52,
+   "zero": 23,
+   "F1_pooled": 0.3619,
+   "EM_pooled": 0.3324,
+   "F1_macro9": 0.4093,
+   "EM_macro9": 0.3582,
+   "denominators": "pooled: class triggers; macro9: equal-weighted mean of 9 cohort x dataset stratum means (sizes 23,122,189,27,149,175,26,140,205)",
+   "_strata": {
+    "101|hotpotqa": {
+     "n": 23,
+     "f1": 0.41159420289855075,
+     "em": 0.2608695652173913
+    },
+    "101|2wiki": {
+     "n": 122,
+     "f1": 0.6561930783242259,
+     "em": 0.6475409836065574
+    },
+    "101|musique": {
+     "n": 189,
+     "f1": 0.1247301199682152,
+     "em": 0.09523809523809523
+    },
+    "102|hotpotqa": {
+     "n": 27,
+     "f1": 0.40564373897707234,
+     "em": 0.3333333333333333
+    },
+    "102|2wiki": {
+     "n": 149,
+     "f1": 0.6890990441326011,
+     "em": 0.6577181208053692
+    },
+    "102|musique": {
+     "n": 175,
+     "f1": 0.09967800453514739,
+     "em": 0.08571428571428572
+    },
+    "103|hotpotqa": {
+     "n": 26,
+     "f1": 0.441025641025641,
+     "em": 0.34615384615384615
+    },
+    "103|2wiki": {
+     "n": 140,
+     "f1": 0.750952380952381,
+     "em": 0.7142857142857143
+    },
+    "103|musique": {
+     "n": 205,
+     "f1": 0.10434765776229192,
+     "em": 0.08292682926829269
+    }
+   },
+   "cohort101_n/answered/exact": "334/123/103",
+   "cohort102_n/answered/exact": "351/146/122",
+   "cohort103_n/answered/exact": "371/157/126"
+  }
+ ],
+ "within_class_contrasts": [
+  {
+   "class": "A",
+   "contrast": "LER - Append two",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.0198,
+   "ci95": [
+    -0.0108,
+    0.0508
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0205,
+    0.0611
+   ],
+   "delta_pooled": 0.0204,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2656,
+   "control_level_macro9": 0.2457
+  },
+  {
+   "class": "A",
+   "contrast": "LER - Append two",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.0224,
+   "ci95": [
+    -0.0083,
+    0.0534
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0181,
+    0.064
+   ],
+   "delta_pooled": 0.0222,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2056,
+   "control_level_macro9": 0.1832
+  },
+  {
+   "class": "A",
+   "contrast": "LER - Append four",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.0093,
+   "ci95": [
+    -0.0178,
+    0.0366
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0274,
+    0.0462
+   ],
+   "delta_pooled": 0.006,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2656,
+   "control_level_macro9": 0.2562
+  },
+  {
+   "class": "A",
+   "contrast": "LER - Append four",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.0076,
+   "ci95": [
+    -0.0181,
+    0.0338
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0276,
+    0.0426
+   ],
+   "delta_pooled": 0.0025,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2056,
+   "control_level_macro9": 0.198
+  },
+  {
+   "class": "A",
+   "contrast": "LER - Title only",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.0235,
+   "ci95": [
+    -0.0063,
+    0.0537
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0159,
+    0.0638
+   ],
+   "delta_pooled": 0.0242,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2656,
+   "control_level_macro9": 0.242
+  },
+  {
+   "class": "A",
+   "contrast": "LER - Title only",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.0225,
+   "ci95": [
+    -0.0077,
+    0.0532
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0171,
+    0.0637
+   ],
+   "delta_pooled": 0.0222,
+   "n_triggers": 406,
+   "LER_level_macro9": 0.2056,
+   "control_level_macro9": 0.1831
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Append two",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.2174,
+   "ci95": [
+    0.1768,
+    0.2575
+   ],
+   "ci99.1667_bonferroni6": [
+    0.1631,
+    0.2723
+   ],
+   "delta_pooled": 0.1863,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.4997,
+   "control_level_macro9": 0.2822
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Append two",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.1879,
+   "ci95": [
+    0.1481,
+    0.2282
+   ],
+   "ci99.1667_bonferroni6": [
+    0.1346,
+    0.2424
+   ],
+   "delta_pooled": 0.1714,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.433,
+   "control_level_macro9": 0.2451
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Append four",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.0384,
+   "ci95": [
+    0.0019,
+    0.0748
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0109,
+    0.0861
+   ],
+   "delta_pooled": 0.0365,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.4997,
+   "control_level_macro9": 0.4612
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Append four",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.0193,
+   "ci95": [
+    -0.0162,
+    0.0547
+   ],
+   "ci99.1667_bonferroni6": [
+    -0.0285,
+    0.066
+   ],
+   "delta_pooled": 0.0294,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.433,
+   "control_level_macro9": 0.4138
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Title only",
+   "metric": "F1",
+   "role": "exploratory family (6 F1 contrasts)",
+   "delta_macro9": 0.0904,
+   "ci95": [
+    0.0501,
+    0.1324
+   ],
+   "ci99.1667_bonferroni6": [
+    0.0354,
+    0.1468
+   ],
+   "delta_pooled": 0.0578,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.4997,
+   "control_level_macro9": 0.4093
+  },
+  {
+   "class": "B",
+   "contrast": "LER - Title only",
+   "metric": "EM",
+   "role": "secondary",
+   "delta_macro9": 0.0748,
+   "ci95": [
+    0.0347,
+    0.117
+   ],
+   "ci99.1667_bonferroni6": [
+    0.0213,
+    0.1318
+   ],
+   "delta_pooled": 0.053,
+   "n_triggers": 1056,
+   "LER_level_macro9": 0.433,
+   "control_level_macro9": 0.3582
+  }
+ ],
+ "contributions": [
+  {
+   "study": "recovery",
+   "contrast": "LER - RAG baseline",
+   "metric": "F1",
+   "contribution_A": 0.02423,
+   "contribution_B": 0.10005,
+   "within_class_mean_diff_A_pooled": 0.2686,
+   "within_class_mean_diff_A_macro9": 0.2761,
+   "within_class_mean_diff_B_pooled": 0.4263,
+   "within_class_mean_diff_B_macro9": 0.5047,
+   "sum_A_plus_B": 0.12428,
+   "overall_gain_from_rows": 0.12428,
+   "share_B_pct": 80.5,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "recovery",
+   "contrast": "LER - RAG baseline",
+   "metric": "EM",
+   "contribution_A": 0.01911,
+   "contribution_B": 0.09222,
+   "within_class_mean_diff_A_pooled": 0.2118,
+   "within_class_mean_diff_A_macro9": 0.2146,
+   "within_class_mean_diff_B_pooled": 0.393,
+   "within_class_mean_diff_B_macro9": 0.4459,
+   "sum_A_plus_B": 0.11133,
+   "overall_gain_from_rows": 0.11133,
+   "share_B_pct": 82.8,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "recovery",
+   "contrast": "Whole pool - RAG baseline",
+   "metric": "F1",
+   "contribution_A": 0.02159,
+   "contribution_B": 0.11686,
+   "within_class_mean_diff_A_pooled": 0.2393,
+   "within_class_mean_diff_A_macro9": 0.2456,
+   "within_class_mean_diff_B_pooled": 0.498,
+   "within_class_mean_diff_B_macro9": 0.5741,
+   "sum_A_plus_B": 0.13844,
+   "overall_gain_from_rows": 0.13844,
+   "share_B_pct": 84.4,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "recovery",
+   "contrast": "Whole pool - RAG baseline",
+   "metric": "EM",
+   "contribution_A": 0.01667,
+   "contribution_B": 0.10756,
+   "within_class_mean_diff_A_pooled": 0.1847,
+   "within_class_mean_diff_A_macro9": 0.1863,
+   "within_class_mean_diff_B_pooled": 0.4583,
+   "within_class_mean_diff_B_macro9": 0.5071,
+   "sum_A_plus_B": 0.12422,
+   "overall_gain_from_rows": 0.12422,
+   "share_B_pct": 86.6,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "recovery",
+   "contrast": "LER - Whole pool",
+   "metric": "F1",
+   "contribution_A": 0.00264,
+   "contribution_B": -0.01681,
+   "within_class_mean_diff_A_pooled": 0.0293,
+   "within_class_mean_diff_A_macro9": 0.0305,
+   "within_class_mean_diff_B_pooled": -0.0716,
+   "within_class_mean_diff_B_macro9": -0.0694,
+   "sum_A_plus_B": -0.01417,
+   "overall_gain_from_rows": -0.01417,
+   "share_B_pct": 118.6,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "recovery",
+   "contrast": "LER - Whole pool",
+   "metric": "EM",
+   "contribution_A": 0.00244,
+   "contribution_B": -0.01533,
+   "within_class_mean_diff_A_pooled": 0.0271,
+   "within_class_mean_diff_A_macro9": 0.0283,
+   "within_class_mean_diff_B_pooled": -0.0653,
+   "within_class_mean_diff_B_macro9": -0.0612,
+   "sum_A_plus_B": -0.01289,
+   "overall_gain_from_rows": -0.01289,
+   "share_B_pct": 119.0,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Append two",
+   "metric": "F1",
+   "contribution_A": 0.00184,
+   "contribution_B": 0.04371,
+   "within_class_mean_diff_A_pooled": 0.0204,
+   "within_class_mean_diff_A_macro9": 0.0198,
+   "within_class_mean_diff_B_pooled": 0.1863,
+   "within_class_mean_diff_B_macro9": 0.2174,
+   "sum_A_plus_B": 0.04555,
+   "overall_gain_from_rows": 0.04555,
+   "share_B_pct": 96.0,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Append two",
+   "metric": "EM",
+   "contribution_A": 0.002,
+   "contribution_B": 0.04022,
+   "within_class_mean_diff_A_pooled": 0.0222,
+   "within_class_mean_diff_A_macro9": 0.0224,
+   "within_class_mean_diff_B_pooled": 0.1714,
+   "within_class_mean_diff_B_macro9": 0.1879,
+   "sum_A_plus_B": 0.04222,
+   "overall_gain_from_rows": 0.04222,
+   "share_B_pct": 95.3,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Append four",
+   "metric": "F1",
+   "contribution_A": 0.00054,
+   "contribution_B": 0.00857,
+   "within_class_mean_diff_A_pooled": 0.006,
+   "within_class_mean_diff_A_macro9": 0.0093,
+   "within_class_mean_diff_B_pooled": 0.0365,
+   "within_class_mean_diff_B_macro9": 0.0384,
+   "sum_A_plus_B": 0.00911,
+   "overall_gain_from_rows": 0.00911,
+   "share_B_pct": 94.1,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Append four",
+   "metric": "EM",
+   "contribution_A": 0.00022,
+   "contribution_B": 0.00689,
+   "within_class_mean_diff_A_pooled": 0.0025,
+   "within_class_mean_diff_A_macro9": 0.0076,
+   "within_class_mean_diff_B_pooled": 0.0294,
+   "within_class_mean_diff_B_macro9": 0.0193,
+   "sum_A_plus_B": 0.00711,
+   "overall_gain_from_rows": 0.00711,
+   "share_B_pct": 96.9,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Title only",
+   "metric": "F1",
+   "contribution_A": 0.00218,
+   "contribution_B": 0.01355,
+   "within_class_mean_diff_A_pooled": 0.0242,
+   "within_class_mean_diff_A_macro9": 0.0235,
+   "within_class_mean_diff_B_pooled": 0.0578,
+   "within_class_mean_diff_B_macro9": 0.0904,
+   "sum_A_plus_B": 0.01574,
+   "overall_gain_from_rows": 0.01574,
+   "share_B_pct": 86.1,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  },
+  {
+   "study": "fourpol",
+   "contrast": "LER - Title only",
+   "metric": "EM",
+   "contribution_A": 0.002,
+   "contribution_B": 0.01244,
+   "within_class_mean_diff_A_pooled": 0.0222,
+   "within_class_mean_diff_A_macro9": 0.0225,
+   "within_class_mean_diff_B_pooled": 0.053,
+   "within_class_mean_diff_B_macro9": 0.0748,
+   "sum_A_plus_B": 0.01444,
+   "overall_gain_from_rows": 0.01444,
+   "share_B_pct": 86.2,
+   "weights": "1/4500 per question (3 cohorts x 3 datasets x 500); non-triggers contribute 0"
+  }
+ ],
+ "classB_support_visibility": [
+  {
+   "study": "recovery",
+   "policy": "LER",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 646,
+   "exact": 407,
+   "partial": 58,
+   "zero": 27,
+   "abstain": 154,
+   "answer_rate_pct": 76.2,
+   "exact_rate_pct": 63.0
+  },
+  {
+   "study": "recovery",
+   "policy": "LER",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 410,
+   "exact": 8,
+   "partial": 4,
+   "zero": 11,
+   "abstain": 387,
+   "answer_rate_pct": 5.6,
+   "exact_rate_pct": 2.0
+  },
+  {
+   "study": "recovery",
+   "policy": "LER",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 638,
+   "exact": 406,
+   "partial": 58,
+   "zero": 26,
+   "abstain": 148,
+   "answer_rate_pct": 76.8,
+   "exact_rate_pct": 63.6
+  },
+  {
+   "study": "recovery",
+   "policy": "LER",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 418,
+   "exact": 9,
+   "partial": 4,
+   "zero": 12,
+   "abstain": 393,
+   "answer_rate_pct": 6.0,
+   "exact_rate_pct": 2.2
+  },
+  {
+   "study": "recovery",
+   "policy": "Whole pool",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 1056,
+   "exact": 484,
+   "partial": 70,
+   "zero": 53,
+   "abstain": 449,
+   "answer_rate_pct": 57.5,
+   "exact_rate_pct": 45.8
+  },
+  {
+   "study": "recovery",
+   "policy": "Whole pool",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 0,
+   "exact": 0,
+   "partial": 0,
+   "zero": 0,
+   "abstain": 0,
+   "answer_rate_pct": null,
+   "exact_rate_pct": null
+  },
+  {
+   "study": "recovery",
+   "policy": "Whole pool",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 1045,
+   "exact": 482,
+   "partial": 69,
+   "zero": 53,
+   "abstain": 441,
+   "answer_rate_pct": 57.8,
+   "exact_rate_pct": 46.1
+  },
+  {
+   "study": "recovery",
+   "policy": "Whole pool",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 11,
+   "exact": 2,
+   "partial": 1,
+   "zero": 0,
+   "abstain": 8,
+   "answer_rate_pct": 27.3,
+   "exact_rate_pct": 18.2
+  },
+  {
+   "study": "fourpol",
+   "policy": "LER",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 646,
+   "exact": 396,
+   "partial": 61,
+   "zero": 29,
+   "abstain": 160,
+   "answer_rate_pct": 75.2,
+   "exact_rate_pct": 61.3
+  },
+  {
+   "study": "fourpol",
+   "policy": "LER",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 410,
+   "exact": 11,
+   "partial": 4,
+   "zero": 8,
+   "abstain": 387,
+   "answer_rate_pct": 5.6,
+   "exact_rate_pct": 2.7
+  },
+  {
+   "study": "fourpol",
+   "policy": "LER",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 638,
+   "exact": 395,
+   "partial": 61,
+   "zero": 29,
+   "abstain": 153,
+   "answer_rate_pct": 76.0,
+   "exact_rate_pct": 61.9
+  },
+  {
+   "study": "fourpol",
+   "policy": "LER",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 418,
+   "exact": 12,
+   "partial": 4,
+   "zero": 8,
+   "abstain": 394,
+   "answer_rate_pct": 5.7,
+   "exact_rate_pct": 2.9
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append two",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 343,
+   "exact": 211,
+   "partial": 30,
+   "zero": 13,
+   "abstain": 89,
+   "answer_rate_pct": 74.1,
+   "exact_rate_pct": 61.5
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append two",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 713,
+   "exact": 15,
+   "partial": 6,
+   "zero": 20,
+   "abstain": 672,
+   "answer_rate_pct": 5.8,
+   "exact_rate_pct": 2.1
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append two",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 337,
+   "exact": 210,
+   "partial": 30,
+   "zero": 13,
+   "abstain": 84,
+   "answer_rate_pct": 75.1,
+   "exact_rate_pct": 62.3
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append two",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 719,
+   "exact": 16,
+   "partial": 6,
+   "zero": 20,
+   "abstain": 677,
+   "answer_rate_pct": 5.8,
+   "exact_rate_pct": 2.2
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append four",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 612,
+   "exact": 366,
+   "partial": 40,
+   "zero": 24,
+   "abstain": 182,
+   "answer_rate_pct": 70.3,
+   "exact_rate_pct": 59.8
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append four",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 444,
+   "exact": 10,
+   "partial": 8,
+   "zero": 16,
+   "abstain": 410,
+   "answer_rate_pct": 7.7,
+   "exact_rate_pct": 2.3
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append four",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 602,
+   "exact": 365,
+   "partial": 40,
+   "zero": 24,
+   "abstain": 173,
+   "answer_rate_pct": 71.3,
+   "exact_rate_pct": 60.6
+  },
+  {
+   "study": "fourpol",
+   "policy": "Append four",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 454,
+   "exact": 11,
+   "partial": 8,
+   "zero": 16,
+   "abstain": 419,
+   "answer_rate_pct": 7.7,
+   "exact_rate_pct": 2.4
+  },
+  {
+   "study": "fourpol",
+   "policy": "Title only",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "complete",
+   "n": 532,
+   "exact": 343,
+   "partial": 47,
+   "zero": 15,
+   "abstain": 127,
+   "answer_rate_pct": 76.1,
+   "exact_rate_pct": 64.5
+  },
+  {
+   "study": "fourpol",
+   "policy": "Title only",
+   "criterion": "support completed after augmentation (all gold groups among passages shown)",
+   "level": "incomplete",
+   "n": 524,
+   "exact": 8,
+   "partial": 5,
+   "zero": 8,
+   "abstain": 503,
+   "answer_rate_pct": 4.0,
+   "exact_rate_pct": 1.5
+  },
+  {
+   "study": "fourpol",
+   "policy": "Title only",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "visible",
+   "n": 526,
+   "exact": 343,
+   "partial": 47,
+   "zero": 14,
+   "abstain": 122,
+   "answer_rate_pct": 76.8,
+   "exact_rate_pct": 65.2
+  },
+  {
+   "study": "fourpol",
+   "policy": "Title only",
+   "criterion": "all annotated supporting text found in the rendered prompt",
+   "level": "not visible",
+   "n": 530,
+   "exact": 8,
+   "partial": 5,
+   "zero": 9,
+   "abstain": 508,
+   "answer_rate_pct": 4.2,
+   "exact_rate_pct": 1.5
+  }
+ ]
+}

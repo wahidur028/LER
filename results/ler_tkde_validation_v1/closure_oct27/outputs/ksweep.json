@@ -1,0 +1,402 @@
+{
+ "definition": "Closure item 1(b): reproduce the separate k-sweep execution (supplement tab:ksweep and its prose) from that\nexecution's own rows: FULL_V2/ksweep_c102/{repair,requests}.jsonl (cohort 2, 496 RAG-baseline abstentions, arms\nLER_k2/LER_k3/LER_k4 interleaved in one execution, 4 Oct 2026). Scoring: variant B (primary). End-to-end composes the\narm answer on triggers with the cohort-2 RAG baseline answers (AV2_AV3/cohort102/backbone.jsonl). Paired bootstraps:\ncampaign replica (20,000, seed 20261002, dataset strata, index quantiles). Distinct from the main campaign and from\nthe fresh four-policy study; nothing here is compared across executions except the cohort-1 k=2 vs k=4 row, which is\nrecomputed from FULL_V2/ablations_c101 (its own execution).\n\n    python verify_ksweep.py [--root ROOT] -> outputs/ksweep.json, outputs/rows/ksweep_rows.csv\n",
+ "invariants": {
+  "backbone_questions": 1500,
+  "triggers": 496,
+  "repair_rows": 496,
+  "repair_rows_equal_triggers": true
+ },
+ "requests": {
+  "count": 2305,
+  "unique_ids": 2305,
+  "done_reasons": {
+   "stop": 2305
+  },
+  "error_fields": 0,
+  "overflow_risk": 0,
+  "referenced_by_arms": 2305,
+  "referenced_unique": 2305,
+  "referenced_not_in_log": 0,
+  "log_not_referenced": 0,
+  "models": {
+   "gemma4:latest": 2305
+  },
+  "options": {
+   "{\"num_ctx\": 32768, \"seed\": 42, \"temperature\": 0.0, \"top_k\": 1, \"top_p\": 1.0}": 2305
+  }
+ },
+ "arms": {
+  "LER_k2": {
+   "Answ": 214,
+   "Exact": 165,
+   "Partial": 36,
+   "Zero": 13,
+   "trigger_macro_f1": 0.4039493060403971,
+   "trigger_macro_em": 0.34524834305303337,
+   "per_dataset_f1": {
+    "hotpotqa": 0.4741293532338308,
+    "2wiki": 0.5655759675464109,
+    "musique": 0.1721425973409495
+   },
+   "zero_rate": 0.06074766355140187,
+   "tokens_per_trigger": 2759.969758064516,
+   "gen_per_trigger": 1.5866935483870968
+  },
+  "LER_k3": {
+   "Answ": 233,
+   "Exact": 173,
+   "Partial": 36,
+   "Zero": 24,
+   "trigger_macro_f1": 0.4128865065698843,
+   "trigger_macro_em": 0.36071506107806145,
+   "per_dataset_f1": {
+    "hotpotqa": 0.4613361762615494,
+    "2wiki": 0.5718007772194964,
+    "musique": 0.205522566228607
+   },
+   "zero_rate": 0.10300429184549356,
+   "tokens_per_trigger": 2850.0745967741937,
+   "gen_per_trigger": 1.532258064516129,
+   "delta_trigger_f1_vs_k2": {
+    "delta": 0.008937200529487202,
+    "ci95": [
+     -0.02332233063867643,
+     0.04152106413821944
+    ],
+    "n": 496,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     203,
+     67,
+     226
+    ]
+   }
+  },
+  "LER_k4": {
+   "Answ": 235,
+   "Exact": 177,
+   "Partial": 36,
+   "Zero": 22,
+   "trigger_macro_f1": 0.4296604195419711,
+   "trigger_macro_em": 0.37095051357277,
+   "per_dataset_f1": {
+    "hotpotqa": 0.501137171286425,
+    "2wiki": 0.5867378926492227,
+    "musique": 0.2011061946902655
+   },
+   "zero_rate": 0.09361702127659574,
+   "tokens_per_trigger": 2992.0846774193546,
+   "gen_per_trigger": 1.528225806451613,
+   "delta_trigger_f1_vs_k2": {
+    "delta": 0.025711113501573988,
+    "ci95": [
+     -0.00552208236937301,
+     0.058487360508034415
+    ],
+    "n": 496,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     203,
+     67,
+     226
+    ]
+   }
+  }
+ },
+ "end_to_end": {
+  "BACKBONE": {
+   "macro_f1": 0.5030971898550373
+  },
+  "LER_k2": {
+   "macro_f1": 0.6267523999067989
+  },
+  "LER_k3": {
+   "macro_f1": 0.6320526442235349,
+   "delta_vs_k2": {
+    "delta": 0.0053002443167360705,
+    "ci95": [
+     -0.0016658008658008662,
+     0.012546804519818015
+    ],
+    "n": 1500,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     500,
+     500,
+     500
+    ]
+   }
+  },
+  "LER_k4": {
+   "macro_f1": 0.6351865116443589,
+   "delta_vs_k2": {
+    "delta": 0.008434111737560014,
+    "ci95": [
+     0.0007710414744897509,
+     0.01629914300259128
+    ],
+    "n": 1500,
+    "strata_order": [
+     "2wiki",
+     "hotpotqa",
+     "musique"
+    ],
+    "strata_n": [
+     500,
+     500,
+     500
+    ]
+   }
+  }
+ },
+ "cohort1_k2_minus_k4": {
+  "delta": -0.03170591551739093,
+  "ci95": [
+   -0.06047033567525371,
+   -0.0031344869459623563
+  ],
+  "n": 473,
+  "strata_order": [
+   "2wiki",
+   "hotpotqa",
+   "musique"
+  ],
+  "strata_n": [
+   168,
+   61,
+   244
+  ]
+ },
+ "comparison_with_printed": {
+  "LER_k2": {
+   "Answ": [
+    214,
+    214,
+    true
+   ],
+   "Exact": [
+    165,
+    165,
+    true
+   ],
+   "Partial": [
+    36,
+    36,
+    true
+   ],
+   "Zero": [
+    13,
+    13,
+    true
+   ],
+   "F1": [
+    "0.4039",
+    "0.4039"
+   ],
+   "zero_rate": [
+    "0.061",
+    "0.061"
+   ],
+   "tokens": [
+    2760,
+    2760
+   ],
+   "e2e_f1": [
+    "0.6268",
+    "0.6268"
+   ]
+  },
+  "LER_k3": {
+   "Answ": [
+    233,
+    233,
+    true
+   ],
+   "Exact": [
+    173,
+    173,
+    true
+   ],
+   "Partial": [
+    36,
+    36,
+    true
+   ],
+   "Zero": [
+    24,
+    24,
+    true
+   ],
+   "F1": [
+    "0.4129",
+    "0.4129"
+   ],
+   "zero_rate": [
+    "0.103",
+    "0.103"
+   ],
+   "tokens": [
+    2850,
+    2850
+   ],
+   "e2e_f1": [
+    "0.6321",
+    "0.6321"
+   ],
+   "delta": [
+    [
+     "+0.0089",
+     "-0.0233",
+     "+0.0415"
+    ],
+    [
+     "+0.0089",
+     "-0.0233",
+     "+0.0415"
+    ]
+   ],
+   "e2e_delta": [
+    [
+     "+0.0053",
+     "-0.0017",
+     "+0.0125"
+    ],
+    [
+     "+0.0053",
+     "-0.0017",
+     "+0.0125"
+    ]
+   ]
+  },
+  "LER_k4": {
+   "Answ": [
+    235,
+    235,
+    true
+   ],
+   "Exact": [
+    177,
+    177,
+    true
+   ],
+   "Partial": [
+    36,
+    36,
+    true
+   ],
+   "Zero": [
+    22,
+    22,
+    true
+   ],
+   "F1": [
+    "0.4297",
+    "0.4297"
+   ],
+   "zero_rate": [
+    "0.094",
+    "0.094"
+   ],
+   "tokens": [
+    2992,
+    2992
+   ],
+   "e2e_f1": [
+    "0.6352",
+    "0.6352"
+   ],
+   "delta": [
+    [
+     "+0.0257",
+     "-0.0055",
+     "+0.0585"
+    ],
+    [
+     "+0.0257",
+     "-0.0055",
+     "+0.0585"
+    ]
+   ],
+   "e2e_delta": [
+    [
+     "+0.0084",
+     "+0.0008",
+     "+0.0163"
+    ],
+    [
+     "+0.0084",
+     "+0.0008",
+     "+0.0163"
+    ]
+   ]
+  },
+  "requests": [
+   2305,
+   2305
+  ],
+  "baseline_e2e_f1": [
+   "0.5031",
+   "0.5031"
+  ],
+  "cohort1_k2_minus_k4": [
+   [
+    "-0.0317",
+    "-0.0605",
+    "-0.0031"
+   ],
+   [
+    "-0.0317",
+    "-0.0605",
+    "-0.0031"
+   ]
+  ],
+  "extra_tokens_k4": [
+   232,
+   232
+  ]
+ },
+ "manifest": {
+  "started": "2026-10-04T08:15:05+0000",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "fingerprint": "5cb94f443e1ea135a04cb5338ad25472557e37ca7b0a280330a7034d16319f91"
+ },
+ "settings": {
+  "replicates": 20000,
+  "seed": 20261002,
+  "scoring": "variant B (project normaliser + aliases)",
+  "strata": "dataset (sorted-key order)",
+  "question_key_order": "sorted"
+ },
+ "meta": {
+  "script": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/work/verify_ksweep.py",
+  "script_sha256": "c3a4d99ced8b5471a41a755a3f5312ece4310912fabbe4b8bdb656eed8d590b7",
+  "python": "3.10.19",
+  "utc": "2026-10-27T02:09:14Z",
+  "inputs_sha256": {
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/repair.jsonl": "e859faa203c3886b20d8b3f3fe82d8fe05d85e0977636cf83d29aaf4d4a4bb02",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/requests.jsonl": "14a33eeb987c7bcc9d1f16626e2baebf24203dbed5a3652cda15ee85f61a6667",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/run_manifest.json": "b11d61d2f5ba7a5ab919509f8ad5ce9aa93ba028fc2a50c28b0eee50e433f469",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl": "d5826123ee10a6612ca093c57ec09e0b9a93badffdc3f570cc78a74dae02b6a8",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+   "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda"
+  }
+ }
+}

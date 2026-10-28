@@ -1,0 +1,19 @@
+answer_recovery 21 inputs 12 tracked 123 MB 0s
+alias_scoring 4 inputs 4 tracked 0 MB 0s
+four_policy 19 inputs 13 tracked 104 MB 0s
+common_reader 36 inputs 18 tracked 498 MB 1s
+question_type_sensitivity 4 inputs 4 tracked 2 MB 1s
+penalty_s17 1 inputs 1 tracked 0 MB 1s
+ablations 6 inputs 4 tracked 96 MB 1s
+conditional_top8 6 inputs 4 tracked 29 MB 1s
+confirmation 24 inputs 12 tracked 121 MB 2s
+ksweep 7 inputs 4 tracked 35 MB 2s
+adapted_baselines 22 inputs 6 tracked 85 MB 2s
+context_cost 69 inputs 22 tracked 77 MB 2s
+second_reader 9 inputs 5 tracked 28 MB 2s
+open_retrieval 19 inputs 7 tracked 117 MB 2s
+judge 3 inputs 1 tracked 1 MB 2s
+classAB 24 inputs 9 tracked 191 MB 3s
+dataset_statistics 9 inputs 9 tracked 35 MB 3s
+audit_closure 2 inputs 0 tracked 0 MB 3s
+wrote /home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/outputs/REPRODUCTION_MANIFEST.md 3s

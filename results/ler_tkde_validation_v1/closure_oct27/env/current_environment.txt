@@ -1,0 +1,18 @@
+captured_utc: 2026-10-27T02:09:16Z
+host_kernel: Linux 5.4.0-135-generic x86_64
+os: Ubuntu 22.04.3 LTS
+glibc: ldd (Ubuntu GLIBC 2.35-0ubuntu3.4) 2.35
+pdflatex: pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian)
+bibtex: BibTeX 0.99d (TeX Live 2022/dev/Debian)
+base_python: Python 3.13.9 (/home/jovyan/anaconda3/bin/python3)
+base_numpy: 2.3.5
+base_pypdf: 6.19.0
+care_python: Python 3.10.19 (/home/jovyan/anaconda3/envs/care/bin/python)
+care_numpy: 2.2.5
+care_torch: 2.5.1 (torch.version.cuda = 12.4 )
+care_transformers: 5.7.0
+care_sentence_transformers: 5.4.1
+care_scikit_learn: 1.7.2
+care_pandas: 2.3.3
+gpu_driver_now: NVIDIA A100-SXM4-40GB, 575.57.08
+cuda_runtime_reported_by_driver: CUDA Version: 12.9

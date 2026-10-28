@@ -1,0 +1,703 @@
+line,label,printed,status,A_item,B_item,text
+76,,"4,500",not_a_scoring_item,,,"We evaluate 4{,}500 questions from HotpotQA,"
+80,,24.3,B_consistent,,text L59|Relative F1 gain over RAG baseline (%)|; text L123|Relative F1 gain over RAG baseline (%)|,token $F_1$ by 24.3\% over the RAG baseline.
+83,,7.75,B_consistent,,"text L1261|LER minus Append two: relative F1 gain (%)|; text L59|LER minus Append two, relative F1 (%) (abstract)|",by 7.75\%.
+85,,90,not_a_scoring_item,,,90\% of the $F_1$ gain over the baseline with about
+86,,50,not_a_scoring_item,,,50\% fewer repair-stage prompt tokens.
+130,,"1,462",not_a_scoring_item,,,"RAG baseline abstains on 1{,}462 of 4{,}500 questions."
+130,,"4,500",not_a_scoring_item,,,"RAG baseline abstains on 1{,}462 of 4{,}500 questions."
+132,,406,not_a_scoring_item,,,"In 406 abstentions (27.8\%), the selected passages contain"
+132,,27.8,not_a_scoring_item,,,"In 406 abstentions (27.8\%), the selected passages contain"
+134,,"1,056",not_a_scoring_item,,,"(Class A). In 1{,}056 abstentions (72.2\%), selection omits"
+134,,72.2,not_a_scoring_item,,,"(Class A). In 1{,}056 abstentions (72.2\%), selection omits"
+141,,72.2,not_a_scoring_item,,,The 72.2\% proportion describes these benchmark pools.
+173,,"4,500",not_a_scoring_item,,,"We evaluate \LER{} on 4{,}500 questions drawn equally"
+176,,0.5114,B_consistent,,"tab:main|Mean ± SD|F1 RAG baseline mean; text L59|Mean macro F1, RAG baseline|","protocol, increases mean macro $F_1$ from 0.5114 to"
+177,,0.6357,B_consistent,,tab:main|Mean ± SD|F1 LER mean; tab:cost|Overall|F1 LER mean,0.6357 (24.3\% relative) over the RAG baseline.
+177,,24.3,B_consistent,,text L59|Relative F1 gain over RAG baseline (%)|; text L123|Relative F1 gain over RAG baseline (%)|,0.6357 (24.3\% relative) over the RAG baseline.
+180,,0.0455,B_consistent,,"text L1261|LER minus Append two: aggregate F1 difference|; text L59|LER minus Append two, F1 (abstract)|",expansion by 0.0455 (7.75\% relative).
+180,,7.75,B_consistent,,"text L1261|LER minus Append two: relative F1 gain (%)|; text L59|LER minus Append two, relative F1 (%) (abstract)|",expansion by 0.0455 (7.75\% relative).
+184,,61.2,not_a_scoring_item,,,includes all annotated supporting passages in 61.2\%
+185,,32.5,not_a_scoring_item,,,"of Class B cases, compared with 32.5\% for"
+190,,12.24,not_a_scoring_item,,,"reading by 12.24\% and 4.24\%, respectively."
+190,,4.24,not_a_scoring_item,,,"reading by 12.24\% and 4.24\%, respectively."
+191,,3.65,not_a_scoring_item,,,"These gains require an additional 3.65\,s and 3.59\,s"
+191,,3.59,not_a_scoring_item,,,"These gains require an additional 3.65\,s and 3.59\,s"
+196,,90,not_a_scoring_item,,,\LER{} retains about 90\% of the $F_1$ gain over the
+197,,50,not_a_scoring_item,,,baseline with about 50\% fewer repair-stage prompt
+208,,"1,056",not_a_scoring_item,,,"omits at least one supporting passage in 1{,}056 of 1{,}462"
+208,,"1,462",not_a_scoring_item,,,"omits at least one supporting passage in 1{,}056 of 1{,}462"
+209,,72.2,not_a_scoring_item,,,"abstentions (72.2\%), identifying cases where discarded evidence"
+784,,20260923,not_a_scoring_item,,,questions using seed 20260923 and form three disjoint cohorts.
+785,,500,not_a_scoring_item,,,"Each contains 500 questions per dataset, yielding 4{,}500"
+785,,"4,500",not_a_scoring_item,,,"Each contains 500 questions per dataset, yielding 4{,}500"
+793,,20,not_a_scoring_item,,,"scores to retain the top $P\in\{20,50\}$ candidates"
+793,,50,not_a_scoring_item,,,"scores to retain the top $P\in\{20,50\}$ candidates"
+800,,"1,500",not_a_scoring_item,,,"sample SD over 1{,}500 questions per dataset."
+828,tab:setup-data,"1,500",not_a_scoring_item,,,"& 1{,}500"
+829,tab:setup-data,20.26,not_a_scoring_item,,,& $20.26 \pm 7.01$
+829,tab:setup-data,7.01,not_a_scoring_item,,,& $20.26 \pm 7.01$
+830,tab:setup-data,"1,388.9",not_a_scoring_item,,,"& $1{,}388.9 \pm 371.1$"
+830,tab:setup-data,371.1,not_a_scoring_item,,,"& $1{,}388.9 \pm 371.1$"
+832,tab:setup-data,2.00,not_a_scoring_item,,,& $2.00 \pm 0.00$
+832,tab:setup-data,0.00,not_a_scoring_item,,,& $2.00 \pm 0.00$
+835,tab:setup-data,"1,500",not_a_scoring_item,,,"& 1{,}500"
+836,tab:setup-data,16.78,not_a_scoring_item,,,& $16.78 \pm 4.33$
+836,tab:setup-data,4.33,not_a_scoring_item,,,& $16.78 \pm 4.33$
+837,tab:setup-data,968.8,not_a_scoring_item,,,& $968.8 \pm 420.2$
+837,tab:setup-data,420.2,not_a_scoring_item,,,& $968.8 \pm 420.2$
+839,tab:setup-data,2.44,not_a_scoring_item,,,& $2.44 \pm 0.83$
+839,tab:setup-data,0.83,not_a_scoring_item,,,& $2.44 \pm 0.83$
+843,tab:setup-data,"1,500",not_a_scoring_item,,,"& 1{,}500"
+844,tab:setup-data,21.80,not_a_scoring_item,,,& $21.80 \pm 7.42$
+844,tab:setup-data,7.42,not_a_scoring_item,,,& $21.80 \pm 7.42$
+845,tab:setup-data,"2,452.0",not_a_scoring_item,,,"& $2{,}452.0 \pm 556.3$"
+845,tab:setup-data,556.3,not_a_scoring_item,,,"& $2{,}452.0 \pm 556.3$"
+846,tab:setup-data,20,not_a_scoring_item,,,& 20
+847,tab:setup-data,2.70,not_a_scoring_item,,,& $2.70 \pm 0.75$
+847,tab:setup-data,0.75,not_a_scoring_item,,,& $2.70 \pm 0.75$
+888,tab:setup-config,8.0,not_a_scoring_item,,,"& Gemma~4~E4B; 8.0\,B total parameters"
+891,tab:setup-config,30,not_a_scoring_item,,,"& Qwen3-30B-A3B; approximately 3.3\,B active parameters per token"
+891,tab:setup-config,3.3,not_a_scoring_item,,,"& Qwen3-30B-A3B; approximately 3.3\,B active parameters per token"
+897,tab:setup-config,42,not_a_scoring_item,,,& Temperature 0; top-$p$ 1; top-$k$ 1; seed 42 \\
+899,tab:setup-config,"32,768",not_a_scoring_item,,,"& 32{,}768-token context; serial reader calls \\"
+901,tab:setup-config,0.34,not_a_scoring_item,,,& Ollama~0.34.2 \cite{ollama2026software} \\
+907,tab:setup-config,220,not_a_scoring_item,,,& First 220 characters of each selected passage's stored text;
+908,tab:setup-config,512,not_a_scoring_item,,,512 tokens per query--candidate pair in total \\
+910,tab:setup-config,"1,800",not_a_scoring_item,,,"& Up to 1{,}800 characters per passage \\"
+937,,"20,000",not_a_scoring_item,,,"20{,}000-replicate paired question bootstraps and report"
+938,,95,not_a_scoring_item,,,95\% confidence intervals. Matched selection additionally
+939,,98.33,not_a_scoring_item,,,reports Bonferroni-adjusted 98.33\% intervals for the three
+940,,99.44,not_a_scoring_item,,,aggregate $F_1$ contrasts and 99.44\% intervals for the
+945,,"20,000",not_a_scoring_item,,,"cohort--dataset strata, using 20{,}000 replicates."
+948,,97.5,not_a_scoring_item,,,97.5\% intervals.
+1003,,300,not_a_scoring_item,,,"on 300 common questions with shared pools, cross-encoder"
+1008,,"4,500",not_a_scoring_item,,,"with uniform Top-4, Top-6 and Top-8 reading on 4{,}500"
+1064,tab:setup-baselines,30,not_a_scoring_item,,,after 30 calls; final integration still runs. \\
+1078,,0.1243,B_consistent,,tab:main|Mean ± SD|F1 gain mean; text L1140|Mean F1 gain over RAG baseline|,"of 0.1243 over the RAG baseline, from 0.5114 to 0.6357"
+1078,,0.5114,B_consistent,,"tab:main|Mean ± SD|F1 RAG baseline mean; text L59|Mean macro F1, RAG baseline|","of 0.1243 over the RAG baseline, from 0.5114 to 0.6357"
+1078,,0.6357,B_consistent,,tab:main|Mean ± SD|F1 LER mean; tab:cost|Overall|F1 LER mean,"of 0.1243 over the RAG baseline, from 0.5114 to 0.6357"
+1079,,24.3,B_consistent,,text L59|Relative F1 gain over RAG baseline (%)|; text L123|Relative F1 gain over RAG baseline (%)|,"(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,"
+1079,,0.4271,B_consistent,,"tab:main|Mean ± SD|EM RAG baseline mean; text L1142|Mean EM, RAG baseline|","(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,"
+1079,,0.5384,B_consistent,,tab:main|Mean ± SD|EM LER mean; tab:cost|Overall|EM LER mean,"(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,"
+1080,,0.1113,B_consistent,tab:main|Cohort 2|EM gain,tab:main|Mean ± SD|EM gain mean; text L1143|Mean EM gain|,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals
+1080,,26.1,B_consistent,,text L1143|Relative EM gain (%)|,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals
+1080,,95,not_a_scoring_item,,,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals
+1084,,658,not_a_scoring_item,,,passage selection. Repair admits 658 new answers
+1085,,45.0,not_a_scoring_item,,,"(45.0\% of initial abstentions), including 501 benchmark-exact"
+1085,,501,B_consistent,,tab:cost|Outcomes: LER|Benchmark-exact; text L1148|Benchmark-exact among admitted|,"(45.0\% of initial abstentions), including 501 benchmark-exact"
+1086,,"3,038",not_a_scoring_item,,,"answers. It preserves all 3{,}038 existing answers and"
+1088,,143,not_a_scoring_item,,,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056"
+1088,,406,not_a_scoring_item,,,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056"
+1088,,515,not_a_scoring_item,,,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056"
+1088,,"1,056",not_a_scoring_item,,,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056"
+1089,,86,B_consistent,,text L1152|Class A benchmark-exact|,"Class-B abstentions, including 86 and 415 benchmark-exact"
+1089,,415,B_consistent,,text L1152|Class B benchmark-exact|,"Class-B abstentions, including 86 and 415 benchmark-exact"
+1097,,0.22,B_consistent,text L1159|2Wiki F1 gain (approx.)|,text L1159|2Wiki F1 gain (approx.)|,2WikiMultihopQA ($\approx 0.22$ in $F_1$ and $\approx 0.21$
+1097,,0.21,B_consistent,text L1160|2Wiki EM gain (approx.)|,text L1160|2Wiki EM gain (approx.)|,2WikiMultihopQA ($\approx 0.22$ in $F_1$ and $\approx 0.21$
+1106,,"1,500",not_a_scoring_item,,,"\caption{End-to-end macro $F_1$ and EM on 1{,}500 questions per cohort."
+1107,,95,not_a_scoring_item,,,"Gains are \LER{} minus the RAG baseline, with paired 95\% bootstrap"
+1120,tab:main,95,not_a_scoring_item,,,& RAG baseline & \LER{} & Gain [95\% CI]
+1121,tab:main,95,not_a_scoring_item,,,& RAG baseline & \LER{} & Gain [95\% CI] \\
+1124,tab:main,0.5173,B_consistent,tab:main|Cohort 2|EM LER; tab:cost|Cohort 2 (496)|EM LER,tab:main|Cohort 1|F1 RAG baseline; tab:generalization|Closed pool (cohort 1)|F1 RAG,& 0.5173 & \textbf{0.6297}
+1124,tab:main,0.6297,B_consistent,,tab:main|Cohort 1|F1 LER; tab:cost|Cohort 1 (473)|F1 LER,& 0.5173 & \textbf{0.6297}
+1125,tab:main,+0.1124,B_consistent,,tab:main|Cohort 1|F1 gain,"& $+0.1124\ [+0.0973,\,+0.1281]$"
+1125,tab:main,+0.0973,B_consistent,,tab:main|Cohort 1|F1 gain 95% CI low; tab:main|Cohort 2|EM gain 95% CI low,"& $+0.1124\ [+0.0973,\,+0.1281]$"
+1125,tab:main,+0.1281,B_consistent,,tab:main|Cohort 1|F1 gain 95% CI high,"& $+0.1124\ [+0.0973,\,+0.1281]$"
+1126,tab:main,0.4293,B_consistent,,tab:main|Cohort 1|EM RAG baseline; tab:generalization|Closed pool (cohort 1)|EM RAG,& 0.4293 & \textbf{0.5313}
+1126,tab:main,0.5313,B_consistent,tab:cost|Cohort 2 (496)|EM Whole pool,tab:main|Cohort 1|EM LER; tab:cost|Cohort 1 (473)|EM LER,& 0.4293 & \textbf{0.5313}
+1127,tab:main,+0.1020,B_consistent,,tab:main|Cohort 1|EM gain,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\"
+1127,tab:main,+0.0873,B_consistent,,tab:main|Cohort 1|EM gain 95% CI low,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\"
+1127,tab:main,+0.1173,B_consistent,,tab:main|Cohort 1|EM gain 95% CI high,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\"
+1129,tab:main,0.5031,B_consistent,,tab:main|Cohort 2|F1 RAG baseline,& 0.5031 & \textbf{0.6288}
+1129,tab:main,0.6288,B_consistent,,tab:main|Cohort 2|F1 LER; tab:cost|Cohort 2 (496)|F1 LER,& 0.5031 & \textbf{0.6288}
+1130,tab:main,+0.1257,B_consistent,,tab:main|Cohort 2|F1 gain,"& $+0.1257\ [+0.1102,\,+0.1417]$"
+1130,tab:main,+0.1102,B_consistent,tab:main|Mean ± SD|EM gain mean; text L1143|Mean EM gain|,tab:main|Cohort 2|F1 gain 95% CI low,"& $+0.1257\ [+0.1102,\,+0.1417]$"
+1130,tab:main,+0.1417,B_consistent,,tab:main|Cohort 2|F1 gain 95% CI high,"& $+0.1257\ [+0.1102,\,+0.1417]$"
+1131,tab:main,0.4213,B_consistent,tab:main|Cohort 3|EM RAG baseline; tab:generalization|Gemma 4 E4B (cohort 3)|EM RAG,tab:main|Cohort 2|EM RAG baseline,& 0.4213 & \textbf{0.5333}
+1131,tab:main,0.5333,B_consistent,,tab:main|Cohort 2|EM LER; tab:cost|Cohort 2 (496)|EM LER,& 0.4213 & \textbf{0.5333}
+1132,tab:main,+0.1120,B_consistent,,tab:main|Cohort 2|EM gain,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\"
+1132,tab:main,+0.0973,B_consistent,,tab:main|Cohort 1|F1 gain 95% CI low; tab:main|Cohort 2|EM gain 95% CI low,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\"
+1132,tab:main,+0.1273,B_consistent,,tab:main|Cohort 2|EM gain 95% CI high,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\"
+1134,tab:main,0.5139,B_consistent,,tab:main|Cohort 3|F1 RAG baseline; tab:generalization|Gemma 4 E4B (cohort 3)|F1 RAG,& 0.5139 & \textbf{0.6487}
+1134,tab:main,0.6487,B_consistent,,tab:main|Cohort 3|F1 LER; tab:cost|Cohort 3 (493)|F1 LER,& 0.5139 & \textbf{0.6487}
+1135,tab:main,+0.1348,B_consistent,,tab:main|Cohort 3|F1 gain,"& $+0.1348\ [+0.1187,\,+0.1513]$"
+1135,tab:main,+0.1187,B_consistent,,tab:main|Cohort 3|F1 gain 95% CI low,"& $+0.1348\ [+0.1187,\,+0.1513]$"
+1135,tab:main,+0.1513,B_consistent,,tab:main|Cohort 3|F1 gain 95% CI high,"& $+0.1348\ [+0.1187,\,+0.1513]$"
+1136,tab:main,0.4307,B_consistent,,tab:main|Cohort 3|EM RAG baseline; tab:generalization|Gemma 4 E4B (cohort 3)|EM RAG,& 0.4307 & \textbf{0.5507}
+1136,tab:main,0.5507,B_consistent,,tab:main|Cohort 3|EM LER; tab:cost|Cohort 3 (493)|EM LER,& 0.4307 & \textbf{0.5507}
+1137,tab:main,+0.1200,B_consistent,,tab:main|Cohort 3|EM gain,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\"
+1137,tab:main,+0.1040,B_consistent,,tab:main|Cohort 3|EM gain 95% CI low,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\"
+1137,tab:main,+0.1360,B_consistent,,tab:main|Cohort 3|EM gain 95% CI high,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\"
+1140,tab:main,0.5114,B_consistent,,"tab:main|Mean ± SD|F1 RAG baseline mean; text L59|Mean macro F1, RAG baseline|",& $0.5114 \pm 0.0074$
+1140,tab:main,0.0074,B_consistent,,tab:main|Mean ± SD|F1 RAG baseline sample SD,& $0.5114 \pm 0.0074$
+1141,tab:main,0.6357,B_consistent,,tab:main|Mean ± SD|F1 LER mean; tab:cost|Overall|F1 LER mean,& $\mathbf{0.6357} \pm 0.0112$
+1141,tab:main,0.0112,B_consistent,tab:ablation|Mean ± SD|Trigger F1 Title only sample SD,tab:main|Mean ± SD|F1 LER sample SD,& $\mathbf{0.6357} \pm 0.0112$
+1142,tab:main,+0.1243,B_consistent,,tab:main|Mean ± SD|F1 gain mean; text L1140|Mean F1 gain over RAG baseline|,& $+0.1243 \pm 0.0113$
+1142,tab:main,0.0113,B_consistent,,tab:main|Mean ± SD|F1 gain sample SD,& $+0.1243 \pm 0.0113$
+1143,tab:main,0.4271,B_consistent,,"tab:main|Mean ± SD|EM RAG baseline mean; text L1142|Mean EM, RAG baseline|",& $0.4271 \pm 0.0050$
+1143,tab:main,0.0050,B_consistent,tab:perdataset|HotpotQA|F1 gain sample SD,tab:main|Mean ± SD|EM RAG baseline sample SD; tab:perdataset|HotpotQA|F1 gain sample SD,& $0.4271 \pm 0.0050$
+1144,tab:main,0.5384,B_consistent,,tab:main|Mean ± SD|EM LER mean; tab:cost|Overall|EM LER mean,& $\mathbf{0.5384} \pm 0.0106$
+1144,tab:main,0.0106,B_consistent,tab:main|Mean ± SD|F1 gain sample SD,tab:main|Mean ± SD|EM LER sample SD,& $\mathbf{0.5384} \pm 0.0106$
+1145,tab:main,+0.1113,B_consistent,tab:main|Cohort 2|EM gain,tab:main|Mean ± SD|EM gain mean; text L1143|Mean EM gain|,& $+0.1113 \pm 0.0090$ \\
+1145,tab:main,0.0090,B_consistent,tab:ablation|Mean ± SD|Trigger EM Title only sample SD,tab:main|Mean ± SD|EM gain sample SD; tab:conditional-expansion|LER|EM sample SD,& $+0.1113 \pm 0.0090$ \\
+1153,,500,not_a_scoring_item,,,three cohorts of 500 questions per dataset. Bold marks higher means;
+1169,tab:perdataset,0.6858,B_consistent,tab:perdataset|HotpotQA|F1 RAG baseline mean; tab:generalization|Qwen3-30B-A3B (cohort 3)|F1 LER,tab:perdataset|HotpotQA|F1 RAG baseline mean,& $0.6858 \pm 0.0173$
+1169,tab:perdataset,0.0173,B_consistent,tab:perdataset|HotpotQA|F1 RAG baseline sample SD,tab:perdataset|HotpotQA|F1 RAG baseline sample SD,& $0.6858 \pm 0.0173$
+1170,tab:perdataset,0.7444,B_consistent,tab:perdataset|HotpotQA|F1 LER mean; tab:cost-datasets|HotpotQA|F1 LER mean,tab:perdataset|HotpotQA|F1 LER mean; tab:cost-datasets|HotpotQA|F1 LER mean,& $\mathbf{0.7444} \pm 0.0125$
+1170,tab:perdataset,0.0125,B_consistent,tab:perdataset|HotpotQA|F1 LER sample SD,tab:perdataset|HotpotQA|F1 LER sample SD,& $\mathbf{0.7444} \pm 0.0125$
+1171,tab:perdataset,+0.0585,B_consistent,tab:perdataset|HotpotQA|F1 gain mean,tab:perdataset|HotpotQA|F1 gain mean,& $+0.0585 \pm 0.0050$
+1171,tab:perdataset,0.0050,B_consistent,tab:perdataset|HotpotQA|F1 gain sample SD,tab:main|Mean ± SD|EM RAG baseline sample SD; tab:perdataset|HotpotQA|F1 gain sample SD,& $+0.0585 \pm 0.0050$
+1172,tab:perdataset,0.5580,B_consistent,tab:perdataset|HotpotQA|EM RAG baseline mean,tab:perdataset|HotpotQA|EM RAG baseline mean,& $0.5580 \pm 0.0211$
+1172,tab:perdataset,0.0211,B_consistent,tab:perdataset|HotpotQA|EM RAG baseline sample SD,tab:perdataset|HotpotQA|EM RAG baseline sample SD,& $0.5580 \pm 0.0211$
+1173,tab:perdataset,0.6013,B_consistent,tab:perdataset|HotpotQA|EM LER mean; tab:conditional-expansion|Title only|Cohort 2 F1,tab:perdataset|HotpotQA|EM LER mean; tab:cost-datasets|HotpotQA|EM LER mean,& $\mathbf{0.6013} \pm 0.0180$
+1173,tab:perdataset,0.0180,B_consistent,tab:perdataset|HotpotQA|EM LER sample SD,tab:perdataset|HotpotQA|EM LER sample SD,& $\mathbf{0.6013} \pm 0.0180$
+1174,tab:perdataset,+0.0433,B_consistent,tab:perdataset|HotpotQA|EM gain mean,tab:perdataset|HotpotQA|EM gain mean,& $+0.0433 \pm 0.0042$ \\
+1174,tab:perdataset,0.0042,B_consistent,tab:perdataset|HotpotQA|EM gain sample SD,tab:perdataset|HotpotQA|EM gain sample SD,& $+0.0433 \pm 0.0042$ \\
+1176,tab:perdataset,0.5094,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 RAG baseline mean,& $0.5094 \pm 0.0077$
+1176,tab:perdataset,0.0077,B_consistent,tab:conditional-expansion|Append two|F1 sample SD,tab:perdataset|2WikiMultihopQA|F1 RAG baseline sample SD,& $0.5094 \pm 0.0077$
+1177,tab:perdataset,0.7342,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 LER mean; tab:cost-datasets|2WikiMultihopQA|F1 LER mean,& $\mathbf{0.7342} \pm 0.0394$
+1177,tab:perdataset,0.0394,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 LER sample SD,& $\mathbf{0.7342} \pm 0.0394$
+1178,tab:perdataset,+0.2248,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 gain mean,& $+0.2248 \pm 0.0390$
+1178,tab:perdataset,0.0390,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 gain sample SD,& $+0.2248 \pm 0.0390$
+1179,tab:perdataset,0.4533,B_consistent,tab:baselines|THOR|EM,tab:perdataset|2WikiMultihopQA|EM RAG baseline mean,& $0.4533 \pm 0.0064$
+1179,tab:perdataset,0.0064,B_consistent,,"tab:perdataset|2WikiMultihopQA|EM RAG baseline sample SD; text L1302|Penalized score, LER minus baseline (exclude_bridge_comparison)|",& $0.4533 \pm 0.0064$
+1180,tab:perdataset,0.6667,B_consistent,,tab:perdataset|2WikiMultihopQA|EM LER mean; tab:cost-datasets|2WikiMultihopQA|EM LER mean,& $\mathbf{0.6667} \pm 0.0383$
+1180,tab:perdataset,0.0383,B_consistent,,tab:perdataset|2WikiMultihopQA|EM LER sample SD,& $\mathbf{0.6667} \pm 0.0383$
+1181,tab:perdataset,+0.2133,B_consistent,,tab:perdataset|2WikiMultihopQA|EM gain mean,& $+0.2133 \pm 0.0325$ \\
+1181,tab:perdataset,0.0325,B_consistent,,tab:perdataset|2WikiMultihopQA|EM gain sample SD,& $+0.2133 \pm 0.0325$ \\
+1183,tab:perdataset,0.3391,B_consistent,tab:perdataset|MuSiQue|F1 RAG baseline mean,tab:perdataset|MuSiQue|F1 RAG baseline mean,& $0.3391 \pm 0.0142$
+1183,tab:perdataset,0.0142,B_consistent,tab:perdataset|MuSiQue|F1 RAG baseline sample SD,tab:perdataset|MuSiQue|F1 RAG baseline sample SD,& $0.3391 \pm 0.0142$
+1184,tab:perdataset,0.4285,B_consistent,tab:perdataset|MuSiQue|F1 LER mean; tab:cost-datasets|MuSiQue|F1 LER mean,tab:perdataset|MuSiQue|F1 LER mean; tab:cost-datasets|MuSiQue|F1 LER mean,& $\mathbf{0.4285} \pm 0.0166$
+1184,tab:perdataset,0.0166,B_consistent,tab:perdataset|MuSiQue|F1 LER sample SD,tab:perdataset|MuSiQue|F1 LER sample SD,& $\mathbf{0.4285} \pm 0.0166$
+1185,tab:perdataset,+0.0895,B_consistent,tab:perdataset|MuSiQue|F1 gain mean,tab:perdataset|MuSiQue|F1 gain mean,& $+0.0895 \pm 0.0069$
+1185,tab:perdataset,0.0069,B_consistent,tab:perdataset|MuSiQue|F1 gain sample SD,tab:perdataset|MuSiQue|F1 gain sample SD,& $+0.0895 \pm 0.0069$
+1186,tab:perdataset,0.2700,B_consistent,tab:perdataset|MuSiQue|EM RAG baseline mean,tab:perdataset|MuSiQue|EM RAG baseline mean,& $0.2700 \pm 0.0120$
+1186,tab:perdataset,0.0120,B_consistent,tab:perdataset|MuSiQue|EM RAG baseline sample SD,tab:perdataset|MuSiQue|EM RAG baseline sample SD,& $0.2700 \pm 0.0120$
+1187,tab:perdataset,0.3473,B_consistent,tab:perdataset|MuSiQue|EM LER mean; tab:cost-datasets|MuSiQue|EM LER mean,tab:perdataset|MuSiQue|EM LER mean; tab:cost-datasets|MuSiQue|EM LER mean,& $\mathbf{0.3473} \pm 0.0197$
+1187,tab:perdataset,0.0197,B_consistent,tab:perdataset|MuSiQue|EM LER sample SD,tab:perdataset|MuSiQue|EM LER sample SD,& $\mathbf{0.3473} \pm 0.0197$
+1188,tab:perdataset,+0.0773,B_consistent,tab:perdataset|MuSiQue|EM gain mean,tab:perdataset|MuSiQue|EM gain mean,& $+0.0773 \pm 0.0101$ \\
+1188,tab:perdataset,0.0101,B_consistent,tab:perdataset|MuSiQue|EM gain sample SD,tab:perdataset|MuSiQue|EM gain sample SD; tab:ablation|Mean ± SD|Trigger EM Title only sample SD,& $+0.0773 \pm 0.0101$ \\
+1196,,"4,500",not_a_scoring_item,,,"Across all 4{,}500 questions, \LER{} improves end-to-end"
+1197,,0.0455,B_consistent,,"text L1261|LER minus Append two: aggregate F1 difference|; text L59|LER minus Append two, F1 (abstract)|",macro $F_1$ over Append two by 0.0455
+1198,,95,not_a_scoring_item,,,"(95\% CI: [0.0382, 0.0529];"
+1198,,0.0382,B_consistent,,text L1261|LER minus Append two: 95% CI low|,"(95\% CI: [0.0382, 0.0529];"
+1198,,0.0529,B_consistent,"tab:reader-controls|LER minus k=2, no retry|95% CI high","tab:reader-controls|LER minus k=2, no retry|95% CI high; text L1261|LER minus Append two: 95% CI high|","(95\% CI: [0.0382, 0.0529];"
+1202,,7.75,B_consistent,,"text L1261|LER minus Append two: relative F1 gain (%)|; text L59|LER minus Append two, relative F1 (%) (abstract)|","The relative gains in $F_1$ and EM are 7.75\% and 8.55\%,"
+1202,,8.55,B_consistent,,text L1264|LER minus Append two: relative EM gain (%)|,"The relative gains in $F_1$ and EM are 7.75\% and 8.55\%,"
+1207,,0.0157,B_consistent,tab:baselines|LER minus THOR|95% CI low,text L1269|LER minus Title only: aggregate F1 difference|,\LER{} exceeds Title only by 0.0157 in mean $F_1$
+1208,,95,not_a_scoring_item,,,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting"
+1208,,0.0107,B_consistent,text L1269|LER minus Title only: 95% CI low|,tab:baselines|LER minus Search-o1|F1 difference; text L1269|LER minus Title only: 95% CI low|,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting"
+1208,,0.0209,B_consistent,,text L1269|LER minus Title only: 95% CI high|,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting"
+1208,,2.55,B_consistent,,text L1269|LER minus Title only: relative F1 gain (%)|,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting"
+1210,,0.0091,B_consistent,,tab:conditional-expansion|LER|F1 sample SD; text L1272|LER minus Append four: aggregate F1 difference|,It also exceeds Append four by 0.0091
+1211,,95,not_a_scoring_item,,,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to"
+1211,,0.0031,B_consistent,tab:baselines|LER minus Adaptive-RAG-style|95% CI low,tab:budget-ablation|LER (k=2) minus k=4|95% CI high; tab:baselines|LER minus Adaptive-RAG-style|95% CI low,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to"
+1211,,0.0151,B_consistent,,text L1272|LER minus Append four: 95% CI high|,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to"
+1211,,1.46,B_consistent,,text L1272|LER minus Append four: relative F1 gain (%)|,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to"
+1217,,96.0,not_a_scoring_item,,,An exploratory analysis attributes 96.0\% of the overall
+1225,,329,not_a_scoring_item,,,An exploratory question-type analysis shows that 329
+1227,,56.6,B_consistent,,text L1281|Bridge-comparison share of summed F1 advantage over Append two (%)|,56.6\% of the summed $F_1$ advantage over Append two
+1228,,7.31,not_a_scoring_item,,,"in this comparison, despite representing only 7.31\%"
+1231,,0.0224,B_consistent,,"text L1285|Excluding bridge-comparison, LER minus Append two: F1|","0.0224 and 0.0117, respectively, with paired 95\%"
+1231,,0.0117,B_consistent,,"tab:ablation|Mean ± SD|Trigger F1 Title only sample SD; text L1285|Excluding bridge-comparison, LER minus Title only: F1|","0.0224 and 0.0117, respectively, with paired 95\%"
+1231,,95,not_a_scoring_item,,,"0.0224 and 0.0117, respectively, with paired 95\%"
+1233,,0.0041,B_consistent,,"text L1287|Excluding bridge-comparison, LER minus Append four: F1|","is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains"
+1233,,95,not_a_scoring_item,,,"is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains"
+1233,,-0.0014,B_consistent,,"text L1287|Excluding bridge-comparison, LER minus Append four: 95% CI low|","is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains"
+1233,,0.0097,B_consistent,,"text L1287|Excluding bridge-comparison, LER minus Append four: 95% CI high|","is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains"
+1247,,0.0389,B_consistent,,"text L1300|Penalized score, LER minus baseline (full)|","baseline by 0.0389 (CI: [0.0158, 0.0616])."
+1247,,0.0158,B_consistent,tab:ablation|Mean ± SD|Trigger F1 LER sample SD; text L1269|LER minus Title only: aggregate F1 difference|,text L1300|Penalized score (full): 99.79% CI low|; text L1302|Penalized score (exclude_bridge_comparison): 99.79% CI high|,"baseline by 0.0389 (CI: [0.0158, 0.0616])."
+1247,,0.0616,B_consistent,,text L1300|Penalized score (full): 99.79% CI high|,"baseline by 0.0389 (CI: [0.0158, 0.0616])."
+1249,,-0.0064,B_consistent,,"tab:perdataset|2WikiMultihopQA|EM RAG baseline sample SD; text L1302|Penalized score, LER minus baseline (exclude_bridge_comparison)|","contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])"
+1249,,-0.0282,B_consistent,,text L1302|Penalized score (exclude_bridge_comparison): 99.79% CI low|,"contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])"
+1249,,0.0158,B_consistent,tab:ablation|Mean ± SD|Trigger F1 LER sample SD; text L1269|LER minus Title only: aggregate F1 difference|,text L1300|Penalized score (full): 99.79% CI low|; text L1302|Penalized score (exclude_bridge_comparison): 99.79% CI high|,"contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])"
+1251,,24,not_a_scoring_item,,,adjustment across 24 exploratory contrasts
+1252,,99.79,not_a_scoring_item,,,(99.79\% confidence per interval).
+1260,,"1,500",not_a_scoring_item,,,"\caption{Matched selection on 1{,}500 questions per cohort,"
+1290,tab:conditional-expansion,0.5906,B_consistent,,tab:conditional-expansion|Append two|Cohort 1 F1,& 0.5906 & 0.4940
+1290,tab:conditional-expansion,0.4940,B_consistent,,tab:conditional-expansion|Append two|Cohort 1 EM,& 0.5906 & 0.4940
+1291,tab:conditional-expansion,0.5799,B_consistent,,tab:conditional-expansion|Append two|Cohort 2 F1,& 0.5799 & 0.4867
+1291,tab:conditional-expansion,0.4867,B_consistent,,tab:conditional-expansion|Append two|Cohort 2 EM; tab:baselines|Adaptive-RAG-style|EM,& 0.5799 & 0.4867
+1292,tab:conditional-expansion,0.5923,B_consistent,,tab:conditional-expansion|Append two|Cohort 3 F1,& 0.5923 & 0.5000
+1292,tab:conditional-expansion,0.5000,B_consistent,tab:baselines|LER|EM,tab:conditional-expansion|Append two|Cohort 3 EM,& 0.5923 & 0.5000
+1293,tab:conditional-expansion,0.5876,B_consistent,,tab:conditional-expansion|Append two|Mean F1,& $0.5876{\pm}0.0067$
+1293,tab:conditional-expansion,0.0067,B_consistent,,tab:conditional-expansion|Append two|F1 sample SD; tab:conditional-expansion|Append two|EM sample SD,& $0.5876{\pm}0.0067$
+1294,tab:conditional-expansion,0.4936,B_consistent,tab:main|Cohort 2|F1 RAG baseline,tab:conditional-expansion|Append two|Mean EM,& $0.4936{\pm}0.0067$ \\
+1294,tab:conditional-expansion,0.0067,B_consistent,,tab:conditional-expansion|Append two|F1 sample SD; tab:conditional-expansion|Append two|EM sample SD,& $0.4936{\pm}0.0067$ \\
+1297,tab:conditional-expansion,0.6224,B_consistent,,tab:conditional-expansion|Append four|Cohort 1 F1,& \underline{0.6224} & \underline{0.5260}
+1297,tab:conditional-expansion,0.5260,B_consistent,,tab:conditional-expansion|Append four|Cohort 1 EM,& \underline{0.6224} & \underline{0.5260}
+1298,tab:conditional-expansion,0.6234,B_consistent,,tab:conditional-expansion|Append four|Cohort 2 F1,& \underline{0.6234} & \textbf{0.5293}
+1298,tab:conditional-expansion,0.5293,B_consistent,,tab:conditional-expansion|Append four|Cohort 2 EM; tab:conditional-expansion|LER|Cohort 2 EM,& \underline{0.6234} & \textbf{0.5293}
+1299,tab:conditional-expansion,0.6264,B_consistent,,tab:conditional-expansion|Append four|Cohort 3 F1,& \underline{0.6264} & \underline{0.5307}
+1299,tab:conditional-expansion,0.5307,B_consistent,,tab:conditional-expansion|Append four|Cohort 3 EM,& \underline{0.6264} & \underline{0.5307}
+1300,tab:conditional-expansion,0.6241,B_consistent,,tab:conditional-expansion|Append four|Mean F1,& $\underline{0.6241}{\pm}0.0021$
+1300,tab:conditional-expansion,0.0021,B_consistent,,tab:conditional-expansion|Append four|F1 sample SD,& $\underline{0.6241}{\pm}0.0021$
+1301,tab:conditional-expansion,0.5287,B_consistent,,tab:conditional-expansion|Append four|Mean EM,& $\underline{0.5287}{\pm}0.0024$ \\
+1301,tab:conditional-expansion,0.0024,B_consistent,,tab:conditional-expansion|Append four|EM sample SD,& $\underline{0.5287}{\pm}0.0024$ \\
+1304,tab:conditional-expansion,0.6173,B_consistent,,tab:conditional-expansion|Title only|Cohort 1 F1,& 0.6173 & 0.5180
+1304,tab:conditional-expansion,0.5180,B_consistent,,tab:conditional-expansion|Title only|Cohort 1 EM; tab:conditional-expansion|Title only|Cohort 2 EM,& 0.6173 & 0.5180
+1305,tab:conditional-expansion,0.6113,B_consistent,,tab:conditional-expansion|Title only|Cohort 2 F1,& 0.6113 & \underline{0.5180}
+1305,tab:conditional-expansion,0.5180,B_consistent,,tab:conditional-expansion|Title only|Cohort 1 EM; tab:conditional-expansion|Title only|Cohort 2 EM,& 0.6113 & \underline{0.5180}
+1306,tab:conditional-expansion,0.6237,B_consistent,,tab:conditional-expansion|Title only|Cohort 3 F1,& 0.6237 & 0.5280
+1306,tab:conditional-expansion,0.5280,B_consistent,tab:cost|Cohort 1 (473)|EM Whole pool,tab:conditional-expansion|Title only|Cohort 3 EM,& 0.6237 & 0.5280
+1307,tab:conditional-expansion,0.6174,B_consistent,,tab:conditional-expansion|Title only|Mean F1,& $0.6174{\pm}0.0062$
+1307,tab:conditional-expansion,0.0062,B_consistent,,tab:conditional-expansion|Title only|F1 sample SD,& $0.6174{\pm}0.0062$
+1308,tab:conditional-expansion,0.5213,B_consistent,,tab:conditional-expansion|Title only|Mean EM,& $0.5213{\pm}0.0058$ \\
+1308,tab:conditional-expansion,0.0058,B_consistent,,tab:conditional-expansion|Title only|EM sample SD,& $0.5213{\pm}0.0058$ \\
+1312,tab:conditional-expansion,0.6300,B_consistent,,tab:conditional-expansion|LER|Cohort 1 F1,& \textbf{0.6300} & \textbf{0.5320}
+1312,tab:conditional-expansion,0.5320,B_consistent,,tab:conditional-expansion|LER|Cohort 1 EM,& \textbf{0.6300} & \textbf{0.5320}
+1313,tab:conditional-expansion,0.6261,B_consistent,,tab:conditional-expansion|LER|Cohort 2 F1,& \textbf{0.6261} & \textbf{0.5293}
+1313,tab:conditional-expansion,0.5293,B_consistent,,tab:conditional-expansion|Append four|Cohort 2 EM; tab:conditional-expansion|LER|Cohort 2 EM,& \textbf{0.6261} & \textbf{0.5293}
+1314,tab:conditional-expansion,0.6434,B_consistent,,tab:conditional-expansion|LER|Cohort 3 F1,& \textbf{0.6434} & \textbf{0.5460}
+1314,tab:conditional-expansion,0.5460,B_consistent,,tab:conditional-expansion|LER|Cohort 3 EM,& \textbf{0.6434} & \textbf{0.5460}
+1315,tab:conditional-expansion,0.6332,B_consistent,,tab:conditional-expansion|LER|Mean F1,& $\mathbf{0.6332}{\pm}0.0091$
+1315,tab:conditional-expansion,0.0091,B_consistent,,tab:conditional-expansion|LER|F1 sample SD; text L1272|LER minus Append four: aggregate F1 difference|,& $\mathbf{0.6332}{\pm}0.0091$
+1316,tab:conditional-expansion,0.5358,B_consistent,,tab:conditional-expansion|LER|Mean EM,& $\mathbf{0.5358}{\pm}0.0090$ \\
+1316,tab:conditional-expansion,0.0090,B_consistent,tab:ablation|Mean ± SD|Trigger EM Title only sample SD,tab:main|Mean ± SD|EM gain sample SD; tab:conditional-expansion|LER|EM sample SD,& $\mathbf{0.5358}{\pm}0.0090$ \\
+1327,,95,not_a_scoring_item,,,"In these runs, paired 95\% $F_1$ intervals favor \LER{}"
+1330,,1.58,not_a_scoring_item,,,uncertain. \LER{} uses 1.58 reader generations per
+1331,,8.12,not_a_scoring_item,,,"abstention on average, approximately 8.12\% fewer than"
+1332,,3.15,not_a_scoring_item,,,Append two and 3.15\% fewer than Title only.
+1334,,"1,462",not_a_scoring_item,,,"Of 1{,}462 unique initial abstentions, 1{,}056 are Class B"
+1334,,"1,056",not_a_scoring_item,,,"Of 1{,}462 unique initial abstentions, 1{,}056 are Class B"
+1337,,61.2,not_a_scoring_item,,,"\LER{} completes 61.2\% of these support sets, compared"
+1338,,32.5,not_a_scoring_item,,,with 32.5\% for Append two and 50.4\% for Title only.
+1338,,50.4,not_a_scoring_item,,,with 32.5\% for Append two and 50.4\% for Title only.
+1352,,95,not_a_scoring_item,,,$F_1$ CIs are unadjusted 95\%
+1373,tab:ablation,473,not_a_scoring_item,,,1 (473)
+1374,tab:ablation,0.2759,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 Append two,& 0.2759
+1375,tab:ablation,0.3799,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 Title only,& \underline{0.3799}
+1376,tab:ablation,0.4155,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 LER; tab:component-ablation|LER (k=2)|Trigger F1,& \textbf{0.4155}
+1377,tab:ablation,0.2252,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM Append two,& 0.2252
+1378,tab:ablation,0.3189,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM Title only,& \underline{0.3189}
+1379,tab:ablation,0.3379,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM LER; tab:component-ablation|LER (k=2)|Trigger EM,& \textbf{0.3379}
+1380,tab:ablation,1.74,not_a_scoring_item,,,& 1.74
+1381,tab:ablation,1.66,not_a_scoring_item,,,& \underline{1.66}
+1382,tab:ablation,1.62,not_a_scoring_item,,,& \textbf{1.62} \\
+1383,tab:ablation,496,STALE_A_CANDIDATE,tab:cost|Outcomes: LER|Benchmark-exact; text L1148|Benchmark-exact among admitted|,,2 (496)
+1384,tab:ablation,0.2537,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger F1 Append two,& 0.2537
+1385,tab:ablation,0.3565,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger F1 Title only,& \underline{0.3565}
+1386,tab:ablation,0.4005,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger F1 LER,& \textbf{0.4005}
+1387,tab:ablation,0.2079,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger EM Append two,& 0.2079
+1388,tab:ablation,0.3044,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger EM Title only,& \underline{0.3044}
+1389,tab:ablation,0.3432,B_consistent,,tab:ablation|Cohort 2 (496)|Trigger EM LER,& \textbf{0.3432}
+1390,tab:ablation,1.71,not_a_scoring_item,,,& 1.71
+1391,tab:ablation,1.63,not_a_scoring_item,,,& \underline{1.63}
+1392,tab:ablation,1.57,not_a_scoring_item,,,& \textbf{1.57} \\
+1393,tab:ablation,493,not_a_scoring_item,,,3 (493)
+1394,tab:ablation,0.2782,B_consistent,,tab:ablation|Cohort 3 (493)|Trigger F1 Append two,& 0.2782
+1395,tab:ablation,0.3693,B_consistent,,tab:ablation|Cohort 3 (493)|Trigger F1 Title only,& \underline{0.3693}
+1396,tab:ablation,0.4348,B_consistent,,tab:ablation|Cohort 3 (493)|Trigger F1 LER,& \textbf{0.4348}
+1397,tab:ablation,0.2368,B_consistent,,tab:ablation|Cohort 3 (493)|Trigger EM Append two,& 0.2368
+1398,tab:ablation,0.3237,B_consistent,,tab:ablation|Cohort 3 (493)|Trigger EM Title only,& \underline{0.3237}
+1399,tab:ablation,0.3807,B_consistent,,"tab:ablation|Cohort 3 (493)|Trigger EM LER; tab:generalization|Open, P=20 (cohort 1)|F1 RAG",& \textbf{0.3807}
+1400,tab:ablation,1.72,B_consistent,,text L2070|LER F1 lower than Search-o1 (%)|,& 1.72
+1401,tab:ablation,1.62,not_a_scoring_item,,,& \underline{1.62}
+1402,tab:ablation,1.55,not_a_scoring_item,,,& \textbf{1.55} \\
+1405,tab:ablation,0.2693,B_consistent,,tab:ablation|Mean ± SD|Trigger F1 Append two mean,& $0.2693{\pm}0.0135$
+1405,tab:ablation,0.0135,B_consistent,,tab:ablation|Mean ± SD|Trigger F1 Append two sample SD,& $0.2693{\pm}0.0135$
+1406,tab:ablation,0.3686,B_consistent,,tab:ablation|Mean ± SD|Trigger F1 Title only mean,& $\underline{0.3686}{\pm}0.0117$
+1406,tab:ablation,0.0117,B_consistent,,"tab:ablation|Mean ± SD|Trigger F1 Title only sample SD; text L1285|Excluding bridge-comparison, LER minus Title only: F1|",& $\underline{0.3686}{\pm}0.0117$
+1407,tab:ablation,0.4169,B_consistent,,tab:ablation|Mean ± SD|Trigger F1 LER mean,& $\mathbf{0.4169}{\pm}0.0172$
+1407,tab:ablation,0.0172,B_consistent,,tab:ablation|Mean ± SD|Trigger F1 LER sample SD,& $\mathbf{0.4169}{\pm}0.0172$
+1408,tab:ablation,0.2233,B_consistent,tab:ablation|Cohort 1 (473)|Trigger EM Append two,tab:ablation|Mean ± SD|Trigger EM Append two mean,& $0.2233{\pm}0.0145$
+1408,tab:ablation,0.0145,B_consistent,,tab:ablation|Mean ± SD|Trigger EM Append two sample SD,& $0.2233{\pm}0.0145$
+1409,tab:ablation,0.3157,B_consistent,,tab:ablation|Mean ± SD|Trigger EM Title only mean,& $\underline{0.3157}{\pm}0.0101$
+1409,tab:ablation,0.0101,B_consistent,tab:perdataset|MuSiQue|EM gain sample SD,tab:perdataset|MuSiQue|EM gain sample SD; tab:ablation|Mean ± SD|Trigger EM Title only sample SD,& $\underline{0.3157}{\pm}0.0101$
+1410,tab:ablation,0.3539,B_consistent,,tab:ablation|Mean ± SD|Trigger EM LER mean,& $\mathbf{0.3539}{\pm}0.0233$
+1410,tab:ablation,0.0233,B_consistent,,tab:ablation|Mean ± SD|Trigger EM LER sample SD,& $\mathbf{0.3539}{\pm}0.0233$
+1411,tab:ablation,1.72,B_consistent,,text L2070|LER F1 lower than Search-o1 (%)|,& $1.72{\pm}0.01$
+1411,tab:ablation,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $1.72{\pm}0.01$
+1412,tab:ablation,1.63,not_a_scoring_item,,,& $\underline{1.63}{\pm}0.02$
+1412,tab:ablation,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $\underline{1.63}{\pm}0.02$
+1413,tab:ablation,1.58,not_a_scoring_item,,,& $\mathbf{1.58}{\pm}0.04$ \\
+1413,tab:ablation,0.04,B_consistent,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,& $\mathbf{1.58}{\pm}0.04$ \\
+1417,tab:ablation,95,not_a_scoring_item,,,trigger $F_1$ gain [95\% CI]}} \\
+1425,tab:ablation,+0.1396,B_consistent,tab:ablation|LER minus Append two|Cohort 1 trigger F1 gain,tab:ablation|LER minus Append two|Cohort 1 trigger F1 gain,"$+0.1396\ [0.0974,\,0.1828]$}"
+1425,tab:ablation,0.0974,B_consistent,tab:ablation|LER minus Append two|Cohort 1 95% CI low,tab:ablation|LER minus Append two|Cohort 1 95% CI low,"$+0.1396\ [0.0974,\,0.1828]$}"
+1425,tab:ablation,0.1828,B_consistent,tab:ablation|LER minus Append two|Cohort 1 95% CI high,tab:ablation|LER minus Append two|Cohort 1 95% CI high,"$+0.1396\ [0.0974,\,0.1828]$}"
+1427,tab:ablation,+0.1467,B_consistent,,tab:ablation|LER minus Append two|Cohort 2 trigger F1 gain,"$+0.1467\ [0.1088,\,0.1855]$}"
+1427,tab:ablation,0.1088,B_consistent,tab:ablation|LER minus Append two|Cohort 2 95% CI low,tab:ablation|LER minus Append two|Cohort 2 95% CI low,"$+0.1467\ [0.1088,\,0.1855]$}"
+1427,tab:ablation,0.1855,B_consistent,,tab:ablation|LER minus Append two|Cohort 2 95% CI high,"$+0.1467\ [0.1088,\,0.1855]$}"
+1429,tab:ablation,+0.1566,B_consistent,,tab:ablation|LER minus Append two|Cohort 3 trigger F1 gain,"$+0.1566\ [0.1163,\,0.1971]$} \\"
+1429,tab:ablation,0.1163,B_consistent,,tab:ablation|LER minus Append two|Cohort 3 95% CI low,"$+0.1566\ [0.1163,\,0.1971]$} \\"
+1429,tab:ablation,0.1971,B_consistent,,tab:ablation|LER minus Append two|Cohort 3 95% CI high,"$+0.1566\ [0.1163,\,0.1971]$} \\"
+1432,tab:ablation,+0.0357,B_consistent,,tab:ablation|LER minus Title only|Cohort 1 trigger F1 gain,"$+0.0357\ [-0.0029,\,0.0749]$}"
+1432,tab:ablation,-0.0029,B_consistent,,tab:ablation|LER minus Title only|Cohort 1 95% CI low,"$+0.0357\ [-0.0029,\,0.0749]$}"
+1432,tab:ablation,0.0749,B_consistent,,tab:ablation|LER minus Title only|Cohort 1 95% CI high,"$+0.0357\ [-0.0029,\,0.0749]$}"
+1434,tab:ablation,+0.0440,B_consistent,,tab:ablation|LER minus Title only|Cohort 2 trigger F1 gain,"$+0.0440\ [0.0116,\,0.0780]$}"
+1434,tab:ablation,0.0116,B_consistent,tab:baselines|LER minus IRCoT|F1 difference,tab:ablation|LER minus Title only|Cohort 2 95% CI low,"$+0.0440\ [0.0116,\,0.0780]$}"
+1434,tab:ablation,0.0780,B_consistent,,tab:ablation|LER minus Title only|Cohort 2 95% CI high,"$+0.0440\ [0.0116,\,0.0780]$}"
+1436,tab:ablation,+0.0655,B_consistent,tab:ablation|LER minus Title only|Cohort 3 trigger F1 gain,tab:ablation|LER minus Title only|Cohort 3 trigger F1 gain,"$+0.0655\ [0.0293,\,0.1035]$} \\"
+1436,tab:ablation,0.0293,B_consistent,tab:ablation|LER minus Title only|Cohort 3 95% CI low,tab:ablation|LER minus Title only|Cohort 3 95% CI low,"$+0.0655\ [0.0293,\,0.1035]$} \\"
+1436,tab:ablation,0.1035,B_consistent,tab:ablation|LER minus Title only|Cohort 3 95% CI high,tab:ablation|LER minus Title only|Cohort 3 95% CI high,"$+0.0655\ [0.0293,\,0.1035]$} \\"
+1440,tab:ablation,"1,056",not_a_scoring_item,,,"1{,}056 Class B cases among 1{,}462 initial abstentions}} \\"
+1440,tab:ablation,"1,462",not_a_scoring_item,,,"1{,}056 Class B cases among 1{,}462 initial abstentions}} \\"
+1446,tab:ablation,343,not_a_scoring_item,,,& \multicolumn{3}{c}{343 (32.5\%)}
+1446,tab:ablation,32.5,not_a_scoring_item,,,& \multicolumn{3}{c}{343 (32.5\%)}
+1447,tab:ablation,532,not_a_scoring_item,,,& \multicolumn{3}{c}{\underline{532 (50.4\%)}}
+1447,tab:ablation,50.4,not_a_scoring_item,,,& \multicolumn{3}{c}{\underline{532 (50.4\%)}}
+1448,tab:ablation,646,not_a_scoring_item,,,& \multicolumn{3}{c}{\textbf{646 (61.2\%)}} \\
+1448,tab:ablation,61.2,not_a_scoring_item,,,& \multicolumn{3}{c}{\textbf{646 (61.2\%)}} \\
+1457,,0.0402,B_consistent,"tab:component-ablation|LER minus Question-only + title|F1 difference; text L1507|LER minus Question-only + title, trigger F1|","tab:component-ablation|LER minus Question-only + title|F1 difference; text L1507|LER minus Question-only + title, trigger F1|",$F_1$ by 0.0402. Removing title guidance
+1458,,0.0611,B_consistent,"tab:component-ablation|LER minus Conditioned, no title|F1 difference; text L1508|LER minus Conditioned, no title, trigger F1|","tab:component-ablation|LER minus Conditioned, no title|F1 difference; text L1508|LER minus Conditioned, no title, trigger F1|","(\emph{Conditioned, no title}) reduces it by 0.0611."
+1459,,95,not_a_scoring_item,,,"Both paired 95\% intervals exclude zero, although these"
+1483,tab:component-ablation,0.3754,B_consistent,,tab:component-ablation|Question-only + title|Trigger F1,& \underline{0.3754}
+1484,tab:component-ablation,0.3200,B_consistent,,tab:component-ablation|Question-only + title|Trigger EM,& \underline{0.3200}
+1485,tab:component-ablation,1.64,not_a_scoring_item,,,& \underline{1.64} \\
+1487,tab:component-ablation,0.3544,B_consistent,,"tab:component-ablation|Conditioned, no title|Trigger F1",& 0.3544
+1488,tab:component-ablation,0.2911,B_consistent,,"tab:component-ablation|Conditioned, no title|Trigger EM",& 0.2911
+1489,tab:component-ablation,1.68,not_a_scoring_item,,,& 1.68 \\
+1491,tab:component-ablation,0.2062,B_consistent,tab:ablation|Cohort 2 (496)|Trigger EM Append two; tab:component-ablation|Seeded random k=2|Trigger F1,tab:component-ablation|Seeded random k=2|Trigger F1,& 0.2062
+1492,tab:component-ablation,0.1607,B_consistent,tab:component-ablation|Seeded random k=2|Trigger EM,tab:component-ablation|Seeded random k=2|Trigger EM,& 0.1607
+1493,tab:component-ablation,1.82,not_a_scoring_item,,,& 1.82 \\
+1496,tab:component-ablation,0.4155,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 LER; tab:component-ablation|LER (k=2)|Trigger F1,& \textbf{0.4155}
+1497,tab:component-ablation,0.3379,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM LER; tab:component-ablation|LER (k=2)|Trigger EM,& \textbf{0.3379}
+1498,tab:component-ablation,1.62,not_a_scoring_item,,,& \textbf{1.62} \\
+1501,tab:component-ablation,95,not_a_scoring_item,,,\textit{\LER{} minus variant: $F_1$ gain [95\% CI]}} \\
+1504,tab:component-ablation,+0.0402,B_consistent,"tab:component-ablation|LER minus Question-only + title|F1 difference; text L1507|LER minus Question-only + title, trigger F1|","tab:component-ablation|LER minus Question-only + title|F1 difference; text L1507|LER minus Question-only + title, trigger F1|","$+0.0402\ [0.0086,\,0.0741]$} \\"
+1504,tab:component-ablation,0.0086,B_consistent,tab:main|Mean ± SD|F1 RAG baseline sample SD; tab:component-ablation|LER minus Question-only + title|95% CI low,tab:component-ablation|LER minus Question-only + title|95% CI low,"$+0.0402\ [0.0086,\,0.0741]$} \\"
+1504,tab:component-ablation,0.0741,B_consistent,tab:component-ablation|LER minus Question-only + title|95% CI high,tab:component-ablation|LER minus Question-only + title|95% CI high,"$+0.0402\ [0.0086,\,0.0741]$} \\"
+1507,tab:component-ablation,+0.0611,B_consistent,"tab:component-ablation|LER minus Conditioned, no title|F1 difference; text L1508|LER minus Conditioned, no title, trigger F1|","tab:component-ablation|LER minus Conditioned, no title|F1 difference; text L1508|LER minus Conditioned, no title, trigger F1|","$+0.0611\ [0.0311,\,0.0918]$} \\"
+1507,tab:component-ablation,0.0311,B_consistent,"tab:component-ablation|LER minus Conditioned, no title|95% CI low","tab:component-ablation|LER minus Conditioned, no title|95% CI low","$+0.0611\ [0.0311,\,0.0918]$} \\"
+1507,tab:component-ablation,0.0918,B_consistent,"tab:component-ablation|LER minus Conditioned, no title|95% CI high","tab:component-ablation|LER minus Conditioned, no title|95% CI high","$+0.0611\ [0.0311,\,0.0918]$} \\"
+1519,,6.96,B_consistent,,"text L1567|Retry gain at k=2, F1 (%)|","by approximately 6.96\% and EM by approximately 2.02\%,"
+1519,,2.02,B_consistent,,"text L1567|Retry gain at k=2, EM (%)|","by approximately 6.96\% and EM by approximately 2.02\%,"
+1520,,1.00,not_a_scoring_item,,,while increasing reader generations from 1.00 to 1.62
+1520,,1.62,not_a_scoring_item,,,while increasing reader generations from 1.00 to 1.62
+1522,,7.13,B_consistent,,"text L1570|LER vs k=4 no retry, F1 (%)|",\LER{} improves $F_1$ by approximately 7.13\% and EM
+1523,,5.43,B_consistent,,"text L1571|LER vs k=4 no retry, EM (%)|",by approximately 5.43\%.
+1535,,95,not_a_scoring_item,,,include retries. Differences have paired 95\% bootstrap CIs.
+1548,tab:reader-controls,0.3093,B_consistent,,tab:reader-controls|Legacy reader contract|Trigger F1,& 0.3093 & 0.2624 & 1.66 \\
+1548,tab:reader-controls,0.2624,B_consistent,,tab:reader-controls|Legacy reader contract|Trigger EM,& 0.3093 & 0.2624 & 1.66 \\
+1548,tab:reader-controls,1.66,not_a_scoring_item,,,& 0.3093 & 0.2624 & 1.66 \\
+1550,tab:reader-controls,0.2205,B_consistent,,tab:reader-controls|Binary verification|Trigger F1,& 0.2205 & 0.1756 & 2.03 \\
+1550,tab:reader-controls,0.1756,B_consistent,,tab:reader-controls|Binary verification|Trigger EM,& 0.2205 & 0.1756 & 2.03 \\
+1550,tab:reader-controls,2.03,not_a_scoring_item,,,& 0.2205 & 0.1756 & 2.03 \\
+1552,tab:reader-controls,0.1299,B_consistent,tab:reader-controls|Re-read only|Trigger F1,tab:reader-controls|Re-read only|Trigger F1,& 0.1299 & 0.0972 & 1.88 \\
+1552,tab:reader-controls,0.0972,B_consistent,tab:reader-controls|Re-read only|Trigger EM,tab:reader-controls|Re-read only|Trigger EM,& 0.1299 & 0.0972 & 1.88 \\
+1552,tab:reader-controls,1.88,not_a_scoring_item,,,& 0.1299 & 0.0972 & 1.88 \\
+1554,tab:reader-controls,0.3885,B_consistent,,"tab:reader-controls|k=2, no retry|Trigger F1",& \underline{0.3885} & \underline{0.3312}
+1554,tab:reader-controls,0.3312,B_consistent,,"tab:reader-controls|k=2, no retry|Trigger EM",& \underline{0.3885} & \underline{0.3312}
+1555,tab:reader-controls,1.00,not_a_scoring_item,,,& \textbf{1.00} \\
+1557,tab:reader-controls,0.3879,B_consistent,,"tab:reader-controls|k=4, no retry|Trigger F1",& 0.3879 & 0.3205 & \textbf{1.00} \\
+1557,tab:reader-controls,0.3205,B_consistent,,"tab:reader-controls|k=4, no retry|Trigger EM",& 0.3879 & 0.3205 & \textbf{1.00} \\
+1557,tab:reader-controls,1.00,not_a_scoring_item,,,& 0.3879 & 0.3205 & \textbf{1.00} \\
+1560,tab:reader-controls,0.4155,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 LER; tab:component-ablation|LER (k=2)|Trigger F1,& \textbf{0.4155} & \textbf{0.3379}
+1560,tab:reader-controls,0.3379,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM LER; tab:component-ablation|LER (k=2)|Trigger EM,& \textbf{0.4155} & \textbf{0.3379}
+1561,tab:reader-controls,1.62,not_a_scoring_item,,,& \underline{1.62} \\
+1564,tab:reader-controls,95,not_a_scoring_item,,,\textit{\LER{} minus variant: $F_1$ difference [95\% CI]}} \\
+1567,tab:reader-controls,+0.0270,B_consistent,"tab:reader-controls|LER minus k=2, no retry|F1 difference","tab:reader-controls|LER minus k=2, no retry|F1 difference","$+0.0270\ [0.0020,\,0.0529]$} \\"
+1567,tab:reader-controls,0.0020,B_consistent,"tab:reader-controls|LER minus k=2, no retry|95% CI low","tab:reader-controls|LER minus k=2, no retry|95% CI low","$+0.0270\ [0.0020,\,0.0529]$} \\"
+1567,tab:reader-controls,0.0529,B_consistent,"tab:reader-controls|LER minus k=2, no retry|95% CI high","tab:reader-controls|LER minus k=2, no retry|95% CI high; text L1261|LER minus Append two: 95% CI high|","$+0.0270\ [0.0020,\,0.0529]$} \\"
+1570,tab:reader-controls,+0.0277,B_consistent,,"tab:reader-controls|LER minus k=4, no retry|F1 difference","$+0.0277\ [-0.0008,\,0.0579]$} \\"
+1570,tab:reader-controls,-0.0008,B_consistent,,"tab:reader-controls|LER minus k=4, no retry|95% CI low","$+0.0277\ [-0.0008,\,0.0579]$} \\"
+1570,tab:reader-controls,0.0579,B_consistent,,"tab:reader-controls|LER minus k=4, no retry|95% CI high","$+0.0277\ [-0.0008,\,0.0579]$} \\"
+1584,,95,not_a_scoring_item,,,95\% bootstrap CIs. Bold/underline mark best/second-best
+1597,tab:budget-ablation,0.3195,B_consistent,tab:ablation|Cohort 3 (493)|Trigger EM Title only,tab:budget-ablation|k=1|Trigger F1,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\"
+1597,tab:budget-ablation,0.2650,B_consistent,,tab:budget-ablation|k=1|Trigger EM,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\"
+1597,tab:budget-ablation,"1,532",not_a_scoring_item,,,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\"
+1599,tab:budget-ablation,0.4155,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger F1 LER; tab:component-ablation|LER (k=2)|Trigger F1,"& 0.4155 & 0.3379 & 1{,}633 \\"
+1599,tab:budget-ablation,0.3379,B_consistent,,tab:ablation|Cohort 1 (473)|Trigger EM LER; tab:component-ablation|LER (k=2)|Trigger EM,"& 0.4155 & 0.3379 & 1{,}633 \\"
+1599,tab:budget-ablation,"1,633",not_a_scoring_item,,,"& 0.4155 & 0.3379 & 1{,}633 \\"
+1601,tab:budget-ablation,0.4294,B_consistent,,tab:budget-ablation|k=3|Trigger F1,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\"
+1601,tab:budget-ablation,0.3646,B_consistent,,tab:budget-ablation|k=3|Trigger EM,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\"
+1601,tab:budget-ablation,"1,770",not_a_scoring_item,,,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\"
+1603,tab:budget-ablation,0.4472,B_consistent,,tab:budget-ablation|k=4|Trigger F1,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\"
+1603,tab:budget-ablation,0.3768,B_consistent,,tab:budget-ablation|k=4|Trigger EM,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\"
+1603,tab:budget-ablation,"1,915",not_a_scoring_item,,,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\"
+1605,tab:budget-ablation,0.3348,B_consistent,,tab:budget-ablation|Adaptive k (1-4)|Trigger F1,"& 0.3348 & 0.2815 & \underline{1{,}535} \\"
+1605,tab:budget-ablation,0.2815,B_consistent,,tab:budget-ablation|Adaptive k (1-4)|Trigger EM,"& 0.3348 & 0.2815 & \underline{1{,}535} \\"
+1605,tab:budget-ablation,"1,535",not_a_scoring_item,,,"& 0.3348 & 0.2815 & \underline{1{,}535} \\"
+1608,tab:budget-ablation,0.4731,B_consistent,,tab:budget-ablation|Gold-prioritized k=2|Trigger F1,"& 0.4731 & 0.4082 & 1{,}559 \\"
+1608,tab:budget-ablation,0.4082,B_consistent,,tab:budget-ablation|Gold-prioritized k=2|Trigger EM,"& 0.4731 & 0.4082 & 1{,}559 \\"
+1608,tab:budget-ablation,"1,559",not_a_scoring_item,,,"& 0.4731 & 0.4082 & 1{,}559 \\"
+1611,tab:budget-ablation,95,not_a_scoring_item,,,\textit{\LER{} ($k=2$) minus budget: $F_1$ difference [95\% CI]}} \\
+1614,tab:budget-ablation,-0.0138,B_consistent,,tab:budget-ablation|LER (k=2) minus k=3|F1 difference,"$-0.0138\ [-0.0457,\,+0.0188]$} \\"
+1614,tab:budget-ablation,-0.0457,B_consistent,,tab:budget-ablation|LER (k=2) minus k=3|95% CI low,"$-0.0138\ [-0.0457,\,+0.0188]$} \\"
+1614,tab:budget-ablation,+0.0188,B_consistent,,tab:budget-ablation|LER (k=2) minus k=3|95% CI high,"$-0.0138\ [-0.0457,\,+0.0188]$} \\"
+1617,tab:budget-ablation,-0.0317,B_consistent,,tab:budget-ablation|LER (k=2) minus k=4|F1 difference; text L1673|k=2 to k=4 trigger F1 gain|,"$-0.0317\ [-0.0605,\,-0.0031]$} \\"
+1617,tab:budget-ablation,-0.0605,B_consistent,,tab:budget-ablation|LER (k=2) minus k=4|95% CI low,"$-0.0317\ [-0.0605,\,-0.0031]$} \\"
+1617,tab:budget-ablation,-0.0031,B_consistent,tab:baselines|LER minus Adaptive-RAG-style|95% CI low,tab:budget-ablation|LER (k=2) minus k=4|95% CI high; tab:baselines|LER minus Adaptive-RAG-style|95% CI low,"$-0.0317\ [-0.0605,\,-0.0031]$} \\"
+1624,,0.0961,B_consistent,text L1671|k=1 to k=2 trigger F1 gain|,text L1671|k=1 to k=2 trigger F1 gain|,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt
+1624,,0.0730,B_consistent,text L1671|k=1 to k=2 trigger EM gain|,text L1671|k=1 to k=2 trigger EM gain|,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt
+1624,,6.6,not_a_scoring_item,,,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt
+1626,,0.0317,B_consistent,,tab:budget-ablation|LER (k=2) minus k=4|F1 difference; text L1673|k=2 to k=4 trigger F1 gain|,"of 0.0317, with a paired interval favoring $k=4$, but requires"
+1627,,17.3,not_a_scoring_item,,,"17.3\% more prompt tokens. The $k=3$ gain remains uncertain,"
+1639,,0.0699,not_a_scoring_item,,,by 0.0699 and 0.0261 under the same reader protocol.
+1639,,0.0261,not_a_scoring_item,,,by 0.0699 and 0.0261 under the same reader protocol.
+1643,,97.5,not_a_scoring_item,,,at 97.5\%. Excluding bridge-comparison questions leaves
+1650,,2.00,not_a_scoring_item,,,"\LER{} averages 2.00 reader calls and 11.46\,s per question,"
+1650,,11.46,not_a_scoring_item,,,"\LER{} averages 2.00 reader calls and 11.46\,s per question,"
+1651,,1.33,not_a_scoring_item,,,"compared with 1.33 calls and 7.80\,s for Top-6,"
+1651,,7.80,not_a_scoring_item,,,"compared with 1.33 calls and 7.80\,s for Top-6,"
+1652,,1.28,not_a_scoring_item,,,"and 1.28 calls and 7.87\,s for Top-8."
+1652,,7.87,not_a_scoring_item,,,"and 1.28 calls and 7.87\,s for Top-8."
+1660,,"4,500",not_a_scoring_item,,,"\caption{Common-reader comparison: 4{,}500 questions,"
+1663,,"13,500",not_a_scoring_item,,,"13{,}500 question-executions, including initial reading"
+1685,tab:common-reader,0.5147,not_a_scoring_item,,,& 0.5147 & 0.4423
+1685,tab:common-reader,0.4423,not_a_scoring_item,,,& 0.5147 & 0.4423
+1686,tab:common-reader,"1,041",not_a_scoring_item,,,"& 1{,}041 & 920 & 1.39 & 7.62 \\"
+1686,tab:common-reader,920,not_a_scoring_item,,,"& 1{,}041 & 920 & 1.39 & 7.62 \\"
+1686,tab:common-reader,1.39,not_a_scoring_item,,,"& 1{,}041 & 920 & 1.39 & 7.62 \\"
+1686,tab:common-reader,7.62,not_a_scoring_item,,,"& 1{,}041 & 920 & 1.39 & 7.62 \\"
+1688,tab:common-reader,0.5714,not_a_scoring_item,,,& 0.5714 & 0.4928
+1688,tab:common-reader,0.4928,not_a_scoring_item,,,& 0.5714 & 0.4928
+1689,tab:common-reader,"1,341",not_a_scoring_item,,,"& 1{,}341 & 935 & 1.33 & 7.80 \\"
+1689,tab:common-reader,935,not_a_scoring_item,,,"& 1{,}341 & 935 & 1.33 & 7.80 \\"
+1689,tab:common-reader,1.33,not_a_scoring_item,,,"& 1{,}341 & 935 & 1.33 & 7.80 \\"
+1689,tab:common-reader,7.80,not_a_scoring_item,,,"& 1{,}341 & 935 & 1.33 & 7.80 \\"
+1691,tab:common-reader,0.6153,not_a_scoring_item,,,& 0.6153 & 0.5364
+1691,tab:common-reader,0.5364,not_a_scoring_item,,,& 0.6153 & 0.5364
+1692,tab:common-reader,"1,609",not_a_scoring_item,,,"& 1{,}609 & 935 & 1.28 & 7.87 \\"
+1692,tab:common-reader,935,not_a_scoring_item,,,"& 1{,}609 & 935 & 1.28 & 7.87 \\"
+1692,tab:common-reader,1.28,not_a_scoring_item,,,"& 1{,}609 & 935 & 1.28 & 7.87 \\"
+1692,tab:common-reader,7.87,not_a_scoring_item,,,"& 1{,}609 & 935 & 1.28 & 7.87 \\"
+1694,tab:common-reader,0.6413,not_a_scoring_item,,,& \textbf{0.6413} & \textbf{0.5580}
+1694,tab:common-reader,0.5580,B_consistent,tab:perdataset|HotpotQA|EM RAG baseline mean,tab:perdataset|HotpotQA|EM RAG baseline mean,& \textbf{0.6413} & \textbf{0.5580}
+1695,tab:common-reader,"1,656",not_a_scoring_item,,,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\"
+1695,tab:common-reader,"1,368",not_a_scoring_item,,,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\"
+1695,tab:common-reader,2.00,not_a_scoring_item,,,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\"
+1695,tab:common-reader,11.46,not_a_scoring_item,,,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\"
+1699,tab:common-reader,97.5,not_a_scoring_item,,,& \multicolumn{3}{c@{}}{Bonferroni 97.5\% CI} \\
+1702,tab:common-reader,+0.0699,not_a_scoring_item,,,& $+0.0699$
+1703,tab:common-reader,0.0605,B_consistent,,tab:budget-ablation|LER (k=2) minus k=4|95% CI low,"& \multicolumn{3}{c@{}}{$[0.0605,\,0.0796]$} \\"
+1703,tab:common-reader,0.0796,not_a_scoring_item,,,"& \multicolumn{3}{c@{}}{$[0.0605,\,0.0796]$} \\"
+1705,tab:common-reader,+0.0261,not_a_scoring_item,,,& $+0.0261$
+1706,tab:common-reader,0.0175,not_a_scoring_item,,,"& \multicolumn{3}{c@{}}{$[0.0175,\,0.0345]$} \\"
+1706,tab:common-reader,0.0345,not_a_scoring_item,,,"& \multicolumn{3}{c@{}}{$[0.0175,\,0.0345]$} \\"
+1714,,89.8,B_consistent,,tab:cost|Overall|F1 gain retained (%); text L1684|F1 gain retained vs whole pool (%)|,Table~\ref{tab:cost} shows that \LER{} retains 89.8\% of
+1716,,50.6,not_a_scoring_item,,,with 50.6\% fewer prompt tokens per abstention.
+1718,,2.2,B_consistent,text L1688|LER mean F1 lower than whole pool (%)|,text L1688|LER mean F1 lower than whole pool (%)|,"are approximately 2.2\% and 2.3\% lower, respectively."
+1718,,2.3,B_consistent,text L1688|LER mean EM lower than whole pool (%)|,text L1688|LER mean EM lower than whole pool (%)|,"are approximately 2.2\% and 2.3\% lower, respectively."
+1719,,95,not_a_scoring_item,,,Paired 95\% intervals favor whole-pool rereading in both
+1721,,76.1,B_consistent,,tab:cost|Outcomes: LER|Benchmark-exact (%),"Among answers returned after repair, 76.1\% with \LER{}"
+1722,,74.8,B_consistent,,tab:cost|Outcomes: Whole pool|Benchmark-exact (%),and 74.8\% with whole-pool rereading are benchmark-exact.
+1724,,9.3,B_consistent,,tab:cost|Outcomes: LER|Zero overlap (%),"(9.3\% versus 11.2\%), but this ordering reverses in cohort 2."
+1724,,11.2,B_consistent,,tab:cost|Outcomes: Whole pool|Zero overlap (%),"(9.3\% versus 11.2\%), but this ordering reverses in cohort 2."
+1729,,60.2,not_a_scoring_item,,,saving on MuSiQue: \LER{} uses 60.2\% fewer tokens with
+1731,,7.4,B_consistent,text L1701|MuSiQue: whole pool F1 higher than LER (%)|,text L1701|MuSiQue: whole pool F1 higher than LER (%)|,rereading achieves 7.4\% higher $F_1$.
+1739,,10.6,not_a_scoring_item,,,"10.6\,s per initial abstention for \LER{} and 11.5\,s"
+1739,,11.5,not_a_scoring_item,,,"10.6\,s per initial abstention for \LER{} and 11.5\,s"
+1781,tab:cost-resources,473,not_a_scoring_item,,,1 (473)
+1782,tab:cost-resources,0.6297,B_consistent,,tab:main|Cohort 1|F1 LER; tab:cost|Cohort 1 (473)|F1 LER,& 0.6297 & \textbf{0.6427}
+1782,tab:cost-resources,0.6427,B_consistent,,tab:cost|Cohort 1 (473)|F1 Whole pool,& 0.6297 & \textbf{0.6427}
+1783,tab:cost-resources,0.5313,B_consistent,tab:cost|Cohort 2 (496)|EM Whole pool,tab:main|Cohort 1|EM LER; tab:cost|Cohort 1 (473)|EM LER,& 0.5313 & \textbf{0.5413}
+1783,tab:cost-resources,0.5413,B_consistent,,tab:cost|Cohort 1 (473)|EM Whole pool,& 0.5313 & \textbf{0.5413}
+1784,tab:cost-resources,89.6,B_consistent,,tab:cost|Cohort 1 (473)|F1 gain retained (%),& 89.6
+1785,tab:cost-resources,"1,633",not_a_scoring_item,,,"& \textbf{1{,}633} & 3{,}321"
+1785,tab:cost-resources,"3,321",not_a_scoring_item,,,"& \textbf{1{,}633} & 3{,}321"
+1786,tab:cost-resources,50.8,not_a_scoring_item,,,& 50.8 \\
+1787,tab:cost-resources,496,STALE_A_CANDIDATE,tab:cost|Outcomes: LER|Benchmark-exact; text L1148|Benchmark-exact among admitted|,,2 (496)
+1788,tab:cost-resources,0.6288,B_consistent,,tab:main|Cohort 2|F1 LER; tab:cost|Cohort 2 (496)|F1 LER,& 0.6288 & \textbf{0.6467}
+1788,tab:cost-resources,0.6467,B_consistent,,tab:cost|Cohort 2 (496)|F1 Whole pool,& 0.6288 & \textbf{0.6467}
+1789,tab:cost-resources,0.5333,B_consistent,,tab:main|Cohort 2|EM LER; tab:cost|Cohort 2 (496)|EM LER,& 0.5333 & \textbf{0.5480}
+1789,tab:cost-resources,0.5480,B_consistent,,tab:cost|Cohort 2 (496)|EM Whole pool,& 0.5333 & \textbf{0.5480}
+1790,tab:cost-resources,87.5,B_consistent,,tab:cost|Cohort 2 (496)|F1 gain retained (%),& 87.5
+1791,tab:cost-resources,"1,591",not_a_scoring_item,,,"& \textbf{1{,}591} & 3{,}146"
+1791,tab:cost-resources,"3,146",not_a_scoring_item,,,"& \textbf{1{,}591} & 3{,}146"
+1792,tab:cost-resources,49.4,not_a_scoring_item,,,& 49.4 \\
+1793,tab:cost-resources,493,not_a_scoring_item,,,3 (493)
+1794,tab:cost-resources,0.6487,B_consistent,,tab:main|Cohort 3|F1 LER; tab:cost|Cohort 3 (493)|F1 LER,& 0.6487 & \textbf{0.6602}
+1794,tab:cost-resources,0.6602,B_consistent,,tab:cost|Cohort 3 (493)|F1 Whole pool,& 0.6487 & \textbf{0.6602}
+1795,tab:cost-resources,0.5507,B_consistent,,tab:main|Cohort 3|EM LER; tab:cost|Cohort 3 (493)|EM LER,& 0.5507 & \textbf{0.5647}
+1795,tab:cost-resources,0.5647,B_consistent,,tab:cost|Cohort 3 (493)|EM Whole pool,& 0.5507 & \textbf{0.5647}
+1796,tab:cost-resources,92.1,B_consistent,,tab:cost|Cohort 3 (493)|F1 gain retained (%),& 92.1
+1797,tab:cost-resources,"1,565",not_a_scoring_item,,,"& \textbf{1{,}565} & 3{,}225"
+1797,tab:cost-resources,"3,225",not_a_scoring_item,,,"& \textbf{1{,}565} & 3{,}225"
+1798,tab:cost-resources,51.5,not_a_scoring_item,,,& 51.5 \\
+1801,tab:cost-resources,0.6357,B_consistent,,tab:main|Mean ± SD|F1 LER mean; tab:cost|Overall|F1 LER mean,& $0.6357{\pm}0.01$
+1801,tab:cost-resources,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $0.6357{\pm}0.01$
+1802,tab:cost-resources,0.6499,B_consistent,,tab:cost|Overall|F1 Whole pool mean,& $\mathbf{0.6499}{\pm}0.01$
+1802,tab:cost-resources,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.6499}{\pm}0.01$
+1803,tab:cost-resources,0.5384,B_consistent,,tab:main|Mean ± SD|EM LER mean; tab:cost|Overall|EM LER mean,& $0.5384{\pm}0.01$
+1803,tab:cost-resources,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $0.5384{\pm}0.01$
+1804,tab:cost-resources,0.5513,B_consistent,,tab:cost|Overall|EM Whole pool mean,& $\mathbf{0.5513}{\pm}0.01$
+1804,tab:cost-resources,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.5513}{\pm}0.01$
+1805,tab:cost-resources,89.8,B_consistent,,tab:cost|Overall|F1 gain retained (%); text L1684|F1 gain retained vs whole pool (%)|,& 89.8
+1806,tab:cost-resources,"1,596",not_a_scoring_item,,,"& \textbf{1{,}596} & 3{,}229"
+1806,tab:cost-resources,"3,229",not_a_scoring_item,,,"& \textbf{1{,}596} & 3{,}229"
+1807,tab:cost-resources,50.6,not_a_scoring_item,,,& 50.6 \\
+1816,tab:cost-resources,658,not_a_scoring_item,,,& \multicolumn{2}{c}{658}
+1817,tab:cost-resources,501,B_consistent,,tab:cost|Outcomes: LER|Benchmark-exact; text L1148|Benchmark-exact among admitted|,& \multicolumn{2}{c}{501 (76.1\%)}
+1817,tab:cost-resources,76.1,B_consistent,,tab:cost|Outcomes: LER|Benchmark-exact (%),& \multicolumn{2}{c}{501 (76.1\%)}
+1818,tab:cost-resources,96,B_consistent,,tab:cost|Outcomes: LER|Partial overlap,& \multicolumn{2}{c}{96 (14.6\%)}
+1818,tab:cost-resources,14.6,B_consistent,,tab:cost|Outcomes: LER|Partial overlap (%),& \multicolumn{2}{c}{96 (14.6\%)}
+1819,tab:cost-resources,61,B_consistent,,tab:cost|Outcomes: LER|Zero overlap,& \multicolumn{2}{c@{}}{61 (9.3\%)} \\
+1819,tab:cost-resources,9.3,B_consistent,,tab:cost|Outcomes: LER|Zero overlap (%),& \multicolumn{2}{c@{}}{61 (9.3\%)} \\
+1821,tab:cost-resources,747,not_a_scoring_item,,,& \multicolumn{2}{c}{747}
+1822,tab:cost-resources,559,B_consistent,,tab:cost|Outcomes: Whole pool|Benchmark-exact,& \multicolumn{2}{c}{559 (74.8\%)}
+1822,tab:cost-resources,74.8,B_consistent,,tab:cost|Outcomes: Whole pool|Benchmark-exact (%),& \multicolumn{2}{c}{559 (74.8\%)}
+1823,tab:cost-resources,104,B_consistent,,tab:cost|Outcomes: Whole pool|Partial overlap,& \multicolumn{2}{c}{104 (13.9\%)}
+1823,tab:cost-resources,13.9,B_consistent,text L2146|Open P=50 relative F1 gain (%)|,tab:cost|Outcomes: Whole pool|Partial overlap (%),& \multicolumn{2}{c}{104 (13.9\%)}
+1824,tab:cost-resources,84,B_consistent,,tab:cost|Outcomes: Whole pool|Zero overlap,& \multicolumn{2}{c@{}}{84 (11.2\%)} \\
+1824,tab:cost-resources,11.2,B_consistent,,tab:cost|Outcomes: Whole pool|Zero overlap (%),& \multicolumn{2}{c@{}}{84 (11.2\%)} \\
+1867,tab:cost-datasets,0.7444,B_consistent,tab:perdataset|HotpotQA|F1 LER mean; tab:cost-datasets|HotpotQA|F1 LER mean,tab:perdataset|HotpotQA|F1 LER mean; tab:cost-datasets|HotpotQA|F1 LER mean,& $\mathbf{0.7444}{\pm}0.01$
+1867,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.7444}{\pm}0.01$
+1868,tab:cost-datasets,0.7440,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool mean,tab:cost-datasets|HotpotQA|F1 Whole pool mean,& $0.7440{\pm}0.02$
+1868,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $0.7440{\pm}0.02$
+1869,tab:cost-datasets,0.6013,B_consistent,tab:perdataset|HotpotQA|EM LER mean; tab:conditional-expansion|Title only|Cohort 2 F1,tab:perdataset|HotpotQA|EM LER mean; tab:cost-datasets|HotpotQA|EM LER mean,& $\mathbf{0.6013}{\pm}0.02$
+1869,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $\mathbf{0.6013}{\pm}0.02$
+1870,tab:cost-datasets,0.6000,B_consistent,tab:cost-datasets|HotpotQA|EM Whole pool mean,tab:cost-datasets|HotpotQA|EM Whole pool mean,& $0.6000{\pm}0.02$
+1870,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $0.6000{\pm}0.02$
+1871,tab:cost-datasets,100.6,B_consistent,tab:cost-datasets|HotpotQA|F1 gain retained (%),tab:cost-datasets|HotpotQA|F1 gain retained (%),& 100.6
+1872,tab:cost-datasets,"1,409",not_a_scoring_item,,,"& \textbf{1{,}409} & 2{,}264"
+1872,tab:cost-datasets,"2,264",not_a_scoring_item,,,"& \textbf{1{,}409} & 2{,}264"
+1873,tab:cost-datasets,37.7,not_a_scoring_item,,,& 37.7 \\
+1876,tab:cost-datasets,0.7342,B_consistent,,tab:perdataset|2WikiMultihopQA|F1 LER mean; tab:cost-datasets|2WikiMultihopQA|F1 LER mean,& $0.7342{\pm}0.04$
+1876,tab:cost-datasets,0.04,B_consistent,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,& $0.7342{\pm}0.04$
+1877,tab:cost-datasets,0.7453,B_consistent,,tab:cost-datasets|2WikiMultihopQA|F1 Whole pool mean,& $\mathbf{0.7453}{\pm}0.04$
+1877,tab:cost-datasets,0.04,B_consistent,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,& $\mathbf{0.7453}{\pm}0.04$
+1878,tab:cost-datasets,0.6667,B_consistent,,tab:perdataset|2WikiMultihopQA|EM LER mean; tab:cost-datasets|2WikiMultihopQA|EM LER mean,& $0.6667{\pm}0.04$
+1878,tab:cost-datasets,0.04,B_consistent,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,& $0.6667{\pm}0.04$
+1879,tab:cost-datasets,0.6780,B_consistent,,tab:cost-datasets|2WikiMultihopQA|EM Whole pool mean,& $\mathbf{0.6780}{\pm}0.04$
+1879,tab:cost-datasets,0.04,B_consistent,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,tab:cost-datasets|2WikiMultihopQA|F1 LER sample SD; tab:cost-datasets|2WikiMultihopQA|F1 Whole pool sample SD,& $\mathbf{0.6780}{\pm}0.04$
+1880,tab:cost-datasets,95.3,B_consistent,,tab:cost-datasets|2WikiMultihopQA|F1 gain retained (%),& 95.3
+1881,tab:cost-datasets,"1,320",not_a_scoring_item,,,"& \textbf{1{,}320} & 1{,}701"
+1881,tab:cost-datasets,"1,701",not_a_scoring_item,,,"& \textbf{1{,}320} & 1{,}701"
+1882,tab:cost-datasets,22.4,not_a_scoring_item,,,& 22.4 \\
+1884,tab:cost-datasets,20,not_a_scoring_item,,,& 6 / 20
+1885,tab:cost-datasets,0.4285,B_consistent,tab:perdataset|MuSiQue|F1 LER mean; tab:cost-datasets|MuSiQue|F1 LER mean,tab:perdataset|MuSiQue|F1 LER mean; tab:cost-datasets|MuSiQue|F1 LER mean,& $0.4285{\pm}0.02$
+1885,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $0.4285{\pm}0.02$
+1886,tab:cost-datasets,0.4603,B_consistent,tab:cost-datasets|MuSiQue|F1 Whole pool mean,tab:cost-datasets|MuSiQue|F1 Whole pool mean,& $\mathbf{0.4603}{\pm}0.02$
+1886,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $\mathbf{0.4603}{\pm}0.02$
+1887,tab:cost-datasets,0.3473,B_consistent,tab:perdataset|MuSiQue|EM LER mean; tab:cost-datasets|MuSiQue|EM LER mean,tab:perdataset|MuSiQue|EM LER mean; tab:cost-datasets|MuSiQue|EM LER mean,& $0.3473{\pm}0.02$
+1887,tab:cost-datasets,0.02,B_consistent,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,tab:cost-datasets|HotpotQA|F1 Whole pool sample SD; tab:cost-datasets|HotpotQA|EM LER sample SD,& $0.3473{\pm}0.02$
+1888,tab:cost-datasets,0.3760,B_consistent,tab:cost-datasets|MuSiQue|EM Whole pool mean,tab:cost-datasets|MuSiQue|EM Whole pool mean,& $\mathbf{0.3760}{\pm}0.01$
+1888,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.3760}{\pm}0.01$
+1889,tab:cost-datasets,73.8,B_consistent,tab:cost-datasets|MuSiQue|F1 gain retained (%),tab:cost-datasets|MuSiQue|F1 gain retained (%),& 73.8
+1890,tab:cost-datasets,"1,859",not_a_scoring_item,,,"& \textbf{1{,}859} & 4{,}669"
+1890,tab:cost-datasets,"4,669",not_a_scoring_item,,,"& \textbf{1{,}859} & 4{,}669"
+1891,tab:cost-datasets,60.2,not_a_scoring_item,,,& 60.2 \\
+1895,tab:cost-datasets,0.6357,B_consistent,,tab:main|Mean ± SD|F1 LER mean; tab:cost|Overall|F1 LER mean,& $0.6357{\pm}0.01$
+1895,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $0.6357{\pm}0.01$
+1896,tab:cost-datasets,0.6499,B_consistent,,tab:cost|Overall|F1 Whole pool mean,& $\mathbf{0.6499}{\pm}0.01$
+1896,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.6499}{\pm}0.01$
+1897,tab:cost-datasets,0.5384,B_consistent,,tab:main|Mean ± SD|EM LER mean; tab:cost|Overall|EM LER mean,& $0.5384{\pm}0.01$
+1897,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $0.5384{\pm}0.01$
+1898,tab:cost-datasets,0.5513,B_consistent,,tab:cost|Overall|EM Whole pool mean,& $\mathbf{0.5513}{\pm}0.01$
+1898,tab:cost-datasets,0.01,B_consistent,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,tab:cost|Overall|F1 LER sample SD; tab:cost|Overall|F1 Whole pool sample SD,& $\mathbf{0.5513}{\pm}0.01$
+1899,tab:cost-datasets,89.8,B_consistent,,tab:cost|Overall|F1 gain retained (%); text L1684|F1 gain retained vs whole pool (%)|,& 89.8
+1900,tab:cost-datasets,"1,596",not_a_scoring_item,,,"& \textbf{1{,}596} & 3{,}229"
+1900,tab:cost-datasets,"3,229",not_a_scoring_item,,,"& \textbf{1{,}596} & 3{,}229"
+1901,tab:cost-datasets,50.6,not_a_scoring_item,,,& 50.6 \\
+1912,,66.4,not_a_scoring_item,,,"Compared with Search-o1, it uses 66.4\% fewer calls"
+1913,,68.4,not_a_scoring_item,,,"and 68.4\% fewer tokens, with an $F_1$ point estimate"
+1914,,1.72,B_consistent,,text L2070|LER F1 lower than Search-o1 (%)|,"approximately 1.72\% lower. Compared with IRCoT,"
+1915,,53.0,not_a_scoring_item,,,"it uses 53.0\% fewer calls and 46.1\% fewer tokens,"
+1915,,46.1,not_a_scoring_item,,,"it uses 53.0\% fewer calls and 46.1\% fewer tokens,"
+1916,,0.65,B_consistent,text L2070|LER F1 lower than Search-o1 (%)|,text L2073|LER EM lower than IRCoT (%)|,with an EM point estimate approximately 0.65\% lower.
+1918,,48.8,not_a_scoring_item,,,is 48.8\% lower than IRCoT but 4.45\% higher than Search-o1.
+1918,,4.45,not_a_scoring_item,,,is 48.8\% lower than IRCoT but 4.45\% higher than Search-o1.
+1930,,300,not_a_scoring_item,,,\caption{Adapted baselines on 300 questions.
+1933,,95,not_a_scoring_item,,,paired 95\% bootstrap $F_1$ CIs.
+1948,tab:baselines,0.5990,B_consistent,,tab:baselines|IRCoT|F1,& 0.5990 & \textbf{0.5100}
+1948,tab:baselines,0.5100,B_consistent,,tab:baselines|IRCoT|EM,& 0.5990 & \textbf{0.5100}
+1949,tab:baselines,"4,590",not_a_scoring_item,,,"& 4{,}590 & \underline{3.80} & 17.17 \\"
+1949,tab:baselines,3.80,not_a_scoring_item,,,"& 4{,}590 & \underline{3.80} & 17.17 \\"
+1949,tab:baselines,17.17,not_a_scoring_item,,,"& 4{,}590 & \underline{3.80} & 17.17 \\"
+1951,tab:baselines,0.5781,B_consistent,,tab:baselines|Adaptive-RAG-style|F1,& 0.5781 & 0.4867
+1951,tab:baselines,0.4867,B_consistent,,tab:conditional-expansion|Append two|Cohort 2 EM; tab:baselines|Adaptive-RAG-style|EM,& 0.5781 & 0.4867
+1952,tab:baselines,"3,970",not_a_scoring_item,,,"& \underline{3{,}970} & 3.87 & 16.34 \\"
+1952,tab:baselines,3.87,not_a_scoring_item,,,"& \underline{3{,}970} & 3.87 & 16.34 \\"
+1952,tab:baselines,16.34,not_a_scoring_item,,,"& \underline{3{,}970} & 3.87 & 16.34 \\"
+1954,tab:baselines,0.6211,B_consistent,,tab:baselines|Search-o1|F1,& \textbf{0.6211} & 0.4867
+1954,tab:baselines,0.4867,B_consistent,,tab:conditional-expansion|Append two|Cohort 2 EM; tab:baselines|Adaptive-RAG-style|EM,& \textbf{0.6211} & 0.4867
+1955,tab:baselines,"7,829",not_a_scoring_item,,,"& 7{,}829 & 5.31 & \textbf{8.42} \\"
+1955,tab:baselines,5.31,not_a_scoring_item,,,"& 7{,}829 & 5.31 & \textbf{8.42} \\"
+1955,tab:baselines,8.42,not_a_scoring_item,,,"& 7{,}829 & 5.31 & \textbf{8.42} \\"
+1957,tab:baselines,0.5492,B_consistent,,tab:baselines|THOR|F1,& 0.5492 & 0.4567
+1957,tab:baselines,0.4567,B_consistent,,tab:baselines|THOR|EM,& 0.5492 & 0.4567
+1958,tab:baselines,"39,957",not_a_scoring_item,,,"& 39{,}957 & 31.02 & 153.68 \\"
+1958,tab:baselines,31.02,not_a_scoring_item,,,"& 39{,}957 & 31.02 & 153.68 \\"
+1958,tab:baselines,153.68,not_a_scoring_item,,,"& 39{,}957 & 31.02 & 153.68 \\"
+1961,tab:baselines,0.6104,B_consistent,,tab:baselines|LER|F1,& \underline{0.6104} & \underline{0.5067}
+1961,tab:baselines,0.5067,B_consistent,,tab:baselines|LER|EM,& \underline{0.6104} & \underline{0.5067}
+1962,tab:baselines,"2,474",not_a_scoring_item,,,"& \textbf{2{,}474} & \textbf{1.78}"
+1962,tab:baselines,1.78,not_a_scoring_item,,,"& \textbf{2{,}474} & \textbf{1.78}"
+1963,tab:baselines,8.80,not_a_scoring_item,,,& \underline{8.80} \\
+1966,tab:baselines,95,not_a_scoring_item,,,\textit{\LER{} minus adaptation: $F_1$ difference [95\% CI]}} \\
+1969,tab:baselines,+0.0114,B_consistent,tab:perdataset|2WikiMultihopQA|F1 RAG baseline sample SD; tab:conditional-expansion|LER|EM sample SD,tab:baselines|LER minus IRCoT|F1 difference,"$+0.0114\ [-0.0179,\,+0.0409]$} \\"
+1969,tab:baselines,-0.0179,B_consistent,,tab:baselines|LER minus IRCoT|95% CI low,"$+0.0114\ [-0.0179,\,+0.0409]$} \\"
+1969,tab:baselines,+0.0409,B_consistent,,tab:baselines|LER minus IRCoT|95% CI high,"$+0.0114\ [-0.0179,\,+0.0409]$} \\"
+1972,tab:baselines,+0.0323,B_consistent,tab:baselines|LER minus Adaptive-RAG-style|F1 difference,tab:baselines|LER minus Adaptive-RAG-style|F1 difference,"$+0.0323\ [+0.0031,\,+0.0627]$} \\"
+1972,tab:baselines,+0.0031,B_consistent,tab:baselines|LER minus Adaptive-RAG-style|95% CI low,tab:budget-ablation|LER (k=2) minus k=4|95% CI high; tab:baselines|LER minus Adaptive-RAG-style|95% CI low,"$+0.0323\ [+0.0031,\,+0.0627]$} \\"
+1972,tab:baselines,+0.0627,B_consistent,tab:baselines|LER minus Adaptive-RAG-style|95% CI high,tab:baselines|LER minus Adaptive-RAG-style|95% CI high,"$+0.0323\ [+0.0031,\,+0.0627]$} \\"
+1975,tab:baselines,-0.0107,B_consistent,text L1269|LER minus Title only: 95% CI low|,tab:baselines|LER minus Search-o1|F1 difference; text L1269|LER minus Title only: 95% CI low|,"$-0.0107\ [-0.0573,\,+0.0359]$} \\"
+1975,tab:baselines,-0.0573,B_consistent,,tab:baselines|LER minus Search-o1|95% CI low,"$-0.0107\ [-0.0573,\,+0.0359]$} \\"
+1975,tab:baselines,+0.0359,B_consistent,,tab:baselines|LER minus Search-o1|95% CI high,"$-0.0107\ [-0.0573,\,+0.0359]$} \\"
+1978,tab:baselines,+0.0612,B_consistent,,tab:baselines|LER minus THOR|F1 difference,"$+0.0612\ [+0.0130,\,+0.1110]$} \\"
+1978,tab:baselines,+0.0130,B_consistent,,tab:baselines|LER minus THOR|95% CI low,"$+0.0612\ [+0.0130,\,+0.1110]$} \\"
+1978,tab:baselines,+0.1110,B_consistent,,tab:baselines|LER minus THOR|95% CI high,"$+0.0612\ [+0.0130,\,+0.1110]$} \\"
+1989,,19.0,B_consistent,,text L2145|Qwen relative F1 gain (%)|,"With Qwen, relative gains are 19.0\% and 20.5\%,"
+1989,,20.5,B_consistent,,text L2145|Qwen relative EM gain (%)|,"With Qwen, relative gains are 19.0\% and 20.5\%,"
+1990,,95,not_a_scoring_item,,,respectively. Paired 95\% intervals support $F_1$ gains
+1997,,"1,500",not_a_scoring_item,,,"1{,}500 questions). Scores are end-to-end dataset macros."
+2015,tab:generalization,0.5139,B_consistent,,tab:main|Cohort 3|F1 RAG baseline; tab:generalization|Gemma 4 E4B (cohort 3)|F1 RAG,& 0.5139 & \textbf{0.6487}
+2015,tab:generalization,0.6487,B_consistent,,tab:main|Cohort 3|F1 LER; tab:cost|Cohort 3 (493)|F1 LER,& 0.5139 & \textbf{0.6487}
+2016,tab:generalization,0.4307,B_consistent,,tab:main|Cohort 3|EM RAG baseline; tab:generalization|Gemma 4 E4B (cohort 3)|EM RAG,& 0.4307 & \textbf{0.5507} \\
+2016,tab:generalization,0.5507,B_consistent,,tab:main|Cohort 3|EM LER; tab:cost|Cohort 3 (493)|EM LER,& 0.4307 & \textbf{0.5507} \\
+2017,tab:generalization,30,not_a_scoring_item,,,Qwen3-30B-A3B
+2018,tab:generalization,0.5843,B_consistent,,tab:generalization|Qwen3-30B-A3B (cohort 3)|F1 RAG,& 0.5843 & \textbf{0.6955}
+2018,tab:generalization,0.6955,B_consistent,,tab:generalization|Qwen3-30B-A3B (cohort 3)|F1 LER,& 0.5843 & \textbf{0.6955}
+2019,tab:generalization,0.4967,B_consistent,,tab:generalization|Qwen3-30B-A3B (cohort 3)|EM RAG,& 0.4967 & \textbf{0.5987} \\
+2019,tab:generalization,0.5987,B_consistent,,tab:generalization|Qwen3-30B-A3B (cohort 3)|EM LER,& 0.4967 & \textbf{0.5987} \\
+2028,,9.1,B_consistent,,text L2146|Open P=20 relative F1 gain (%)|,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and"
+2028,,8.6,B_consistent,,text L2146|Open P=20 relative EM gain (%)|,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and"
+2028,,20,not_a_scoring_item,,,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and"
+2028,,14.1,B_consistent,,text L2146|Open P=50 relative F1 gain (%)|,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and"
+2029,,13.3,B_consistent,,text L2146|Open P=50 relative EM gain (%)|,"13.3\% at $P=50$, respectively. Paired 95\% intervals"
+2029,,50,not_a_scoring_item,,,"13.3\% at $P=50$, respectively. Paired 95\% intervals"
+2029,,95,not_a_scoring_item,,,"13.3\% at $P=50$, respectively. Paired 95\% intervals"
+2034,,11.1,not_a_scoring_item,,,for 11.1\% and 16.4\% of initial abstentions at $P=20$
+2034,,16.4,not_a_scoring_item,,,for 11.1\% and 16.4\% of initial abstentions at $P=20$
+2034,,20,not_a_scoring_item,,,for 11.1\% and 16.4\% of initial abstentions at $P=20$
+2035,,50,not_a_scoring_item,,,"and $P=50$, compared with 40.6\% in closed pools."
+2035,,40.6,not_a_scoring_item,,,"and $P=50$, compared with 40.6\% in closed pools."
+2041,,"3,341",not_a_scoring_item,,,"corpora of 3{,}341--6{,}897 passages (Supplement S7)."
+2041,,"-6,897",not_a_scoring_item,,,"corpora of 3{,}341--6{,}897 passages (Supplement S7)."
+2046,,"1,500",not_a_scoring_item,,,"1{,}500 questions). Scores are end-to-end macros;"
+2060,tab:retrieval-diagnostics,20,not_a_scoring_item,,,& \shortstack{Open\\$P=20$}
+2061,tab:retrieval-diagnostics,50,not_a_scoring_item,,,& \shortstack{Open\\$P=50$} \\
+2065,tab:retrieval-diagnostics,0.5173,B_consistent,tab:main|Cohort 2|EM LER; tab:cost|Cohort 2 (496)|EM LER,tab:main|Cohort 1|F1 RAG baseline; tab:generalization|Closed pool (cohort 1)|F1 RAG,& 0.5173 & 0.3807 & 0.3818 \\
+2065,tab:retrieval-diagnostics,0.3807,B_consistent,,"tab:ablation|Cohort 3 (493)|Trigger EM LER; tab:generalization|Open, P=20 (cohort 1)|F1 RAG",& 0.5173 & 0.3807 & 0.3818 \\
+2065,tab:retrieval-diagnostics,0.3818,B_consistent,,"tab:generalization|Open, P=50 (cohort 1)|F1 RAG",& 0.5173 & 0.3807 & 0.3818 \\
+2067,tab:retrieval-diagnostics,0.6297,B_consistent,,tab:main|Cohort 1|F1 LER; tab:cost|Cohort 1 (473)|F1 LER,& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\
+2067,tab:retrieval-diagnostics,0.4154,B_consistent,,"tab:generalization|Open, P=20 (cohort 1)|F1 LER",& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\
+2067,tab:retrieval-diagnostics,0.4356,B_consistent,,"tab:generalization|Open, P=50 (cohort 1)|F1 LER",& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\
+2071,tab:retrieval-diagnostics,0.4293,B_consistent,,tab:main|Cohort 1|EM RAG baseline; tab:generalization|Closed pool (cohort 1)|EM RAG,& 0.4293 & 0.3167 & 0.3167 \\
+2071,tab:retrieval-diagnostics,0.3167,B_consistent,,"tab:generalization|Open, P=20 (cohort 1)|EM RAG; tab:generalization|Open, P=50 (cohort 1)|EM RAG",& 0.4293 & 0.3167 & 0.3167 \\
+2071,tab:retrieval-diagnostics,0.3167,B_consistent,,"tab:generalization|Open, P=20 (cohort 1)|EM RAG; tab:generalization|Open, P=50 (cohort 1)|EM RAG",& 0.4293 & 0.3167 & 0.3167 \\
+2073,tab:retrieval-diagnostics,0.5313,B_consistent,tab:cost|Cohort 2 (496)|EM Whole pool,tab:main|Cohort 1|EM LER; tab:cost|Cohort 1 (473)|EM LER,& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\
+2073,tab:retrieval-diagnostics,0.3440,B_consistent,,"tab:generalization|Open, P=20 (cohort 1)|EM LER",& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\
+2073,tab:retrieval-diagnostics,0.3587,B_consistent,,"tab:generalization|Open, P=50 (cohort 1)|EM LER",& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\
+2077,tab:retrieval-diagnostics,473,not_a_scoring_item,,,& 473 & 711 & 707 \\
+2077,tab:retrieval-diagnostics,711,not_a_scoring_item,,,& 473 & 711 & 707 \\
+2077,tab:retrieval-diagnostics,707,not_a_scoring_item,,,& 473 & 711 & 707 \\
+2079,tab:retrieval-diagnostics,0.0,not_a_scoring_item,,,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\
+2079,tab:retrieval-diagnostics,568,not_a_scoring_item,,,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\
+2079,tab:retrieval-diagnostics,79.9,not_a_scoring_item,,,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\
+2079,tab:retrieval-diagnostics,478,not_a_scoring_item,,,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\
+2079,tab:retrieval-diagnostics,67.6,not_a_scoring_item,,,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\
+2081,tab:retrieval-diagnostics,192,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2081,tab:retrieval-diagnostics,40.6,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2081,tab:retrieval-diagnostics,79,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2081,tab:retrieval-diagnostics,11.1,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2081,tab:retrieval-diagnostics,116,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2081,tab:retrieval-diagnostics,16.4,not_a_scoring_item,,,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\
+2083,tab:retrieval-diagnostics,7.8,B_consistent,"tab:retrieval-diagnostics|Zero-overlap (%)|Closed; text L2202|Zero F1 among new answers, closed (%)|","tab:retrieval-diagnostics|Zero-overlap (%)|Closed; text L2202|Zero F1 among new answers, closed (%)|",& 15 (7.8) & 21 (26.6) & 25 (21.6) \\
+2083,tab:retrieval-diagnostics,21,not_a_scoring_item,,,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\
+2083,tab:retrieval-diagnostics,26.6,B_consistent,tab:retrieval-diagnostics|Zero-overlap (%)|P=20; text L1143|Relative EM gain (%)|,"tab:retrieval-diagnostics|Zero-overlap (%)|P=20; text L2201|Zero F1 among new answers, P=20 (%)|",& 15 (7.8) & 21 (26.6) & 25 (21.6) \\
+2083,tab:retrieval-diagnostics,25,not_a_scoring_item,,,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\
+2083,tab:retrieval-diagnostics,21.6,B_consistent,"tab:retrieval-diagnostics|Zero-overlap (%)|P=50; text L2201|Zero F1 among new answers, P=50 (%)|","tab:retrieval-diagnostics|Zero-overlap (%)|P=50; text L2201|Zero F1 among new answers, P=50 (%)|",& 15 (7.8) & 21 (26.6) & 25 (21.6) \\
+2136,,"3,341",not_a_scoring_item,,,"cohort-derived corpora of 3{,}341--6{,}897 passages"
+2136,,"-6,897",not_a_scoring_item,,,"cohort-derived corpora of 3{,}341--6{,}897 passages"
+2174,,0.1243,B_consistent,,tab:main|Mean ± SD|F1 gain mean; text L1140|Mean F1 gain over RAG baseline|,repair policy improves mean macro $F_1$ by 0.1243
+2175,,24.3,B_consistent,,text L59|Relative F1 gain over RAG baseline (%)|; text L123|Relative F1 gain over RAG baseline (%)|,(24.3\% relative) over the RAG baseline.
+2178,,0.0455,B_consistent,,"text L1261|LER minus Append two: aggregate F1 difference|; text L59|LER minus Append two, F1 (abstract)|",expansion by 0.0455 (7.75\% relative).
+2178,,7.75,B_consistent,,"text L1261|LER minus Append two: relative F1 gain (%)|; text L59|LER minus Append two, relative F1 (%) (abstract)|",expansion by 0.0455 (7.75\% relative).
+2184,,0.0699,not_a_scoring_item,,,"0.0699 and 0.0261 in aggregate macro $F_1$, respectively."
+2184,,0.0261,not_a_scoring_item,,,"0.0699 and 0.0261 in aggregate macro $F_1$, respectively."
+2186,,90,not_a_scoring_item,,,\LER{} also retains about 90\% of whole-pool rereading's
+2187,,50,not_a_scoring_item,,,$F_1$ gain over the baseline with about 50\% fewer

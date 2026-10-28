@@ -1,0 +1,93 @@
+diff --git a/.gitignore b/.gitignore
+index b385ab1..0894fdd 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -28,3 +28,18 @@ data/benchmarks/official/*_train*.jsonl
+ .idea/
+ .vscode/
+ *.swp
++
++# Never commit: drafts, handover bundles, id archives, compiled manuscripts, credentials (closure 2026-10-27)
++Draft/
++GPT_Feedback/*.zip
++GPT_Feedback/CLAUDE_DCR_TKDE_REVISION_HANDOFF_for_codeupdate.md
++data/data_ids.zip
++manuscript/*.zip
++manuscript/*.pdf
++results/**/compile/
++*.pdf
++.env
++*.pem
++*.key
++*_token*
++*credentials*
+diff --git a/README.md b/README.md
+index 17ec7e0..84f3dbf 100644
+--- a/README.md
++++ b/README.md
+@@ -4,8 +4,8 @@
+ 
+ > **LER** is the paper name of the method this codebase calls the *anchored recovery cascade*; the two
+ > names refer to the same thing (naming map in [CONTINUITY.md](CONTINUITY.md) §8). **Resuming work in a
+-> fresh session? Read [CONTINUITY.md](CONTINUITY.md) first** — it explains how to verify every published
+-> number offline from this repository alone and how to recreate the environment.
++> fresh session? Read [CONTINUITY.md](CONTINUITY.md) first** — it explains how to recreate the environment and
++> how to verify the published numbers offline; §4 below states exactly what a clean checkout can and cannot reproduce.
+ 
+ A strong retrieve-rerank-read pipeline answers most multi-hop questions, but on roughly a third of
+ HotpotQA / 2WikiMultihopQA / MuSiQue questions it returns the sentinel `NOT_FOUND`. We show that most of
+@@ -135,7 +135,43 @@ python anchored_cascade/self_test.py            # dependency-free unit tests
+ 
+ ### 4. Re-score the published results without running anything
+ 
+-Every prediction is committed, so all tables can be rebuilt offline:
++What this checkout contains differs between the two generations of results. Stated separately:
++
++**Tracked here**
++
++* RECOVER-era results (`results/live94_*`, `results/dev300_*`, `results/hist302_*`, `results/heldout/`,
++  `results/experiments/`, `results/exp_e*`): every prediction row, run manifest and scoring output
++  (151 `.jsonl` row files; all listed in `SHA256SUMS.txt`).
++* TKDE validation studies (`results/ler_tkde_validation_v1/`, the source of every number in the manuscript and
++  supplement): run manifests (with model digest, Python/OS, code and input hashes), frozen protocols, score
++  summaries, per-question *scored* rows (for example `review_closure_v1/four_policy/analysis/policy_scores.csv`,
++  18,000 rows, and `common_reader_v1_alias_scoring/outputs/aliases/analysis/policy_scores.csv`, 54,000 rows),
++  analysis CSVs, the 2WikiMultihopQA alias map, and the audit, Class-A/B and closure verification packages.
++* Benchmark questions: the held-out cohorts as question-id lists only (`data/heldout_cohorts/`); the 300-question
++  context/baseline cohort in `data/benchmarks/official/`.
++
++**Private lab archive only (not in this repository)**
++
++* The raw per-question records of every TKDE study: `backbone.jsonl`, `repair.jsonl`, `rows.jsonl`,
++  `requests.jsonl` (rendered prompts, responses, passage text, request timings), the open-retrieval corpora and the
++  held-out cohort question files. Their SHA-256 digests are recorded in the study manifests and in
++  `results/ler_tkde_validation_v1/closure_oct27/outputs/REPRODUCTION_MANIFEST.json`.
++* The model files (`gemma4` digest `c6eb396dbd59…`, `qwen3:30b`, the cross-encoder weights).
++* No public release of these records exists yet. Whether one can be made depends on the benchmark licences
++  (`data/README.md`) and is not decided by this repository.
++
++**What a clean checkout can reproduce**
++
++* The RECOVER-era tables, by re-scoring the committed rows (command below).
++* The paired bootstrap intervals of the four-policy study, the common-reader study (primary and exploratory
++  two-stage) and the Class-A/B contrasts, from the tracked scored rows, with no model and no network:
++  `python results/ler_tkde_validation_v1/closure_oct27/work/verify_two_stage_tracked.py --repo .`
++* Integrity of every tracked file against `SHA256SUMS.txt`.
++
++It cannot re-score raw answers, recompute the resource and timing tables, rebuild the held-out cohorts without
++the benchmark dev sets, or re-run inference for the TKDE studies.
++
++RECOVER-era re-scoring:
+ 
+ ```bash
+ python anchored_cascade/score_cascade.py --root . \
+@@ -173,7 +209,8 @@ cessa_phase1/         the frozen backbone package (retrieval, reader, metrics) t
+ data/                 the 300-question live cohort + question-id lists for the seed cohorts
+ diagnostics/          the failure analysis scripts and their outputs
+ docs/                 design, protocol, results, per-dataset tables, literature survey
+-results/              every prediction row, run manifest and scoring output behind the tables
++results/              RECOVER-era rows, manifests and scores; TKDE studies in results/ler_tkde_validation_v1/
++                      (manifests, scored rows, summaries, verification packages; raw records are private, see §4)
+ results/heldout/      the held-out campaign: cohorts, exposure registries, per-seed runs, ablations
+ results/experiments/  follow-up studies E1–E12: rows, manifests, cost and resource profiles
+ results/baselines/    cached predictions of all baselines, so comparisons need no re-run

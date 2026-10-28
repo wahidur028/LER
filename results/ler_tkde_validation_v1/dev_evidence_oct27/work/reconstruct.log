@@ -324,7 +324,7 @@ PASS  dev300_seed44_stage2only: rows == triggers of dev300_seed44; incumbents eq
 "title_none": 7
 },
 {
-"cohort": "UNIQUE questions (first execution in order seed42, live300, seed43, seed44)",
+"cohort": "UNIQUE questions (fixed record-selection priority seed42 > live300 > seed43 > seed44)",
 "dataset": "hotpotqa",
 "questions": 945,
 "initial_abstentions": 111,
@@ -339,7 +339,7 @@ PASS  dev300_seed44_stage2only: rows == triggers of dev300_seed44; incumbents eq
 "title_none": 0
 },
 {
-"cohort": "UNIQUE questions (first execution in order seed42, live300, seed43, seed44)",
+"cohort": "UNIQUE questions (fixed record-selection priority seed42 > live300 > seed43 > seed44)",
 "dataset": "2wiki",
 "questions": 972,
 "initial_abstentions": 367,
@@ -354,7 +354,7 @@ PASS  dev300_seed44_stage2only: rows == triggers of dev300_seed44; incumbents eq
 "title_none": 1
 },
 {
-"cohort": "UNIQUE questions (first execution in order seed42, live300, seed43, seed44)",
+"cohort": "UNIQUE questions (fixed record-selection priority seed42 > live300 > seed43 > seed44)",
 "dataset": "musique",
 "questions": 858,
 "initial_abstentions": 418,
@@ -369,7 +369,7 @@ PASS  dev300_seed44_stage2only: rows == triggers of dev300_seed44; incumbents eq
 "title_none": 6
 },
 {
-"cohort": "UNIQUE questions (first execution in order seed42, live300, seed43, seed44)",
+"cohort": "UNIQUE questions (fixed record-selection priority seed42 > live300 > seed43 > seed44)",
 "dataset": "all",
 "questions": 2775,
 "initial_abstentions": 896,

@@ -1,0 +1,181 @@
+{
+ "class_counts": {
+  "A": 406,
+  "B": 1056
+ },
+ "class_by_cohort_dataset": {
+  "101|hotpotqa": {
+   "A": 38,
+   "B": 23
+  },
+  "101|2wiki": {
+   "B": 122,
+   "A": 46
+  },
+  "101|musique": {
+   "B": 189,
+   "A": 55
+  },
+  "102|hotpotqa": {
+   "B": 27,
+   "A": 40
+  },
+  "102|2wiki": {
+   "A": 54,
+   "B": 149
+  },
+  "102|musique": {
+   "B": 175,
+   "A": 51
+  },
+  "103|hotpotqa": {
+   "A": 35,
+   "B": 26
+  },
+  "103|2wiki": {
+   "B": 140,
+   "A": 45
+  },
+  "103|musique": {
+   "B": 205,
+   "A": 42
+  }
+ },
+ "class_by_cohort": {
+  "101": {
+   "A": 139,
+   "B": 334
+  },
+  "102": {
+   "B": 351,
+   "A": 145
+  },
+  "103": {
+   "A": 122,
+   "B": 371
+  }
+ },
+ "class_by_dataset": {
+  "hotpotqa": {
+   "A": 113,
+   "B": 76
+  },
+  "2wiki": {
+   "B": 411,
+   "A": 145
+  },
+  "musique": {
+   "B": 569,
+   "A": 148
+  }
+ },
+ "check_406_1056": true,
+ "class_agrees_with_campaign_csv": "1462/1462",
+ "triggers": 1462,
+ "recovery_checks": {
+  "same_triggers": true,
+  "e0_identical": true,
+  "additions_in_pool": true
+ },
+ "fourpol_checks": {
+  "same_triggers": true,
+  "e0_identical": true,
+  "additions_in_pool": true
+ },
+ "recovery_L3_cov_vs_campaign_csv": {
+  "L3_agree": 2924,
+  "cov_agree": 2924
+ },
+ "recovery_reconciliation": {
+  "A_new_answers_143": 143,
+  "A_exact_86": 86,
+  "B_new_answers_515": 515,
+  "B_exact_415": 415,
+  "cohort2_A_LER_cell_expected_53/27": "145/53/27",
+  "remaining_abstentions_A_263": 263,
+  "remaining_abstentions_B_541": 541
+ },
+ "recovery_LER_remaining_abstentions_804": {
+  "total": 804,
+  "L3_visible_400": 400,
+  "not_visible_404": 404,
+  "by_class": {
+   "B": 541,
+   "A": 263
+  },
+  "by_class_x_visible": {
+   "B|visible": 148,
+   "B|not": 393,
+   "A|visible": 252,
+   "A|not": 11
+  }
+ },
+ "fourpol_class_A_strata_sizes": {
+  "101|hotpotqa": 38,
+  "101|2wiki": 46,
+  "101|musique": 55,
+  "102|hotpotqa": 40,
+  "102|2wiki": 54,
+  "102|musique": 51,
+  "103|hotpotqa": 35,
+  "103|2wiki": 45,
+  "103|musique": 42
+ },
+ "fourpol_class_A_empty_strata": [],
+ "fourpol_class_B_strata_sizes": {
+  "101|hotpotqa": 23,
+  "101|2wiki": 122,
+  "101|musique": 189,
+  "102|hotpotqa": 27,
+  "102|2wiki": 149,
+  "102|musique": 175,
+  "103|hotpotqa": 26,
+  "103|2wiki": 140,
+  "103|musique": 205
+ },
+ "fourpol_class_B_empty_strata": [],
+ "overall_levels": {
+  "RAG baseline": {
+   "f1": 0.511428954731752,
+   "em": 0.42711111111111116
+  },
+  "recovery LER": {
+   "f1": 0.6357054202415507,
+   "em": 0.5384444444444445
+  },
+  "recovery Whole pool": {
+   "f1": 0.6498736795589719,
+   "em": 0.5513333333333333
+  },
+  "fourpol LER": {
+   "f1": 0.6331785405387749,
+   "em": 0.5357777777777778
+  },
+  "fourpol Append two": {
+   "f1": 0.5876304407051678,
+   "em": 0.4935555555555556
+  },
+  "fourpol Append four": {
+   "f1": 0.6240676504090441,
+   "em": 0.5286666666666666
+  },
+  "fourpol Title only": {
+   "f1": 0.6174435056129695,
+   "em": 0.5213333333333333
+  }
+ },
+ "recovery_LER_classB_complete_but_not_fully_rendered": 8,
+ "recovery_Whole pool_classB_complete_but_not_fully_rendered": 11,
+ "fourpol_LER_classB_complete_but_not_fully_rendered": 8,
+ "fourpol_Append two_classB_complete_but_not_fully_rendered": 6,
+ "fourpol_Append four_classB_complete_but_not_fully_rendered": 10,
+ "fourpol_Title only_classB_complete_but_not_fully_rendered": 6,
+ "run_metadata": {
+  "PYTHONHASHSEED": "0",
+  "python": "3.10.19",
+  "numpy": "2.2.5",
+  "utc": "2026-10-26T11:16:37Z",
+  "script_sha256": "0b98aac1b9a38147b78758f74a49cab536a1b254db6a6ac954c908a8d8391218",
+  "out_dir": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/classAB_v2_oct26"
+ }
+}

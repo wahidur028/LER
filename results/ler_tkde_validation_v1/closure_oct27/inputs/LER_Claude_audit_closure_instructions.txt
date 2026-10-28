@@ -1,0 +1,53 @@
+Task: close the remaining Oct-27 LER audit items and prepare the private repository for reproducibility.
+
+Use the latest author-edited main manuscript, references.bib, and LER_supplementary_oct-27_updated.tex supplied with this handover. Hash them before starting. Do not substitute the Oct-26 draft. The GPT collaborator left the main manuscript unchanged; MANUAL_CORRECTIONS.txt lists the author's remaining edits.
+
+Scope: CPU-only verification from saved records. No new inference. Keep DCR stopped. Do not alter frozen experiments, archived predictions, original analyses, or original manifests. Do not edit the manuscripts in this task. Work on a clearly identified private integration copy. Do not commit, push, merge branches, publish data, or change repository visibility in this task. Prepare reviewable changes and a status report. Preserve unrelated working-tree changes.
+
+1. Resolve the remaining archived-data checks.
+
+(a) Recompute the supplementary 2WikiMultihopQA interaction subgroup currently reported as -0.1033 [-0.1789, -0.0289]. Use the original factorial population, response records, contrast definition, primary alias-inclusive scoring, and original bootstrap settings. Report the formula, stratum weights, question-key order, seed, confidence level, input hashes, and output location. Keep this exploratory. If the source rows are unavailable, say exactly which inputs are missing; do not reconstruct records from rounded summaries.
+
+(b) Reproduce the separate k-sweep (tab:ksweep; 2,305 requests). Verify every printed accuracy, call, token, timing, and abstention value against that execution's own rows. Keep it distinct from the main campaign and fresh four-policy study.
+
+(c) Reconcile the earlier ranking executions and U/S reader totals: tab:ranking-three-cohort and related tables, tab:aggregate, tab:v2-costs and tab:v2-cost-totals. An earlier tab_ablation_B/verification.json reports 69 original-scoring cells and 30 alias-scoring cells verified; use it as a source locator, not as a substitute for the remaining resource checks. Explain precisely which audit coverage gaps it already resolves. Recompute missing tables from the correct original executions. Export a minimal per-row verification package, subject to data licensing, with stable relative paths and hashes.
+
+2. Confirm the supplemented bootstrap specification.
+
+GPT independently reproduced both exploratory two-stage intervals from all 54,000 saved scored rows, using the frozen script block and an independent weighted implementation. The 97.5% intervals remain [0.0597, 0.0800] and [0.0166, 0.0354]. S18.2 now specifies execution draws within cohort, shared draws across policies/questions, subsequent question resampling within nine strata, equal stratum weighting, deterministic order, and index quantiles. Check the paragraph against the frozen implementation. Do not replace the primary 20,000-replicate analysis with this exploratory 5,000-replicate analysis. This was scored-row reproduction, not a fresh raw-answer rescore.
+
+3. Finish citation checks without inflating novelty.
+
+The supplied citation ledger maps all 73 cited keys to primary sources or indexed primary-source previews. It is an identity/description check, not a complete audit of every field or every citation-dependent claim. Check the remaining exact bibliographic fields and the claims attached to each citation, especially those supported only by previews. Cite the exact paper versions. Confirm the minimal STEC wording correction and the Bouchard title/version alignment in MANUAL_CORRECTIONS.txt. Keep method novelty bounded to the tested combination and setting; do not infer priority from an unsuccessful search or claim a theorem the method does not prove. Report discrepancies with exact source passages/locations and minimal replacements.
+
+4. Prepare repository corrections in the private working copy.
+
+(a) README: replace the assertion that every prediction is committed and all tables rebuild offline. State separately what is tracked, what exists only in the private archive, and what a clean checkout can reproduce. Do not claim planned releases already exist.
+
+(b) Reproduction inputs: create a study-to-input-to-script-to-output manifest for the current main and supplement. Identify required predictions and request records, scoring version, protocol, hashes, dependencies, model digest, and expected outputs. Include historical studies only under their original labels. Keep restricted data and raw archives out of the public-release allowlist until rights are checked.
+
+(c) Environment: capture the actual analysis environment with versions, including applicable torch/transformers dependencies, and the recorded Ollama/model digests. Separate historical execution versions from the current reproduction environment. Do not fabricate missing pins or replace recorded models with a newly pulled model. Build an offline analysis command that does not contact Ollama or start inference.
+
+(d) Paths: make active offline reproduction entry points accept a project/data root or use repository-relative paths. Test from a clean temporary copy in a different directory. Do not mass-rewrite historical logs or frozen hashed scripts to eliminate incidental absolute paths.
+
+(e) Working tree/release: report branch, commit, remotes (privately), dirty files and untracked manuscript/bibliography status. Prepare an explicit release allowlist and ignore rules. Keep Draft/, handover ZIPs, data_ids.zip, credentials and unrelated material out of the release. Inspect the two unmerged branches and report conflicts or missing work; do not merge or delete them. No personal repository URL should enter either manuscript.
+
+5. Final cross-document check after the author's manual edits.
+
+Check every audit item using stable labels plus current line numbers. Confirm the three corrected supplementary tables (visibility outcomes, open-retrieval dataset rows, cohort-2 Class-A cell 53/27), the ClassAB v2 results, and separation of original recovery from fresh four-policy responses. Keep 24.3% as the complete-policy gain across all questions, not a Class-B-only or pure-selection gain. Retain uncertainty for Class A and the adjusted Class-B Append-four contrast. Do not infer a class interaction from one significant and one nonsignificant contrast.
+
+Recheck the hidden-thinking disclosure and timing denominators. The common-reader LER timer includes selection/cross-encoder work; the adapted-baseline recorded-time comparison omits additional LER reranking. Do not equate them. Preserve all unfavorable results.
+
+Compile the current main and supplement with their actual bibliography. Inspect changed pages. Refresh the claim/issue ledger and numeric inventory from the current sources; do not reuse the old 847/6,213 inventory counts as if they described the edited version. Distinguish numbers independently recomputed in this task from those verified in earlier reports and merely checked for unchanged provenance.
+
+6. Human responsibility and acknowledgment.
+
+Do not claim human review occurred unless the author supplies confirmation. This task does not request a human answer-annotation study. The author still must review and accept the analysis and the tool attribution before submission. The acknowledgment discussion is deferred; record any factual issue separately (the current main names an absent “Impact Statement”).
+
+Deliver:
+- CLOSURE_REPORT.md: each original issue, status (resolved / partially resolved / missing evidence / author action), exact evidence and minimal manuscript corrections where needed.
+- updated CLAIM_LEDGER.csv and a reproducible numeric inventory with its extraction rules.
+- CPU verification scripts, minimal permitted inputs, outputs, validation report and hashes.
+- repository diff and clean-copy offline reproduction log, with public-release exclusions.
+
+No general promise that “everything is verified.” Name the remaining limitations explicitly. No manuscript edits, inference, git commits/pushes/merges, or DCR restart.

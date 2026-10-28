@@ -1,0 +1,853 @@
+line,label,section,subsection,subsubsection,historical,in_table,printed,value,dec,row,cell,text,oct26_line,line_unchanged_since_oct26,classification,provenance_tag
+76,,,,,False,False,"4,500",4500.0,0,L76,0,"We evaluate 4{,}500 questions from HotpotQA,",76,True,not_a_scoring_item,unverified
+77,,,,,False,False,2,2.0,0,L77,0,2WikiMultihopQA and MuSiQue using benchmark-provided,77,True,,unverified
+80,,,,,False,False,24.3,24.3,1,L80,0,token $F_1$ by 24.3\% over the RAG baseline.,80,True,B_consistent,export_consistent
+83,,,,,False,False,7.75,7.75,2,L83,0,by 7.75\%.,83,True,B_consistent,export_consistent
+85,,,,,False,False,90,90.0,0,L85,0,90\% of the $F_1$ gain over the baseline with about,85,True,not_a_scoring_item,unverified
+86,,,,,False,False,50,50.0,0,L86,0,50\% fewer repair-stage prompt tokens.,86,True,not_a_scoring_item,unverified
+129,,Introduction,,,False,False,4,4.0,0,L129,0,"abstains. In the closed-pool evaluation, the initial Top-4",,False,,new_2026-10-27
+130,,Introduction,,,False,False,"1,462",1462.0,0,L130,0,"RAG baseline abstains on 1{,}462 of 4{,}500 questions.",,False,not_a_scoring_item,new_2026-10-27
+130,,Introduction,,,False,False,"4,500",4500.0,0,L130,0,"RAG baseline abstains on 1{,}462 of 4{,}500 questions.",,False,not_a_scoring_item,new_2026-10-27
+132,,Introduction,,,False,False,406,406.0,0,L132,0,"In 406 abstentions (27.8\%), the selected passages contain",,False,not_a_scoring_item,new_2026-10-27
+132,,Introduction,,,False,False,27.8,27.8,1,L132,0,"In 406 abstentions (27.8\%), the selected passages contain",,False,not_a_scoring_item,new_2026-10-27
+134,,Introduction,,,False,False,"1,056",1056.0,0,L134,0,"(Class A). In 1{,}056 abstentions (72.2\%), selection omits",,False,not_a_scoring_item,new_2026-10-27
+134,,Introduction,,,False,False,72.2,72.2,1,L134,0,"(Class A). In 1{,}056 abstentions (72.2\%), selection omits",,False,not_a_scoring_item,new_2026-10-27
+141,,Introduction,,,False,False,72.2,72.2,1,L141,0,The 72.2\% proportion describes these benchmark pools.,,False,not_a_scoring_item,new_2026-10-27
+173,,Introduction,,,False,False,"4,500",4500.0,0,L173,0,"We evaluate \LER{} on 4{,}500 questions drawn equally",155,True,not_a_scoring_item,unverified
+176,,Introduction,,,False,False,0.5114,0.5114,4,L176,0,"protocol, increases mean macro $F_1$ from 0.5114 to",158,True,B_consistent,export_consistent
+177,,Introduction,,,False,False,0.6357,0.6357,4,L177,0,0.6357 (24.3\% relative) over the RAG baseline.,159,True,B_consistent,export_consistent
+177,,Introduction,,,False,False,24.3,24.3,1,L177,0,0.6357 (24.3\% relative) over the RAG baseline.,159,True,B_consistent,export_consistent
+180,,Introduction,,,False,False,0.0455,0.0455,4,L180,0,expansion by 0.0455 (7.75\% relative).,162,True,B_consistent,export_consistent
+180,,Introduction,,,False,False,7.75,7.75,2,L180,0,expansion by 0.0455 (7.75\% relative).,162,True,B_consistent,export_consistent
+184,,Introduction,,,False,False,61.2,61.2,1,L184,0,includes all annotated supporting passages in 61.2\%,164,True,not_a_scoring_item,unverified
+185,,Introduction,,,False,False,32.5,32.5,1,L185,0,"of Class B cases, compared with 32.5\% for",165,True,not_a_scoring_item,unverified
+189,,Introduction,,,False,False,6,6.0,0,L189,0,\LER{} improves macro $F_1$ over uniform Top-6 and Top-8,169,True,,unverified
+189,,Introduction,,,False,False,8,8.0,0,L189,0,\LER{} improves macro $F_1$ over uniform Top-6 and Top-8,169,True,,unverified
+190,,Introduction,,,False,False,12.24,12.24,2,L190,0,"reading by 12.24\% and 4.24\%, respectively.",170,True,not_a_scoring_item,verified_2026-10-26
+190,,Introduction,,,False,False,4.24,4.24,2,L190,0,"reading by 12.24\% and 4.24\%, respectively.",170,True,not_a_scoring_item,verified_2026-10-26
+191,,Introduction,,,False,False,3.65,3.65,2,L191,0,"These gains require an additional 3.65\,s and 3.59\,s",171,True,not_a_scoring_item,unverified
+191,,Introduction,,,False,False,3.59,3.59,2,L191,0,"These gains require an additional 3.65\,s and 3.59\,s",171,True,not_a_scoring_item,unverified
+196,,Introduction,,,False,False,90,90.0,0,L196,0,\LER{} retains about 90\% of the $F_1$ gain over the,176,True,not_a_scoring_item,unverified
+197,,Introduction,,,False,False,50,50.0,0,L197,0,baseline with about 50\% fewer repair-stage prompt,177,True,not_a_scoring_item,unverified
+208,,Introduction,,,False,False,"1,056",1056.0,0,L208,0,"omits at least one supporting passage in 1{,}056 of 1{,}462",188,True,not_a_scoring_item,unverified
+208,,Introduction,,,False,False,"1,462",1462.0,0,L208,0,"omits at least one supporting passage in 1{,}056 of 1{,}462",188,True,not_a_scoring_item,unverified
+209,,Introduction,,,False,False,72.2,72.2,1,L209,0,"abstentions (72.2\%), identifying cases where discarded evidence",189,True,not_a_scoring_item,unverified
+388,,Problem Formulation,Evidence-location taxonomy,,False,False,0,0.0,0,L388,0,location; the completeness fractions below assume $|T|>0$:,367,True,,unverified
+415,,Problem Formulation,Evidence-location taxonomy,,False,False,0,0.0,0,L415,0,"$\psi \;=\; \bigl(|A| + |B|\bigr)/|T| \in [0,1]$,",394,True,,unverified
+415,,Problem Formulation,Evidence-location taxonomy,,False,False,1,1.0,0,L415,0,"$\psi \;=\; \bigl(|A| + |B|\bigr)/|T| \in [0,1]$,",394,True,,unverified
+431,,Problem Formulation,Motivation for evidence conditioning,,False,False,1,1.0,0,L431,0,utility $u(\E)=\mathbf 1[\Gold\subseteq\E]$ satisfies,410,True,,unverified
+434,,Problem Formulation,Motivation for evidence conditioning,,False,False,0,0.0,0,L434,0,"u(\{d_1,d_2\}) - u(\{d_1\}) \;>\; u(\{d_2\}) - u(\emptyset) \;=\; 0 ,",413,True,,unverified
+616,,Methodology,Abstention trigger,,False,False,2,2.0,0,L616,0,"Algorithm~\ref{alg:ler}, line~2, returns non-abstaining outputs before repair.",595,True,,unverified
+647,,Methodology,Evidence-guided passage reranking,,False,False,2,2.0,0,L647,0,follow hyperlinks \cite{yang2018hotpotqa}; 2WikiMultihopQA uses,626,True,,unverified
+655,,Methodology,Evidence-guided passage reranking,,False,False,1,1.0,0,L655,0,\lambda(c)=\mathbf{1}\!\left[\nu(\mathrm{title}(c)),634,True,,unverified
+712,,Methodology,Properties and cost,,False,False,0,0.0,0,L712,0,"For nonnegative scores satisfying $M_q(\abst)=0$,",691,True,,unverified
+716,,Methodology,Properties and cost,,False,False,1,1.0,0,L716,0,=\frac{1}{N}\sum_{q\in T}M_q(\Pi_{\LER}(q))\geq0.,695,True,,unverified
+716,,Methodology,Properties and cost,,False,False,0,0.0,0,L716,0,=\frac{1}{N}\sum_{q\in T}M_q(\Pi_{\LER}(q))\geq0.,695,True,,unverified
+750,,Methodology,Properties and cost,,False,True,1,1.0,0,None#0,0,\begin{algorithmic}[1],729,True,,unverified
+784,,Experimental Setup,Datasets and settings,,False,False,20260923,20260923.0,0,L784,0,questions using seed 20260923 and form three disjoint cohorts.,763,True,not_a_scoring_item,unverified
+785,,Experimental Setup,Datasets and settings,,False,False,500,500.0,0,L785,0,"Each contains 500 questions per dataset, yielding 4{,}500",764,True,not_a_scoring_item,unverified
+785,,Experimental Setup,Datasets and settings,,False,False,"4,500",4500.0,0,L785,0,"Each contains 500 questions per dataset, yielding 4{,}500",764,True,not_a_scoring_item,unverified
+787,,Experimental Setup,Datasets and settings,,False,False,1,1.0,0,L787,0,"For open retrieval, we construct corpora from cohort-1",766,True,,unverified
+793,,Experimental Setup,Datasets and settings,,False,False,20,20.0,0,L793,0,"scores to retain the top $P\in\{20,50\}$ candidates",772,True,not_a_scoring_item,unverified
+793,,Experimental Setup,Datasets and settings,,False,False,50,50.0,0,L793,0,"scores to retain the top $P\in\{20,50\}$ candidates",772,True,not_a_scoring_item,unverified
+800,,Experimental Setup,Datasets and settings,,False,True,"1,500",1500.0,0,None#0,0,"sample SD over 1{,}500 questions per dataset.",779,True,not_a_scoring_item,unverified
+828,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,"1,500",1500.0,0,tab:setup-data#2,1,"& 1{,}500",807,True,not_a_scoring_item,unverified
+829,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,20.26,20.26,2,tab:setup-data#2,2,& $20.26 \pm 7.01$,808,True,not_a_scoring_item,unverified
+829,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,7.01,7.01,2,tab:setup-data#2,2,& $20.26 \pm 7.01$,808,True,not_a_scoring_item,unverified
+830,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,"1,388.9",1388.9,1,tab:setup-data#2,3,"& $1{,}388.9 \pm 371.1$",809,True,not_a_scoring_item,unverified
+830,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,371.1,371.1,1,tab:setup-data#2,3,"& $1{,}388.9 \pm 371.1$",809,True,not_a_scoring_item,unverified
+831,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,10,10.0,0,tab:setup-data#2,4,& 10,810,True,,unverified
+832,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,2.00,2.0,2,tab:setup-data#2,5,& $2.00 \pm 0.00$,811,True,not_a_scoring_item,unverified
+832,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,0.00,0.0,2,tab:setup-data#2,5,& $2.00 \pm 0.00$,811,True,not_a_scoring_item,unverified
+834,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,2,2.0,0,tab:setup-data#2,6,2WikiMultihopQA \cite{ho2020twowikimultihopqa},813,True,,unverified
+835,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,"1,500",1500.0,0,tab:setup-data#2,7,"& 1{,}500",814,True,not_a_scoring_item,unverified
+836,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,16.78,16.78,2,tab:setup-data#2,8,& $16.78 \pm 4.33$,815,True,not_a_scoring_item,unverified
+836,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,4.33,4.33,2,tab:setup-data#2,8,& $16.78 \pm 4.33$,815,True,not_a_scoring_item,unverified
+837,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,968.8,968.8,1,tab:setup-data#2,9,& $968.8 \pm 420.2$,816,True,not_a_scoring_item,unverified
+837,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,420.2,420.2,1,tab:setup-data#2,9,& $968.8 \pm 420.2$,816,True,not_a_scoring_item,unverified
+838,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,10,10.0,0,tab:setup-data#2,10,& 10,817,True,,unverified
+839,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,2.44,2.44,2,tab:setup-data#2,11,& $2.44 \pm 0.83$,818,True,not_a_scoring_item,unverified
+839,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,0.83,0.83,2,tab:setup-data#2,11,& $2.44 \pm 0.83$,818,True,not_a_scoring_item,unverified
+843,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,"1,500",1500.0,0,tab:setup-data#2,13,"& 1{,}500",822,True,not_a_scoring_item,unverified
+844,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,21.80,21.8,2,tab:setup-data#2,14,& $21.80 \pm 7.42$,823,True,not_a_scoring_item,unverified
+844,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,7.42,7.42,2,tab:setup-data#2,14,& $21.80 \pm 7.42$,823,True,not_a_scoring_item,unverified
+845,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,"2,452.0",2452.0,1,tab:setup-data#2,15,"& $2{,}452.0 \pm 556.3$",824,True,not_a_scoring_item,unverified
+845,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,556.3,556.3,1,tab:setup-data#2,15,"& $2{,}452.0 \pm 556.3$",824,True,not_a_scoring_item,unverified
+846,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,20,20.0,0,tab:setup-data#2,16,& 20,825,True,not_a_scoring_item,unverified
+847,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,2.70,2.7,2,tab:setup-data#2,17,& $2.70 \pm 0.75$,826,True,not_a_scoring_item,unverified
+847,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,0.75,0.75,2,tab:setup-data#2,17,& $2.70 \pm 0.75$,826,True,not_a_scoring_item,unverified
+848,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,2,2.0,0,tab:setup-data#2,18,& Connected 2--4-hop composition \\,827,True,,unverified
+848,tab:setup-data,Experimental Setup,Datasets and settings,,False,True,-4,-4.0,0,tab:setup-data#2,18,& Connected 2--4-hop composition \\,827,True,,unverified
+888,tab:setup-config,Experimental Setup,Models and implementation,,False,True,4,4.0,0,tab:setup-config#4,1,"& Gemma~4~E4B; 8.0\,B total parameters",867,True,,unverified
+888,tab:setup-config,Experimental Setup,Models and implementation,,False,True,8.0,8.0,1,tab:setup-config#4,1,"& Gemma~4~E4B; 8.0\,B total parameters",867,True,not_a_scoring_item,unverified
+891,tab:setup-config,Experimental Setup,Models and implementation,,False,True,30,30.0,0,tab:setup-config#5,1,"& Qwen3-30B-A3B; approximately 3.3\,B active parameters per token",870,True,not_a_scoring_item,unverified
+891,tab:setup-config,Experimental Setup,Models and implementation,,False,True,3.3,3.3,1,tab:setup-config#5,1,"& Qwen3-30B-A3B; approximately 3.3\,B active parameters per token",870,True,not_a_scoring_item,unverified
+897,tab:setup-config,Experimental Setup,Models and implementation,,False,True,0,0.0,0,tab:setup-config#7,1,& Temperature 0; top-$p$ 1; top-$k$ 1; seed 42 \\,876,True,,unverified
+897,tab:setup-config,Experimental Setup,Models and implementation,,False,True,1,1.0,0,tab:setup-config#7,1,& Temperature 0; top-$p$ 1; top-$k$ 1; seed 42 \\,876,True,,unverified
+897,tab:setup-config,Experimental Setup,Models and implementation,,False,True,1,1.0,0,tab:setup-config#7,1,& Temperature 0; top-$p$ 1; top-$k$ 1; seed 42 \\,876,True,,unverified
+897,tab:setup-config,Experimental Setup,Models and implementation,,False,True,42,42.0,0,tab:setup-config#7,1,& Temperature 0; top-$p$ 1; top-$k$ 1; seed 42 \\,876,True,not_a_scoring_item,unverified
+899,tab:setup-config,Experimental Setup,Models and implementation,,False,True,"32,768",32768.0,0,tab:setup-config#8,1,"& 32{,}768-token context; serial reader calls \\",878,True,not_a_scoring_item,unverified
+901,tab:setup-config,Experimental Setup,Models and implementation,,False,True,0.34,0.34,2,tab:setup-config#9,1,& Ollama~0.34.2 \cite{ollama2026software} \\,880,True,not_a_scoring_item,unverified
+905,tab:setup-config,Experimental Setup,Models and implementation,,False,True,4,4.0,0,tab:setup-config#11,1,& Initial selection $m=4$; additions $k=2$ \\,884,True,,unverified
+905,tab:setup-config,Experimental Setup,Models and implementation,,False,True,2,2.0,0,tab:setup-config#11,1,& Initial selection $m=4$; additions $k=2$ \\,884,True,,unverified
+907,tab:setup-config,Experimental Setup,Models and implementation,,False,True,220,220.0,0,tab:setup-config#12,1,& First 220 characters of each selected passage's stored text;,886,True,not_a_scoring_item,unverified
+908,tab:setup-config,Experimental Setup,Models and implementation,,False,True,512,512.0,0,tab:setup-config#12,1,512 tokens per query--candidate pair in total \\,887,True,not_a_scoring_item,unverified
+910,tab:setup-config,Experimental Setup,Models and implementation,,False,True,"1,800",1800.0,0,tab:setup-config#13,1,"& Up to 1{,}800 characters per passage \\",889,True,not_a_scoring_item,unverified
+924,,Experimental Setup,Metrics and statistical protocol,,False,False,2,2.0,0,L924,0,2WikiMultihopQA~\cite{ho2020twowikimultihopqa} uses its,903,True,,unverified
+937,,Experimental Setup,Metrics and statistical protocol,,False,False,"20,000",20000.0,0,L937,0,"20{,}000-replicate paired question bootstraps and report",916,True,not_a_scoring_item,unverified
+938,,Experimental Setup,Metrics and statistical protocol,,False,False,95,95.0,0,L938,0,95\% confidence intervals. Matched selection additionally,917,True,not_a_scoring_item,unverified
+939,,Experimental Setup,Metrics and statistical protocol,,False,False,98.33,98.33,2,L939,0,reports Bonferroni-adjusted 98.33\% intervals for the three,918,True,not_a_scoring_item,unverified
+940,,Experimental Setup,Metrics and statistical protocol,,False,False,99.44,99.44,2,L940,0,aggregate $F_1$ contrasts and 99.44\% intervals for the,919,True,not_a_scoring_item,unverified
+945,,Experimental Setup,Metrics and statistical protocol,,False,False,"20,000",20000.0,0,L945,0,"cohort--dataset strata, using 20{,}000 replicates.",924,True,not_a_scoring_item,unverified
+947,,Experimental Setup,Metrics and statistical protocol,,False,False,6,6.0,0,L947,0,"uniform Top-6 and Top-8, use Bonferroni-adjusted",926,True,,unverified
+947,,Experimental Setup,Metrics and statistical protocol,,False,False,8,8.0,0,L947,0,"uniform Top-6 and Top-8, use Bonferroni-adjusted",926,True,,unverified
+948,,Experimental Setup,Metrics and statistical protocol,,False,False,97.5,97.5,1,L948,0,97.5\% intervals.,927,True,not_a_scoring_item,unverified
+1001,,Experimental Setup,Baselines,,False,False,3,3.0,0,L1001,0,rereading use separate interleaved executions across 3 cohorts.,980,True,,unverified
+1002,,Experimental Setup,Baselines,,False,False,4,4.0,0,L1002,0,We evaluate adapted implementations of 4 published systems,981,True,,unverified
+1003,,Experimental Setup,Baselines,,False,False,300,300.0,0,L1003,0,"on 300 common questions with shared pools, cross-encoder",982,True,not_a_scoring_item,unverified
+1008,,Experimental Setup,Baselines,,False,False,4,4.0,0,L1008,0,"with uniform Top-4, Top-6 and Top-8 reading on 4{,}500",987,True,,unverified
+1008,,Experimental Setup,Baselines,,False,False,6,6.0,0,L1008,0,"with uniform Top-4, Top-6 and Top-8 reading on 4{,}500",987,True,,unverified
+1008,,Experimental Setup,Baselines,,False,False,8,8.0,0,L1008,0,"with uniform Top-4, Top-6 and Top-8 reading on 4{,}500",987,True,,unverified
+1008,,Experimental Setup,Baselines,,False,False,"4,500",4500.0,0,L1008,0,"with uniform Top-4, Top-6 and Top-8 reading on 4{,}500",987,True,not_a_scoring_item,unverified
+1012,,Experimental Setup,Baselines,,False,False,4,4.0,0,L1012,0,retry limits. \LER{} reuses each execution's Top-4 result,991,True,,unverified
+1033,tab:setup-baselines,Experimental Setup,Baselines,,False,True,4,4.0,0,tab:setup-baselines#2,1,question-only ranking; up to 4 passages;,1012,True,,unverified
+1037,tab:setup-baselines,Experimental Setup,Baselines,,False,True,2,2.0,0,tab:setup-baselines#4,0,Append 2,1016,True,,unverified
+1038,tab:setup-baselines,Experimental Setup,Baselines,,False,True,2,2.0,0,tab:setup-baselines#4,1,& Append up to 2 discarded passages in question-only,1017,True,,unverified
+1039,tab:setup-baselines,Experimental Setup,Baselines,,False,True,6,6.0,0,tab:setup-baselines#4,1,ranking order; re-read up to 6 passages. \\,1018,True,,unverified
+1040,tab:setup-baselines,Experimental Setup,Baselines,,False,True,4,4.0,0,tab:setup-baselines#5,0,Append 4,1019,True,,unverified
+1041,tab:setup-baselines,Experimental Setup,Baselines,,False,True,4,4.0,0,tab:setup-baselines#5,1,& Append up to 4 discarded passages in question-only,1020,True,,unverified
+1042,tab:setup-baselines,Experimental Setup,Baselines,,False,True,8,8.0,0,tab:setup-baselines#5,1,ranking order; re-read up to 8 passages. \\,1021,True,,unverified
+1044,tab:setup-baselines,Experimental Setup,Baselines,,False,True,2,2.0,0,tab:setup-baselines#6,1,& Append up to 2 discarded passages using title mentions,1023,True,,unverified
+1046,tab:setup-baselines,Experimental Setup,Baselines,,False,True,6,6.0,0,tab:setup-baselines#6,1,re-read up to 6 passages. \\,1025,True,,unverified
+1064,tab:setup-baselines,Experimental Setup,Baselines,,False,True,30,30.0,0,tab:setup-baselines#12,1,after 30 calls; final integration still runs. \\,1043,True,not_a_scoring_item,unverified
+1078,,Results,Answer recovery across cohorts,,False,False,0.1243,0.1243,4,L1078,0,"of 0.1243 over the RAG baseline, from 0.5114 to 0.6357",1057,True,B_consistent,export_consistent
+1078,,Results,Answer recovery across cohorts,,False,False,0.5114,0.5114,4,L1078,0,"of 0.1243 over the RAG baseline, from 0.5114 to 0.6357",1057,True,B_consistent,export_consistent
+1078,,Results,Answer recovery across cohorts,,False,False,0.6357,0.6357,4,L1078,0,"of 0.1243 over the RAG baseline, from 0.5114 to 0.6357",1057,True,B_consistent,export_consistent
+1079,,Results,Answer recovery across cohorts,,False,False,24.3,24.3,1,L1079,0,"(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,",1058,True,B_consistent,export_consistent
+1079,,Results,Answer recovery across cohorts,,False,False,0.4271,0.4271,4,L1079,0,"(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,",1058,True,B_consistent,export_consistent
+1079,,Results,Answer recovery across cohorts,,False,False,0.5384,0.5384,4,L1079,0,"(24.3\% relative). Mean EM rises from 0.4271 to 0.5384,",1058,True,B_consistent,export_consistent
+1080,,Results,Answer recovery across cohorts,,False,False,0.1113,0.1113,4,L1080,0,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals,1059,True,B_consistent,export_consistent
+1080,,Results,Answer recovery across cohorts,,False,False,26.1,26.1,1,L1080,0,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals,1059,True,B_consistent,export_consistent
+1080,,Results,Answer recovery across cohorts,,False,False,95,95.0,0,L1080,0,a gain of 0.1113 (26.1\% relative). Paired 95\% intervals,1059,True,not_a_scoring_item,unverified
+1084,,Results,Answer recovery across cohorts,,False,False,658,658.0,0,L1084,0,passage selection. Repair admits 658 new answers,1063,True,not_a_scoring_item,unverified
+1085,,Results,Answer recovery across cohorts,,False,False,45.0,45.0,1,L1085,0,"(45.0\% of initial abstentions), including 501 benchmark-exact",1064,True,not_a_scoring_item,unverified
+1085,,Results,Answer recovery across cohorts,,False,False,501,501.0,0,L1085,0,"(45.0\% of initial abstentions), including 501 benchmark-exact",1064,True,B_consistent,export_consistent
+1086,,Results,Answer recovery across cohorts,,False,False,"3,038",3038.0,0,L1086,0,"answers. It preserves all 3{,}038 existing answers and",1065,True,not_a_scoring_item,unverified
+1088,,Results,Answer recovery across cohorts,,False,False,143,143.0,0,L1088,0,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056",1067,True,not_a_scoring_item,unverified
+1088,,Results,Answer recovery across cohorts,,False,False,406,406.0,0,L1088,0,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056",1067,True,not_a_scoring_item,unverified
+1088,,Results,Answer recovery across cohorts,,False,False,515,515.0,0,L1088,0,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056",1067,True,not_a_scoring_item,unverified
+1088,,Results,Answer recovery across cohorts,,False,False,"1,056",1056.0,0,L1088,0,"\LER{} admits 143 of 406 Class-A abstentions and 515 of 1{,}056",1067,True,not_a_scoring_item,unverified
+1089,,Results,Answer recovery across cohorts,,False,False,86,86.0,0,L1089,0,"Class-B abstentions, including 86 and 415 benchmark-exact",1068,True,B_consistent,export_consistent
+1089,,Results,Answer recovery across cohorts,,False,False,415,415.0,0,L1089,0,"Class-B abstentions, including 86 and 415 benchmark-exact",1068,True,B_consistent,export_consistent
+1097,,Results,Answer recovery across cohorts,,False,False,2,2.0,0,L1097,0,2WikiMultihopQA ($\approx 0.22$ in $F_1$ and $\approx 0.21$,1076,True,,unverified
+1097,,Results,Answer recovery across cohorts,,False,False,0.22,0.22,2,L1097,0,2WikiMultihopQA ($\approx 0.22$ in $F_1$ and $\approx 0.21$,1076,True,B_consistent,export_consistent
+1097,,Results,Answer recovery across cohorts,,False,False,0.21,0.21,2,L1097,0,2WikiMultihopQA ($\approx 0.22$ in $F_1$ and $\approx 0.21$,1076,True,B_consistent,export_consistent
+1106,,Results,Answer recovery across cohorts,,False,True,"1,500",1500.0,0,None#0,0,"\caption{End-to-end macro $F_1$ and EM on 1{,}500 questions per cohort.",1085,True,not_a_scoring_item,unverified
+1107,,Results,Answer recovery across cohorts,,False,True,95,95.0,0,None#0,0,"Gains are \LER{} minus the RAG baseline, with paired 95\% bootstrap",1086,True,not_a_scoring_item,unverified
+1120,tab:main,Results,Answer recovery across cohorts,,False,True,95,95.0,0,tab:main#1,3,& RAG baseline & \LER{} & Gain [95\% CI],1099,True,not_a_scoring_item,verified_2026-10-26
+1121,tab:main,Results,Answer recovery across cohorts,,False,True,95,95.0,0,tab:main#1,6,& RAG baseline & \LER{} & Gain [95\% CI] \\,1100,True,not_a_scoring_item,verified_2026-10-26
+1123,tab:main,Results,Answer recovery across cohorts,,False,True,1,1.0,0,tab:main#2,0,1,1102,True,,verified_2026-10-26
+1124,tab:main,Results,Answer recovery across cohorts,,False,True,0.5173,0.5173,4,tab:main#2,1,& 0.5173 & \textbf{0.6297},1103,True,B_consistent,verified_2026-10-26
+1124,tab:main,Results,Answer recovery across cohorts,,False,True,0.6297,0.6297,4,tab:main#2,2,& 0.5173 & \textbf{0.6297},1103,True,B_consistent,verified_2026-10-26
+1125,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1124,0.1124,4,tab:main#2,3,"& $+0.1124\ [+0.0973,\,+0.1281]$",1104,True,B_consistent,verified_2026-10-26
+1125,tab:main,Results,Answer recovery across cohorts,,False,True,+0.0973,0.0973,4,tab:main#2,3,"& $+0.1124\ [+0.0973,\,+0.1281]$",1104,True,B_consistent,verified_2026-10-26
+1125,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1281,0.1281,4,tab:main#2,3,"& $+0.1124\ [+0.0973,\,+0.1281]$",1104,True,B_consistent,verified_2026-10-26
+1126,tab:main,Results,Answer recovery across cohorts,,False,True,0.4293,0.4293,4,tab:main#2,4,& 0.4293 & \textbf{0.5313},1105,True,B_consistent,verified_2026-10-26
+1126,tab:main,Results,Answer recovery across cohorts,,False,True,0.5313,0.5313,4,tab:main#2,5,& 0.4293 & \textbf{0.5313},1105,True,B_consistent,verified_2026-10-26
+1127,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1020,0.102,4,tab:main#2,6,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\",1106,True,B_consistent,verified_2026-10-26
+1127,tab:main,Results,Answer recovery across cohorts,,False,True,+0.0873,0.0873,4,tab:main#2,6,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\",1106,True,B_consistent,verified_2026-10-26
+1127,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1173,0.1173,4,tab:main#2,6,"& $+0.1020\ [+0.0873,\,+0.1173]$ \\",1106,True,B_consistent,verified_2026-10-26
+1128,tab:main,Results,Answer recovery across cohorts,,False,True,2,2.0,0,tab:main#3,0,2,1107,True,,verified_2026-10-26
+1129,tab:main,Results,Answer recovery across cohorts,,False,True,0.5031,0.5031,4,tab:main#3,1,& 0.5031 & \textbf{0.6288},1108,True,B_consistent,verified_2026-10-26
+1129,tab:main,Results,Answer recovery across cohorts,,False,True,0.6288,0.6288,4,tab:main#3,2,& 0.5031 & \textbf{0.6288},1108,True,B_consistent,verified_2026-10-26
+1130,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1257,0.1257,4,tab:main#3,3,"& $+0.1257\ [+0.1102,\,+0.1417]$",1109,True,B_consistent,verified_2026-10-26
+1130,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1102,0.1102,4,tab:main#3,3,"& $+0.1257\ [+0.1102,\,+0.1417]$",1109,True,B_consistent,verified_2026-10-26
+1130,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1417,0.1417,4,tab:main#3,3,"& $+0.1257\ [+0.1102,\,+0.1417]$",1109,True,B_consistent,verified_2026-10-26
+1131,tab:main,Results,Answer recovery across cohorts,,False,True,0.4213,0.4213,4,tab:main#3,4,& 0.4213 & \textbf{0.5333},1110,True,B_consistent,verified_2026-10-26
+1131,tab:main,Results,Answer recovery across cohorts,,False,True,0.5333,0.5333,4,tab:main#3,5,& 0.4213 & \textbf{0.5333},1110,True,B_consistent,verified_2026-10-26
+1132,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1120,0.112,4,tab:main#3,6,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\",1111,True,B_consistent,verified_2026-10-26
+1132,tab:main,Results,Answer recovery across cohorts,,False,True,+0.0973,0.0973,4,tab:main#3,6,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\",1111,True,B_consistent,verified_2026-10-26
+1132,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1273,0.1273,4,tab:main#3,6,"& $+0.1120\ [+0.0973,\,+0.1273]$ \\",1111,True,B_consistent,verified_2026-10-26
+1133,tab:main,Results,Answer recovery across cohorts,,False,True,3,3.0,0,tab:main#4,0,3,1112,True,,verified_2026-10-26
+1134,tab:main,Results,Answer recovery across cohorts,,False,True,0.5139,0.5139,4,tab:main#4,1,& 0.5139 & \textbf{0.6487},1113,True,B_consistent,verified_2026-10-26
+1134,tab:main,Results,Answer recovery across cohorts,,False,True,0.6487,0.6487,4,tab:main#4,2,& 0.5139 & \textbf{0.6487},1113,True,B_consistent,verified_2026-10-26
+1135,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1348,0.1348,4,tab:main#4,3,"& $+0.1348\ [+0.1187,\,+0.1513]$",1114,True,B_consistent,verified_2026-10-26
+1135,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1187,0.1187,4,tab:main#4,3,"& $+0.1348\ [+0.1187,\,+0.1513]$",1114,True,B_consistent,verified_2026-10-26
+1135,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1513,0.1513,4,tab:main#4,3,"& $+0.1348\ [+0.1187,\,+0.1513]$",1114,True,B_consistent,verified_2026-10-26
+1136,tab:main,Results,Answer recovery across cohorts,,False,True,0.4307,0.4307,4,tab:main#4,4,& 0.4307 & \textbf{0.5507},1115,True,B_consistent,verified_2026-10-26
+1136,tab:main,Results,Answer recovery across cohorts,,False,True,0.5507,0.5507,4,tab:main#4,5,& 0.4307 & \textbf{0.5507},1115,True,B_consistent,verified_2026-10-26
+1137,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1200,0.12,4,tab:main#4,6,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\",1116,True,B_consistent,verified_2026-10-26
+1137,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1040,0.104,4,tab:main#4,6,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\",1116,True,B_consistent,verified_2026-10-26
+1137,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1360,0.136,4,tab:main#4,6,"& $+0.1200\ [+0.1040,\,+0.1360]$ \\",1116,True,B_consistent,verified_2026-10-26
+1140,tab:main,Results,Answer recovery across cohorts,,False,True,0.5114,0.5114,4,tab:main#5,1,& $0.5114 \pm 0.0074$,1119,True,B_consistent,verified_2026-10-26
+1140,tab:main,Results,Answer recovery across cohorts,,False,True,0.0074,0.0074,4,tab:main#5,1,& $0.5114 \pm 0.0074$,1119,True,B_consistent,verified_2026-10-26
+1141,tab:main,Results,Answer recovery across cohorts,,False,True,0.6357,0.6357,4,tab:main#5,2,& $\mathbf{0.6357} \pm 0.0112$,1120,True,B_consistent,verified_2026-10-26
+1141,tab:main,Results,Answer recovery across cohorts,,False,True,0.0112,0.0112,4,tab:main#5,2,& $\mathbf{0.6357} \pm 0.0112$,1120,True,B_consistent,verified_2026-10-26
+1142,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1243,0.1243,4,tab:main#5,3,& $+0.1243 \pm 0.0113$,1121,True,B_consistent,verified_2026-10-26
+1142,tab:main,Results,Answer recovery across cohorts,,False,True,0.0113,0.0113,4,tab:main#5,3,& $+0.1243 \pm 0.0113$,1121,True,B_consistent,verified_2026-10-26
+1143,tab:main,Results,Answer recovery across cohorts,,False,True,0.4271,0.4271,4,tab:main#5,4,& $0.4271 \pm 0.0050$,1122,True,B_consistent,verified_2026-10-26
+1143,tab:main,Results,Answer recovery across cohorts,,False,True,0.0050,0.005,4,tab:main#5,4,& $0.4271 \pm 0.0050$,1122,True,B_consistent,verified_2026-10-26
+1144,tab:main,Results,Answer recovery across cohorts,,False,True,0.5384,0.5384,4,tab:main#5,5,& $\mathbf{0.5384} \pm 0.0106$,1123,True,B_consistent,verified_2026-10-26
+1144,tab:main,Results,Answer recovery across cohorts,,False,True,0.0106,0.0106,4,tab:main#5,5,& $\mathbf{0.5384} \pm 0.0106$,1123,True,B_consistent,verified_2026-10-26
+1145,tab:main,Results,Answer recovery across cohorts,,False,True,+0.1113,0.1113,4,tab:main#5,6,& $+0.1113 \pm 0.0090$ \\,1124,True,B_consistent,verified_2026-10-26
+1145,tab:main,Results,Answer recovery across cohorts,,False,True,0.0090,0.009,4,tab:main#5,6,& $+0.1113 \pm 0.0090$ \\,1124,True,B_consistent,verified_2026-10-26
+1153,,Results,Answer recovery across cohorts,,False,True,500,500.0,0,None#0,0,three cohorts of 500 questions per dataset. Bold marks higher means;,1132,True,not_a_scoring_item,unverified
+1169,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.6858,0.6858,4,tab:perdataset#2,1,& $0.6858 \pm 0.0173$,1148,True,B_consistent,verified_2026-10-26
+1169,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0173,0.0173,4,tab:perdataset#2,1,& $0.6858 \pm 0.0173$,1148,True,B_consistent,verified_2026-10-26
+1170,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.7444,0.7444,4,tab:perdataset#2,2,& $\mathbf{0.7444} \pm 0.0125$,1149,True,B_consistent,verified_2026-10-26
+1170,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0125,0.0125,4,tab:perdataset#2,2,& $\mathbf{0.7444} \pm 0.0125$,1149,True,B_consistent,verified_2026-10-26
+1171,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.0585,0.0585,4,tab:perdataset#2,3,& $+0.0585 \pm 0.0050$,1150,True,B_consistent,verified_2026-10-26
+1171,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0050,0.005,4,tab:perdataset#2,3,& $+0.0585 \pm 0.0050$,1150,True,B_consistent,verified_2026-10-26
+1172,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.5580,0.558,4,tab:perdataset#2,4,& $0.5580 \pm 0.0211$,1151,True,B_consistent,verified_2026-10-26
+1172,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0211,0.0211,4,tab:perdataset#2,4,& $0.5580 \pm 0.0211$,1151,True,B_consistent,verified_2026-10-26
+1173,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.6013,0.6013,4,tab:perdataset#2,5,& $\mathbf{0.6013} \pm 0.0180$,1152,True,B_consistent,verified_2026-10-26
+1173,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0180,0.018,4,tab:perdataset#2,5,& $\mathbf{0.6013} \pm 0.0180$,1152,True,B_consistent,verified_2026-10-26
+1174,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.0433,0.0433,4,tab:perdataset#2,6,& $+0.0433 \pm 0.0042$ \\,1153,True,B_consistent,verified_2026-10-26
+1174,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0042,0.0042,4,tab:perdataset#2,6,& $+0.0433 \pm 0.0042$ \\,1153,True,B_consistent,verified_2026-10-26
+1175,tab:perdataset,Results,Answer recovery across cohorts,,False,True,2,2.0,0,tab:perdataset#3,0,2WikiMultihopQA,1154,True,,verified_2026-10-26
+1176,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.5094,0.5094,4,tab:perdataset#3,1,& $0.5094 \pm 0.0077$,1155,True,B_consistent,verified_2026-10-26
+1176,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0077,0.0077,4,tab:perdataset#3,1,& $0.5094 \pm 0.0077$,1155,True,B_consistent,verified_2026-10-26
+1177,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.7342,0.7342,4,tab:perdataset#3,2,& $\mathbf{0.7342} \pm 0.0394$,1156,True,B_consistent,verified_2026-10-26
+1177,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0394,0.0394,4,tab:perdataset#3,2,& $\mathbf{0.7342} \pm 0.0394$,1156,True,B_consistent,verified_2026-10-26
+1178,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.2248,0.2248,4,tab:perdataset#3,3,& $+0.2248 \pm 0.0390$,1157,True,B_consistent,verified_2026-10-26
+1178,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0390,0.039,4,tab:perdataset#3,3,& $+0.2248 \pm 0.0390$,1157,True,B_consistent,verified_2026-10-26
+1179,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.4533,0.4533,4,tab:perdataset#3,4,& $0.4533 \pm 0.0064$,1158,True,B_consistent,verified_2026-10-26
+1179,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0064,0.0064,4,tab:perdataset#3,4,& $0.4533 \pm 0.0064$,1158,True,B_consistent,verified_2026-10-26
+1180,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.6667,0.6667,4,tab:perdataset#3,5,& $\mathbf{0.6667} \pm 0.0383$,1159,True,B_consistent,verified_2026-10-26
+1180,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0383,0.0383,4,tab:perdataset#3,5,& $\mathbf{0.6667} \pm 0.0383$,1159,True,B_consistent,verified_2026-10-26
+1181,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.2133,0.2133,4,tab:perdataset#3,6,& $+0.2133 \pm 0.0325$ \\,1160,True,B_consistent,verified_2026-10-26
+1181,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0325,0.0325,4,tab:perdataset#3,6,& $+0.2133 \pm 0.0325$ \\,1160,True,B_consistent,verified_2026-10-26
+1183,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.3391,0.3391,4,tab:perdataset#4,1,& $0.3391 \pm 0.0142$,1162,True,B_consistent,verified_2026-10-26
+1183,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0142,0.0142,4,tab:perdataset#4,1,& $0.3391 \pm 0.0142$,1162,True,B_consistent,verified_2026-10-26
+1184,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.4285,0.4285,4,tab:perdataset#4,2,& $\mathbf{0.4285} \pm 0.0166$,1163,True,B_consistent,verified_2026-10-26
+1184,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0166,0.0166,4,tab:perdataset#4,2,& $\mathbf{0.4285} \pm 0.0166$,1163,True,B_consistent,verified_2026-10-26
+1185,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.0895,0.0895,4,tab:perdataset#4,3,& $+0.0895 \pm 0.0069$,1164,True,B_consistent,verified_2026-10-26
+1185,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0069,0.0069,4,tab:perdataset#4,3,& $+0.0895 \pm 0.0069$,1164,True,B_consistent,verified_2026-10-26
+1186,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.2700,0.27,4,tab:perdataset#4,4,& $0.2700 \pm 0.0120$,1165,True,B_consistent,verified_2026-10-26
+1186,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0120,0.012,4,tab:perdataset#4,4,& $0.2700 \pm 0.0120$,1165,True,B_consistent,verified_2026-10-26
+1187,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.3473,0.3473,4,tab:perdataset#4,5,& $\mathbf{0.3473} \pm 0.0197$,1166,True,B_consistent,verified_2026-10-26
+1187,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0197,0.0197,4,tab:perdataset#4,5,& $\mathbf{0.3473} \pm 0.0197$,1166,True,B_consistent,verified_2026-10-26
+1188,tab:perdataset,Results,Answer recovery across cohorts,,False,True,+0.0773,0.0773,4,tab:perdataset#4,6,& $+0.0773 \pm 0.0101$ \\,1167,True,B_consistent,verified_2026-10-26
+1188,tab:perdataset,Results,Answer recovery across cohorts,,False,True,0.0101,0.0101,4,tab:perdataset#4,6,& $+0.0773 \pm 0.0101$ \\,1167,True,B_consistent,verified_2026-10-26
+1196,,Results,Targeted selection under a matched budget,,False,False,"4,500",4500.0,0,L1196,0,"Across all 4{,}500 questions, \LER{} improves end-to-end",,False,not_a_scoring_item,recomputed_2026-10-27
+1197,,Results,Targeted selection under a matched budget,,False,False,0.0455,0.0455,4,L1197,0,macro $F_1$ over Append two by 0.0455,,False,B_consistent,recomputed_2026-10-27
+1198,,Results,Targeted selection under a matched budget,,False,False,95,95.0,0,L1198,0,"(95\% CI: [0.0382, 0.0529];",1177,True,not_a_scoring_item,recomputed_2026-10-27
+1198,,Results,Targeted selection under a matched budget,,False,False,0.0382,0.0382,4,L1198,0,"(95\% CI: [0.0382, 0.0529];",1177,True,B_consistent,recomputed_2026-10-27
+1198,,Results,Targeted selection under a matched budget,,False,False,0.0529,0.0529,4,L1198,0,"(95\% CI: [0.0382, 0.0529];",1177,True,B_consistent,recomputed_2026-10-27
+1202,,Results,Targeted selection under a matched budget,,False,False,7.75,7.75,2,L1202,0,"The relative gains in $F_1$ and EM are 7.75\% and 8.55\%,",1179,True,B_consistent,recomputed_2026-10-27
+1202,,Results,Targeted selection under a matched budget,,False,False,8.55,8.55,2,L1202,0,"The relative gains in $F_1$ and EM are 7.75\% and 8.55\%,",1179,True,B_consistent,recomputed_2026-10-27
+1207,,Results,Targeted selection under a matched budget,,False,False,0.0157,0.0157,4,L1207,0,\LER{} exceeds Title only by 0.0157 in mean $F_1$,1184,True,B_consistent,recomputed_2026-10-27
+1208,,Results,Targeted selection under a matched budget,,False,False,95,95.0,0,L1208,0,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting",1185,True,not_a_scoring_item,recomputed_2026-10-27
+1208,,Results,Targeted selection under a matched budget,,False,False,0.0107,0.0107,4,L1208,0,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting",1185,True,B_consistent,recomputed_2026-10-27
+1208,,Results,Targeted selection under a matched budget,,False,False,0.0209,0.0209,4,L1208,0,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting",1185,True,B_consistent,recomputed_2026-10-27
+1208,,Results,Targeted selection under a matched budget,,False,False,2.55,2.55,2,L1208,0,"(95\% CI: [0.0107, 0.0209]; 2.55\% relative), supporting",1185,True,B_consistent,recomputed_2026-10-27
+1210,,Results,Targeted selection under a matched budget,,False,False,0.0091,0.0091,4,L1210,0,It also exceeds Append four by 0.0091,1187,True,B_consistent,recomputed_2026-10-27
+1211,,Results,Targeted selection under a matched budget,,False,False,95,95.0,0,L1211,0,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to",1188,True,not_a_scoring_item,recomputed_2026-10-27
+1211,,Results,Targeted selection under a matched budget,,False,False,0.0031,0.0031,4,L1211,0,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to",1188,True,B_consistent,recomputed_2026-10-27
+1211,,Results,Targeted selection under a matched budget,,False,False,0.0151,0.0151,4,L1211,0,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to",1188,True,B_consistent,recomputed_2026-10-27
+1211,,Results,Targeted selection under a matched budget,,False,False,1.46,1.46,2,L1211,0,"(95\% CI: [0.0031, 0.0151]; 1.46\% relative), using up to",1188,True,B_consistent,recomputed_2026-10-27
+1217,,Results,Targeted selection under a matched budget,,False,False,96.0,96.0,1,L1217,0,An exploratory analysis attributes 96.0\% of the overall,,False,not_a_scoring_item,recomputed_2026-10-27
+1225,,Results,Targeted selection under a matched budget,,False,False,329,329.0,0,L1225,0,An exploratory question-type analysis shows that 329,1194,True,not_a_scoring_item,unverified
+1226,,Results,Targeted selection under a matched budget,,False,False,2,2.0,0,L1226,0,2WikiMultihopQA bridge-comparison questions account for,1195,True,,unverified
+1227,,Results,Targeted selection under a matched budget,,False,False,56.6,56.6,1,L1227,0,56.6\% of the summed $F_1$ advantage over Append two,1196,True,B_consistent,export_consistent
+1228,,Results,Targeted selection under a matched budget,,False,False,7.31,7.31,2,L1228,0,"in this comparison, despite representing only 7.31\%",1197,True,not_a_scoring_item,unverified
+1231,,Results,Targeted selection under a matched budget,,False,False,0.0224,0.0224,4,L1231,0,"0.0224 and 0.0117, respectively, with paired 95\%",1200,True,B_consistent,export_consistent
+1231,,Results,Targeted selection under a matched budget,,False,False,0.0117,0.0117,4,L1231,0,"0.0224 and 0.0117, respectively, with paired 95\%",1200,True,B_consistent,export_consistent
+1231,,Results,Targeted selection under a matched budget,,False,False,95,95.0,0,L1231,0,"0.0224 and 0.0117, respectively, with paired 95\%",1200,True,not_a_scoring_item,unverified
+1233,,Results,Targeted selection under a matched budget,,False,False,0.0041,0.0041,4,L1233,0,"is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains",1202,True,B_consistent,export_consistent
+1233,,Results,Targeted selection under a matched budget,,False,False,95,95.0,0,L1233,0,"is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains",1202,True,not_a_scoring_item,unverified
+1233,,Results,Targeted selection under a matched budget,,False,False,-0.0014,-0.0014,4,L1233,0,"is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains",1202,True,B_consistent,export_consistent
+1233,,Results,Targeted selection under a matched budget,,False,False,0.0097,0.0097,4,L1233,0,"is 0.0041 (95\% CI: [$-0.0014$, 0.0097]) and remains",1202,True,B_consistent,export_consistent
+1239,,Results,Targeted selection under a matched budget,,False,False,6,6.0,0,L1239,0,compares \LER{} with uniform Top-6 and Top-8 reading,1208,True,,unverified
+1239,,Results,Targeted selection under a matched budget,,False,False,8,8.0,0,L1239,0,compares \LER{} with uniform Top-6 and Top-8 reading,1208,True,,unverified
+1244,,Results,Targeted selection under a matched budget,,False,False,+1,1.0,0,L1244,0,"assigns $+1$ to benchmark-exact answers, $-2$ to other",1213,True,,unverified
+1244,,Results,Targeted selection under a matched budget,,False,False,-2,-2.0,0,L1244,0,"assigns $+1$ to benchmark-exact answers, $-2$ to other",1213,True,,unverified
+1247,,Results,Targeted selection under a matched budget,,False,False,0.0389,0.0389,4,L1247,0,"baseline by 0.0389 (CI: [0.0158, 0.0616]).",1216,True,B_consistent,export_consistent
+1247,,Results,Targeted selection under a matched budget,,False,False,0.0158,0.0158,4,L1247,0,"baseline by 0.0389 (CI: [0.0158, 0.0616]).",1216,True,B_consistent,export_consistent
+1247,,Results,Targeted selection under a matched budget,,False,False,0.0616,0.0616,4,L1247,0,"baseline by 0.0389 (CI: [0.0158, 0.0616]).",1216,True,B_consistent,export_consistent
+1249,,Results,Targeted selection under a matched budget,,False,False,-0.0064,-0.0064,4,L1249,0,"contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])",1218,True,B_consistent,export_consistent
+1249,,Results,Targeted selection under a matched budget,,False,False,-0.0282,-0.0282,4,L1249,0,"contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])",1218,True,B_consistent,export_consistent
+1249,,Results,Targeted selection under a matched budget,,False,False,0.0158,0.0158,4,L1249,0,"contrast becomes $-0.0064$ (CI: [$-0.0282$, 0.0158])",1218,True,B_consistent,export_consistent
+1251,,Results,Targeted selection under a matched budget,,False,False,24,24.0,0,L1251,0,adjustment across 24 exploratory contrasts,1220,True,not_a_scoring_item,unverified
+1252,,Results,Targeted selection under a matched budget,,False,False,99.79,99.79,2,L1252,0,(99.79\% confidence per interval).,1221,True,not_a_scoring_item,unverified
+1260,,Results,Targeted selection under a matched budget,,False,True,"1,500",1500.0,0,None#0,0,"\caption{Matched selection on 1{,}500 questions per cohort,",1229,True,not_a_scoring_item,unverified
+1273,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,1,1.0,0,tab:conditional-expansion#0,2,& & \multicolumn{2}{c}{Cohort 1},1242,True,,unverified
+1274,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,2,2.0,0,tab:conditional-expansion#0,3,& \multicolumn{2}{c}{Cohort 2},1243,True,,unverified
+1275,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,3,3.0,0,tab:conditional-expansion#0,4,& \multicolumn{2}{c}{Cohort 3},1244,True,,unverified
+1289,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,6,6.0,0,tab:conditional-expansion#2,1,& 6,1258,True,,unverified
+1290,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5906,0.5906,4,tab:conditional-expansion#2,2,& 0.5906 & 0.4940,1259,True,B_consistent,export_consistent
+1290,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.4940,0.494,4,tab:conditional-expansion#2,3,& 0.5906 & 0.4940,1259,True,B_consistent,export_consistent
+1291,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5799,0.5799,4,tab:conditional-expansion#2,4,& 0.5799 & 0.4867,1260,True,B_consistent,export_consistent
+1291,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.4867,0.4867,4,tab:conditional-expansion#2,5,& 0.5799 & 0.4867,1260,True,B_consistent,export_consistent
+1292,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5923,0.5923,4,tab:conditional-expansion#2,6,& 0.5923 & 0.5000,1261,True,B_consistent,export_consistent
+1292,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5000,0.5,4,tab:conditional-expansion#2,7,& 0.5923 & 0.5000,1261,True,B_consistent,export_consistent
+1293,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5876,0.5876,4,tab:conditional-expansion#2,8,& $0.5876{\pm}0.0067$,1262,True,B_consistent,export_consistent
+1293,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0067,0.0067,4,tab:conditional-expansion#2,8,& $0.5876{\pm}0.0067$,1262,True,B_consistent,export_consistent
+1294,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.4936,0.4936,4,tab:conditional-expansion#2,9,& $0.4936{\pm}0.0067$ \\,1263,True,B_consistent,export_consistent
+1294,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0067,0.0067,4,tab:conditional-expansion#2,9,& $0.4936{\pm}0.0067$ \\,1263,True,B_consistent,export_consistent
+1296,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,8,8.0,0,tab:conditional-expansion#3,1,& 8,1265,True,,unverified
+1297,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6224,0.6224,4,tab:conditional-expansion#3,2,& \underline{0.6224} & \underline{0.5260},1266,True,B_consistent,export_consistent
+1297,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5260,0.526,4,tab:conditional-expansion#3,3,& \underline{0.6224} & \underline{0.5260},1266,True,B_consistent,export_consistent
+1298,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6234,0.6234,4,tab:conditional-expansion#3,4,& \underline{0.6234} & \textbf{0.5293},1267,True,B_consistent,export_consistent
+1298,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5293,0.5293,4,tab:conditional-expansion#3,5,& \underline{0.6234} & \textbf{0.5293},1267,True,B_consistent,export_consistent
+1299,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6264,0.6264,4,tab:conditional-expansion#3,6,& \underline{0.6264} & \underline{0.5307},1268,True,B_consistent,export_consistent
+1299,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5307,0.5307,4,tab:conditional-expansion#3,7,& \underline{0.6264} & \underline{0.5307},1268,True,B_consistent,export_consistent
+1300,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6241,0.6241,4,tab:conditional-expansion#3,8,& $\underline{0.6241}{\pm}0.0021$,1269,True,B_consistent,export_consistent
+1300,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0021,0.0021,4,tab:conditional-expansion#3,8,& $\underline{0.6241}{\pm}0.0021$,1269,True,B_consistent,export_consistent
+1301,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5287,0.5287,4,tab:conditional-expansion#3,9,& $\underline{0.5287}{\pm}0.0024$ \\,1270,True,B_consistent,export_consistent
+1301,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0024,0.0024,4,tab:conditional-expansion#3,9,& $\underline{0.5287}{\pm}0.0024$ \\,1270,True,B_consistent,export_consistent
+1303,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,6,6.0,0,tab:conditional-expansion#4,1,& 6,1272,True,,unverified
+1304,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6173,0.6173,4,tab:conditional-expansion#4,2,& 0.6173 & 0.5180,1273,True,B_consistent,export_consistent
+1304,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5180,0.518,4,tab:conditional-expansion#4,3,& 0.6173 & 0.5180,1273,True,B_consistent,export_consistent
+1305,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6113,0.6113,4,tab:conditional-expansion#4,4,& 0.6113 & \underline{0.5180},1274,True,B_consistent,export_consistent
+1305,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5180,0.518,4,tab:conditional-expansion#4,5,& 0.6113 & \underline{0.5180},1274,True,B_consistent,export_consistent
+1306,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6237,0.6237,4,tab:conditional-expansion#4,6,& 0.6237 & 0.5280,1275,True,B_consistent,export_consistent
+1306,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5280,0.528,4,tab:conditional-expansion#4,7,& 0.6237 & 0.5280,1275,True,B_consistent,export_consistent
+1307,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6174,0.6174,4,tab:conditional-expansion#4,8,& $0.6174{\pm}0.0062$,1276,True,B_consistent,export_consistent
+1307,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0062,0.0062,4,tab:conditional-expansion#4,8,& $0.6174{\pm}0.0062$,1276,True,B_consistent,export_consistent
+1308,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5213,0.5213,4,tab:conditional-expansion#4,9,& $0.5213{\pm}0.0058$ \\,1277,True,B_consistent,export_consistent
+1308,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0058,0.0058,4,tab:conditional-expansion#4,9,& $0.5213{\pm}0.0058$ \\,1277,True,B_consistent,export_consistent
+1311,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,6,6.0,0,tab:conditional-expansion#5,1,& 6,1280,True,,unverified
+1312,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6300,0.63,4,tab:conditional-expansion#5,2,& \textbf{0.6300} & \textbf{0.5320},1281,True,B_consistent,export_consistent
+1312,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5320,0.532,4,tab:conditional-expansion#5,3,& \textbf{0.6300} & \textbf{0.5320},1281,True,B_consistent,export_consistent
+1313,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6261,0.6261,4,tab:conditional-expansion#5,4,& \textbf{0.6261} & \textbf{0.5293},1282,True,B_consistent,export_consistent
+1313,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5293,0.5293,4,tab:conditional-expansion#5,5,& \textbf{0.6261} & \textbf{0.5293},1282,True,B_consistent,export_consistent
+1314,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6434,0.6434,4,tab:conditional-expansion#5,6,& \textbf{0.6434} & \textbf{0.5460},1283,True,B_consistent,export_consistent
+1314,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5460,0.546,4,tab:conditional-expansion#5,7,& \textbf{0.6434} & \textbf{0.5460},1283,True,B_consistent,export_consistent
+1315,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.6332,0.6332,4,tab:conditional-expansion#5,8,& $\mathbf{0.6332}{\pm}0.0091$,1284,True,B_consistent,export_consistent
+1315,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0091,0.0091,4,tab:conditional-expansion#5,8,& $\mathbf{0.6332}{\pm}0.0091$,1284,True,B_consistent,export_consistent
+1316,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.5358,0.5358,4,tab:conditional-expansion#5,9,& $\mathbf{0.5358}{\pm}0.0090$ \\,1285,True,B_consistent,export_consistent
+1316,tab:conditional-expansion,Results,Targeted selection under a matched budget,,False,True,0.0090,0.009,4,tab:conditional-expansion#5,9,& $\mathbf{0.5358}{\pm}0.0090$ \\,1285,True,B_consistent,export_consistent
+1327,,Results,Ranking quality and reader usage,,False,False,95,95.0,0,L1327,0,"In these runs, paired 95\% $F_1$ intervals favor \LER{}",1296,True,not_a_scoring_item,unverified
+1329,,Results,Ranking quality and reader usage,,False,False,2,2.0,0,L1329,0,cohorts 2--3; the cohort-1 Title-only comparison remains,1298,True,,unverified
+1329,,Results,Ranking quality and reader usage,,False,False,-3,-3.0,0,L1329,0,cohorts 2--3; the cohort-1 Title-only comparison remains,1298,True,,unverified
+1329,,Results,Ranking quality and reader usage,,False,False,1,1.0,0,L1329,0,cohorts 2--3; the cohort-1 Title-only comparison remains,1298,True,,unverified
+1330,,Results,Ranking quality and reader usage,,False,False,1.58,1.58,2,L1330,0,uncertain. \LER{} uses 1.58 reader generations per,1299,True,not_a_scoring_item,unverified
+1331,,Results,Ranking quality and reader usage,,False,False,8.12,8.12,2,L1331,0,"abstention on average, approximately 8.12\% fewer than",1300,True,not_a_scoring_item,unverified
+1332,,Results,Ranking quality and reader usage,,False,False,3.15,3.15,2,L1332,0,Append two and 3.15\% fewer than Title only.,1301,True,not_a_scoring_item,unverified
+1334,,Results,Ranking quality and reader usage,,False,False,"1,462",1462.0,0,L1334,0,"Of 1{,}462 unique initial abstentions, 1{,}056 are Class B",1303,True,not_a_scoring_item,unverified
+1334,,Results,Ranking quality and reader usage,,False,False,"1,056",1056.0,0,L1334,0,"Of 1{,}462 unique initial abstentions, 1{,}056 are Class B",1303,True,not_a_scoring_item,unverified
+1337,,Results,Ranking quality and reader usage,,False,False,61.2,61.2,1,L1337,0,"\LER{} completes 61.2\% of these support sets, compared",1306,True,not_a_scoring_item,unverified
+1338,,Results,Ranking quality and reader usage,,False,False,32.5,32.5,1,L1338,0,with 32.5\% for Append two and 50.4\% for Title only.,1307,True,not_a_scoring_item,unverified
+1338,,Results,Ranking quality and reader usage,,False,False,50.4,50.4,1,L1338,0,with 32.5\% for Append two and 50.4\% for Title only.,1307,True,not_a_scoring_item,unverified
+1347,,Results,Ranking quality and reader usage,,False,True,1,1.0,0,None#0,0,one run for cohort 1; three-block means for cohorts 2--3.,1316,True,,unverified
+1347,,Results,Ranking quality and reader usage,,False,True,2,2.0,0,None#0,0,one run for cohort 1; three-block means for cohorts 2--3.,1316,True,,unverified
+1347,,Results,Ranking quality and reader usage,,False,True,-3,-3.0,0,None#0,0,one run for cohort 1; three-block means for cohorts 2--3.,1316,True,,unverified
+1352,,Results,Ranking quality and reader usage,,False,True,95,95.0,0,None#0,0,$F_1$ CIs are unadjusted 95\%,,False,not_a_scoring_item,new_2026-10-27
+1373,tab:ablation,Results,Ranking quality and reader usage,,False,True,1,1.0,0,tab:ablation#2,0,1 (473),1339,True,,unverified
+1373,tab:ablation,Results,Ranking quality and reader usage,,False,True,473,473.0,0,tab:ablation#2,0,1 (473),1339,True,not_a_scoring_item,unverified
+1374,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2759,0.2759,4,tab:ablation#2,1,& 0.2759,1340,True,B_consistent,export_consistent
+1375,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3799,0.3799,4,tab:ablation#2,2,& \underline{0.3799},1341,True,B_consistent,export_consistent
+1376,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.4155,0.4155,4,tab:ablation#2,3,& \textbf{0.4155},1342,True,B_consistent,export_consistent
+1377,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2252,0.2252,4,tab:ablation#2,4,& 0.2252,1343,True,B_consistent,export_consistent
+1378,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3189,0.3189,4,tab:ablation#2,5,& \underline{0.3189},1344,True,B_consistent,export_consistent
+1379,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3379,0.3379,4,tab:ablation#2,6,& \textbf{0.3379},1345,True,B_consistent,export_consistent
+1380,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.74,1.74,2,tab:ablation#2,7,& 1.74,1346,True,not_a_scoring_item,unverified
+1381,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.66,1.66,2,tab:ablation#2,8,& \underline{1.66},1347,True,not_a_scoring_item,unverified
+1382,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.62,1.62,2,tab:ablation#2,9,& \textbf{1.62} \\,1348,True,not_a_scoring_item,unverified
+1383,tab:ablation,Results,Ranking quality and reader usage,,False,True,2,2.0,0,tab:ablation#3,0,2 (496),1349,True,,unverified
+1383,tab:ablation,Results,Ranking quality and reader usage,,False,True,496,496.0,0,tab:ablation#3,0,2 (496),1349,True,STALE_A_CANDIDATE,unverified
+1384,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2537,0.2537,4,tab:ablation#3,1,& 0.2537,1350,True,B_consistent,export_consistent
+1385,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3565,0.3565,4,tab:ablation#3,2,& \underline{0.3565},1351,True,B_consistent,export_consistent
+1386,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.4005,0.4005,4,tab:ablation#3,3,& \textbf{0.4005},1352,True,B_consistent,export_consistent
+1387,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2079,0.2079,4,tab:ablation#3,4,& 0.2079,1353,True,B_consistent,export_consistent
+1388,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3044,0.3044,4,tab:ablation#3,5,& \underline{0.3044},1354,True,B_consistent,export_consistent
+1389,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3432,0.3432,4,tab:ablation#3,6,& \textbf{0.3432},1355,True,B_consistent,export_consistent
+1390,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.71,1.71,2,tab:ablation#3,7,& 1.71,1356,True,not_a_scoring_item,unverified
+1391,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.63,1.63,2,tab:ablation#3,8,& \underline{1.63},1357,True,not_a_scoring_item,unverified
+1392,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.57,1.57,2,tab:ablation#3,9,& \textbf{1.57} \\,1358,True,not_a_scoring_item,unverified
+1393,tab:ablation,Results,Ranking quality and reader usage,,False,True,3,3.0,0,tab:ablation#4,0,3 (493),1359,True,,unverified
+1393,tab:ablation,Results,Ranking quality and reader usage,,False,True,493,493.0,0,tab:ablation#4,0,3 (493),1359,True,not_a_scoring_item,unverified
+1394,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2782,0.2782,4,tab:ablation#4,1,& 0.2782,1360,True,B_consistent,export_consistent
+1395,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3693,0.3693,4,tab:ablation#4,2,& \underline{0.3693},1361,True,B_consistent,export_consistent
+1396,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.4348,0.4348,4,tab:ablation#4,3,& \textbf{0.4348},1362,True,B_consistent,export_consistent
+1397,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2368,0.2368,4,tab:ablation#4,4,& 0.2368,1363,True,B_consistent,export_consistent
+1398,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3237,0.3237,4,tab:ablation#4,5,& \underline{0.3237},1364,True,B_consistent,export_consistent
+1399,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3807,0.3807,4,tab:ablation#4,6,& \textbf{0.3807},1365,True,B_consistent,export_consistent
+1400,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.72,1.72,2,tab:ablation#4,7,& 1.72,1366,True,B_consistent,export_consistent
+1401,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.62,1.62,2,tab:ablation#4,8,& \underline{1.62},1367,True,not_a_scoring_item,unverified
+1402,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.55,1.55,2,tab:ablation#4,9,& \textbf{1.55} \\,1368,True,not_a_scoring_item,unverified
+1405,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2693,0.2693,4,tab:ablation#5,1,& $0.2693{\pm}0.0135$,1371,True,B_consistent,export_consistent
+1405,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0135,0.0135,4,tab:ablation#5,1,& $0.2693{\pm}0.0135$,1371,True,B_consistent,export_consistent
+1406,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3686,0.3686,4,tab:ablation#5,2,& $\underline{0.3686}{\pm}0.0117$,1372,True,B_consistent,export_consistent
+1406,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0117,0.0117,4,tab:ablation#5,2,& $\underline{0.3686}{\pm}0.0117$,1372,True,B_consistent,export_consistent
+1407,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.4169,0.4169,4,tab:ablation#5,3,& $\mathbf{0.4169}{\pm}0.0172$,1373,True,B_consistent,export_consistent
+1407,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0172,0.0172,4,tab:ablation#5,3,& $\mathbf{0.4169}{\pm}0.0172$,1373,True,B_consistent,export_consistent
+1408,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.2233,0.2233,4,tab:ablation#5,4,& $0.2233{\pm}0.0145$,1374,True,B_consistent,export_consistent
+1408,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0145,0.0145,4,tab:ablation#5,4,& $0.2233{\pm}0.0145$,1374,True,B_consistent,export_consistent
+1409,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3157,0.3157,4,tab:ablation#5,5,& $\underline{0.3157}{\pm}0.0101$,1375,True,B_consistent,export_consistent
+1409,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0101,0.0101,4,tab:ablation#5,5,& $\underline{0.3157}{\pm}0.0101$,1375,True,B_consistent,export_consistent
+1410,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.3539,0.3539,4,tab:ablation#5,6,& $\mathbf{0.3539}{\pm}0.0233$,1376,True,B_consistent,export_consistent
+1410,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0233,0.0233,4,tab:ablation#5,6,& $\mathbf{0.3539}{\pm}0.0233$,1376,True,B_consistent,export_consistent
+1411,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.72,1.72,2,tab:ablation#5,7,& $1.72{\pm}0.01$,1377,True,B_consistent,export_consistent
+1411,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.01,0.01,2,tab:ablation#5,7,& $1.72{\pm}0.01$,1377,True,B_consistent,export_consistent
+1412,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.63,1.63,2,tab:ablation#5,8,& $\underline{1.63}{\pm}0.02$,1378,True,not_a_scoring_item,unverified
+1412,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.02,0.02,2,tab:ablation#5,8,& $\underline{1.63}{\pm}0.02$,1378,True,B_consistent,export_consistent
+1413,tab:ablation,Results,Ranking quality and reader usage,,False,True,1.58,1.58,2,tab:ablation#5,9,& $\mathbf{1.58}{\pm}0.04$ \\,1379,True,not_a_scoring_item,unverified
+1413,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.04,0.04,2,tab:ablation#5,9,& $\mathbf{1.58}{\pm}0.04$ \\,1379,True,B_consistent,export_consistent
+1417,tab:ablation,Results,Ranking quality and reader usage,,False,True,95,95.0,0,tab:ablation#6,0,trigger $F_1$ gain [95\% CI]}} \\,1383,True,not_a_scoring_item,unverified
+1419,tab:ablation,Results,Ranking quality and reader usage,,False,True,1,1.0,0,tab:ablation#7,1,& \multicolumn{3}{c}{Cohort 1},1385,True,,unverified
+1420,tab:ablation,Results,Ranking quality and reader usage,,False,True,2,2.0,0,tab:ablation#7,2,& \multicolumn{3}{c}{Cohort 2},1386,True,,unverified
+1421,tab:ablation,Results,Ranking quality and reader usage,,False,True,3,3.0,0,tab:ablation#7,3,& \multicolumn{3}{c}{Cohort 3} \\,1387,True,,unverified
+1425,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.1396,0.1396,4,tab:ablation#8,1,"$+0.1396\ [0.0974,\,0.1828]$}",1391,True,B_consistent,export_consistent
+1425,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0974,0.0974,4,tab:ablation#8,1,"$+0.1396\ [0.0974,\,0.1828]$}",1391,True,B_consistent,export_consistent
+1425,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1828,0.1828,4,tab:ablation#8,1,"$+0.1396\ [0.0974,\,0.1828]$}",1391,True,B_consistent,export_consistent
+1427,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.1467,0.1467,4,tab:ablation#8,2,"$+0.1467\ [0.1088,\,0.1855]$}",1393,True,B_consistent,export_consistent
+1427,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1088,0.1088,4,tab:ablation#8,2,"$+0.1467\ [0.1088,\,0.1855]$}",1393,True,B_consistent,export_consistent
+1427,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1855,0.1855,4,tab:ablation#8,2,"$+0.1467\ [0.1088,\,0.1855]$}",1393,True,B_consistent,export_consistent
+1429,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.1566,0.1566,4,tab:ablation#8,3,"$+0.1566\ [0.1163,\,0.1971]$} \\",1395,True,B_consistent,export_consistent
+1429,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1163,0.1163,4,tab:ablation#8,3,"$+0.1566\ [0.1163,\,0.1971]$} \\",1395,True,B_consistent,export_consistent
+1429,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1971,0.1971,4,tab:ablation#8,3,"$+0.1566\ [0.1163,\,0.1971]$} \\",1395,True,B_consistent,export_consistent
+1432,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.0357,0.0357,4,tab:ablation#9,1,"$+0.0357\ [-0.0029,\,0.0749]$}",1398,True,B_consistent,export_consistent
+1432,tab:ablation,Results,Ranking quality and reader usage,,False,True,-0.0029,-0.0029,4,tab:ablation#9,1,"$+0.0357\ [-0.0029,\,0.0749]$}",1398,True,B_consistent,export_consistent
+1432,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0749,0.0749,4,tab:ablation#9,1,"$+0.0357\ [-0.0029,\,0.0749]$}",1398,True,B_consistent,export_consistent
+1434,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.0440,0.044,4,tab:ablation#9,2,"$+0.0440\ [0.0116,\,0.0780]$}",1400,True,B_consistent,export_consistent
+1434,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0116,0.0116,4,tab:ablation#9,2,"$+0.0440\ [0.0116,\,0.0780]$}",1400,True,B_consistent,export_consistent
+1434,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0780,0.078,4,tab:ablation#9,2,"$+0.0440\ [0.0116,\,0.0780]$}",1400,True,B_consistent,export_consistent
+1436,tab:ablation,Results,Ranking quality and reader usage,,False,True,+0.0655,0.0655,4,tab:ablation#9,3,"$+0.0655\ [0.0293,\,0.1035]$} \\",1402,True,B_consistent,export_consistent
+1436,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.0293,0.0293,4,tab:ablation#9,3,"$+0.0655\ [0.0293,\,0.1035]$} \\",1402,True,B_consistent,export_consistent
+1436,tab:ablation,Results,Ranking quality and reader usage,,False,True,0.1035,0.1035,4,tab:ablation#9,3,"$+0.0655\ [0.0293,\,0.1035]$} \\",1402,True,B_consistent,export_consistent
+1440,tab:ablation,Results,Ranking quality and reader usage,,False,True,"1,056",1056.0,0,tab:ablation#10,0,"1{,}056 Class B cases among 1{,}462 initial abstentions}} \\",1406,True,not_a_scoring_item,unverified
+1440,tab:ablation,Results,Ranking quality and reader usage,,False,True,"1,462",1462.0,0,tab:ablation#10,0,"1{,}056 Class B cases among 1{,}462 initial abstentions}} \\",1406,True,not_a_scoring_item,unverified
+1446,tab:ablation,Results,Ranking quality and reader usage,,False,True,343,343.0,0,tab:ablation#12,1,& \multicolumn{3}{c}{343 (32.5\%)},1412,True,not_a_scoring_item,unverified
+1446,tab:ablation,Results,Ranking quality and reader usage,,False,True,32.5,32.5,1,tab:ablation#12,1,& \multicolumn{3}{c}{343 (32.5\%)},1412,True,not_a_scoring_item,unverified
+1447,tab:ablation,Results,Ranking quality and reader usage,,False,True,532,532.0,0,tab:ablation#12,2,& \multicolumn{3}{c}{\underline{532 (50.4\%)}},1413,True,not_a_scoring_item,unverified
+1447,tab:ablation,Results,Ranking quality and reader usage,,False,True,50.4,50.4,1,tab:ablation#12,2,& \multicolumn{3}{c}{\underline{532 (50.4\%)}},1413,True,not_a_scoring_item,unverified
+1448,tab:ablation,Results,Ranking quality and reader usage,,False,True,646,646.0,0,tab:ablation#12,3,& \multicolumn{3}{c}{\textbf{646 (61.2\%)}} \\,1414,True,not_a_scoring_item,unverified
+1448,tab:ablation,Results,Ranking quality and reader usage,,False,True,61.2,61.2,1,tab:ablation#12,3,& \multicolumn{3}{c}{\textbf{646 (61.2\%)}} \\,1414,True,not_a_scoring_item,unverified
+1455,,Results,Ranking-component ablations,,False,False,1,1.0,0,L1455,0,"signals improve trigger $F_1$. In the cohort-1 ablation,",1421,True,,unverified
+1457,,Results,Ranking-component ablations,,False,False,0.0402,0.0402,4,L1457,0,$F_1$ by 0.0402. Removing title guidance,1423,True,B_consistent,export_consistent
+1458,,Results,Ranking-component ablations,,False,False,0.0611,0.0611,4,L1458,0,"(\emph{Conditioned, no title}) reduces it by 0.0611.",1424,True,B_consistent,export_consistent
+1459,,Results,Ranking-component ablations,,False,False,95,95.0,0,L1459,0,"Both paired 95\% intervals exclude zero, although these",1425,True,not_a_scoring_item,unverified
+1467,,Results,Ranking-component ablations,,False,True,1,1.0,0,None#0,0,\caption{Component ablations on cohort 1.,1433,True,,unverified
+1483,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.3754,0.3754,4,tab:component-ablation#1,1,& \underline{0.3754},1449,True,B_consistent,export_consistent
+1484,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.3200,0.32,4,tab:component-ablation#1,2,& \underline{0.3200},1450,True,B_consistent,export_consistent
+1485,tab:component-ablation,Results,Ranking-component ablations,,False,True,1.64,1.64,2,tab:component-ablation#1,3,& \underline{1.64} \\,1451,True,not_a_scoring_item,unverified
+1487,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.3544,0.3544,4,tab:component-ablation#2,1,& 0.3544,1453,True,B_consistent,export_consistent
+1488,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.2911,0.2911,4,tab:component-ablation#2,2,& 0.2911,1454,True,B_consistent,export_consistent
+1489,tab:component-ablation,Results,Ranking-component ablations,,False,True,1.68,1.68,2,tab:component-ablation#2,3,& 1.68 \\,1455,True,not_a_scoring_item,unverified
+1490,tab:component-ablation,Results,Ranking-component ablations,,False,True,2,2.0,0,tab:component-ablation#3,0,Seeded random $k=2$,1456,True,,unverified
+1491,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.2062,0.2062,4,tab:component-ablation#3,1,& 0.2062,1457,True,B_consistent,export_consistent
+1492,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.1607,0.1607,4,tab:component-ablation#3,2,& 0.1607,1458,True,B_consistent,export_consistent
+1493,tab:component-ablation,Results,Ranking-component ablations,,False,True,1.82,1.82,2,tab:component-ablation#3,3,& 1.82 \\,1459,True,not_a_scoring_item,unverified
+1495,tab:component-ablation,Results,Ranking-component ablations,,False,True,2,2.0,0,tab:component-ablation#4,0,\LER{} ($k=2$),1461,True,,unverified
+1496,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.4155,0.4155,4,tab:component-ablation#4,1,& \textbf{0.4155},1462,True,B_consistent,export_consistent
+1497,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.3379,0.3379,4,tab:component-ablation#4,2,& \textbf{0.3379},1463,True,B_consistent,export_consistent
+1498,tab:component-ablation,Results,Ranking-component ablations,,False,True,1.62,1.62,2,tab:component-ablation#4,3,& \textbf{1.62} \\,1464,True,not_a_scoring_item,unverified
+1501,tab:component-ablation,Results,Ranking-component ablations,,False,True,95,95.0,0,tab:component-ablation#5,0,\textit{\LER{} minus variant: $F_1$ gain [95\% CI]}} \\,1467,True,not_a_scoring_item,unverified
+1504,tab:component-ablation,Results,Ranking-component ablations,,False,True,+0.0402,0.0402,4,tab:component-ablation#6,1,"$+0.0402\ [0.0086,\,0.0741]$} \\",1470,True,B_consistent,export_consistent
+1504,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.0086,0.0086,4,tab:component-ablation#6,1,"$+0.0402\ [0.0086,\,0.0741]$} \\",1470,True,B_consistent,export_consistent
+1504,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.0741,0.0741,4,tab:component-ablation#6,1,"$+0.0402\ [0.0086,\,0.0741]$} \\",1470,True,B_consistent,export_consistent
+1507,tab:component-ablation,Results,Ranking-component ablations,,False,True,+0.0611,0.0611,4,tab:component-ablation#7,1,"$+0.0611\ [0.0311,\,0.0918]$} \\",1473,True,B_consistent,export_consistent
+1507,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.0311,0.0311,4,tab:component-ablation#7,1,"$+0.0611\ [0.0311,\,0.0918]$} \\",1473,True,B_consistent,export_consistent
+1507,tab:component-ablation,Results,Ranking-component ablations,,False,True,0.0918,0.0918,4,tab:component-ablation#7,1,"$+0.0611\ [0.0311,\,0.0918]$} \\",1473,True,B_consistent,export_consistent
+1518,,Results,Reader protocol and retry controls,,False,False,1,1.0,0,L1518,0,"In cohort 1, allowing one retry at $k=2$ improves $F_1$",1484,True,,unverified
+1518,,Results,Reader protocol and retry controls,,False,False,2,2.0,0,L1518,0,"In cohort 1, allowing one retry at $k=2$ improves $F_1$",1484,True,,unverified
+1519,,Results,Reader protocol and retry controls,,False,False,6.96,6.96,2,L1519,0,"by approximately 6.96\% and EM by approximately 2.02\%,",1485,True,B_consistent,export_consistent
+1519,,Results,Reader protocol and retry controls,,False,False,2.02,2.02,2,L1519,0,"by approximately 6.96\% and EM by approximately 2.02\%,",1485,True,B_consistent,export_consistent
+1520,,Results,Reader protocol and retry controls,,False,False,1.00,1.0,2,L1520,0,while increasing reader generations from 1.00 to 1.62,1486,True,not_a_scoring_item,unverified
+1520,,Results,Reader protocol and retry controls,,False,False,1.62,1.62,2,L1520,0,while increasing reader generations from 1.00 to 1.62,1486,True,not_a_scoring_item,unverified
+1521,,Results,Reader protocol and retry controls,,False,False,4,4.0,0,L1521,0,"per abstention. Compared with $k=4$ without retry,",1487,True,,unverified
+1522,,Results,Reader protocol and retry controls,,False,False,7.13,7.13,2,L1522,0,\LER{} improves $F_1$ by approximately 7.13\% and EM,1488,True,B_consistent,export_consistent
+1523,,Results,Reader protocol and retry controls,,False,False,5.43,5.43,2,L1523,0,by approximately 5.43\%.,1489,True,B_consistent,export_consistent
+1524,,Results,Reader protocol and retry controls,,False,False,2,2.0,0,L1524,0,The paired $F_1$ interval excludes zero for $k=2$,1490,True,,unverified
+1525,,Results,Reader protocol and retry controls,,False,False,4,4.0,0,L1525,0,without retry but includes zero for $k=4$ without retry.,1491,True,,unverified
+1533,,Results,Reader protocol and retry controls,,False,True,1,1.0,0,None#0,0,\caption{Reader controls on cohort 1.,1499,True,,unverified
+1535,,Results,Reader protocol and retry controls,,False,True,95,95.0,0,None#0,0,include retries. Differences have paired 95\% bootstrap CIs.,1501,True,not_a_scoring_item,unverified
+1548,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3093,0.3093,4,tab:reader-controls#1,1,& 0.3093 & 0.2624 & 1.66 \\,1514,True,B_consistent,export_consistent
+1548,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.2624,0.2624,4,tab:reader-controls#1,2,& 0.3093 & 0.2624 & 1.66 \\,1514,True,B_consistent,export_consistent
+1548,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,1.66,1.66,2,tab:reader-controls#1,3,& 0.3093 & 0.2624 & 1.66 \\,1514,True,not_a_scoring_item,unverified
+1550,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.2205,0.2205,4,tab:reader-controls#2,1,& 0.2205 & 0.1756 & 2.03 \\,1516,True,B_consistent,export_consistent
+1550,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.1756,0.1756,4,tab:reader-controls#2,2,& 0.2205 & 0.1756 & 2.03 \\,1516,True,B_consistent,export_consistent
+1550,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,2.03,2.03,2,tab:reader-controls#2,3,& 0.2205 & 0.1756 & 2.03 \\,1516,True,not_a_scoring_item,unverified
+1552,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.1299,0.1299,4,tab:reader-controls#3,1,& 0.1299 & 0.0972 & 1.88 \\,1518,True,B_consistent,export_consistent
+1552,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.0972,0.0972,4,tab:reader-controls#3,2,& 0.1299 & 0.0972 & 1.88 \\,1518,True,B_consistent,export_consistent
+1552,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,1.88,1.88,2,tab:reader-controls#3,3,& 0.1299 & 0.0972 & 1.88 \\,1518,True,not_a_scoring_item,unverified
+1553,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,2,2.0,0,tab:reader-controls#4,0,"$k=2$, no retry",1519,True,,unverified
+1554,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3885,0.3885,4,tab:reader-controls#4,1,& \underline{0.3885} & \underline{0.3312},1520,True,B_consistent,export_consistent
+1554,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3312,0.3312,4,tab:reader-controls#4,2,& \underline{0.3885} & \underline{0.3312},1520,True,B_consistent,export_consistent
+1555,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,1.00,1.0,2,tab:reader-controls#4,3,& \textbf{1.00} \\,1521,True,not_a_scoring_item,unverified
+1556,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,4,4.0,0,tab:reader-controls#5,0,"$k=4$, no retry",1522,True,,unverified
+1557,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3879,0.3879,4,tab:reader-controls#5,1,& 0.3879 & 0.3205 & \textbf{1.00} \\,1523,True,B_consistent,export_consistent
+1557,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3205,0.3205,4,tab:reader-controls#5,2,& 0.3879 & 0.3205 & \textbf{1.00} \\,1523,True,B_consistent,export_consistent
+1557,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,1.00,1.0,2,tab:reader-controls#5,3,& 0.3879 & 0.3205 & \textbf{1.00} \\,1523,True,not_a_scoring_item,unverified
+1559,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,2,2.0,0,tab:reader-controls#6,0,\LER{} ($k=2$),1525,True,,unverified
+1560,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.4155,0.4155,4,tab:reader-controls#6,1,& \textbf{0.4155} & \textbf{0.3379},1526,True,B_consistent,export_consistent
+1560,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.3379,0.3379,4,tab:reader-controls#6,2,& \textbf{0.4155} & \textbf{0.3379},1526,True,B_consistent,export_consistent
+1561,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,1.62,1.62,2,tab:reader-controls#6,3,& \underline{1.62} \\,1527,True,not_a_scoring_item,unverified
+1564,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,95,95.0,0,tab:reader-controls#7,0,\textit{\LER{} minus variant: $F_1$ difference [95\% CI]}} \\,1530,True,not_a_scoring_item,unverified
+1565,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,2,2.0,0,tab:reader-controls#8,0,"$k=2$, no retry",1531,True,,unverified
+1567,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,+0.0270,0.027,4,tab:reader-controls#8,1,"$+0.0270\ [0.0020,\,0.0529]$} \\",1533,True,B_consistent,export_consistent
+1567,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.0020,0.002,4,tab:reader-controls#8,1,"$+0.0270\ [0.0020,\,0.0529]$} \\",1533,True,B_consistent,export_consistent
+1567,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.0529,0.0529,4,tab:reader-controls#8,1,"$+0.0270\ [0.0020,\,0.0529]$} \\",1533,True,B_consistent,export_consistent
+1568,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,4,4.0,0,tab:reader-controls#9,0,"$k=4$, no retry",1534,True,,unverified
+1570,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,+0.0277,0.0277,4,tab:reader-controls#9,1,"$+0.0277\ [-0.0008,\,0.0579]$} \\",1536,True,B_consistent,export_consistent
+1570,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,-0.0008,-0.0008,4,tab:reader-controls#9,1,"$+0.0277\ [-0.0008,\,0.0579]$} \\",1536,True,B_consistent,export_consistent
+1570,tab:reader-controls,Results,Reader protocol and retry controls,,False,True,0.0579,0.0579,4,tab:reader-controls#9,1,"$+0.0277\ [-0.0008,\,0.0579]$} \\",1536,True,B_consistent,export_consistent
+1582,,Results,Passage-budget sensitivity,,False,True,1,1.0,0,None#0,0,\caption{Cohort-1 budget sensitivity. Scores are dataset-macro,1548,True,,unverified
+1584,,Results,Passage-budget sensitivity,,False,True,95,95.0,0,None#0,0,95\% bootstrap CIs. Bold/underline mark best/second-best,1550,True,not_a_scoring_item,unverified
+1596,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,1,1.0,0,tab:budget-ablation#1,0,$k=1$,1562,True,,unverified
+1597,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.3195,0.3195,4,tab:budget-ablation#1,1,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\",1563,True,B_consistent,export_consistent
+1597,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.2650,0.265,4,tab:budget-ablation#1,2,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\",1563,True,B_consistent,export_consistent
+1597,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,532",1532.0,0,tab:budget-ablation#1,3,"& 0.3195 & 0.2650 & \textbf{1{,}532} \\",1563,True,not_a_scoring_item,unverified
+1598,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,2,2.0,0,tab:budget-ablation#2,0,$k=2$ (\LER{}),1564,True,,unverified
+1599,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.4155,0.4155,4,tab:budget-ablation#2,1,"& 0.4155 & 0.3379 & 1{,}633 \\",1565,True,B_consistent,export_consistent
+1599,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.3379,0.3379,4,tab:budget-ablation#2,2,"& 0.4155 & 0.3379 & 1{,}633 \\",1565,True,B_consistent,export_consistent
+1599,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,633",1633.0,0,tab:budget-ablation#2,3,"& 0.4155 & 0.3379 & 1{,}633 \\",1565,True,not_a_scoring_item,unverified
+1600,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,3,3.0,0,tab:budget-ablation#3,0,$k=3$,1566,True,,unverified
+1601,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.4294,0.4294,4,tab:budget-ablation#3,1,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\",1567,True,B_consistent,export_consistent
+1601,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.3646,0.3646,4,tab:budget-ablation#3,2,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\",1567,True,B_consistent,export_consistent
+1601,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,770",1770.0,0,tab:budget-ablation#3,3,"& \underline{0.4294} & \underline{0.3646} & 1{,}770 \\",1567,True,not_a_scoring_item,unverified
+1602,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,4,4.0,0,tab:budget-ablation#4,0,$k=4$,1568,True,,unverified
+1603,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.4472,0.4472,4,tab:budget-ablation#4,1,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\",1569,True,B_consistent,export_consistent
+1603,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.3768,0.3768,4,tab:budget-ablation#4,2,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\",1569,True,B_consistent,export_consistent
+1603,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,915",1915.0,0,tab:budget-ablation#4,3,"& \textbf{0.4472} & \textbf{0.3768} & 1{,}915 \\",1569,True,not_a_scoring_item,unverified
+1604,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,1,1.0,0,tab:budget-ablation#5,0,Adaptive $k$ (1--4),1570,True,,unverified
+1604,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-4,-4.0,0,tab:budget-ablation#5,0,Adaptive $k$ (1--4),1570,True,,unverified
+1605,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.3348,0.3348,4,tab:budget-ablation#5,1,"& 0.3348 & 0.2815 & \underline{1{,}535} \\",1571,True,B_consistent,export_consistent
+1605,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.2815,0.2815,4,tab:budget-ablation#5,2,"& 0.3348 & 0.2815 & \underline{1{,}535} \\",1571,True,B_consistent,export_consistent
+1605,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,535",1535.0,0,tab:budget-ablation#5,3,"& 0.3348 & 0.2815 & \underline{1{,}535} \\",1571,True,not_a_scoring_item,unverified
+1607,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,2,2.0,0,tab:budget-ablation#6,0,Gold-prioritized $k=2$,1573,True,,unverified
+1608,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.4731,0.4731,4,tab:budget-ablation#6,1,"& 0.4731 & 0.4082 & 1{,}559 \\",1574,True,B_consistent,export_consistent
+1608,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,0.4082,0.4082,4,tab:budget-ablation#6,2,"& 0.4731 & 0.4082 & 1{,}559 \\",1574,True,B_consistent,export_consistent
+1608,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,"1,559",1559.0,0,tab:budget-ablation#6,3,"& 0.4731 & 0.4082 & 1{,}559 \\",1574,True,not_a_scoring_item,unverified
+1611,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,2,2.0,0,tab:budget-ablation#7,0,\textit{\LER{} ($k=2$) minus budget: $F_1$ difference [95\% CI]}} \\,1577,True,,unverified
+1611,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,95,95.0,0,tab:budget-ablation#7,0,\textit{\LER{} ($k=2$) minus budget: $F_1$ difference [95\% CI]}} \\,1577,True,not_a_scoring_item,unverified
+1612,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,3,3.0,0,tab:budget-ablation#8,0,$k=3$,1578,True,,unverified
+1614,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-0.0138,-0.0138,4,tab:budget-ablation#8,1,"$-0.0138\ [-0.0457,\,+0.0188]$} \\",1580,True,B_consistent,export_consistent
+1614,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-0.0457,-0.0457,4,tab:budget-ablation#8,1,"$-0.0138\ [-0.0457,\,+0.0188]$} \\",1580,True,B_consistent,export_consistent
+1614,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,+0.0188,0.0188,4,tab:budget-ablation#8,1,"$-0.0138\ [-0.0457,\,+0.0188]$} \\",1580,True,B_consistent,export_consistent
+1615,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,4,4.0,0,tab:budget-ablation#9,0,$k=4$,1581,True,,unverified
+1617,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-0.0317,-0.0317,4,tab:budget-ablation#9,1,"$-0.0317\ [-0.0605,\,-0.0031]$} \\",1583,True,B_consistent,export_consistent
+1617,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-0.0605,-0.0605,4,tab:budget-ablation#9,1,"$-0.0317\ [-0.0605,\,-0.0031]$} \\",1583,True,B_consistent,export_consistent
+1617,tab:budget-ablation,Results,Passage-budget sensitivity,,False,True,-0.0031,-0.0031,4,tab:budget-ablation#9,1,"$-0.0317\ [-0.0605,\,-0.0031]$} \\",1583,True,B_consistent,export_consistent
+1622,,Results,Passage-budget sensitivity,,False,False,2,2.0,0,L1622,0,Table~\ref{tab:budget-ablation} supports $k=2$ as a compact,1588,True,,unverified
+1623,,Results,Passage-budget sensitivity,,False,False,1,1.0,0,L1623,0,reading budget. Increasing $k$ from 1 to 2 raises trigger,1589,True,,unverified
+1623,,Results,Passage-budget sensitivity,,False,False,2,2.0,0,L1623,0,reading budget. Increasing $k$ from 1 to 2 raises trigger,1589,True,,unverified
+1624,,Results,Passage-budget sensitivity,,False,False,0.0961,0.0961,4,L1624,0,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt,1590,True,B_consistent,export_consistent
+1624,,Results,Passage-budget sensitivity,,False,False,0.0730,0.073,4,L1624,0,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt,1590,True,B_consistent,export_consistent
+1624,,Results,Passage-budget sensitivity,,False,False,6.6,6.6,1,L1624,0,$F_1$ by 0.0961 and EM by 0.0730 with 6.6\% more prompt,1590,True,not_a_scoring_item,unverified
+1625,,Results,Passage-budget sensitivity,,False,False,2,2.0,0,L1625,0,tokens. Increasing $k$ from 2 to 4 adds a smaller $F_1$ gain,1591,True,,unverified
+1625,,Results,Passage-budget sensitivity,,False,False,4,4.0,0,L1625,0,tokens. Increasing $k$ from 2 to 4 adds a smaller $F_1$ gain,1591,True,,unverified
+1626,,Results,Passage-budget sensitivity,,False,False,0.0317,0.0317,4,L1626,0,"of 0.0317, with a paired interval favoring $k=4$, but requires",1592,True,B_consistent,export_consistent
+1626,,Results,Passage-budget sensitivity,,False,False,4,4.0,0,L1626,0,"of 0.0317, with a paired interval favoring $k=4$, but requires",1592,True,,unverified
+1627,,Results,Passage-budget sensitivity,,False,False,17.3,17.3,1,L1627,0,"17.3\% more prompt tokens. The $k=3$ gain remains uncertain,",1593,True,not_a_scoring_item,unverified
+1627,,Results,Passage-budget sensitivity,,False,False,3,3.0,0,L1627,0,"17.3\% more prompt tokens. The $k=3$ gain remains uncertain,",1593,True,,unverified
+1628,,Results,Passage-budget sensitivity,,False,False,2,2.0,0,L1628,0,and adaptive budgeting scores below fixed $k=2$.,1594,True,,unverified
+1630,,Results,Passage-budget sensitivity,,False,False,2,2.0,0,L1630,0,"The development-fixed $k=2$ therefore limits reader input,",1596,True,,unverified
+1638,,Results,Conditional repair versus uniform expansion,,False,False,6,6.0,0,L1638,0,uniform Top-6 and Top-8 reading in end-to-end macro $F_1$,1604,True,,unverified
+1638,,Results,Conditional repair versus uniform expansion,,False,False,8,8.0,0,L1638,0,uniform Top-6 and Top-8 reading in end-to-end macro $F_1$,1604,True,,unverified
+1639,,Results,Conditional repair versus uniform expansion,,False,False,0.0699,0.0699,4,L1639,0,by 0.0699 and 0.0261 under the same reader protocol.,1605,True,not_a_scoring_item,verified_2026-10-26
+1639,,Results,Conditional repair versus uniform expansion,,False,False,0.0261,0.0261,4,L1639,0,by 0.0699 and 0.0261 under the same reader protocol.,1605,True,not_a_scoring_item,verified_2026-10-26
+1642,,Results,Conditional repair versus uniform expansion,,False,False,2,2.0,0,L1642,0,although the cohort-2 contrast with Top-8 includes zero,1608,True,,unverified
+1642,,Results,Conditional repair versus uniform expansion,,False,False,8,8.0,0,L1642,0,although the cohort-2 contrast with Top-8 includes zero,1608,True,,unverified
+1643,,Results,Conditional repair versus uniform expansion,,False,False,97.5,97.5,1,L1643,0,at 97.5\%. Excluding bridge-comparison questions leaves,1609,True,not_a_scoring_item,unverified
+1650,,Results,Conditional repair versus uniform expansion,,False,False,2.00,2.0,2,L1650,0,"\LER{} averages 2.00 reader calls and 11.46\,s per question,",1616,True,not_a_scoring_item,unverified
+1650,,Results,Conditional repair versus uniform expansion,,False,False,11.46,11.46,2,L1650,0,"\LER{} averages 2.00 reader calls and 11.46\,s per question,",1616,True,not_a_scoring_item,unverified
+1651,,Results,Conditional repair versus uniform expansion,,False,False,1.33,1.33,2,L1651,0,"compared with 1.33 calls and 7.80\,s for Top-6,",1617,True,not_a_scoring_item,unverified
+1651,,Results,Conditional repair versus uniform expansion,,False,False,7.80,7.8,2,L1651,0,"compared with 1.33 calls and 7.80\,s for Top-6,",1617,True,not_a_scoring_item,unverified
+1651,,Results,Conditional repair versus uniform expansion,,False,False,6,6.0,0,L1651,0,"compared with 1.33 calls and 7.80\,s for Top-6,",1617,True,,unverified
+1652,,Results,Conditional repair versus uniform expansion,,False,False,1.28,1.28,2,L1652,0,"and 1.28 calls and 7.87\,s for Top-8.",1618,True,not_a_scoring_item,unverified
+1652,,Results,Conditional repair versus uniform expansion,,False,False,7.87,7.87,2,L1652,0,"and 1.28 calls and 7.87\,s for Top-8.",1618,True,not_a_scoring_item,unverified
+1652,,Results,Conditional repair versus uniform expansion,,False,False,8,8.0,0,L1652,0,"and 1.28 calls and 7.87\,s for Top-8.",1618,True,,unverified
+1660,,Results,Conditional repair versus uniform expansion,,False,True,"4,500",4500.0,0,None#0,0,"\caption{Common-reader comparison: 4{,}500 questions,",1626,True,not_a_scoring_item,unverified
+1663,,Results,Conditional repair versus uniform expansion,,False,True,"13,500",13500.0,0,None#0,0,"13{,}500 question-executions, including initial reading",1629,True,not_a_scoring_item,unverified
+1684,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,4,4.0,0,tab:common-reader#1,0,Top-4,1650,True,,verified_2026-10-26
+1685,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.5147,0.5147,4,tab:common-reader#1,1,& 0.5147 & 0.4423,1651,True,not_a_scoring_item,verified_2026-10-26
+1685,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.4423,0.4423,4,tab:common-reader#1,2,& 0.5147 & 0.4423,1651,True,not_a_scoring_item,verified_2026-10-26
+1686,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,"1,041",1041.0,0,tab:common-reader#1,3,"& 1{,}041 & 920 & 1.39 & 7.62 \\",1652,True,not_a_scoring_item,verified_2026-10-26
+1686,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,920,920.0,0,tab:common-reader#1,4,"& 1{,}041 & 920 & 1.39 & 7.62 \\",1652,True,not_a_scoring_item,verified_2026-10-26
+1686,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,1.39,1.39,2,tab:common-reader#1,5,"& 1{,}041 & 920 & 1.39 & 7.62 \\",1652,True,not_a_scoring_item,verified_2026-10-26
+1686,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,7.62,7.62,2,tab:common-reader#1,6,"& 1{,}041 & 920 & 1.39 & 7.62 \\",1652,True,not_a_scoring_item,verified_2026-10-26
+1687,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,6,6.0,0,tab:common-reader#2,0,Top-6,1653,True,,verified_2026-10-26
+1688,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.5714,0.5714,4,tab:common-reader#2,1,& 0.5714 & 0.4928,1654,True,not_a_scoring_item,verified_2026-10-26
+1688,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.4928,0.4928,4,tab:common-reader#2,2,& 0.5714 & 0.4928,1654,True,not_a_scoring_item,verified_2026-10-26
+1689,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,"1,341",1341.0,0,tab:common-reader#2,3,"& 1{,}341 & 935 & 1.33 & 7.80 \\",1655,True,not_a_scoring_item,verified_2026-10-26
+1689,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,935,935.0,0,tab:common-reader#2,4,"& 1{,}341 & 935 & 1.33 & 7.80 \\",1655,True,not_a_scoring_item,verified_2026-10-26
+1689,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,1.33,1.33,2,tab:common-reader#2,5,"& 1{,}341 & 935 & 1.33 & 7.80 \\",1655,True,not_a_scoring_item,verified_2026-10-26
+1689,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,7.80,7.8,2,tab:common-reader#2,6,"& 1{,}341 & 935 & 1.33 & 7.80 \\",1655,True,not_a_scoring_item,verified_2026-10-26
+1690,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,8,8.0,0,tab:common-reader#3,0,Top-8,1656,True,,verified_2026-10-26
+1691,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.6153,0.6153,4,tab:common-reader#3,1,& 0.6153 & 0.5364,1657,True,not_a_scoring_item,verified_2026-10-26
+1691,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.5364,0.5364,4,tab:common-reader#3,2,& 0.6153 & 0.5364,1657,True,not_a_scoring_item,verified_2026-10-26
+1692,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,"1,609",1609.0,0,tab:common-reader#3,3,"& 1{,}609 & 935 & 1.28 & 7.87 \\",1658,True,not_a_scoring_item,verified_2026-10-26
+1692,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,935,935.0,0,tab:common-reader#3,4,"& 1{,}609 & 935 & 1.28 & 7.87 \\",1658,True,not_a_scoring_item,verified_2026-10-26
+1692,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,1.28,1.28,2,tab:common-reader#3,5,"& 1{,}609 & 935 & 1.28 & 7.87 \\",1658,True,not_a_scoring_item,verified_2026-10-26
+1692,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,7.87,7.87,2,tab:common-reader#3,6,"& 1{,}609 & 935 & 1.28 & 7.87 \\",1658,True,not_a_scoring_item,verified_2026-10-26
+1694,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.6413,0.6413,4,tab:common-reader#4,1,& \textbf{0.6413} & \textbf{0.5580},1660,True,not_a_scoring_item,verified_2026-10-26
+1694,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.5580,0.558,4,tab:common-reader#4,2,& \textbf{0.6413} & \textbf{0.5580},1660,True,B_consistent,verified_2026-10-26
+1695,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,"1,656",1656.0,0,tab:common-reader#4,3,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\",1661,True,not_a_scoring_item,verified_2026-10-26
+1695,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,"1,368",1368.0,0,tab:common-reader#4,4,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\",1661,True,not_a_scoring_item,verified_2026-10-26
+1695,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,2.00,2.0,2,tab:common-reader#4,5,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\",1661,True,not_a_scoring_item,verified_2026-10-26
+1695,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,11.46,11.46,2,tab:common-reader#4,6,"& 1{,}656 & 1{,}368 & 2.00 & 11.46 \\",1661,True,not_a_scoring_item,verified_2026-10-26
+1699,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,97.5,97.5,1,tab:common-reader#5,2,& \multicolumn{3}{c@{}}{Bonferroni 97.5\% CI} \\,1665,True,not_a_scoring_item,verified_2026-10-26
+1701,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,6,6.0,0,tab:common-reader#6,0,\multicolumn{3}{@{}l}{\LER{} $-$ Top-6},1667,True,,verified_2026-10-26
+1702,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,+0.0699,0.0699,4,tab:common-reader#6,1,& $+0.0699$,1668,True,not_a_scoring_item,verified_2026-10-26
+1703,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.0605,0.0605,4,tab:common-reader#6,2,"& \multicolumn{3}{c@{}}{$[0.0605,\,0.0796]$} \\",1669,True,B_consistent,verified_2026-10-26
+1703,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.0796,0.0796,4,tab:common-reader#6,2,"& \multicolumn{3}{c@{}}{$[0.0605,\,0.0796]$} \\",1669,True,not_a_scoring_item,verified_2026-10-26
+1704,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,8,8.0,0,tab:common-reader#7,0,\multicolumn{3}{@{}l}{\LER{} $-$ Top-8},1670,True,,verified_2026-10-26
+1705,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,+0.0261,0.0261,4,tab:common-reader#7,1,& $+0.0261$,1671,True,not_a_scoring_item,verified_2026-10-26
+1706,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.0175,0.0175,4,tab:common-reader#7,2,"& \multicolumn{3}{c@{}}{$[0.0175,\,0.0345]$} \\",1672,True,not_a_scoring_item,verified_2026-10-26
+1706,tab:common-reader,Results,Conditional repair versus uniform expansion,,False,True,0.0345,0.0345,4,tab:common-reader#7,2,"& \multicolumn{3}{c@{}}{$[0.0175,\,0.0345]$} \\",1672,True,not_a_scoring_item,verified_2026-10-26
+1714,,Results,Accuracy recovery with bounded reader input,,False,False,89.8,89.8,1,L1714,0,Table~\ref{tab:cost} shows that \LER{} retains 89.8\% of,1680,True,B_consistent,export_consistent
+1715,,Results,Accuracy recovery with bounded reader input,,False,False,4,4.0,0,L1715,0,whole-pool rereading's $F_1$ gain over the Top-4 RAG baseline,1681,True,,unverified
+1716,,Results,Accuracy recovery with bounded reader input,,False,False,50.6,50.6,1,L1716,0,with 50.6\% fewer prompt tokens per abstention.,1682,True,not_a_scoring_item,unverified
+1718,,Results,Accuracy recovery with bounded reader input,,False,False,2.2,2.2,1,L1718,0,"are approximately 2.2\% and 2.3\% lower, respectively.",1684,True,B_consistent,export_consistent
+1718,,Results,Accuracy recovery with bounded reader input,,False,False,2.3,2.3,1,L1718,0,"are approximately 2.2\% and 2.3\% lower, respectively.",1684,True,B_consistent,export_consistent
+1719,,Results,Accuracy recovery with bounded reader input,,False,False,95,95.0,0,L1719,0,Paired 95\% intervals favor whole-pool rereading in both,1685,True,not_a_scoring_item,unverified
+1721,,Results,Accuracy recovery with bounded reader input,,False,False,76.1,76.1,1,L1721,0,"Among answers returned after repair, 76.1\% with \LER{}",1687,True,B_consistent,export_consistent
+1722,,Results,Accuracy recovery with bounded reader input,,False,False,74.8,74.8,1,L1722,0,and 74.8\% with whole-pool rereading are benchmark-exact.,1688,True,B_consistent,export_consistent
+1724,,Results,Accuracy recovery with bounded reader input,,False,False,9.3,9.3,1,L1724,0,"(9.3\% versus 11.2\%), but this ordering reverses in cohort 2.",1690,True,B_consistent,export_consistent
+1724,,Results,Accuracy recovery with bounded reader input,,False,False,11.2,11.2,1,L1724,0,"(9.3\% versus 11.2\%), but this ordering reverses in cohort 2.",1690,True,B_consistent,export_consistent
+1724,,Results,Accuracy recovery with bounded reader input,,False,False,2,2.0,0,L1724,0,"(9.3\% versus 11.2\%), but this ordering reverses in cohort 2.",1690,True,,unverified
+1729,,Results,Accuracy recovery with bounded reader input,,False,False,60.2,60.2,1,L1729,0,saving on MuSiQue: \LER{} uses 60.2\% fewer tokens with,1695,True,not_a_scoring_item,unverified
+1731,,Results,Accuracy recovery with bounded reader input,,False,False,7.4,7.4,1,L1731,0,rereading achieves 7.4\% higher $F_1$.,1697,True,B_consistent,export_consistent
+1733,,Results,Accuracy recovery with bounded reader input,,False,False,2,2.0,0,L1733,0,in MuSiQue cohorts 2--3 and 2WikiMultihopQA cohort 1.,1699,True,,unverified
+1733,,Results,Accuracy recovery with bounded reader input,,False,False,-3,-3.0,0,L1733,0,in MuSiQue cohorts 2--3 and 2WikiMultihopQA cohort 1.,1699,True,,unverified
+1733,,Results,Accuracy recovery with bounded reader input,,False,False,2,2.0,0,L1733,0,in MuSiQue cohorts 2--3 and 2WikiMultihopQA cohort 1.,1699,True,,unverified
+1733,,Results,Accuracy recovery with bounded reader input,,False,False,1,1.0,0,L1733,0,in MuSiQue cohorts 2--3 and 2WikiMultihopQA cohort 1.,1699,True,,unverified
+1739,,Results,Accuracy recovery with bounded reader input,,False,False,10.6,10.6,1,L1739,0,"10.6\,s per initial abstention for \LER{} and 11.5\,s",1705,True,not_a_scoring_item,unverified
+1739,,Results,Accuracy recovery with bounded reader input,,False,False,11.5,11.5,1,L1739,0,"10.6\,s per initial abstention for \LER{} and 11.5\,s",1705,True,not_a_scoring_item,unverified
+1781,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,1,1.0,0,tab:cost-resources#2,0,1 (473),1747,True,,unverified
+1781,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,473,473.0,0,tab:cost-resources#2,0,1 (473),1747,True,not_a_scoring_item,unverified
+1782,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6297,0.6297,4,tab:cost-resources#2,1,& 0.6297 & \textbf{0.6427},1748,True,B_consistent,export_consistent
+1782,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6427,0.6427,4,tab:cost-resources#2,2,& 0.6297 & \textbf{0.6427},1748,True,B_consistent,export_consistent
+1783,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5313,0.5313,4,tab:cost-resources#2,3,& 0.5313 & \textbf{0.5413},1749,True,B_consistent,export_consistent
+1783,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5413,0.5413,4,tab:cost-resources#2,4,& 0.5313 & \textbf{0.5413},1749,True,B_consistent,export_consistent
+1784,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,89.6,89.6,1,tab:cost-resources#2,5,& 89.6,1750,True,B_consistent,export_consistent
+1785,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"1,633",1633.0,0,tab:cost-resources#2,6,"& \textbf{1{,}633} & 3{,}321",1751,True,not_a_scoring_item,unverified
+1785,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"3,321",3321.0,0,tab:cost-resources#2,7,"& \textbf{1{,}633} & 3{,}321",1751,True,not_a_scoring_item,unverified
+1786,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,50.8,50.8,1,tab:cost-resources#2,8,& 50.8 \\,1752,True,not_a_scoring_item,unverified
+1787,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,2,2.0,0,tab:cost-resources#3,0,2 (496),1753,True,,unverified
+1787,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,496,496.0,0,tab:cost-resources#3,0,2 (496),1753,True,STALE_A_CANDIDATE,unverified
+1788,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6288,0.6288,4,tab:cost-resources#3,1,& 0.6288 & \textbf{0.6467},1754,True,B_consistent,export_consistent
+1788,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6467,0.6467,4,tab:cost-resources#3,2,& 0.6288 & \textbf{0.6467},1754,True,B_consistent,export_consistent
+1789,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5333,0.5333,4,tab:cost-resources#3,3,& 0.5333 & \textbf{0.5480},1755,True,B_consistent,export_consistent
+1789,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5480,0.548,4,tab:cost-resources#3,4,& 0.5333 & \textbf{0.5480},1755,True,B_consistent,export_consistent
+1790,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,87.5,87.5,1,tab:cost-resources#3,5,& 87.5,1756,True,B_consistent,export_consistent
+1791,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"1,591",1591.0,0,tab:cost-resources#3,6,"& \textbf{1{,}591} & 3{,}146",1757,True,not_a_scoring_item,unverified
+1791,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"3,146",3146.0,0,tab:cost-resources#3,7,"& \textbf{1{,}591} & 3{,}146",1757,True,not_a_scoring_item,unverified
+1792,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,49.4,49.4,1,tab:cost-resources#3,8,& 49.4 \\,1758,True,not_a_scoring_item,unverified
+1793,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,3,3.0,0,tab:cost-resources#4,0,3 (493),1759,True,,unverified
+1793,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,493,493.0,0,tab:cost-resources#4,0,3 (493),1759,True,not_a_scoring_item,unverified
+1794,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6487,0.6487,4,tab:cost-resources#4,1,& 0.6487 & \textbf{0.6602},1760,True,B_consistent,export_consistent
+1794,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6602,0.6602,4,tab:cost-resources#4,2,& 0.6487 & \textbf{0.6602},1760,True,B_consistent,export_consistent
+1795,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5507,0.5507,4,tab:cost-resources#4,3,& 0.5507 & \textbf{0.5647},1761,True,B_consistent,export_consistent
+1795,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5647,0.5647,4,tab:cost-resources#4,4,& 0.5507 & \textbf{0.5647},1761,True,B_consistent,export_consistent
+1796,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,92.1,92.1,1,tab:cost-resources#4,5,& 92.1,1762,True,B_consistent,export_consistent
+1797,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"1,565",1565.0,0,tab:cost-resources#4,6,"& \textbf{1{,}565} & 3{,}225",1763,True,not_a_scoring_item,unverified
+1797,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"3,225",3225.0,0,tab:cost-resources#4,7,"& \textbf{1{,}565} & 3{,}225",1763,True,not_a_scoring_item,unverified
+1798,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,51.5,51.5,1,tab:cost-resources#4,8,& 51.5 \\,1764,True,not_a_scoring_item,unverified
+1801,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6357,0.6357,4,tab:cost-resources#5,1,& $0.6357{\pm}0.01$,1767,True,B_consistent,export_consistent
+1801,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-resources#5,1,& $0.6357{\pm}0.01$,1767,True,B_consistent,export_consistent
+1802,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.6499,0.6499,4,tab:cost-resources#5,2,& $\mathbf{0.6499}{\pm}0.01$,1768,True,B_consistent,export_consistent
+1802,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-resources#5,2,& $\mathbf{0.6499}{\pm}0.01$,1768,True,B_consistent,export_consistent
+1803,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5384,0.5384,4,tab:cost-resources#5,3,& $0.5384{\pm}0.01$,1769,True,B_consistent,export_consistent
+1803,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-resources#5,3,& $0.5384{\pm}0.01$,1769,True,B_consistent,export_consistent
+1804,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.5513,0.5513,4,tab:cost-resources#5,4,& $\mathbf{0.5513}{\pm}0.01$,1770,True,B_consistent,export_consistent
+1804,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-resources#5,4,& $\mathbf{0.5513}{\pm}0.01$,1770,True,B_consistent,export_consistent
+1805,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,89.8,89.8,1,tab:cost-resources#5,5,& 89.8,1771,True,B_consistent,export_consistent
+1806,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"1,596",1596.0,0,tab:cost-resources#5,6,"& \textbf{1{,}596} & 3{,}229",1772,True,not_a_scoring_item,unverified
+1806,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,"3,229",3229.0,0,tab:cost-resources#5,7,"& \textbf{1{,}596} & 3{,}229",1772,True,not_a_scoring_item,unverified
+1807,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,50.6,50.6,1,tab:cost-resources#5,8,& 50.6 \\,1773,True,not_a_scoring_item,unverified
+1816,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,658,658.0,0,tab:cost-resources#7,1,& \multicolumn{2}{c}{658},1782,True,not_a_scoring_item,unverified
+1817,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,501,501.0,0,tab:cost-resources#7,2,& \multicolumn{2}{c}{501 (76.1\%)},1783,True,B_consistent,export_consistent
+1817,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,76.1,76.1,1,tab:cost-resources#7,2,& \multicolumn{2}{c}{501 (76.1\%)},1783,True,B_consistent,export_consistent
+1818,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,96,96.0,0,tab:cost-resources#7,3,& \multicolumn{2}{c}{96 (14.6\%)},1784,True,B_consistent,export_consistent
+1818,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,14.6,14.6,1,tab:cost-resources#7,3,& \multicolumn{2}{c}{96 (14.6\%)},1784,True,B_consistent,export_consistent
+1819,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,61,61.0,0,tab:cost-resources#7,4,& \multicolumn{2}{c@{}}{61 (9.3\%)} \\,1785,True,B_consistent,export_consistent
+1819,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,9.3,9.3,1,tab:cost-resources#7,4,& \multicolumn{2}{c@{}}{61 (9.3\%)} \\,1785,True,B_consistent,export_consistent
+1821,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,747,747.0,0,tab:cost-resources#8,1,& \multicolumn{2}{c}{747},1787,True,not_a_scoring_item,unverified
+1822,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,559,559.0,0,tab:cost-resources#8,2,& \multicolumn{2}{c}{559 (74.8\%)},1788,True,B_consistent,export_consistent
+1822,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,74.8,74.8,1,tab:cost-resources#8,2,& \multicolumn{2}{c}{559 (74.8\%)},1788,True,B_consistent,export_consistent
+1823,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,104,104.0,0,tab:cost-resources#8,3,& \multicolumn{2}{c}{104 (13.9\%)},1789,True,B_consistent,export_consistent
+1823,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,13.9,13.9,1,tab:cost-resources#8,3,& \multicolumn{2}{c}{104 (13.9\%)},1789,True,B_consistent,export_consistent
+1824,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,84,84.0,0,tab:cost-resources#8,4,& \multicolumn{2}{c@{}}{84 (11.2\%)} \\,1790,True,B_consistent,export_consistent
+1824,tab:cost-resources,Results,Accuracy recovery with bounded reader input,,False,True,11.2,11.2,1,tab:cost-resources#8,4,& \multicolumn{2}{c@{}}{84 (11.2\%)} \\,1790,True,B_consistent,export_consistent
+1866,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,6,6.0,0,tab:cost-datasets#2,1,& 6 / 10,1832,True,,verified_2026-10-26
+1866,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,10,10.0,0,tab:cost-datasets#2,1,& 6 / 10,1832,True,,verified_2026-10-26
+1867,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.7444,0.7444,4,tab:cost-datasets#2,2,& $\mathbf{0.7444}{\pm}0.01$,1833,True,B_consistent,verified_2026-10-26
+1867,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#2,2,& $\mathbf{0.7444}{\pm}0.01$,1833,True,B_consistent,verified_2026-10-26
+1868,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.7440,0.744,4,tab:cost-datasets#2,3,& $0.7440{\pm}0.02$,1834,True,B_consistent,verified_2026-10-26
+1868,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#2,3,& $0.7440{\pm}0.02$,1834,True,B_consistent,verified_2026-10-26
+1869,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6013,0.6013,4,tab:cost-datasets#2,4,& $\mathbf{0.6013}{\pm}0.02$,1835,True,B_consistent,verified_2026-10-26
+1869,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#2,4,& $\mathbf{0.6013}{\pm}0.02$,1835,True,B_consistent,verified_2026-10-26
+1870,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6000,0.6,4,tab:cost-datasets#2,5,& $0.6000{\pm}0.02$,1836,True,B_consistent,verified_2026-10-26
+1870,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#2,5,& $0.6000{\pm}0.02$,1836,True,B_consistent,verified_2026-10-26
+1871,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,100.6,100.6,1,tab:cost-datasets#2,6,& 100.6,1837,True,B_consistent,verified_2026-10-26
+1872,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"1,409",1409.0,0,tab:cost-datasets#2,7,"& \textbf{1{,}409} & 2{,}264",1838,True,not_a_scoring_item,verified_2026-10-26
+1872,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"2,264",2264.0,0,tab:cost-datasets#2,8,"& \textbf{1{,}409} & 2{,}264",1838,True,not_a_scoring_item,verified_2026-10-26
+1873,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,37.7,37.7,1,tab:cost-datasets#2,9,& 37.7 \\,1839,True,not_a_scoring_item,verified_2026-10-26
+1874,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,2,2.0,0,tab:cost-datasets#3,0,2WikiMultihopQA,1840,True,,verified_2026-10-26
+1875,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,6,6.0,0,tab:cost-datasets#3,1,& 6 / 10,1841,True,,verified_2026-10-26
+1875,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,10,10.0,0,tab:cost-datasets#3,1,& 6 / 10,1841,True,,verified_2026-10-26
+1876,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.7342,0.7342,4,tab:cost-datasets#3,2,& $0.7342{\pm}0.04$,1842,True,B_consistent,verified_2026-10-26
+1876,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.04,0.04,2,tab:cost-datasets#3,2,& $0.7342{\pm}0.04$,1842,True,B_consistent,verified_2026-10-26
+1877,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.7453,0.7453,4,tab:cost-datasets#3,3,& $\mathbf{0.7453}{\pm}0.04$,1843,True,B_consistent,verified_2026-10-26
+1877,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.04,0.04,2,tab:cost-datasets#3,3,& $\mathbf{0.7453}{\pm}0.04$,1843,True,B_consistent,verified_2026-10-26
+1878,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6667,0.6667,4,tab:cost-datasets#3,4,& $0.6667{\pm}0.04$,1844,True,B_consistent,verified_2026-10-26
+1878,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.04,0.04,2,tab:cost-datasets#3,4,& $0.6667{\pm}0.04$,1844,True,B_consistent,verified_2026-10-26
+1879,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6780,0.678,4,tab:cost-datasets#3,5,& $\mathbf{0.6780}{\pm}0.04$,1845,True,B_consistent,verified_2026-10-26
+1879,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.04,0.04,2,tab:cost-datasets#3,5,& $\mathbf{0.6780}{\pm}0.04$,1845,True,B_consistent,verified_2026-10-26
+1880,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,95.3,95.3,1,tab:cost-datasets#3,6,& 95.3,1846,True,B_consistent,verified_2026-10-26
+1881,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"1,320",1320.0,0,tab:cost-datasets#3,7,"& \textbf{1{,}320} & 1{,}701",1847,True,not_a_scoring_item,verified_2026-10-26
+1881,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"1,701",1701.0,0,tab:cost-datasets#3,8,"& \textbf{1{,}320} & 1{,}701",1847,True,not_a_scoring_item,verified_2026-10-26
+1882,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,22.4,22.4,1,tab:cost-datasets#3,9,& 22.4 \\,1848,True,not_a_scoring_item,verified_2026-10-26
+1884,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,6,6.0,0,tab:cost-datasets#4,1,& 6 / 20,1850,True,,verified_2026-10-26
+1884,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,20,20.0,0,tab:cost-datasets#4,1,& 6 / 20,1850,True,not_a_scoring_item,verified_2026-10-26
+1885,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.4285,0.4285,4,tab:cost-datasets#4,2,& $0.4285{\pm}0.02$,1851,True,B_consistent,verified_2026-10-26
+1885,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#4,2,& $0.4285{\pm}0.02$,1851,True,B_consistent,verified_2026-10-26
+1886,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.4603,0.4603,4,tab:cost-datasets#4,3,& $\mathbf{0.4603}{\pm}0.02$,1852,True,B_consistent,verified_2026-10-26
+1886,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#4,3,& $\mathbf{0.4603}{\pm}0.02$,1852,True,B_consistent,verified_2026-10-26
+1887,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.3473,0.3473,4,tab:cost-datasets#4,4,& $0.3473{\pm}0.02$,1853,True,B_consistent,verified_2026-10-26
+1887,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.02,0.02,2,tab:cost-datasets#4,4,& $0.3473{\pm}0.02$,1853,True,B_consistent,verified_2026-10-26
+1888,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.3760,0.376,4,tab:cost-datasets#4,5,& $\mathbf{0.3760}{\pm}0.01$,1854,True,B_consistent,verified_2026-10-26
+1888,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#4,5,& $\mathbf{0.3760}{\pm}0.01$,1854,True,B_consistent,verified_2026-10-26
+1889,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,73.8,73.8,1,tab:cost-datasets#4,6,& 73.8,1855,True,B_consistent,verified_2026-10-26
+1890,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"1,859",1859.0,0,tab:cost-datasets#4,7,"& \textbf{1{,}859} & 4{,}669",1856,True,not_a_scoring_item,verified_2026-10-26
+1890,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"4,669",4669.0,0,tab:cost-datasets#4,8,"& \textbf{1{,}859} & 4{,}669",1856,True,not_a_scoring_item,verified_2026-10-26
+1891,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,60.2,60.2,1,tab:cost-datasets#4,9,& 60.2 \\,1857,True,not_a_scoring_item,verified_2026-10-26
+1895,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6357,0.6357,4,tab:cost-datasets#5,2,& $0.6357{\pm}0.01$,1861,True,B_consistent,verified_2026-10-26
+1895,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#5,2,& $0.6357{\pm}0.01$,1861,True,B_consistent,verified_2026-10-26
+1896,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.6499,0.6499,4,tab:cost-datasets#5,3,& $\mathbf{0.6499}{\pm}0.01$,1862,True,B_consistent,verified_2026-10-26
+1896,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#5,3,& $\mathbf{0.6499}{\pm}0.01$,1862,True,B_consistent,verified_2026-10-26
+1897,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.5384,0.5384,4,tab:cost-datasets#5,4,& $0.5384{\pm}0.01$,1863,True,B_consistent,verified_2026-10-26
+1897,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#5,4,& $0.5384{\pm}0.01$,1863,True,B_consistent,verified_2026-10-26
+1898,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.5513,0.5513,4,tab:cost-datasets#5,5,& $\mathbf{0.5513}{\pm}0.01$,1864,True,B_consistent,verified_2026-10-26
+1898,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,0.01,0.01,2,tab:cost-datasets#5,5,& $\mathbf{0.5513}{\pm}0.01$,1864,True,B_consistent,verified_2026-10-26
+1899,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,89.8,89.8,1,tab:cost-datasets#5,6,& 89.8,1865,True,B_consistent,verified_2026-10-26
+1900,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"1,596",1596.0,0,tab:cost-datasets#5,7,"& \textbf{1{,}596} & 3{,}229",1866,True,not_a_scoring_item,verified_2026-10-26
+1900,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,"3,229",3229.0,0,tab:cost-datasets#5,8,"& \textbf{1{,}596} & 3{,}229",1866,True,not_a_scoring_item,verified_2026-10-26
+1901,tab:cost-datasets,Results,Accuracy recovery with bounded reader input,,False,True,50.6,50.6,1,tab:cost-datasets#5,9,& 50.6 \\,1867,True,not_a_scoring_item,verified_2026-10-26
+1912,,Results,Comparison with adapted systems,,False,False,66.4,66.4,1,L1912,0,"Compared with Search-o1, it uses 66.4\% fewer calls",1878,True,not_a_scoring_item,unverified
+1913,,Results,Comparison with adapted systems,,False,False,68.4,68.4,1,L1913,0,"and 68.4\% fewer tokens, with an $F_1$ point estimate",1879,True,not_a_scoring_item,unverified
+1914,,Results,Comparison with adapted systems,,False,False,1.72,1.72,2,L1914,0,"approximately 1.72\% lower. Compared with IRCoT,",1880,True,B_consistent,verified_2026-10-26
+1915,,Results,Comparison with adapted systems,,False,False,53.0,53.0,1,L1915,0,"it uses 53.0\% fewer calls and 46.1\% fewer tokens,",1881,True,not_a_scoring_item,verified_2026-10-26
+1915,,Results,Comparison with adapted systems,,False,False,46.1,46.1,1,L1915,0,"it uses 53.0\% fewer calls and 46.1\% fewer tokens,",1881,True,not_a_scoring_item,verified_2026-10-26
+1916,,Results,Comparison with adapted systems,,False,False,0.65,0.65,2,L1916,0,with an EM point estimate approximately 0.65\% lower.,1882,True,B_consistent,verified_2026-10-26
+1918,,Results,Comparison with adapted systems,,False,False,48.8,48.8,1,L1918,0,is 48.8\% lower than IRCoT but 4.45\% higher than Search-o1.,,False,not_a_scoring_item,new_2026-10-27
+1918,,Results,Comparison with adapted systems,,False,False,4.45,4.45,2,L1918,0,is 48.8\% lower than IRCoT but 4.45\% higher than Search-o1.,,False,not_a_scoring_item,new_2026-10-27
+1930,,Results,Comparison with adapted systems,,False,True,300,300.0,0,None#0,0,\caption{Adapted baselines on 300 questions.,1896,True,not_a_scoring_item,unverified
+1933,,Results,Comparison with adapted systems,,False,True,95,95.0,0,None#0,0,paired 95\% bootstrap $F_1$ CIs.,1899,True,not_a_scoring_item,unverified
+1948,tab:baselines,Results,Comparison with adapted systems,,False,True,0.5990,0.599,4,tab:baselines#1,1,& 0.5990 & \textbf{0.5100},1914,True,B_consistent,verified_2026-10-26
+1948,tab:baselines,Results,Comparison with adapted systems,,False,True,0.5100,0.51,4,tab:baselines#1,2,& 0.5990 & \textbf{0.5100},1914,True,B_consistent,verified_2026-10-26
+1949,tab:baselines,Results,Comparison with adapted systems,,False,True,"4,590",4590.0,0,tab:baselines#1,3,"& 4{,}590 & \underline{3.80} & 17.17 \\",1915,True,not_a_scoring_item,verified_2026-10-26
+1949,tab:baselines,Results,Comparison with adapted systems,,False,True,3.80,3.8,2,tab:baselines#1,4,"& 4{,}590 & \underline{3.80} & 17.17 \\",1915,True,not_a_scoring_item,verified_2026-10-26
+1949,tab:baselines,Results,Comparison with adapted systems,,False,True,17.17,17.17,2,tab:baselines#1,5,"& 4{,}590 & \underline{3.80} & 17.17 \\",1915,True,not_a_scoring_item,verified_2026-10-26
+1951,tab:baselines,Results,Comparison with adapted systems,,False,True,0.5781,0.5781,4,tab:baselines#2,1,& 0.5781 & 0.4867,1917,True,B_consistent,verified_2026-10-26
+1951,tab:baselines,Results,Comparison with adapted systems,,False,True,0.4867,0.4867,4,tab:baselines#2,2,& 0.5781 & 0.4867,1917,True,B_consistent,verified_2026-10-26
+1952,tab:baselines,Results,Comparison with adapted systems,,False,True,"3,970",3970.0,0,tab:baselines#2,3,"& \underline{3{,}970} & 3.87 & 16.34 \\",1918,True,not_a_scoring_item,verified_2026-10-26
+1952,tab:baselines,Results,Comparison with adapted systems,,False,True,3.87,3.87,2,tab:baselines#2,4,"& \underline{3{,}970} & 3.87 & 16.34 \\",1918,True,not_a_scoring_item,verified_2026-10-26
+1952,tab:baselines,Results,Comparison with adapted systems,,False,True,16.34,16.34,2,tab:baselines#2,5,"& \underline{3{,}970} & 3.87 & 16.34 \\",1918,True,not_a_scoring_item,verified_2026-10-26
+1954,tab:baselines,Results,Comparison with adapted systems,,False,True,0.6211,0.6211,4,tab:baselines#3,1,& \textbf{0.6211} & 0.4867,1920,True,B_consistent,verified_2026-10-26
+1954,tab:baselines,Results,Comparison with adapted systems,,False,True,0.4867,0.4867,4,tab:baselines#3,2,& \textbf{0.6211} & 0.4867,1920,True,B_consistent,verified_2026-10-26
+1955,tab:baselines,Results,Comparison with adapted systems,,False,True,"7,829",7829.0,0,tab:baselines#3,3,"& 7{,}829 & 5.31 & \textbf{8.42} \\",1921,True,not_a_scoring_item,verified_2026-10-26
+1955,tab:baselines,Results,Comparison with adapted systems,,False,True,5.31,5.31,2,tab:baselines#3,4,"& 7{,}829 & 5.31 & \textbf{8.42} \\",1921,True,not_a_scoring_item,verified_2026-10-26
+1955,tab:baselines,Results,Comparison with adapted systems,,False,True,8.42,8.42,2,tab:baselines#3,5,"& 7{,}829 & 5.31 & \textbf{8.42} \\",1921,True,not_a_scoring_item,verified_2026-10-26
+1957,tab:baselines,Results,Comparison with adapted systems,,False,True,0.5492,0.5492,4,tab:baselines#4,1,& 0.5492 & 0.4567,1923,True,B_consistent,verified_2026-10-26
+1957,tab:baselines,Results,Comparison with adapted systems,,False,True,0.4567,0.4567,4,tab:baselines#4,2,& 0.5492 & 0.4567,1923,True,B_consistent,verified_2026-10-26
+1958,tab:baselines,Results,Comparison with adapted systems,,False,True,"39,957",39957.0,0,tab:baselines#4,3,"& 39{,}957 & 31.02 & 153.68 \\",1924,True,not_a_scoring_item,verified_2026-10-26
+1958,tab:baselines,Results,Comparison with adapted systems,,False,True,31.02,31.02,2,tab:baselines#4,4,"& 39{,}957 & 31.02 & 153.68 \\",1924,True,not_a_scoring_item,verified_2026-10-26
+1958,tab:baselines,Results,Comparison with adapted systems,,False,True,153.68,153.68,2,tab:baselines#4,5,"& 39{,}957 & 31.02 & 153.68 \\",1924,True,not_a_scoring_item,verified_2026-10-26
+1961,tab:baselines,Results,Comparison with adapted systems,,False,True,0.6104,0.6104,4,tab:baselines#5,1,& \underline{0.6104} & \underline{0.5067},1927,True,B_consistent,verified_2026-10-26
+1961,tab:baselines,Results,Comparison with adapted systems,,False,True,0.5067,0.5067,4,tab:baselines#5,2,& \underline{0.6104} & \underline{0.5067},1927,True,B_consistent,verified_2026-10-26
+1962,tab:baselines,Results,Comparison with adapted systems,,False,True,"2,474",2474.0,0,tab:baselines#5,3,"& \textbf{2{,}474} & \textbf{1.78}",1928,True,not_a_scoring_item,verified_2026-10-26
+1962,tab:baselines,Results,Comparison with adapted systems,,False,True,1.78,1.78,2,tab:baselines#5,4,"& \textbf{2{,}474} & \textbf{1.78}",1928,True,not_a_scoring_item,verified_2026-10-26
+1963,tab:baselines,Results,Comparison with adapted systems,,False,True,8.80,8.8,2,tab:baselines#5,5,& \underline{8.80} \\,1929,True,not_a_scoring_item,verified_2026-10-26
+1966,tab:baselines,Results,Comparison with adapted systems,,False,True,95,95.0,0,tab:baselines#6,0,\textit{\LER{} minus adaptation: $F_1$ difference [95\% CI]}} \\,1932,True,not_a_scoring_item,verified_2026-10-26
+1969,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0114,0.0114,4,tab:baselines#7,1,"$+0.0114\ [-0.0179,\,+0.0409]$} \\",1935,True,B_consistent,verified_2026-10-26
+1969,tab:baselines,Results,Comparison with adapted systems,,False,True,-0.0179,-0.0179,4,tab:baselines#7,1,"$+0.0114\ [-0.0179,\,+0.0409]$} \\",1935,True,B_consistent,verified_2026-10-26
+1969,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0409,0.0409,4,tab:baselines#7,1,"$+0.0114\ [-0.0179,\,+0.0409]$} \\",1935,True,B_consistent,verified_2026-10-26
+1972,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0323,0.0323,4,tab:baselines#8,1,"$+0.0323\ [+0.0031,\,+0.0627]$} \\",1938,True,B_consistent,verified_2026-10-26
+1972,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0031,0.0031,4,tab:baselines#8,1,"$+0.0323\ [+0.0031,\,+0.0627]$} \\",1938,True,B_consistent,verified_2026-10-26
+1972,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0627,0.0627,4,tab:baselines#8,1,"$+0.0323\ [+0.0031,\,+0.0627]$} \\",1938,True,B_consistent,verified_2026-10-26
+1975,tab:baselines,Results,Comparison with adapted systems,,False,True,-0.0107,-0.0107,4,tab:baselines#9,1,"$-0.0107\ [-0.0573,\,+0.0359]$} \\",1941,True,B_consistent,verified_2026-10-26
+1975,tab:baselines,Results,Comparison with adapted systems,,False,True,-0.0573,-0.0573,4,tab:baselines#9,1,"$-0.0107\ [-0.0573,\,+0.0359]$} \\",1941,True,B_consistent,verified_2026-10-26
+1975,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0359,0.0359,4,tab:baselines#9,1,"$-0.0107\ [-0.0573,\,+0.0359]$} \\",1941,True,B_consistent,verified_2026-10-26
+1978,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0612,0.0612,4,tab:baselines#10,1,"$+0.0612\ [+0.0130,\,+0.1110]$} \\",1944,True,B_consistent,verified_2026-10-26
+1978,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.0130,0.013,4,tab:baselines#10,1,"$+0.0612\ [+0.0130,\,+0.1110]$} \\",1944,True,B_consistent,verified_2026-10-26
+1978,tab:baselines,Results,Comparison with adapted systems,,False,True,+0.1110,0.111,4,tab:baselines#10,1,"$+0.0612\ [+0.0130,\,+0.1110]$} \\",1944,True,B_consistent,verified_2026-10-26
+1989,,Results,Generalization,,False,False,19.0,19.0,1,L1989,0,"With Qwen, relative gains are 19.0\% and 20.5\%,",1955,True,B_consistent,export_consistent
+1989,,Results,Generalization,,False,False,20.5,20.5,1,L1989,0,"With Qwen, relative gains are 19.0\% and 20.5\%,",1955,True,B_consistent,export_consistent
+1990,,Results,Generalization,,False,False,95,95.0,0,L1990,0,respectively. Paired 95\% intervals support $F_1$ gains,1956,True,not_a_scoring_item,unverified
+1996,,Results,Generalization,,False,True,3,3.0,0,None#0,0,\caption{Closed-pool reader comparison (cohort~3;,1962,True,,unverified
+1997,,Results,Generalization,,False,True,"1,500",1500.0,0,None#0,0,"1{,}500 questions). Scores are end-to-end dataset macros.",1963,True,not_a_scoring_item,unverified
+2014,tab:generalization,Results,Generalization,,False,True,4,4.0,0,tab:generalization#2,0,Gemma~4~E4B,1980,True,,verified_2026-10-26
+2015,tab:generalization,Results,Generalization,,False,True,0.5139,0.5139,4,tab:generalization#2,1,& 0.5139 & \textbf{0.6487},1981,True,B_consistent,verified_2026-10-26
+2015,tab:generalization,Results,Generalization,,False,True,0.6487,0.6487,4,tab:generalization#2,2,& 0.5139 & \textbf{0.6487},1981,True,B_consistent,verified_2026-10-26
+2016,tab:generalization,Results,Generalization,,False,True,0.4307,0.4307,4,tab:generalization#2,3,& 0.4307 & \textbf{0.5507} \\,1982,True,B_consistent,verified_2026-10-26
+2016,tab:generalization,Results,Generalization,,False,True,0.5507,0.5507,4,tab:generalization#2,4,& 0.4307 & \textbf{0.5507} \\,1982,True,B_consistent,verified_2026-10-26
+2017,tab:generalization,Results,Generalization,,False,True,30,30.0,0,tab:generalization#3,0,Qwen3-30B-A3B,1983,True,not_a_scoring_item,verified_2026-10-26
+2018,tab:generalization,Results,Generalization,,False,True,0.5843,0.5843,4,tab:generalization#3,1,& 0.5843 & \textbf{0.6955},1984,True,B_consistent,verified_2026-10-26
+2018,tab:generalization,Results,Generalization,,False,True,0.6955,0.6955,4,tab:generalization#3,2,& 0.5843 & \textbf{0.6955},1984,True,B_consistent,verified_2026-10-26
+2019,tab:generalization,Results,Generalization,,False,True,0.4967,0.4967,4,tab:generalization#3,3,& 0.4967 & \textbf{0.5987} \\,1985,True,B_consistent,verified_2026-10-26
+2019,tab:generalization,Results,Generalization,,False,True,0.5987,0.5987,4,tab:generalization#3,4,& 0.4967 & \textbf{0.5987} \\,1985,True,B_consistent,verified_2026-10-26
+2026,,Results,Generalization,,False,False,1,1.0,0,L2026,0,This comparison uses Gemma on cohort~1 and includes,1992,True,,unverified
+2028,,Results,Generalization,,False,False,9.1,9.1,1,L2028,0,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and",1994,True,B_consistent,verified_2026-10-26
+2028,,Results,Generalization,,False,False,8.6,8.6,1,L2028,0,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and",1994,True,B_consistent,verified_2026-10-26
+2028,,Results,Generalization,,False,False,20,20.0,0,L2028,0,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and",1994,True,not_a_scoring_item,verified_2026-10-26
+2028,,Results,Generalization,,False,False,14.1,14.1,1,L2028,0,"gains are 9.1\% and 8.6\% at $P=20$, and 14.1\% and",1994,True,B_consistent,verified_2026-10-26
+2029,,Results,Generalization,,False,False,13.3,13.3,1,L2029,0,"13.3\% at $P=50$, respectively. Paired 95\% intervals",1995,True,B_consistent,export_consistent
+2029,,Results,Generalization,,False,False,50,50.0,0,L2029,0,"13.3\% at $P=50$, respectively. Paired 95\% intervals",1995,True,not_a_scoring_item,unverified
+2029,,Results,Generalization,,False,False,95,95.0,0,L2029,0,"13.3\% at $P=50$, respectively. Paired 95\% intervals",1995,True,not_a_scoring_item,unverified
+2034,,Results,Generalization,,False,False,11.1,11.1,1,L2034,0,for 11.1\% and 16.4\% of initial abstentions at $P=20$,2000,True,not_a_scoring_item,unverified
+2034,,Results,Generalization,,False,False,16.4,16.4,1,L2034,0,for 11.1\% and 16.4\% of initial abstentions at $P=20$,2000,True,not_a_scoring_item,unverified
+2034,,Results,Generalization,,False,False,20,20.0,0,L2034,0,for 11.1\% and 16.4\% of initial abstentions at $P=20$,2000,True,not_a_scoring_item,unverified
+2035,,Results,Generalization,,False,False,50,50.0,0,L2035,0,"and $P=50$, compared with 40.6\% in closed pools.",2001,True,not_a_scoring_item,unverified
+2035,,Results,Generalization,,False,False,40.6,40.6,1,L2035,0,"and $P=50$, compared with 40.6\% in closed pools.",2001,True,not_a_scoring_item,unverified
+2041,,Results,Generalization,,False,False,"3,341",3341.0,0,L2041,0,"corpora of 3{,}341--6{,}897 passages (Supplement S7).",2007,True,not_a_scoring_item,unverified
+2041,,Results,Generalization,,False,False,"-6,897",-6897.0,0,L2041,0,"corpora of 3{,}341--6{,}897 passages (Supplement S7).",2007,True,not_a_scoring_item,unverified
+2045,,Results,Generalization,,False,True,4,4.0,0,None#0,0,\caption{Gemma~4~E4B retrieval results (cohort~1;,2011,True,,unverified
+2045,,Results,Generalization,,False,True,1,1.0,0,None#0,0,\caption{Gemma~4~E4B retrieval results (cohort~1;,2011,True,,unverified
+2046,,Results,Generalization,,False,True,"1,500",1500.0,0,None#0,0,"1{,}500 questions). Scores are end-to-end macros;",2012,True,not_a_scoring_item,unverified
+2049,,Results,Generalization,,False,True,0,0.0,0,None#0,0,"initial abstentions, except zero overlap ($F_1=0$),",2015,True,,unverified
+2060,tab:retrieval-diagnostics,Results,Generalization,,False,True,20,20.0,0,tab:retrieval-diagnostics#0,2,& \shortstack{Open\\$P=20$},2026,True,not_a_scoring_item,verified_2026-10-26
+2061,tab:retrieval-diagnostics,Results,Generalization,,False,True,50,50.0,0,tab:retrieval-diagnostics#0,3,& \shortstack{Open\\$P=50$} \\,2027,True,not_a_scoring_item,verified_2026-10-26
+2065,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.5173,0.5173,4,tab:retrieval-diagnostics#2,1,& 0.5173 & 0.3807 & 0.3818 \\,2031,True,B_consistent,verified_2026-10-26
+2065,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3807,0.3807,4,tab:retrieval-diagnostics#2,2,& 0.5173 & 0.3807 & 0.3818 \\,2031,True,B_consistent,verified_2026-10-26
+2065,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3818,0.3818,4,tab:retrieval-diagnostics#2,3,& 0.5173 & 0.3807 & 0.3818 \\,2031,True,B_consistent,verified_2026-10-26
+2067,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.6297,0.6297,4,tab:retrieval-diagnostics#3,1,& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\,2033,True,B_consistent,verified_2026-10-26
+2067,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.4154,0.4154,4,tab:retrieval-diagnostics#3,2,& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\,2033,True,B_consistent,verified_2026-10-26
+2067,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.4356,0.4356,4,tab:retrieval-diagnostics#3,3,& \textbf{0.6297} & \textbf{0.4154} & \textbf{0.4356} \\,2033,True,B_consistent,verified_2026-10-26
+2071,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.4293,0.4293,4,tab:retrieval-diagnostics#5,1,& 0.4293 & 0.3167 & 0.3167 \\,2037,True,B_consistent,verified_2026-10-26
+2071,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3167,0.3167,4,tab:retrieval-diagnostics#5,2,& 0.4293 & 0.3167 & 0.3167 \\,2037,True,B_consistent,verified_2026-10-26
+2071,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3167,0.3167,4,tab:retrieval-diagnostics#5,3,& 0.4293 & 0.3167 & 0.3167 \\,2037,True,B_consistent,verified_2026-10-26
+2073,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.5313,0.5313,4,tab:retrieval-diagnostics#6,1,& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\,2039,True,B_consistent,verified_2026-10-26
+2073,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3440,0.344,4,tab:retrieval-diagnostics#6,2,& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\,2039,True,B_consistent,verified_2026-10-26
+2073,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.3587,0.3587,4,tab:retrieval-diagnostics#6,3,& \textbf{0.5313} & \textbf{0.3440} & \textbf{0.3587} \\,2039,True,B_consistent,verified_2026-10-26
+2077,tab:retrieval-diagnostics,Results,Generalization,,False,True,473,473.0,0,tab:retrieval-diagnostics#8,1,& 473 & 711 & 707 \\,2043,True,not_a_scoring_item,verified_2026-10-26
+2077,tab:retrieval-diagnostics,Results,Generalization,,False,True,711,711.0,0,tab:retrieval-diagnostics#8,2,& 473 & 711 & 707 \\,2043,True,not_a_scoring_item,verified_2026-10-26
+2077,tab:retrieval-diagnostics,Results,Generalization,,False,True,707,707.0,0,tab:retrieval-diagnostics#8,3,& 473 & 711 & 707 \\,2043,True,not_a_scoring_item,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,0,0.0,0,tab:retrieval-diagnostics#9,1,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,0.0,0.0,1,tab:retrieval-diagnostics#9,1,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,not_a_scoring_item,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,568,568.0,0,tab:retrieval-diagnostics#9,2,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,not_a_scoring_item,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,79.9,79.9,1,tab:retrieval-diagnostics#9,2,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,not_a_scoring_item,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,478,478.0,0,tab:retrieval-diagnostics#9,3,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,not_a_scoring_item,verified_2026-10-26
+2079,tab:retrieval-diagnostics,Results,Generalization,,False,True,67.6,67.6,1,tab:retrieval-diagnostics#9,3,& 0 (0.0) & 568 (79.9) & 478 (67.6) \\,2045,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,192,192.0,0,tab:retrieval-diagnostics#10,1,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,40.6,40.6,1,tab:retrieval-diagnostics#10,1,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,79,79.0,0,tab:retrieval-diagnostics#10,2,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,11.1,11.1,1,tab:retrieval-diagnostics#10,2,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,116,116.0,0,tab:retrieval-diagnostics#10,3,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2081,tab:retrieval-diagnostics,Results,Generalization,,False,True,16.4,16.4,1,tab:retrieval-diagnostics#10,3,& 192 (40.6) & 79 (11.1) & 116 (16.4) \\,2047,True,not_a_scoring_item,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,15,15.0,0,tab:retrieval-diagnostics#11,1,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,7.8,7.8,1,tab:retrieval-diagnostics#11,1,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,B_consistent,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,21,21.0,0,tab:retrieval-diagnostics#11,2,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,not_a_scoring_item,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,26.6,26.6,1,tab:retrieval-diagnostics#11,2,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,B_consistent,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,25,25.0,0,tab:retrieval-diagnostics#11,3,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,not_a_scoring_item,verified_2026-10-26
+2083,tab:retrieval-diagnostics,Results,Generalization,,False,True,21.6,21.6,1,tab:retrieval-diagnostics#11,3,& 15 (7.8) & 21 (26.6) & 25 (21.6) \\,2049,True,B_consistent,verified_2026-10-26
+2123,,Discussion,,,False,False,6,6.0,0,L2123,0,"than uniform Top-6 and Top-8 reading, but uses more",2089,True,,unverified
+2123,,Discussion,,,False,False,8,8.0,0,L2123,0,"than uniform Top-6 and Top-8 reading, but uses more",2089,True,,unverified
+2136,,Limitations and Future Work,,,False,False,"3,341",3341.0,0,L2136,0,"cohort-derived corpora of 3{,}341--6{,}897 passages",2102,True,not_a_scoring_item,unverified
+2136,,Limitations and Future Work,,,False,False,"-6,897",-6897.0,0,L2136,0,"cohort-derived corpora of 3{,}341--6{,}897 passages",2102,True,not_a_scoring_item,unverified
+2173,,Conclusion,,,False,False,2,2.0,0,L2173,0,"Across HotpotQA, 2WikiMultihopQA and MuSiQue, the complete",2139,True,,unverified
+2174,,Conclusion,,,False,False,0.1243,0.1243,4,L2174,0,repair policy improves mean macro $F_1$ by 0.1243,2140,True,B_consistent,export_consistent
+2175,,Conclusion,,,False,False,24.3,24.3,1,L2175,0,(24.3\% relative) over the RAG baseline.,2141,True,B_consistent,export_consistent
+2178,,Conclusion,,,False,False,0.0455,0.0455,4,L2178,0,expansion by 0.0455 (7.75\% relative).,2144,True,B_consistent,export_consistent
+2178,,Conclusion,,,False,False,7.75,7.75,2,L2178,0,expansion by 0.0455 (7.75\% relative).,2144,True,B_consistent,export_consistent
+2179,,Conclusion,,,False,False,2,2.0,0,L2179,0,This advantage persists after excluding 2WikiMultihopQA,2145,True,,unverified
+2183,,Conclusion,,,False,False,6,6.0,0,L2183,0,\LER{} exceeds uniform Top-6 and Top-8 reading by,2149,True,,unverified
+2183,,Conclusion,,,False,False,8,8.0,0,L2183,0,\LER{} exceeds uniform Top-6 and Top-8 reading by,2149,True,,unverified
+2184,,Conclusion,,,False,False,0.0699,0.0699,4,L2184,0,"0.0699 and 0.0261 in aggregate macro $F_1$, respectively.",2150,True,not_a_scoring_item,unverified
+2184,,Conclusion,,,False,False,0.0261,0.0261,4,L2184,0,"0.0699 and 0.0261 in aggregate macro $F_1$, respectively.",2150,True,not_a_scoring_item,unverified
+2186,,Conclusion,,,False,False,90,90.0,0,L2186,0,\LER{} also retains about 90\% of whole-pool rereading's,2152,True,not_a_scoring_item,unverified
+2187,,Conclusion,,,False,False,50,50.0,0,L2187,0,$F_1$ gain over the baseline with about 50\% fewer,2153,True,not_a_scoring_item,unverified

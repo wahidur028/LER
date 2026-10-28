@@ -1,0 +1,116 @@
+# Clean-copy offline reproduction log — 2026-10-27T02:26:17Z
+# clean copy: git clone of the LER repository at 444f442 (branch tkde-integration-oct26) into /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean,
+# plus the uncommitted files prepared by this task (README.md, .gitignore, RELEASE_ALLOWLIST.txt, requirements-analysis.txt, results/ler_tkde_validation_v1/{audit_v2_oct26,classAB_v2_oct26,closure_oct27}).
+# cwd for every command: /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy (not the repository). Python: Python 3.10.19. No network, no Ollama, no GPU.
+
+## 1. Offline bootstrap reproduction from tracked scored rows
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_two_stage_tracked.py --repo LER_clean --out offline_out
+   [
+    "+0.0455",
+    "0.0382",
+    "0.0529",
+    "0.0365",
+    "0.0545"
+   ],
+   [
+    "+0.0455",
+    "0.0382",
+    "0.0529",
+    "0.0365",
+    "0.0545"
+   ]
+  ],
+  "LER - Append four": [
+   [
+    "+0.0091",
+    "0.0018",
+    "0.0165"
+   ],
+   [
+    "+0.0091",
+    "0.0031",
+    "0.0151",
+    "0.0018",
+    "0.0165"
+   ]
+  ],
+  "LER - Title only": [
+   [
+    "+0.0157",
+    "0.0095",
+    "0.0221"
+   ],
+   [
+    "+0.0157",
+    "0.0107",
+    "0.0209",
+    "0.0095",
+    "0.0221"
+   ]
+  ]
+ }
+}
+exit code: 0
+
+## 2. Raw-record scripts pointed at the clean copy (expected: explicit MISSING INPUT list, exit 2)
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_ksweep.py --root LER_clean
+MISSING INPUT(S):
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/repair.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/requests.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ksweep_c102/run_manifest.json
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl
+exit code: 2
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_interaction_2wiki.py --root LER_clean
+MISSING INPUT(S):
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl
+exit code: 2
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_ranking.py --root LER_clean
+MISSING INPUT(S):
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/ablations_c101/repair.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl
+exit code: 2
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_v2_costs.py --root LER_clean
+MISSING INPUT(S):
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl
+exit code: 2
+$ python LER_clean/results/ler_tkde_validation_v1/closure_oct27/work/verify_aggregate.py --root LER_clean
+MISSING INPUT(S):
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/exp_e1_efficiency/cohort/hotpotqa_e1.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/exp_e1_efficiency/cohort/2wiki_e1.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/exp_e1_efficiency/cohort/musique_e1.jsonl
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json
+  /tmp/claude-1000/-home-jovyan-wahidur-vol-RECOVER-ASTAR/b17ee75b-29e1-46ad-b2e3-93f86c0ec50e/scratchpad/clean_copy/LER_clean/reports/ler_tkde_validation_v1/FULL_V2/context/all_unconstrained/backbone.jsonl
+exit code: 2
+
+## 3. Dependency-free self test
+$ python LER_clean/anchored_cascade/self_test.py
+test_question_options=PASS
+test_hop_completion_monotone_and_link_first=PASS
+test_reader_grounding_and_retry=PASS
+test_tnorm=PASS
+test_rank_modes=PASS
+SELF_TEST=PASS
+exit code: 0
+
+## 4. Tracked-file integrity (SHA256SUMS.txt; README.md and .gitignore are modified by this task, manuscript/* deleted in the author's tree are absent from the clone? no: the clone has HEAD versions)
+.gitignore: 실패
+README.md: 실패
+sha256sum: 경고: 처리한 검사합 2개가 일치하지 않습니다
+files listed: 1338; mismatches/missing: 1338
+
+## 4b. Tracked-file integrity, re-run with LC_ALL=C (the count in §4 was wrong: the locale printed Korean status words)
+.gitignore: FAILED
+README.md: FAILED
+files listed: 1338; not OK: 2 (expected: README.md and .gitignore, both modified by this task; everything else matches)

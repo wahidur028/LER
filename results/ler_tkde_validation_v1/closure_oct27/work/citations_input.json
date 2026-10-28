@@ -1,0 +1,1750 @@
+[
+ {
+  "key": "aghajaniasl2025fairrag",
+  "type": "misc",
+  "author": "Aghajani Asl, Mohammad and Asgari-Bidhendi, Majid and Minaei-Bidgoli, Behrooz",
+  "title": "FAIR-RAG}: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+  "year": "2025",
+  "venue": "",
+  "eprint": "2510.22344",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.22344",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   }
+  ]
+ },
+ {
+  "key": "asai2020pathretriever",
+  "type": "inproceedings",
+  "author": "Asai, Akari and Hashimoto, Kazuma and Hajishirzi, Hannaneh and Socher, Richard and Xiong, Caiming",
+  "title": "Learning to Retrieve Reasoning Paths over {Wikipedia} Graph for Question Answering",
+  "year": "2020",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=SJgVHkrYDH",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   },
+   {
+    "file": "supp",
+    "line": 5018,
+    "text": "\\addlinespace[3pt] Graph-guided retrieval:\\newline PathRetriever~\\cite{asai2020pathretriever} & The current reasoning path and Wikipedia graph & Retrieve connected paragraph paths using previously retrieved evidence and graph structure."
+   }
+  ]
+ },
+ {
+  "key": "asai2024selfrag",
+  "type": "inproceedings",
+  "author": "Asai, Akari and Wu, Zeqiu and Wang, Yizhong and Sil, Avirup and Hajishirzi, Hannaneh",
+  "title": "Self-{RAG}: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "year": "2024",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 247,
+    "text": "FLARE and DRAGIN trigger retrieval from generation signals \\cite{jiang2023flare,su2024dragin}, while Self-RAG learns retrieval and critique tokens \\cite{asai2024selfrag}. Adaptive-RAG and MBA-RAG choose retrieval strategies \\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG"
+   }
+  ]
+ },
+ {
+  "key": "baai2024bgererankerv2m3",
+  "type": "misc",
+  "author": "BAAI",
+  "title": "bge-reranker-v2-m3",
+  "year": "2024",
+  "venue": "Hugging Face model card",
+  "eprint": "",
+  "doi": "",
+  "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+  "pages": "",
+  "volume": "",
+  "note": "Accessed 2026-09-30",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 886,
+    "text": "Passage scoring & \\texttt{bge-reranker-v2-m3} \\cite{baai2024bgererankerv2m3} \\\\ Primary reader & Gemma~4~E4B; 8.0\\,B total parameters"
+   }
+  ]
+ },
+ {
+  "key": "bacellar2026bridgerag",
+  "type": "misc",
+  "author": "Bacellar, Andre",
+  "title": "BridgeRAG}: Training-Free Bridge-Conditioned Retrieval for Multi-Hop Question Answering",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2604.03384",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.03384",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   },
+   {
+    "file": "supp",
+    "line": 5012,
+    "text": "Evidence-conditioned retrieval:\\newline MDR~\\cite{xiong2021mdr}; BridgeRAG\\textsuperscript{*}~\\cite{bacellar2026bridgerag} & Earlier-hop or bridge evidence & MDR conditions later retrieval on previous passages; BridgeRAG combines candidate expansion with bridge-conditioned scoring."
+   }
+  ]
+ },
+ {
+  "key": "baek2025probingrag",
+  "type": "inproceedings",
+  "author": "Baek, Ingeol and Chang, Hwan and Kim, ByeongJeong and Lee, Jimin and Lee, Hwanhee",
+  "title": "Probing-{RAG}: Self-Probing to Guide Language Models in Selective Document Retrieval",
+  "year": "2025",
+  "venue": "Findings of the Association for Computational Linguistics: NAACL 2025",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.findings-naacl.181",
+  "url": "https://aclanthology.org/2025.findings-naacl.181/",
+  "pages": "3287--3304",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 251,
+    "text": "\\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG use internal or selective signals \\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}."
+   }
+  ]
+ },
+ {
+  "key": "bai2024longbench",
+  "type": "inproceedings",
+  "author": "Bai, Yushi and Lv, Xin and Zhang, Jiajie and Lyu, Hongchang and Tang, Jiankai and Huang, Zhidian and Du, Zhengxiao and Liu, Xiao and Zeng, Aohan and Hou, Lei and Dong, Yuxiao and Tang, Jie and Li, Juanzi",
+  "title": "L}ong{B}ench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+  "year": "2024",
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.acl-long.172",
+  "url": "https://aclanthology.org/2024.acl-long.172/",
+  "pages": "3119--3137",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 300,
+    "text": "\\cite{li2024selfroute}, making it the closest routing analogue. Related studies examine hard negatives, input length and context utilization \\cite{jin2025longcontextrag,du2025contextlength,bai2024longbench}; our formatter cap is pipeline-specific. \\LER{} addresses bounded passage selection after abstention."
+   }
+  ]
+ },
+ {
+  "key": "barnett2024sevenfailure",
+  "type": "inproceedings",
+  "author": "Barnett, Scott and Kurniawan, Stefanus and Thudumu, Srikanth and Brannelly, Zach and Abdelrazek, Mohamed",
+  "title": "Seven Failure Points When Engineering a Retrieval Augmented Generation System",
+  "year": "2024",
+  "venue": "3rd International Conference on {AI} Engineering -- Software Engineering for {AI",
+  "eprint": "",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2401.05856",
+  "pages": "",
+  "volume": "",
+  "note": "arXiv:2401.05856",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 291,
+    "text": "RAG taxonomies and multi-hop analyses identify support lost during ranking and failures despite high recall \\cite{leung2026ragerrors,barnett2024sevenfailure, zhang2026weakestlink,mo2026factgrounding}. Our diagnostic separates selected-passage completeness from support"
+   }
+  ]
+ },
+ {
+  "key": "bouchard2026escalation",
+  "type": "misc",
+  "author": "Bouchard, Dylan",
+  "title": "Is Escalation Worth It? On the Depth of {LLM} Cascades",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2605.06350",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.06350",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 253,
+    "text": "\\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}. \\LER{} uses a final pipeline abstention to trigger cached-evidence selection; its trigger remains sensitive to the model, prompt and parser."
+   }
+  ]
+ },
+ {
+  "key": "chen2024bgem3",
+  "type": "inproceedings",
+  "author": "Chen, Jianlyu and Xiao, Shitao and Zhang, Peitian and Luo, Kun and Lian, Defu and Liu, Zheng",
+  "title": "M3-Embedding}: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+  "year": "2024",
+  "venue": "Findings of the Association for Computational Linguistics: {ACL} 2024",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.findings-acl.137",
+  "url": "https://aclanthology.org/2024.findings-acl.137/",
+  "pages": "2318--2335",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 882,
+    "text": "\\multicolumn{2}{@{}l@{}}{\\textit{Model roles}} \\\\ Candidate retrieval & BM25 and BGE-M3 \\cite{chen2024bgem3}; open retrieval only \\\\ Passage scoring"
+   }
+  ]
+ },
+ {
+  "key": "chen2025icr",
+  "type": "inproceedings",
+  "author": "Chen, Shijie and Guti{\\'e}rrez, Bernal Jim{\\'e}nez and Su, Yu",
+  "title": "Attention in Large Language Models Yields Efficient Zero-Shot Re-Rankers",
+  "year": "2025",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=yzloNYH3QN",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 259,
+    "text": "\\noindent\\textbf{Evidence selection and structure.} RankGPT and attention-derived reranking improve candidate order \\cite{sun2023rankgpt,chen2025icr}. SetR selects complementary sets \\cite{lee2025setr}; DynamicRAG learns document order and number from generator feedback \\cite{sun2025dynamicrag}, while Adaptive-$k$ adapts"
+   }
+  ]
+ },
+ {
+  "key": "chen2025research",
+  "type": "inproceedings",
+  "author": "Chen, Mingyang and Sun, Linzhuang and Li, Tianpeng and Sun, Haoze and Zhou, Yijie and Zhu, Chenzheng and Wang, Haofen and Pan, Jeff Z. and Zhang, Wen and Chen, Huajun and Yang, Fan and Zhou, Zenan and Chen, Weipeng",
+  "title": "ReSearch}: Learning to Reason with Search for {LLMs} via Reinforcement Learning",
+  "year": "2025",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "10.52202/085713-2858",
+  "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/7b3a0d3a0864b66f229c0a9c84f9e950-Abstract-Conference.html",
+  "pages": "",
+  "volume": "38",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 237,
+    "text": "\\cite{trivedi2023ircot,shao2023iterretgen}. Search-R1, ReSearch and R1-Searcher learn search behavior \\cite{jin2025searchr1,chen2025research,song2025r1searcher}. Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along"
+   }
+  ]
+ },
+ {
+  "key": "chu2024beamaggr",
+  "type": "inproceedings",
+  "author": "Chu, Zheng and Chen, Jingchang and Chen, Qianglong and Wang, Haotian and Zhu, Kun and Du, Xiyuan and Yu, Weijiang and Liu, Ming and Qin, Bing",
+  "title": "BeamAggR}: Beam Aggregation Reasoning over Multi-source Knowledge for Multi-hop Question Answering",
+  "year": "2024",
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.acl-long.67",
+  "url": "https://aclanthology.org/2024.acl-long.67/",
+  "pages": "1229--1248",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   }
+  ]
+ },
+ {
+  "key": "du2025contextlength",
+  "type": "inproceedings",
+  "author": "Du, Yufeng and Tian, Minyang and Ronanki, Srikanth and Rongali, Subendhu and Bodapati, Sravan Babu and Galstyan, Aram and Wells, Azton and Schwartz, Roy and Huerta, Eliu A and Peng, Hao",
+  "title": "Context Length Alone Hurts {LLM} Performance Despite Perfect Retrieval",
+  "year": "2025",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.findings-emnlp.1264",
+  "url": "https://aclanthology.org/2025.findings-emnlp.1264/",
+  "pages": "23281--23298",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 300,
+    "text": "\\cite{li2024selfroute}, making it the closest routing analogue. Related studies examine hard negatives, input length and context utilization \\cite{jin2025longcontextrag,du2025contextlength,bai2024longbench}; our formatter cap is pipeline-specific. \\LER{} addresses bounded passage selection after abstention."
+   }
+  ]
+ },
+ {
+  "key": "fang2020hgn",
+  "type": "inproceedings",
+  "author": "Fang, Yuwei and Sun, Siqi and Gan, Zhe and Pillai, Rohit and Wang, Shuohang and Liu, Jingjing",
+  "title": "Hierarchical Graph Network for Multi-hop Question Answering",
+  "year": "2020",
+  "venue": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "eprint": "",
+  "doi": "10.18653/v1/2020.emnlp-main.710",
+  "url": "https://aclanthology.org/2020.emnlp-main.710/",
+  "pages": "8823--8838",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   }
+  ]
+ },
+ {
+  "key": "fang2025kirag",
+  "type": "inproceedings",
+  "author": "Fang, Jinyuan and Meng, Zaiqiao and MacDonald, Craig",
+  "title": "KiRAG}: Knowledge-Driven Iterative Retriever for Enhancing Retrieval-Augmented Generation",
+  "year": "2025",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.acl-long.929",
+  "url": "https://aclanthology.org/2025.acl-long.929/",
+  "pages": "18969--18985",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   }
+  ]
+ },
+ {
+  "key": "gemmateam2026gemma4",
+  "type": "misc",
+  "author": "Gemma Team",
+  "title": "Gemma} 4 Technical Report",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2607.02770",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.02770",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 889,
+    "text": "Primary reader & Gemma~4~E4B; 8.0\\,B total parameters \\cite{gemmateam2026gemma4} \\\\ Second reader and judge & Qwen3-30B-A3B; approximately 3.3\\,B active parameters per token"
+   }
+  ]
+ },
+ {
+  "key": "guo2026adagate",
+  "type": "misc",
+  "author": "Guo, Yilin and Wang, Yinshan and Wang, Yixuan",
+  "title": "AdaGATE}: Adaptive Gap-Aware Token-Efficient Evidence Assembly for Multi-Hop Retrieval-Augmented Generation",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2605.05245",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.05245",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 279,
+    "text": "tested yes/no verifier does not generalize to them. SEAL-RAG, AdaGATE and Doctor-RAG address evidence editing, acquisition budgets or diagnosis \\cite{lahmy2025sealrag,guo2026adagate,jiao2026doctorrag}. \\LER{} permits additions but no removal of incumbent passages; this preserves passages without guaranteeing answer safety."
+   },
+   {
+    "file": "supp",
+    "line": 5025,
+    "text": "Budgeted evidence editing:\\newline SEAL-RAG\\textsuperscript{*}~\\cite{lahmy2025sealrag}; AdaGATE\\textsuperscript{*}~\\cite{guo2026adagate} & Explicit evidence gaps and budget constraints & Retrieve targeted candidates and replace evidence; SEAL-RAG fixes passage count, while AdaGATE uses a token budget."
+   }
+  ]
+ },
+ {
+  "key": "gutierrez2024hipporag",
+  "type": "inproceedings",
+  "author": "Guti{\\'e}rrez, Bernal Jim{\\'e}nez and Shu, Yiheng and Gu, Yu and Yasunaga, Michihiro and Su, Yu",
+  "title": "HippoRAG}: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "year": "2024",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "10.52202/079017-1902",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ddc001d07ca4f319af96a3024f6dbd1-Abstract-Conference.html",
+  "pages": "59532--59569",
+  "volume": "37",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   },
+   {
+    "file": "main",
+    "line": 790,
+    "text": "passages, merging only byte-identical title--text pairs. This setting relates to corpus-based retrieval evaluations \\cite{gutierrez2024hipporag}. Each corpus contains all annotated support, but retrieved pools may omit supporting passages. We combine BM25 and BGE-M3"
+   }
+  ]
+ },
+ {
+  "key": "gutierrez2025hipporag2",
+  "type": "inproceedings",
+  "author": "Guti{\\'e}rrez, Bernal Jim{\\'e}nez and Shu, Yiheng and Qi, Weijian and Zhou, Sizhe and Su, Yu",
+  "title": "From {RAG} to Memory: Non-Parametric Continual Learning for Large Language Models",
+  "year": "2025",
+  "venue": "Proceedings of the 42nd International Conference on Machine Learning",
+  "eprint": "",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v267/gutierrez25a.html",
+  "pages": "21497--21515",
+  "volume": "267",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   }
+  ]
+ },
+ {
+  "key": "he2024covrag",
+  "type": "inproceedings",
+  "author": "He, Bolei and Chen, Nuo and He, Xinran and Yan, Lingyong and Wei, Zhenkai and Luo, Jinchang and Ling, Zhen-Hua",
+  "title": "Retrieving, Rethinking and Revising: The Chain-of-Verification Can Improve Retrieval Augmented Generation",
+  "year": "2024",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.findings-emnlp.607",
+  "url": "https://aclanthology.org/2024.findings-emnlp.607/",
+  "pages": "10371--10393",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   }
+  ]
+ },
+ {
+  "key": "ho2020twowikimultihopqa",
+  "type": "inproceedings",
+  "author": "Ho, Xanh and Duong Nguyen, Anh-Khoa and Sugawara, Saku and Aizawa, Akiko",
+  "title": "Constructing A Multi-hop {QA} Dataset for Comprehensive Evaluation of Reasoning Steps",
+  "year": "2020",
+  "venue": "Proceedings of the 28th International Conference on Computational Linguistics",
+  "eprint": "",
+  "doi": "10.18653/v1/2020.coling-main.580",
+  "url": "https://aclanthology.org/2020.coling-main.580/",
+  "pages": "6609--6625",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 649,
+    "text": "follow hyperlinks \\cite{yang2018hotpotqa}; 2WikiMultihopQA uses Wikidata-triple hops with bridge-entity mentions \\cite{ho2020twowikimultihopqa}; MuSiQue uses a different construction \\cite{trivedi2022musique}. Such artifacts can bias HotpotQA \\cite{mavi2024multihop}, motivating separate ablation."
+   },
+   {
+    "file": "main",
+    "line": 834,
+    "text": "& $2.00 \\pm 0.00$ & Bridge and comparison \\\\[3pt] 2WikiMultihopQA \\cite{ho2020twowikimultihopqa} & 1{,}500 & $16.78 \\pm 4.33$"
+   },
+   {
+    "file": "main",
+    "line": 924,
+    "text": "We report exact match (EM) and token-overlap $F_1$. HotpotQA~\\cite{yang2018hotpotqa} uses one reference answer. 2WikiMultihopQA~\\cite{ho2020twowikimultihopqa} uses its reference answer and official aliases and demonyms. MuSiQue~\\cite{trivedi2022musique} uses its reference answer"
+   }
+  ]
+ },
+ {
+  "key": "java2026frugalrag",
+  "type": "inproceedings",
+  "author": "Java, Abhinav and Koundinyan, Srivathsan and Natarajan, Nagarajan and Sharma, Amit",
+  "title": "FrugalRAG}: Less is More in {RL} Finetuning for Multi-hop Question Answering",
+  "year": "2026",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=uQKtwdJN0o",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 242,
+    "text": "reasoning chains \\cite{wang2025corag}. FrugalRAG and EfficientRAG target retrieval efficiency \\cite{java2026frugalrag,zhuang2024efficientrag}; STEC compresses evidence for final answer selection \\cite{li2026stec}."
+   }
+  ]
+ },
+ {
+  "key": "jeong2024adaptiverag",
+  "type": "inproceedings",
+  "author": "Jeong, Soyeong and Baek, Jinheon and Cho, Sukmin and Hwang, Sung Ju and Park, Jong C.",
+  "title": "Adaptive-{RAG}: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+  "year": "2024",
+  "venue": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.naacl-long.389",
+  "url": "https://aclanthology.org/2024.naacl-long.389/",
+  "pages": "7036--7050",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 119,
+    "text": "\\cite{trivedi2023ircot,shao2023iterretgen}, learns search policies \\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence \\cite{yan2024crag}. Other work routes unanswered questions to larger-context reading \\cite{li2024selfroute} or selects jointly"
+   },
+   {
+    "file": "main",
+    "line": 249,
+    "text": "critique tokens \\cite{asai2024selfrag}. Adaptive-RAG and MBA-RAG choose retrieval strategies \\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG use internal or selective signals \\cite{baek2025probingrag,wu2025srrag,wang2026targ}."
+   },
+   {
+    "file": "main",
+    "line": 1054,
+    "text": "IRCoT \\cite{trivedi2023ircot} & Interleaved retrieval and reasoning. \\\\ Adaptive-RAG-style \\cite{jeong2024adaptiverag} & Zero-shot routing replaces the trained classifier: no retrieval, single-step, or iterative processing. \\\\"
+   },
+   {
+    "file": "main",
+    "line": 1950,
+    "text": "& 0.5990 & \\textbf{0.5100} & 4{,}590 & \\underline{3.80} & 17.17 \\\\ Adaptive-RAG-style \\cite{jeong2024adaptiverag} & 0.5781 & 0.4867 & \\underline{3{,}970} & 3.87 & 16.34 \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 2116,
+    "text": "\\midrule IRCoT (pool adaptation) \\cite{trivedi2023ircot} & 0.4528 & 0.3867 & 0.37 & 5218 & 4.18 & 6.19 & 19.0\\,s\\\\ Adaptive-RAG-style (zero-shot) \\cite{jeong2024adaptiverag} & 0.4841 & 0.4133 & 0.35 & 4317 & 4.08 & 4.55 & 17.8\\,s\\\\ RAG baseline (ours) & 0.5284 & 0.4533 & 0.30 & 1605 & 1.29 & 2.00 & 5.9\\,s\\\\ \\textbf{RAG baseline $+$ \\LER{}} & \\textbf{0.6230} & \\textbf{0.5367} & \\textbf{0.18}"
+   },
+   {
+    "file": "supp",
+    "line": 4987,
+    "text": "\\addlinespace[3pt] Adaptive retrieval:\\newline Adaptive-RAG~\\cite{jeong2024adaptiverag} & Predicted question complexity & Route among no-retrieval, single-step and iterative retrieval strategies."
+   }
+  ]
+ },
+ {
+  "key": "jiang2023flare",
+  "type": "inproceedings",
+  "author": "Jiang, Zhengbao and Xu, Frank F. and Gao, Luyu and Sun, Zhiqing and Liu, Qian and Dwivedi-Yu, Jane and Yang, Yiming and Callan, Jamie and Neubig, Graham",
+  "title": "Active Retrieval Augmented Generation",
+  "year": "2023",
+  "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2023.emnlp-main.495",
+  "url": "https://aclanthology.org/2023.emnlp-main.495/",
+  "pages": "7969--7992",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 246,
+    "text": "\\cite{li2026stec}. FLARE and DRAGIN trigger retrieval from generation signals \\cite{jiang2023flare,su2024dragin}, while Self-RAG learns retrieval and critique tokens \\cite{asai2024selfrag}. Adaptive-RAG and MBA-RAG choose retrieval strategies"
+   }
+  ]
+ },
+ {
+  "key": "jiao2026doctorrag",
+  "type": "misc",
+  "author": "Jiao, Shuguang and Huang, Chengkai and Qi, Shuhan and Wang, Xuan and Li, Yifan and Weng, Quanchi and Liu, Lingchuan and Cai, Xunliang and Yao, Lina",
+  "title": "Doctor-RAG}: A Failure-Aware Repair Framework for Agentic Retrieval-Augmented Generation",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2604.00865",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.00865",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 279,
+    "text": "tested yes/no verifier does not generalize to them. SEAL-RAG, AdaGATE and Doctor-RAG address evidence editing, acquisition budgets or diagnosis \\cite{lahmy2025sealrag,guo2026adagate,jiao2026doctorrag}. \\LER{} permits additions but no removal of incumbent passages; this preserves passages without guaranteeing answer safety."
+   }
+  ]
+ },
+ {
+  "key": "jin2025longcontextrag",
+  "type": "inproceedings",
+  "author": "Jin, Bowen and Yoon, Jinsung and Han, Jiawei and Arik, Sercan O.",
+  "title": "Long-Context {LLMs} Meet {RAG}: Overcoming Challenges for Long Inputs in {RAG",
+  "year": "2025",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://iclr.cc/virtual/2025/poster/28355",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 300,
+    "text": "\\cite{li2024selfroute}, making it the closest routing analogue. Related studies examine hard negatives, input length and context utilization \\cite{jin2025longcontextrag,du2025contextlength,bai2024longbench}; our formatter cap is pipeline-specific. \\LER{} addresses bounded passage selection after abstention."
+   }
+  ]
+ },
+ {
+  "key": "jin2025searchr1",
+  "type": "inproceedings",
+  "author": "Jin, Bowen and Zeng, Hansi and Yue, Zhenrui and Yoon, Jinsung and Ar{\\i}k, Sercan {\\\"O}. and Wang, Dong and Zamani, Hamed and Han, Jiawei",
+  "title": "Search-R1}: Training {LLMs} to Reason and Leverage Search Engines with Reinforcement Learning",
+  "year": "2025",
+  "venue": "Conference on Language Modeling ({COLM})",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=Rwhi91ideu",
+  "pages": "",
+  "volume": "",
+  "note": "arXiv:2503.09516",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 118,
+    "text": "Previous research interleaves retrieval and reasoning \\cite{trivedi2023ircot,shao2023iterretgen}, learns search policies \\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence \\cite{yan2024crag}. Other work routes unanswered questions to"
+   },
+   {
+    "file": "main",
+    "line": 237,
+    "text": "\\cite{trivedi2023ircot,shao2023iterretgen}. Search-R1, ReSearch and R1-Searcher learn search behavior \\cite{jin2025searchr1,chen2025research,song2025r1searcher}. Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along"
+   }
+  ]
+ },
+ {
+  "key": "joren2025sufficientcontext",
+  "type": "inproceedings",
+  "author": "Joren, Hailey and Zhang, Jianyi and Ferng, Chun-Sung and Juan, Da-Cheng and Taly, Ankur and Rashtchian, Cyrus",
+  "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+  "year": "2025",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "2411.06037",
+  "doi": "",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/33dffa2e3d2ab74a783d1a8c292f66d9-Abstract-Conference.html",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 285,
+    "text": "\\cite{wen2025knowyourlimits,kirichenko2025abstentionbench, muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign} and over-refusal \\cite{zhou2026ralmsknow}. ReCoVERR acquires evidence to recover vision-language abstentions"
+   }
+  ]
+ },
+ {
+  "key": "kirichenko2025abstentionbench",
+  "type": "inproceedings",
+  "author": "Kirichenko, Polina and Ibrahim, Mark and Chaudhuri, Kamalika and Bell, Samuel J.",
+  "title": "AbstentionBench}: Reasoning {LLMs} Fail on Unanswerable Questions",
+  "year": "2025",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "10.52202/085713-5729",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb122bfc3f0127a94ded048b5b03496f-Abstract-Datasets_and_Benchmarks_Track.html",
+  "pages": "",
+  "volume": "38",
+  "note": "Datasets and Benchmarks Track",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 283,
+    "text": "this preserves passages without guaranteeing answer safety. Abstention research covers surveys and benchmarks \\cite{wen2025knowyourlimits,kirichenko2025abstentionbench, muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign}"
+   }
+  ]
+ },
+ {
+  "key": "lahmy2025sealrag",
+  "type": "misc",
+  "author": "Lahmy, Moshe and Yozevitch, Roi",
+  "title": "Replace, Don't Expand: Mitigating Context Dilution in Multi-Hop {RAG} via Fixed-Budget Evidence Assembly",
+  "year": "2025",
+  "venue": "",
+  "eprint": "2512.10787",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.10787",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 279,
+    "text": "tested yes/no verifier does not generalize to them. SEAL-RAG, AdaGATE and Doctor-RAG address evidence editing, acquisition budgets or diagnosis \\cite{lahmy2025sealrag,guo2026adagate,jiao2026doctorrag}. \\LER{} permits additions but no removal of incumbent passages; this preserves passages without guaranteeing answer safety."
+   },
+   {
+    "file": "supp",
+    "line": 5024,
+    "text": "\\addlinespace[3pt] Budgeted evidence editing:\\newline SEAL-RAG\\textsuperscript{*}~\\cite{lahmy2025sealrag}; AdaGATE\\textsuperscript{*}~\\cite{guo2026adagate} & Explicit evidence gaps and budget constraints"
+   }
+  ]
+ },
+ {
+  "key": "lee2025setr",
+  "type": "inproceedings",
+  "author": "Lee, Dahyun and Jo, Yongrae and Park, Haeju and Lee, Moontae",
+  "title": "Shifting from Ranking to Set Selection for Retrieval Augmented Generation",
+  "year": "2025",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.acl-long.861",
+  "url": "https://aclanthology.org/2025.acl-long.861/",
+  "pages": "17606--17619",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 122,
+    "text": "\\cite{yan2024crag}. Other work routes unanswered questions to larger-context reading \\cite{li2024selfroute} or selects jointly useful passages \\cite{lee2025setr}. We ask whether the initially selected evidence can guide the choice of a small number of additional passages from"
+   },
+   {
+    "file": "main",
+    "line": 260,
+    "text": "RankGPT and attention-derived reranking improve candidate order \\cite{sun2023rankgpt,chen2025icr}. SetR selects complementary sets \\cite{lee2025setr}; DynamicRAG learns document order and number from generator feedback \\cite{sun2025dynamicrag}, while Adaptive-$k$ adapts context size \\cite{taguchi2025adaptivek}."
+   },
+   {
+    "file": "supp",
+    "line": 5005,
+    "text": "\\addlinespace[3pt] Set-wise selection:\\newline SetR~\\cite{lee2025setr} & Query information requirements & Select a complementary set from retrieved candidates rather than rely only on independent passage relevance."
+   }
+  ]
+ },
+ {
+  "key": "leung2026ragerrors",
+  "type": "inproceedings",
+  "author": "Leung, Kin Kwan and Belbahri, Mouloud and Sui, Yi and Labach, Alex and Zhang, Xueying and Rose, Stephen Anthony and Cresswell, Jesse C.",
+  "title": "Classifying and Addressing the Diversity of Errors in Retrieval-Augmented Generation Systems",
+  "year": "2026",
+  "venue": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2026.eacl-long.147",
+  "url": "https://aclanthology.org/2026.eacl-long.147/",
+  "pages": "3185--3207",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 291,
+    "text": "RAG taxonomies and multi-hop analyses identify support lost during ranking and failures despite high recall \\cite{leung2026ragerrors,barnett2024sevenfailure, zhang2026weakestlink,mo2026factgrounding}. Our diagnostic separates selected-passage completeness from support"
+   }
+  ]
+ },
+ {
+  "key": "lewis2020retrieval",
+  "type": "inproceedings",
+  "author": "Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and K\\\"{u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rockt\\\"{a}schel, Tim and Riedel, Sebastian and Kiela, Douwe",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "year": "2020",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+  "pages": "9459--9474",
+  "volume": "33",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 101,
+    "text": "or outdated. Retrieval-augmented generation (RAG) supplements this knowledge with external passages that provide context for answer generation \\cite{lewis2020retrieval}. Multi-hop RAG addresses questions that require connecting complementary facts across multiple passages"
+   }
+  ]
+ },
+ {
+  "key": "li2021hopretriever",
+  "type": "article",
+  "author": "Li, Shaobo and Li, Xiaoguang and Shang, Lifeng and Jiang, Xin and Liu, Qun and Sun, Chengjie and Ji, Zhenzhou and Liu, Bingquan",
+  "title": "HopRetriever}: Retrieve Hops over {Wikipedia} to Answer Complex Questions",
+  "year": "2021",
+  "venue": "Proceedings of the {AAAI} Conference on Artificial Intelligence",
+  "eprint": "",
+  "doi": "10.1609/aaai.v35i15.17568",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/17568",
+  "pages": "13279--13287",
+  "volume": "35",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   }
+  ]
+ },
+ {
+  "key": "li2023fe2h",
+  "type": "inproceedings",
+  "author": "Li, Xin-Yi and Lei, Wei-Jun and Yang, Yu-Bin",
+  "title": "From Easy to Hard: Two-stage Selector and Reader for Multi-hop Question Answering",
+  "year": "2023",
+  "venue": "ICASSP} 2023 - 2023 {IEEE} International Conference on Acoustics, Speech and Signal Processing ({ICASSP})",
+  "eprint": "2205.11729",
+  "doi": "10.1109/ICASSP49357.2023.10096119",
+  "url": "https://ieeexplore.ieee.org/document/10096119",
+  "pages": "1--5",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   }
+  ]
+ },
+ {
+  "key": "li2024selfroute",
+  "type": "inproceedings",
+  "author": "Li, Zhuowan and Li, Cheng and Zhang, Mingyang and Mei, Qiaozhu and Bendersky, Michael",
+  "title": "Retrieval Augmented Generation or Long-Context {LLM}s? A Comprehensive Study and Hybrid Approach",
+  "year": "2024",
+  "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.emnlp-industry.66",
+  "url": "https://aclanthology.org/2024.emnlp-industry.66/",
+  "pages": "881--893",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 121,
+    "text": "\\cite{jeong2024adaptiverag}, or acquires corrective evidence \\cite{yan2024crag}. Other work routes unanswered questions to larger-context reading \\cite{li2024selfroute} or selects jointly useful passages \\cite{lee2025setr}. We ask whether the initially selected evidence can guide"
+   },
+   {
+    "file": "main",
+    "line": 298,
+    "text": "\\noindent\\textbf{Larger contexts and positioning.} Self-Route sends unanswerable cases to larger-context reading \\cite{li2024selfroute}, making it the closest routing analogue. Related studies examine hard negatives, input length and context utilization \\cite{jin2025longcontextrag,du2025contextlength,bai2024longbench};"
+   },
+   {
+    "file": "supp",
+    "line": 4999,
+    "text": "\\addlinespace[3pt] Refusal-routed reading:\\newline Self-Route~\\cite{li2024selfroute} & Model-declared unanswerability from retrieved text & Retain an answer when available; otherwise read the full available context."
+   }
+  ]
+ },
+ {
+  "key": "li2025searcho1",
+  "type": "inproceedings",
+  "author": "Li, Xiaoxi and Dong, Guanting and Jin, Jiajie and Zhang, Yuyao and Zhou, Yujia and Zhu, Yutao and Zhang, Peitian and Dou, Zhicheng",
+  "title": "Search-o1}: Agentic Search-Enhanced Large Reasoning Models",
+  "year": "2025",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.emnlp-main.276",
+  "url": "https://aclanthology.org/2025.emnlp-main.276/",
+  "pages": "5420--5438",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 239,
+    "text": "\\cite{jin2025searchr1,chen2025research,song2025r1searcher}. Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along reasoning chains \\cite{wang2025corag}. FrugalRAG and EfficientRAG target retrieval efficiency"
+   },
+   {
+    "file": "main",
+    "line": 1057,
+    "text": "& Zero-shot routing replaces the trained classifier: no retrieval, single-step, or iterative processing. \\\\ Search-o1 \\cite{li2025searcho1} & Official prompts; thinking disabled; prefill continuation chosen by a prespecified"
+   },
+   {
+    "file": "main",
+    "line": 1953,
+    "text": "& 0.5781 & 0.4867 & \\underline{3{,}970} & 3.87 & 16.34 \\\\ Search-o1 \\cite{li2025searcho1} & \\textbf{0.6211} & 0.4867 & 7{,}829 & 5.31 & \\textbf{8.42} \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 1895,
+    "text": "IRCoT (pool adaptation) & 0.7210 (0.10) & 0.6369 (0.23) & 0.4390 (0.32) \\\\ Adaptive-RAG-style (zero-shot) & 0.6915 (0.15) & 0.6136 (0.26) & 0.4293 (0.35) \\\\ Search-o1~\\cite{li2025searcho1} (adapted) & 0.7705 (0.00) & 0.7045 (0.01) & 0.3882 (0.03) \\\\ THOR~\\cite{ling2026thor} (pool adaptation) & 0.6885 (0.00) & 0.6270 (0.01) & 0.3319 (0.02) \\\\ RAG baseline (ours) & 0.6910 (0.10) & 0.4836 (0.40) & 0.3875 (0.41) \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 1917,
+    "text": "IRCoT (pool adaptation) & 2,635 & 1,955 & 4,590 & 3.80 & 2.80 & 39.1 & 17.2 s \\\\ Adaptive-RAG-style (zero-shot) & 2,061 & 1,909 & 3,970 & 3.87 & 2.13 & 30.3 & 16.3 s \\\\ Search-o1~\\cite{li2025searcho1} (adapted) & 7,002 & 827 & 7,829 & 5.31 & 2.11 & 29.1 & 8.4 s \\\\ THOR~\\cite{ling2026thor} (pool adaptation) & 21,541 & 18,416 & 39,957 & 31.02 & 21.06 & 282.1 & 153.7 s \\\\ RAG baseline (ours) & 960 & 658 & 1,618 & 1.29 & 0.00 & 13.3 & 5.8 s \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 2009,
+    "text": " \\subsection{Search-o1 protocol and execution checks} Search-o1~\\cite{li2025searcho1} uses the official prompts (authors' repository commit \\texttt{c76a700}, MIT license), up to 10 searches and 15 turns, 10 documents per search, \\texttt{max\\_doc\\_len}=3{,}000 and 8{,}192 tokens"
+   }
+  ]
+ },
+ {
+  "key": "li2026s2grag",
+  "type": "inproceedings",
+  "author": "Li, Minghan and Zou, Junjie and Lv, Xinxuan and Zhang, Chao and Zhou, Guodong",
+  "title": "S2G-RAG}: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented {QA",
+  "year": "2026",
+  "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2026.acl-long.1185",
+  "url": "https://aclanthology.org/2026.acl-long.1185/",
+  "pages": "25846--25862",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   }
+  ]
+ },
+ {
+  "key": "li2026stec",
+  "type": "misc",
+  "author": "Li, Xinkang and Jiang, Rong and Song, Xin and Wang, Ye and Han, Yue and Li, Changjian",
+  "title": "STEC}: Evidence Compression for Deep Search in Open-domain Multi-Hop {QA",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2607.10795",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.10795",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 244,
+    "text": "\\cite{java2026frugalrag,zhuang2024efficientrag}; STEC compresses evidence for final answer selection \\cite{li2026stec}. FLARE and DRAGIN trigger retrieval from generation signals \\cite{jiang2023flare,su2024dragin}, while Self-RAG learns retrieval and"
+   }
+  ]
+ },
+ {
+  "key": "ling2026thor",
+  "type": "inproceedings",
+  "author": "Ling, Ziyang and Xu, Ronald and Sun, Mingzhai",
+  "title": "THOR}: A Theta--Gamma Hierarchical Oscillatory Reasoning Framework for Multi-hop {QA",
+  "year": "2026",
+  "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2026.acl-long.935",
+  "url": "https://aclanthology.org/2026.acl-long.935/",
+  "pages": "20410--20437",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 239,
+    "text": "\\cite{jin2025searchr1,chen2025research,song2025r1searcher}. Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along reasoning chains \\cite{wang2025corag}. FrugalRAG and EfficientRAG target retrieval efficiency"
+   },
+   {
+    "file": "main",
+    "line": 1061,
+    "text": "prefill continuation chosen by a prespecified execution check. \\\\ THOR \\cite{ling2026thor} & Imported official loop and prompts; shared reader for planning and answering. Controller forced to continue"
+   },
+   {
+    "file": "main",
+    "line": 1956,
+    "text": "& \\textbf{0.6211} & 0.4867 & 7{,}829 & 5.31 & \\textbf{8.42} \\\\ THOR \\cite{ling2026thor} & 0.5492 & 0.4567 & 39{,}957 & 31.02 & 153.68 \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 1896,
+    "text": "Adaptive-RAG-style (zero-shot) & 0.6915 (0.15) & 0.6136 (0.26) & 0.4293 (0.35) \\\\ Search-o1~\\cite{li2025searcho1} (adapted) & 0.7705 (0.00) & 0.7045 (0.01) & 0.3882 (0.03) \\\\ THOR~\\cite{ling2026thor} (pool adaptation) & 0.6885 (0.00) & 0.6270 (0.01) & 0.3319 (0.02) \\\\ RAG baseline (ours) & 0.6910 (0.10) & 0.4836 (0.40) & 0.3875 (0.41) \\\\ RAG baseline $+$ \\LER{} & 0.7243 (0.06) & 0.6536 (0.23) & 0.4533 (0.29) \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 1918,
+    "text": "Adaptive-RAG-style (zero-shot) & 2,061 & 1,909 & 3,970 & 3.87 & 2.13 & 30.3 & 16.3 s \\\\ Search-o1~\\cite{li2025searcho1} (adapted) & 7,002 & 827 & 7,829 & 5.31 & 2.11 & 29.1 & 8.4 s \\\\ THOR~\\cite{ling2026thor} (pool adaptation) & 21,541 & 18,416 & 39,957 & 31.02 & 21.06 & 282.1 & 153.7 s \\\\ RAG baseline (ours) & 960 & 658 & 1,618 & 1.29 & 0.00 & 13.3 & 5.8 s \\\\ RAG baseline $+$ \\LER{} & 1,475 & 999 & 2,474 & 1.78 & 0.00 & 16.5 & 8.8 s \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 2043,
+    "text": " \\subsection{THOR protocol and execution checks}\\label{sup:thor} The adapted THOR~\\cite{ling2026thor} policy is training-free: a planner decomposes the question into subquestions, each subquestion retrieves three passages and requests a JSON answer, and rule checks choose continuation,"
+   }
+  ]
+ },
+ {
+  "key": "mavi2024multihop",
+  "type": "article",
+  "author": "Mavi, Vaibhav and Jangra, Anubhav and Jatowt, Adam",
+  "title": "Multi-hop Question Answering",
+  "year": "2024",
+  "venue": "Foundations and Trends\\textregistered{} in Information Retrieval",
+  "eprint": "",
+  "doi": "10.1561/1500000102",
+  "url": "",
+  "pages": "457--586",
+  "volume": "17",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 651,
+    "text": "\\cite{ho2020twowikimultihopqa}; MuSiQue uses a different construction \\cite{trivedi2022musique}. Such artifacts can bias HotpotQA \\cite{mavi2024multihop}, motivating separate ablation. We define the title-match indicator as: "
+   }
+  ]
+ },
+ {
+  "key": "mo2026factgrounding",
+  "type": "misc",
+  "author": "Mo, Kevin and Mo, Nathan and Zhu, Richard",
+  "title": "Diagnosing the Fact-Grounding Gap in Multi-Hop Question Answering",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2609.17043",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.17043",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 291,
+    "text": "RAG taxonomies and multi-hop analyses identify support lost during ranking and failures despite high recall \\cite{leung2026ragerrors,barnett2024sevenfailure, zhang2026weakestlink,mo2026factgrounding}. Our diagnostic separates selected-passage completeness from support"
+   }
+  ]
+ },
+ {
+  "key": "moskvoretskii2025adaptive",
+  "type": "inproceedings",
+  "author": "Moskvoretskii, Viktor and Marina, Maria and Salnikov, Mikhail and Ivanov, Nikolay and Pletenev, Sergey and Galimzianova, Daria and Krayko, Nikita and Konovalov, Vasily and Nikishina, Irina and Panchenko, Alexander",
+  "title": "Adaptive Retrieval Without Self-Knowledge? {B}ringing Uncertainty Back Home",
+  "year": "2025",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.acl-long.319",
+  "url": "https://aclanthology.org/2025.acl-long.319/",
+  "pages": "6355--6384",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 253,
+    "text": "\\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}. \\LER{} uses a final pipeline abstention to trigger cached-evidence selection; its trigger remains sensitive to the model, prompt and parser."
+   }
+  ]
+ },
+ {
+  "key": "muhamed2026refusalbench",
+  "type": "inproceedings",
+  "author": "Muhamed, Aashiq and Ribeiro, Leonardo F. R. and Dreyer, Markus and Smith, Virginia and Diab, Mona T.",
+  "title": "RefusalBench}: Generative Evaluation of Selective Refusal in Grounded Language Models",
+  "year": "2026",
+  "venue": "Proceedings of the 19th Conference of the {European} Chapter of the {Association} for {Computational} {Linguistics} (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2026.eacl-long.321",
+  "url": "https://aclanthology.org/2026.eacl-long.321/",
+  "pages": "6811--6856",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 283,
+    "text": "this preserves passages without guaranteeing answer safety. Abstention research covers surveys and benchmarks \\cite{wen2025knowyourlimits,kirichenko2025abstentionbench, muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign}"
+   }
+  ]
+ },
+ {
+  "key": "ollama2026software",
+  "type": "misc",
+  "author": "Ollama",
+  "title": "Ollama",
+  "year": "2026",
+  "venue": "Software",
+  "eprint": "",
+  "doi": "",
+  "url": "https://github.com/ollama/ollama",
+  "pages": "",
+  "volume": "",
+  "note": "Accessed 2026-10-08",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 901,
+    "text": "& 32{,}768-token context; serial reader calls \\\\ Observed serving & Ollama~0.34.2 \\cite{ollama2026software} \\\\ \\midrule \\multicolumn{2}{@{}l@{}}{\\textit{Repair configuration}} \\\\"
+   }
+  ]
+ },
+ {
+  "key": "qian2026budgetaware",
+  "type": "misc",
+  "author": "Qian, Pin and Wang, Su and Peng, Chong and You, Junxian and Liu, Lifei and Yu, Haoran and Chen, Yihang and Jiang, Xiaochong",
+  "title": "When Should Active {RAG} Retrieve? {A} Budget-Aware Evaluation of Utility, Calibration, and Cost",
+  "year": "2026",
+  "venue": "",
+  "eprint": "2607.24010",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.24010",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 253,
+    "text": "\\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}. \\LER{} uses a final pipeline abstention to trigger cached-evidence selection; its trigger remains sensitive to the model, prompt and parser."
+   }
+  ]
+ },
+ {
+  "key": "qwenteam2025qwen3",
+  "type": "misc",
+  "author": "Qwen Team",
+  "title": "Qwen3} Technical Report",
+  "year": "2025",
+  "venue": "",
+  "eprint": "2505.09388",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2505.09388",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 892,
+    "text": "Second reader and judge & Qwen3-30B-A3B; approximately 3.3\\,B active parameters per token \\cite{qwenteam2025qwen3} (Section~\\ref{sec:res-general}; Supplement S8) \\\\ \\midrule"
+   }
+  ]
+ },
+ {
+  "key": "shao2023iterretgen",
+  "type": "inproceedings",
+  "author": "Shao, Zhihong and Gong, Yeyun and Shen, Yelong and Huang, Minlie and Duan, Nan and Chen, Weizhu",
+  "title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieval-Generation Synergy",
+  "year": "2023",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+  "eprint": "",
+  "doi": "10.18653/v1/2023.findings-emnlp.620",
+  "url": "https://aclanthology.org/2023.findings-emnlp.620/",
+  "pages": "9248--9274",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 117,
+    "text": " Previous research interleaves retrieval and reasoning \\cite{trivedi2023ircot,shao2023iterretgen}, learns search policies \\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence"
+   },
+   {
+    "file": "main",
+    "line": 235,
+    "text": "\\noindent\\textbf{Retrieval and selective computation.} IRCoT and Iter-RetGen interleave reasoning or generation with retrieval \\cite{trivedi2023ircot,shao2023iterretgen}. Search-R1, ReSearch and R1-Searcher learn search behavior \\cite{jin2025searchr1,chen2025research,song2025r1searcher}."
+   },
+   {
+    "file": "supp",
+    "line": 4981,
+    "text": "Iterative retrieval:\\newline IRCoT~\\cite{trivedi2023ircot}; Iter-RetGen~\\cite{shao2023iterretgen} & Intermediate reasoning or a previous generated response & Issue new corpus queries using generated information; alternate retrieval and generation."
+   }
+  ]
+ },
+ {
+  "key": "song2025r1searcher",
+  "type": "misc",
+  "author": "Song, Huatong and Jiang, Jinhao and Min, Yingqian and Chen, Jie and Chen, Zhipeng and Zhao, Wayne Xin and Fang, Lei and Wen, Ji-Rong",
+  "title": "R1-Searcher}: Incentivizing the Search Capability in {LLMs} via Reinforcement Learning",
+  "year": "2025",
+  "venue": "",
+  "eprint": "2503.05592",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2503.05592",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 118,
+    "text": "Previous research interleaves retrieval and reasoning \\cite{trivedi2023ircot,shao2023iterretgen}, learns search policies \\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence \\cite{yan2024crag}. Other work routes unanswered questions to"
+   },
+   {
+    "file": "main",
+    "line": 237,
+    "text": "\\cite{trivedi2023ircot,shao2023iterretgen}. Search-R1, ReSearch and R1-Searcher learn search behavior \\cite{jin2025searchr1,chen2025research,song2025r1searcher}. Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along"
+   }
+  ]
+ },
+ {
+  "key": "song2025trustalign",
+  "type": "inproceedings",
+  "author": "Song, Maojia and Sim, Shang Hong and Bhardwaj, Rishabh and Chieu, Hai Leong and Majumder, Navonil and Poria, Soujanya",
+  "title": "Measuring and Enhancing Trustworthiness of {LLMs} in {RAG} through Grounded Attributions and Learning to Refuse",
+  "year": "2025",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4c88827decab6c046b881a2c3a99c76f-Abstract-Conference.html",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 285,
+    "text": "\\cite{wen2025knowyourlimits,kirichenko2025abstentionbench, muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign} and over-refusal \\cite{zhou2026ralmsknow}. ReCoVERR acquires evidence to recover vision-language abstentions"
+   }
+  ]
+ },
+ {
+  "key": "srinivasan2024recoverr",
+  "type": "inproceedings",
+  "author": "Srinivasan, Tejas and Hessel, Jack and Gupta, Tanmay and Lin, Bill Yuchen and Choi, Yejin and Thomason, Jesse and Chandu, Khyathi",
+  "title": "Selective ``Selective Prediction'': Reducing Unnecessary Abstention in Vision-Language Reasoning",
+  "year": "2024",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2024",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.findings-acl.767",
+  "url": "https://aclanthology.org/2024.findings-acl.767/",
+  "pages": "12935--12948",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 288,
+    "text": "and over-refusal \\cite{zhou2026ralmsknow}. ReCoVERR acquires evidence to recover vision-language abstentions \\cite{srinivasan2024recoverr}, a different setting from cached-text repair. RAG taxonomies and multi-hop analyses identify support lost during ranking and failures despite high recall"
+   }
+  ]
+ },
+ {
+  "key": "su2024dragin",
+  "type": "inproceedings",
+  "author": "Su, Weihang and Tang, Yichen and Ai, Qingyao and Wu, Zhijing and Liu, Yiqun",
+  "title": "DRAGIN}: Dynamic Retrieval Augmented Generation based on the Real-time Information Needs of Large Language Models",
+  "year": "2024",
+  "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.acl-long.702",
+  "url": "https://aclanthology.org/2024.acl-long.702/",
+  "pages": "12991--13013",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 246,
+    "text": "\\cite{li2026stec}. FLARE and DRAGIN trigger retrieval from generation signals \\cite{jiang2023flare,su2024dragin}, while Self-RAG learns retrieval and critique tokens \\cite{asai2024selfrag}. Adaptive-RAG and MBA-RAG choose retrieval strategies"
+   }
+  ]
+ },
+ {
+  "key": "sun2023rankgpt",
+  "type": "inproceedings",
+  "author": "Sun, Weiwei and Yan, Lingyong and Ma, Xinyu and Wang, Shuaiqiang and Ren, Pengjie and Chen, Zhumin and Yin, Dawei and Ren, Zhaochun",
+  "title": "Is {ChatGPT} Good at Search? Investigating Large Language Models as Re-Ranking Agents",
+  "year": "2023",
+  "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2023.emnlp-main.923",
+  "url": "https://aclanthology.org/2023.emnlp-main.923/",
+  "pages": "14918--14937",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 259,
+    "text": "\\noindent\\textbf{Evidence selection and structure.} RankGPT and attention-derived reranking improve candidate order \\cite{sun2023rankgpt,chen2025icr}. SetR selects complementary sets \\cite{lee2025setr}; DynamicRAG learns document order and number from generator feedback \\cite{sun2025dynamicrag}, while Adaptive-$k$ adapts"
+   }
+  ]
+ },
+ {
+  "key": "sun2025dynamicrag",
+  "type": "inproceedings",
+  "author": "Sun, Jiashuo and Zhong, Xianrui and Zhou, Sizhe and Han, Jiawei",
+  "title": "DynamicRAG}: Leveraging Outputs of Large Language Model as Feedback for Dynamic Reranking in Retrieval-Augmented Generation",
+  "year": "2025",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "",
+  "url": "https://neurips.cc/virtual/2025/poster/118330",
+  "pages": "",
+  "volume": "38",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 261,
+    "text": "\\cite{sun2023rankgpt,chen2025icr}. SetR selects complementary sets \\cite{lee2025setr}; DynamicRAG learns document order and number from generator feedback \\cite{sun2025dynamicrag}, while Adaptive-$k$ adapts context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is"
+   }
+  ]
+ },
+ {
+  "key": "taguchi2025adaptivek",
+  "type": "inproceedings",
+  "author": "Taguchi, Chihiro and Maekawa, Seiji and Bhutani, Nikita",
+  "title": "Efficient Context Selection for Long-Context {QA}: No Tuning, No Iteration, Just {Adaptive}{-}$k$",
+  "year": "2025",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.emnlp-main.1017",
+  "url": "https://aclanthology.org/2025.emnlp-main.1017/",
+  "pages": "20105--20130",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 262,
+    "text": "\\cite{lee2025setr}; DynamicRAG learns document order and number from generator feedback \\cite{sun2025dynamicrag}, while Adaptive-$k$ adapts context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval,"
+   }
+  ]
+ },
+ {
+  "key": "tang2025mbarag",
+  "type": "inproceedings",
+  "author": "Tang, Xiaqiang and Gao, Qiang and Li, Jian and Du, Nan and Li, Qi and Xie, Sihong",
+  "title": "MBA}-{RAG}: a Bandit Approach for Adaptive Retrieval-Augmented Generation through Question Complexity",
+  "year": "2025",
+  "venue": "Proceedings of the 31st International Conference on Computational Linguistics",
+  "eprint": "",
+  "doi": "",
+  "url": "https://aclanthology.org/2025.coling-main.218/",
+  "pages": "3248--3254",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 249,
+    "text": "critique tokens \\cite{asai2024selfrag}. Adaptive-RAG and MBA-RAG choose retrieval strategies \\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG use internal or selective signals \\cite{baek2025probingrag,wu2025srrag,wang2026targ}."
+   }
+  ]
+ },
+ {
+  "key": "trivedi2022musique",
+  "type": "article",
+  "author": "Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish",
+  "title": "MuSiQue}: Multihop Questions via Single-hop Question Composition",
+  "year": "2022",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "eprint": "",
+  "doi": "10.1162/tacl_a_00475",
+  "url": "https://aclanthology.org/2022.tacl-1.31/",
+  "pages": "539--554",
+  "volume": "10",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 650,
+    "text": "Wikidata-triple hops with bridge-entity mentions \\cite{ho2020twowikimultihopqa}; MuSiQue uses a different construction \\cite{trivedi2022musique}. Such artifacts can bias HotpotQA \\cite{mavi2024multihop}, motivating separate ablation. We define the title-match indicator as:"
+   },
+   {
+    "file": "main",
+    "line": 842,
+    "text": "& Compositional, inference, comparison, and bridge-comparison \\\\[3pt] MuSiQue-Ans \\cite{trivedi2022musique} & 1{,}500 & $21.80 \\pm 7.42$"
+   },
+   {
+    "file": "main",
+    "line": 926,
+    "text": "2WikiMultihopQA~\\cite{ho2020twowikimultihopqa} uses its reference answer and official aliases and demonyms. MuSiQue~\\cite{trivedi2022musique} uses its reference answer and supplied aliases. Each metric takes its highest score across the reference set. All policies within an experiment"
+   }
+  ]
+ },
+ {
+  "key": "trivedi2023ircot",
+  "type": "inproceedings",
+  "author": "Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish",
+  "title": "Interleaving Retrieval with {Chain-of-Thought} Reasoning for Knowledge-Intensive Multi-Step Questions",
+  "year": "2023",
+  "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2023.acl-long.557",
+  "url": "https://aclanthology.org/2023.acl-long.557/",
+  "pages": "10014--10037",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 117,
+    "text": " Previous research interleaves retrieval and reasoning \\cite{trivedi2023ircot,shao2023iterretgen}, learns search policies \\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence"
+   },
+   {
+    "file": "main",
+    "line": 235,
+    "text": "\\noindent\\textbf{Retrieval and selective computation.} IRCoT and Iter-RetGen interleave reasoning or generation with retrieval \\cite{trivedi2023ircot,shao2023iterretgen}. Search-R1, ReSearch and R1-Searcher learn search behavior \\cite{jin2025searchr1,chen2025research,song2025r1searcher}."
+   },
+   {
+    "file": "main",
+    "line": 1052,
+    "text": "\\midrule \\multicolumn{2}{@{}l@{}}{\\textit{Adapted systems}} \\\\ IRCoT \\cite{trivedi2023ircot} & Interleaved retrieval and reasoning. \\\\ Adaptive-RAG-style \\cite{jeong2024adaptiverag}"
+   },
+   {
+    "file": "main",
+    "line": 1947,
+    "text": "& \\shortstack{Recorded\\\\time (s)$\\downarrow$} \\\\ \\midrule IRCoT \\cite{trivedi2023ircot} & 0.5990 & \\textbf{0.5100} & 4{,}590 & \\underline{3.80} & 17.17 \\\\"
+   },
+   {
+    "file": "supp",
+    "line": 2115,
+    "text": "System & $F_1$ & EM & Abst. & Tok./q & Gen./q & Retr./q & \\shortstack{Recorded\\\\time} \\\\ \\midrule IRCoT (pool adaptation) \\cite{trivedi2023ircot} & 0.4528 & 0.3867 & 0.37 & 5218 & 4.18 & 6.19 & 19.0\\,s\\\\ Adaptive-RAG-style (zero-shot) \\cite{jeong2024adaptiverag} & 0.4841 & 0.4133 & 0.35 & 4317 & 4.08 & 4.55 & 17.8\\,s\\\\ RAG baseline (ours) & 0.5284 & 0.4533 & 0.30 & 1605 & 1.29 & 2.00 & 5.9\\,s\\\\"
+   },
+   {
+    "file": "supp",
+    "line": 4980,
+    "text": "\\midrule Iterative retrieval:\\newline IRCoT~\\cite{trivedi2023ircot}; Iter-RetGen~\\cite{shao2023iterretgen} & Intermediate reasoning or a previous generated response"
+   }
+  ]
+ },
+ {
+  "key": "wang2025astuterag",
+  "type": "inproceedings",
+  "author": "Wang, Fei and Wan, Xingchen and Sun, Ruoxi and Chen, Jiefeng and Arik, Sercan O",
+  "title": "Astute {RAG}: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models",
+  "year": "2025",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.acl-long.1476",
+  "url": "https://aclanthology.org/2025.acl-long.1476/",
+  "pages": "30553--30571",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   }
+  ]
+ },
+ {
+  "key": "wang2025corag",
+  "type": "inproceedings",
+  "author": "Wang, Liang and Chen, Haonan and Yang, Nan and Huang, Xiaolong and Dou, Zhicheng and Wei, Furu",
+  "title": "Chain-of-Retrieval Augmented Generation",
+  "year": "2025",
+  "venue": "Advances in Neural Information Processing Systems",
+  "eprint": "",
+  "doi": "10.52202/085713-2003",
+  "url": "https://openreview.net/forum?id=gUPGGCM4WH",
+  "pages": "",
+  "volume": "38",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 240,
+    "text": "Search-o1 and THOR are training-free iterative methods \\cite{li2025searcho1,ling2026thor}, while CoRAG organizes retrieval along reasoning chains \\cite{wang2025corag}. FrugalRAG and EfficientRAG target retrieval efficiency \\cite{java2026frugalrag,zhuang2024efficientrag};"
+   }
+  ]
+ },
+ {
+  "key": "wang2025deepnote",
+  "type": "inproceedings",
+  "author": "Wang, Ruobing and Zhao, Qingfei and Yan, Yukun and Zha, Daren and Chen, Yuxuan and Yu, Shi and Liu, Zhenghao and Wang, Yixuan and Wang, Shuo and Han, Xu and Liu, Zhiyuan and Sun, Maosong",
+  "title": "DeepNote}: Note-Centric Deep Retrieval-Augmented Generation",
+  "year": "2025",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.findings-emnlp.1073",
+  "url": "https://aclanthology.org/2025.findings-emnlp.1073/",
+  "pages": "19688--19715",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   }
+  ]
+ },
+ {
+  "key": "wang2025proprag",
+  "type": "inproceedings",
+  "author": "Wang, Jingjin and Han, Jiawei",
+  "title": "P}rop{RAG}: Guiding Retrieval with Beam Search over Proposition Paths",
+  "year": "2025",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2025.emnlp-main.317",
+  "url": "https://aclanthology.org/2025.emnlp-main.317/",
+  "pages": "6212--6227",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 266,
+    "text": "established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever, li2021hopretriever,gutierrez2024hipporag,gutierrez2025hipporag2, wang2025proprag}."
+   }
+  ]
+ },
+ {
+  "key": "wang2026targ",
+  "type": "article",
+  "author": "Wang, Yufeng and Wei, Lu and Ling, Haibin",
+  "title": "Retrieval as a Decision: Training-Free Adaptive Gating for Efficient {RAG",
+  "year": "2026",
+  "venue": "Transactions on Machine Learning Research",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=L8gYtUZfVU",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 251,
+    "text": "\\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG use internal or selective signals \\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}."
+   }
+  ]
+ },
+ {
+  "key": "wen2025knowyourlimits",
+  "type": "article",
+  "author": "Wen, Bingbing and Yao, Jihan and Feng, Shangbin and Xu, Chenjun and Tsvetkov, Yulia and Howe, Bill and Wang, Lucy Lu",
+  "title": "Know Your Limits: A Survey of Abstention in Large Language Models",
+  "year": "2025",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "eprint": "",
+  "doi": "10.1162/tacl_a_00754",
+  "url": "https://aclanthology.org/2025.tacl-1.26/",
+  "pages": "529--556",
+  "volume": "13",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 283,
+    "text": "this preserves passages without guaranteeing answer safety. Abstention research covers surveys and benchmarks \\cite{wen2025knowyourlimits,kirichenko2025abstentionbench, muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign}"
+   }
+  ]
+ },
+ {
+  "key": "wu2025srrag",
+  "type": "misc",
+  "author": "Wu, Di and Gu, Jia-Chen and Chang, Kai-Wei and Peng, Nanyun",
+  "title": "Self-Routing {RAG}: Binding Selective Retrieval with Knowledge Verbalization",
+  "year": "2025",
+  "venue": "",
+  "eprint": "2504.01018",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2504.01018",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 251,
+    "text": "\\cite{jeong2024adaptiverag,tang2025mbarag}; Probing-RAG, SR-RAG and TARG use internal or selective signals \\cite{baek2025probingrag,wu2025srrag,wang2026targ}. Routing overhead remains part of the benefit--cost comparison \\cite{moskvoretskii2025adaptive,qian2026budgetaware,bouchard2026escalation}."
+   }
+  ]
+ },
+ {
+  "key": "xiong2021mdr",
+  "type": "inproceedings",
+  "author": "Xiong",
+  "title": "Answering Complex Open-Domain Questions with Multi-Hop Dense Retrieval",
+  "year": "2021",
+  "venue": "International Conference on Learning Representations",
+  "eprint": "",
+  "doi": "",
+  "url": "https://openreview.net/forum?id=EMHoBG0avc1",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   },
+   {
+    "file": "supp",
+    "line": 5011,
+    "text": "\\addlinespace[3pt] Evidence-conditioned retrieval:\\newline MDR~\\cite{xiong2021mdr}; BridgeRAG\\textsuperscript{*}~\\cite{bacellar2026bridgerag} & Earlier-hop or bridge evidence"
+   }
+  ]
+ },
+ {
+  "key": "yan2024crag",
+  "type": "misc",
+  "author": "Yan, Shi-Qi and Gu, Jia-Chen and Zhu, Yun and Ling, Zhen-Hua",
+  "title": "Corrective Retrieval Augmented Generation",
+  "year": "2024",
+  "venue": "",
+  "eprint": "2401.15884",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2401.15884",
+  "pages": "",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 120,
+    "text": "\\cite{jin2025searchr1,song2025r1searcher}, routes by question complexity \\cite{jeong2024adaptiverag}, or acquires corrective evidence \\cite{yan2024crag}. Other work routes unanswered questions to larger-context reading \\cite{li2024selfroute} or selects jointly useful passages \\cite{lee2025setr}."
+   },
+   {
+    "file": "main",
+    "line": 275,
+    "text": "\\noindent\\textbf{Correction and abstention.} CRAG, Astute RAG, CoV-RAG, S2G-RAG, FAIR-RAG and DeepNote use distinct correction mechanisms \\cite{yan2024crag,wang2025astuterag,he2024covrag, li2026s2grag,aghajaniasl2025fairrag,wang2025deepnote}; failure of our tested yes/no verifier does not generalize to them."
+   },
+   {
+    "file": "supp",
+    "line": 4993,
+    "text": "\\addlinespace[3pt] Corrective retrieval:\\newline CRAG~\\cite{yan2024crag} & Retrieval-quality evaluator verdict & Refine retrieved text, obtain web evidence, or combine both according to the verdict."
+   }
+  ]
+ },
+ {
+  "key": "yang2018hotpotqa",
+  "type": "inproceedings",
+  "author": "Yang, Zhilin and Qi, Peng and Zhang, Saizheng and Bengio, Yoshua and Cohen, William and Salakhutdinov, Ruslan and Manning, Christopher D.",
+  "title": "HotpotQA}: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+  "year": "2018",
+  "venue": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/D18-1259",
+  "url": "https://aclanthology.org/D18-1259/",
+  "pages": "2369--2380",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 104,
+    "text": "Multi-hop RAG addresses questions that require connecting complementary facts across multiple passages \\cite{yang2018hotpotqa}. This requires selecting passages that jointly support the answer. "
+   },
+   {
+    "file": "main",
+    "line": 647,
+    "text": "\\smallskip\\noindent\\emph{Title-guided selection.} Title mentions provide a structural signal. HotpotQA bridge questions follow hyperlinks \\cite{yang2018hotpotqa}; 2WikiMultihopQA uses Wikidata-triple hops with bridge-entity mentions \\cite{ho2020twowikimultihopqa}; MuSiQue uses a different construction"
+   },
+   {
+    "file": "main",
+    "line": 827,
+    "text": "& Pool & Support & Coverage \\\\ \\midrule HotpotQA (distractor) \\cite{yang2018hotpotqa} & 1{,}500 & $20.26 \\pm 7.01$"
+   },
+   {
+    "file": "main",
+    "line": 923,
+    "text": "\\subsection{Metrics and statistical protocol} We report exact match (EM) and token-overlap $F_1$. HotpotQA~\\cite{yang2018hotpotqa} uses one reference answer. 2WikiMultihopQA~\\cite{ho2020twowikimultihopqa} uses its reference answer and official aliases and demonyms."
+   }
+  ]
+ },
+ {
+  "key": "zhang2024beamretrieval",
+  "type": "inproceedings",
+  "author": "Zhang, Jiahao and Zhang, Haiyang and Zhang, Dongmei and Liu, Yong and Huang, Shen",
+  "title": "End-to-End Beam Retrieval for Multi-Hop Question Answering",
+  "year": "2024",
+  "venue": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.naacl-long.96",
+  "url": "https://aclanthology.org/2024.naacl-long.96/",
+  "pages": "1718--1731",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 264,
+    "text": "context size \\cite{taguchi2025adaptivek}. Conditioning on the question and a previously retrieved passage is established \\cite{xiong2021mdr,li2023fe2h,zhang2024beamretrieval, chu2024beamaggr,fang2025kirag,bacellar2026bridgerag}, as is exploiting links and graph structure \\cite{fang2020hgn,asai2020pathretriever,"
+   }
+  ]
+ },
+ {
+  "key": "zhang2026weakestlink",
+  "type": "inproceedings",
+  "author": "Zhang, Meiru and Meng, Zaiqiao and Collier, Nigel",
+  "title": "Failure Modes in Multi-Hop {QA}: The Weakest Link Effect and the Recognition Bottleneck",
+  "year": "2026",
+  "venue": "Proceedings of the 64th Annual Meeting of the {Association} for {Computational} {Linguistics} (Volume 1: Long Papers)",
+  "eprint": "",
+  "doi": "10.18653/v1/2026.acl-long.1937",
+  "url": "https://aclanthology.org/2026.acl-long.1937/",
+  "pages": "41823--41846",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 291,
+    "text": "RAG taxonomies and multi-hop analyses identify support lost during ranking and failures despite high recall \\cite{leung2026ragerrors,barnett2024sevenfailure, zhang2026weakestlink,mo2026factgrounding}. Our diagnostic separates selected-passage completeness from support"
+   }
+  ]
+ },
+ {
+  "key": "zhou2026ralmsknow",
+  "type": "article",
+  "author": "Zhou, Youchao and Huang, Heyan and Liu, Yicheng and Dai, Rui and Wang, Xinglin and Zhang, Xingchen and Shi, Shumin and Deng, Yang",
+  "title": "Do Retrieval Augmented Language Models Know When They Don't Know?",
+  "year": "2026",
+  "venue": "Proceedings of the {AAAI} Conference on Artificial Intelligence",
+  "eprint": "",
+  "doi": "10.1609/aaai.v40i41.40822",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40822",
+  "pages": "35158--35166",
+  "volume": "40",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 286,
+    "text": "muhamed2026refusalbench}, context sufficiency \\cite{joren2025sufficientcontext}, alignment \\cite{song2025trustalign} and over-refusal \\cite{zhou2026ralmsknow}. ReCoVERR acquires evidence to recover vision-language abstentions \\cite{srinivasan2024recoverr}, a different setting from cached-text repair."
+   }
+  ]
+ },
+ {
+  "key": "zhuang2024efficientrag",
+  "type": "inproceedings",
+  "author": "Zhuang, Ziyuan and Zhang, Zhiyang and Cheng, Sitao and Yang, Fangkai and Liu, Jia and Huang, Shujian and Lin, Qingwei and Rajmohan, Saravan and Zhang, Dongmei and Zhang, Qi",
+  "title": "EfficientRAG}: Efficient Retriever for Multi-Hop Question Answering",
+  "year": "2024",
+  "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+  "eprint": "",
+  "doi": "10.18653/v1/2024.emnlp-main.199",
+  "url": "https://aclanthology.org/2024.emnlp-main.199/",
+  "pages": "3392--3411",
+  "volume": "",
+  "note": "",
+  "citing_contexts": [
+   {
+    "file": "main",
+    "line": 242,
+    "text": "reasoning chains \\cite{wang2025corag}. FrugalRAG and EfficientRAG target retrieval efficiency \\cite{java2026frugalrag,zhuang2024efficientrag}; STEC compresses evidence for final answer selection \\cite{li2026stec}."
+   }
+  ]
+ }
+]

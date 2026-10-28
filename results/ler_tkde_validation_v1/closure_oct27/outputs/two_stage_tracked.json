@@ -1,0 +1,235 @@
+{
+ "definition": "Closure item 2 and the offline entry point (4d): reproduce, from the per-question scored rows TRACKED in the LER\nrepository (no raw records, no model, no Ollama), (i) the common-reader exploratory two-stage bootstrap intervals,\n(ii) the common-reader primary 20,000-replicate contrasts (LER - Top-6, LER - Top-8; 97.5% Bonferroni-2), and\n(iii) the fresh four-policy aggregate contrasts (LER - Append two / Append four / Title only; 95% and 98.33%).\n\nInputs (repository-relative; alias-inclusive manuscript scoring B):\n  results/ler_tkde_validation_v1/common_reader_v1_alias_scoring/outputs/aliases/analysis/policy_scores.csv   (54,000 rows)\n  closure_oct27/outputs/fourpolicy_policy_scores_B.csv (18,000 rows, alias-inclusive B export) or, if absent, the tracked\n  results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/policy_scores.csv (original variant-A scores)\nSchemes (replicating the frozen scripts step for step):\n  CR primary: each question's F1 is averaged over its three executions; strata = cohort x dataset in the order\n    (101,102,103) x (hotpotqa, 2wiki, musique); question ids sorted within strata; one random.Random(20261002) stream of\n    randrange draws shared by both contrasts (stratified_draws in analyze_common_reader.py); equal stratum weights;\n    20,000 replicates; index quantiles int(a/2*(n-1)) and int((1-a/2)*(n-1)).\n  CR two-stage: random.Random(20261003), 5,000 replicates; per replicate: for each cohort in order draw three execution\n    indices with replacement (shared across that cohort's questions and both contrasts); average each question's paired\n    differences over the drawn executions; then for each stratum (same order) draw n questions with replacement and\n    average; average the nine stratum means. 97.5% and 95% index-quantile intervals.\n  Four-policy aggregate: strata = \"cohort|dataset\" keys in sorted order (101|2wiki, 101|hotpotqa, 101|musique, ...);\n    a separate random.Random(20261002) stream per contrast (analyze_four_policy.boot); 20,000 replicates; index quantiles\n    at 95% and 98.3333%.\n    python verify_two_stage_tracked.py --repo /path/to/LER -> <out>/two_stage_tracked.json\n",
+ "inputs_sha256": {
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/LER/results/ler_tkde_validation_v1/common_reader_v1_alias_scoring/outputs/aliases/analysis/policy_scores.csv": "2100d36cb2609969c9ec43aa9684b1f8bbc49a1f0ac60c9a5d338bbe2d491159",
+  "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/closure_oct27/outputs/fourpolicy_policy_scores_B.csv": "82e926dbd4490e5cd42d7951a1537767dcccdc75f4ecd777a77583d99f09d4b7"
+ },
+ "repo": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/LER",
+ "four_policy_scoring_variant": "B (alias-inclusive; manuscript scoring)",
+ "cr_primary": {
+  "LER - TOP6": {
+   "delta": 0.06992971546830791,
+   "ci95": [
+    0.06161432716646456,
+    0.07839358396658466
+   ],
+   "ci97.5": [
+    0.06050191987763815,
+    0.07955419641296428
+   ],
+   "replicates": 20000,
+   "seed": 20261002
+  },
+  "LER - TOP8": {
+   "delta": 0.026068501836770445,
+   "ci95": [
+    0.01855838737052834,
+    0.03339471347067255
+   ],
+   "ci97.5": [
+    0.017499761866071824,
+    0.034548987776256396
+   ],
+   "replicates": 20000,
+   "seed": 20261002
+  }
+ },
+ "cr_two_stage": {
+  "LER - TOP6": {
+   "ci95": [
+    0.06085122546707041,
+    0.07856414995207742
+   ],
+   "ci97.5": [
+    0.059719017961185096,
+    0.07998825200901899
+   ],
+   "replicates": 5000,
+   "seed": 20261003
+  },
+  "LER - TOP8": {
+   "ci95": [
+    0.0176269252451227,
+    0.034219272159655305
+   ],
+   "ci97.5": [
+    0.016618418216161297,
+    0.03542453837704634
+   ],
+   "replicates": 5000,
+   "seed": 20261003
+  }
+ },
+ "fp_aggregate": {
+  "LER - Append two": {
+   "delta": 0.04554809983360708,
+   "n": 4500,
+   "strata": [
+    "101|2wiki",
+    "101|hotpotqa",
+    "101|musique",
+    "102|2wiki",
+    "102|hotpotqa",
+    "102|musique",
+    "103|2wiki",
+    "103|hotpotqa",
+    "103|musique"
+   ],
+   "ci95": [
+    0.038176958843625514,
+    0.05285943787827846
+   ],
+   "ci98.33": [
+    0.03647364095914821,
+    0.05454357966242024
+   ]
+  },
+  "LER - Append four": {
+   "delta": 0.009110890129730709,
+   "n": 4500,
+   "strata": [
+    "101|2wiki",
+    "101|hotpotqa",
+    "101|musique",
+    "102|2wiki",
+    "102|hotpotqa",
+    "102|musique",
+    "103|2wiki",
+    "103|hotpotqa",
+    "103|musique"
+   ],
+   "ci95": [
+    0.0031380830797306776,
+    0.015134632644243627
+   ],
+   "ci98.33": [
+    0.0017782390251497805,
+    0.01651671248772698
+   ]
+  },
+  "LER - Title only": {
+   "delta": 0.01573503492580533,
+   "n": 4500,
+   "strata": [
+    "101|2wiki",
+    "101|hotpotqa",
+    "101|musique",
+    "102|2wiki",
+    "102|hotpotqa",
+    "102|musique",
+    "103|2wiki",
+    "103|hotpotqa",
+    "103|musique"
+   ],
+   "ci95": [
+    0.010653267290948449,
+    0.020943260228767475
+   ],
+   "ci98.33": [
+    0.00949205812973929,
+    0.022104599104599103
+   ]
+  }
+ },
+ "comparison_with_printed": {
+  "cr_two_stage_97.5": {
+   "LER - TOP6": [
+    [
+     "0.0597",
+     "0.0800"
+    ],
+    [
+     "0.0597",
+     "0.0800"
+    ]
+   ],
+   "LER - TOP8": [
+    [
+     "0.0166",
+     "0.0354"
+    ],
+    [
+     "0.0166",
+     "0.0354"
+    ]
+   ]
+  },
+  "cr_primary_97.5": {
+   "LER - TOP6": [
+    [
+     "+0.0699",
+     "+0.0605",
+     "+0.0796"
+    ],
+    [
+     "+0.0699",
+     "+0.0605",
+     "+0.0796"
+    ]
+   ],
+   "LER - TOP8": [
+    [
+     "+0.0261",
+     "+0.0175",
+     "+0.0345"
+    ],
+    [
+     "+0.0261",
+     "+0.0175",
+     "+0.0345"
+    ]
+   ]
+  },
+  "fp_aggregate": {
+   "LER - Append two": [
+    [
+     "+0.0455",
+     "0.0382",
+     "0.0529",
+     "0.0365",
+     "0.0545"
+    ],
+    [
+     "+0.0455",
+     "0.0382",
+     "0.0529",
+     "0.0365",
+     "0.0545"
+    ]
+   ],
+   "LER - Append four": [
+    [
+     "+0.0091",
+     "0.0018",
+     "0.0165"
+    ],
+    [
+     "+0.0091",
+     "0.0031",
+     "0.0151",
+     "0.0018",
+     "0.0165"
+    ]
+   ],
+   "LER - Title only": [
+    [
+     "+0.0157",
+     "0.0095",
+     "0.0221"
+    ],
+    [
+     "+0.0157",
+     "0.0107",
+     "0.0209",
+     "0.0095",
+     "0.0221"
+    ]
+   ]
+  }
+ },
+ "meta": {
+  "script_sha256": "1f3b375acc78cb537b76dcf85ba15fbc644653fa5a761c32a4c5ad78931ca3bf",
+  "numpy": "2.2.5",
+  "utc": "2026-10-27T02:26:58Z"
+ }
+}

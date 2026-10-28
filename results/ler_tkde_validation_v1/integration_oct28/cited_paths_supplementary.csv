@@ -1,0 +1,158 @@
+line,cited,status,repository_location,note
+443,FULL_V2/,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/README.md,
+1377,FULL_V2/ablations_c101/scores_arms.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/ablations_c101/scores_arms.json,
+2979,analysis/paired_contrasts.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/paired_contrasts.csv,
+2982,cohort_accuracy.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/cohort_accuracy.csv,bare name; directory from the same sentence
+2982,dataset_accuracy.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/dataset_accuracy.csv,bare name; directory from the same sentence
+2983,across_cohort_summary.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/across_cohort_summary.csv,bare name; directory from the same sentence
+2983,resources.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/resources.csv,bare name; directory from the same sentence
+2984,validation.json,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/validation.json,bare name; directory from the same sentence
+3915,exp_e11_cost_profile.py,RESOLVED,anchored_cascade/exp_e11_cost_profile.py,
+4067,memory_profile.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/memory_profile.csv,bare name; directory from the same sentence
+4074,profile_resources.py,RESOLVED,anchored_cascade/profile_resources.py,
+4390,build_exposure.py,RESOLVED,anchored_cascade/build_exposure.py,
+4390,results/heldout/exposure_cascade/,RESOLVED,results/heldout/exposure_cascade/PROVENANCE.md,
+4391,build_test_cohort.py,RESOLVED,anchored_cascade/build_test_cohort.py,
+4391,results/heldout/cohorts/seed10*/,TEXT_MISMATCH,data/heldout_cohorts/seed10*/,cohort id lists are tracked under data/heldout_cohorts/; the question files are not redistributed
+4392,backbone_runner.py,RESOLVED,anchored_cascade/backbone_runner.py,
+4392,cascade_runner.py,RESOLVED,anchored_cascade/cascade_runner.py,
+4392,results/heldout/seed10*/,RESOLVED,results/heldout/seed101/backbone/backbone_rows.jsonl,
+4393,supplement_numbers.py,RESOLVED,anchored_cascade/supplement_numbers.py,
+4394,cascade_runner.py,RESOLVED,anchored_cascade/cascade_runner.py,
+4394,manuscript_report.py,RESOLVED,anchored_cascade/manuscript_report.py,
+4394,results/heldout/ablations/,RESOLVED,results/heldout/ablations/k1/cascade_rows.jsonl,
+4395,manuscript_report.py,RESOLVED,anchored_cascade/manuscript_report.py,
+4396,supplement_numbers.py,RESOLVED,anchored_cascade/supplement_numbers.py,
+4396,"results/experiments/e6_*, e7_*",TEXT_MISMATCH,"results/experiments/experiments/e6_*, e7_*",tracked one level deeper
+4397,exp_e4_baselines.py,RESOLVED,anchored_cascade/exp_e4_baselines.py,
+4397,supplement_numbers.py,RESOLVED,anchored_cascade/supplement_numbers.py,
+4397,results/experiments/e4_*/,TEXT_MISMATCH,results/experiments/experiments/e4_*/,tracked one level deeper
+4398,supplement_numbers.py,RESOLVED,anchored_cascade/supplement_numbers.py,
+4398,results/experiments/e2_*_qwen/,TEXT_MISMATCH,results/experiments/experiments/e2_*_qwen/,tracked one level deeper
+4399,opendomain_runner.py,RESOLVED,anchored_cascade/opendomain_runner.py,
+4399,supplement_numbers.py,RESOLVED,anchored_cascade/supplement_numbers.py,
+4399,results/experiments/e3_*/,TEXT_MISMATCH,results/experiments/experiments/e3_*/,tracked one level deeper
+4400,exp_e5_judge.py,RESOLVED,anchored_cascade/exp_e5_judge.py,
+4400,results/experiments/e5_judge/,TEXT_MISMATCH,results/experiments/experiments/e5_judge/,tracked one level deeper
+4401,exp_e9_why_context_fails.sh,RESOLVED,anchored_cascade/exp_e9_why_context_fails.sh,
+4401,score_e9_*.py,RESOLVED,anchored_cascade/score_e9_why_context_fails.py,
+4401,results/exp_e9_*/,TEXT_MISMATCH,results/experiments/exp_e9_*/,tracked under results/experiments/
+4402,exp_e1_efficiency.sh,RESOLVED,anchored_cascade/exp_e1_efficiency.sh,
+4402,score_e1_*.py,RESOLVED,anchored_cascade/score_e1_efficiency.py,
+4402,results/exp_e1_efficiency/,TEXT_MISMATCH,results/experiments/exp_e1_efficiency/,tracked under results/experiments/
+4403,score_e11_aggregate_cost.py,RESOLVED,anchored_cascade/score_e11_aggregate_cost.py,
+4404,exp_e11_cost_profile.py,RESOLVED,anchored_cascade/exp_e11_cost_profile.py,
+4404,results/exp_e11_cost_profile/,TEXT_MISMATCH,results/experiments/exp_e11_cost_profile/,tracked under results/experiments/
+4405,profile_resources.py,RESOLVED,anchored_cascade/profile_resources.py,
+4405,results/exp_e12_resources/,TEXT_MISMATCH,results/experiments/exp_e12_resources/,tracked under results/experiments/
+4406,end_to_end.py,RESOLVED,anchored_cascade/end_to_end.py,
+4406,comparison_table.py,RESOLVED,anchored_cascade/comparison_table.py,
+4406,results/dev300_*,RESOLVED,results/dev300_seed42_end_to_end.txt,
+4406,results/hist302_*,RESOLVED,results/hist302_grounded/cascade_rows.jsonl,
+4406,results/live94_*,RESOLVED,results/live94_grounded/cascade_rows.jsonl,
+4413,anchored_cascade/tkde_validation/,RESOLVED,anchored_cascade/tkde_validation/,code root
+4414,results/ler_tkde_validation_v1/,RESOLVED,results/ler_tkde_validation_v1/,evidence root
+4415,reports/,RESOLVED,reports/,server tree root (named in a caption)
+4424,ler_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/ler_v2_runner.py,
+4424,score_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_v2.py,
+4424,"AV2_AV3/cohort{101,102,103}/scores/scores.json",RESOLVED,results/ler_tkde_validation_v1/AV2_AV3/cohort101/scores/; results/ler_tkde_validation_v1/AV2_AV3/cohort102/scores/; results/ler_tkde_validation_v1/AV2_AV3/cohort103/scores/,
+4425,hist_vs_revised.py,RESOLVED,anchored_cascade/tkde_validation/hist_vs_revised.py,
+4425,AV6/hist_vs_revised_cohort*.json,RESOLVED,results/ler_tkde_validation_v1/AV6/hist_vs_revised_cohort101.json,
+4426,av0_rescore.py,RESOLVED,anchored_cascade/tkde_validation/av0_rescore.py,
+4427,av1_replay_ambiguous.py,RESOLVED,anchored_cascade/tkde_validation/av1_replay_ambiguous.py,
+4428,av6_historical_rescore.py,RESOLVED,anchored_cascade/tkde_validation/av6_historical_rescore.py,
+4429,opendomain_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/opendomain_v2_runner.py,
+4429,score_av4.py,RESOLVED,anchored_cascade/tkde_validation/score_av4.py,
+4429,"AV4/P{20,50}/scores/scores.json",RESOLVED,results/ler_tkde_validation_v1/AV4/P20/scores/; results/ler_tkde_validation_v1/AV4/P50/scores/,
+4430,run_full_v2.sh,RESOLVED,anchored_cascade/tkde_validation/run_full_v2.sh,
+4430,finalize_full_v2.sh,RESOLVED,anchored_cascade/tkde_validation/finalize_full_v2.sh,
+4430,full_v2_summary.py,RESOLVED,anchored_cascade/tkde_validation/full_v2_summary.py,
+4430,FULL_V2/RESULTS_SUMMARY.md,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/RESULTS_SUMMARY.md,
+4431,arms_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/arms_v2_runner.py,
+4431,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4431,FULL_V2/ablations_c101/scores_arms.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/ablations_c101/scores_arms.json,
+4432,arms_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/arms_v2_runner.py,
+4432,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4432,FULL_V2/ksweep_c102/scores_arms.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/ksweep_c102/scores_arms.json,
+4433,e4_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/e4_v2_runner.py,
+4433,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4433,FULL_V2/e4/ircot/scores_e4.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json,
+4433,"FULL_V2/e4/ours_{backbone,ler}/scores_*.json",RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/ours_backbone/; results/ler_tkde_validation_v1/FULL_V2/e4/ours_ler/,
+4434,searcho1_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/searcho1_v2_runner.py,
+4434,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4434,FULL_V2/e4/search_o1/,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/search_o1/run_manifest.json,
+4434,FULL_V2/e4/ircot/scores_e4.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json,
+4435,thor_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/thor_v2_runner.py,
+4435,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4435,FULL_V2/e4/thor/,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/thor/run_manifest.json,
+4435,FULL_V2/e4/ircot/scores_e4.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/e4/ircot/scores_e4.json,
+4436,judge_v2.py,RESOLVED,anchored_cascade/tkde_validation/judge_v2.py,
+4436,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4436,FULL_V2/judge/c101/scores_judge.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/judge/c101/scores_judge.json,
+4437,uniform_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/uniform_v2_runner.py,
+4437,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4437,FULL_V2/context/*/scores_uniform.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/context/all_cap25/scores_uniform.json,
+4438,arms_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/arms_v2_runner.py,
+4438,score_full_v2.py,RESOLVED,anchored_cascade/tkde_validation/score_full_v2.py,
+4438,FULL_V2/context/ler_on_*/scores_compose_LER_k*.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/context/ler_on_top4_shipped/scores_compose_LER_k2.json,
+4439,uniform_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/uniform_v2_runner.py,
+4439,arms_v2_runner.py,RESOLVED,anchored_cascade/tkde_validation/arms_v2_runner.py,
+4439,"FULL_V2/qwen_c103/{backbone,ler}/scores_*.json",NOT_AVAILABLE,,only ler/scores_*.json exists (repository and archive); the Qwen backbone scores are inside ler/scores_arms.json and ler/scores_compose_LER_k2.json
+4440,profile_resources.py,RESOLVED,anchored_cascade/profile_resources.py,
+4440,FULL_V2/profiling/*/*_resources.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/profiling/all_unconstrained/all_unconstrained_resources.json,
+4441,exp_e11_cost_profile.py,RESOLVED,anchored_cascade/exp_e11_cost_profile.py,
+4441,FULL_V2/microbench/e11a_micro_benchmark.json,RESOLVED,results/ler_tkde_validation_v1/FULL_V2/microbench/e11a_micro_benchmark.json,
+4442,post_queue_analysis.py,RESOLVED,anchored_cascade/tkde_validation/post_queue_analysis.py,
+4442,AV6/post_queue/rerun_variability.json,RESOLVED,results/ler_tkde_validation_v1/AV6/post_queue/rerun_variability.json,
+4443,post_queue_analysis.py,RESOLVED,anchored_cascade/tkde_validation/post_queue_analysis.py,
+4443,AV6/post_queue/visibility_by_outcome.json,RESOLVED,results/ler_tkde_validation_v1/AV6/post_queue/visibility_by_outcome.json,
+4444,post_queue_analysis.py,RESOLVED,anchored_cascade/tkde_validation/post_queue_analysis.py,
+4444,AV6/post_queue/ler_minus_pool_per_dataset.json,RESOLVED,results/ler_tkde_validation_v1/AV6/post_queue/ler_minus_pool_per_dataset.json,
+4445,post_queue_analysis.py,RESOLVED,anchored_cascade/tkde_validation/post_queue_analysis.py,
+4445,AV6/post_queue/question_types.json,RESOLVED,results/ler_tkde_validation_v1/AV6/post_queue/question_types.json,
+4446,post_queue_analysis.py,RESOLVED,anchored_cascade/tkde_validation/post_queue_analysis.py,
+4446,AV6/post_queue/four_arm_contrasts_v2.json,RESOLVED,results/ler_tkde_validation_v1/AV6/post_queue/four_arm_contrasts_v2.json,
+4455,four_policy/,RESOLVED,four_policy/,follow-up root
+4468,scripts/analyze_conditional_top8.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/scripts/analyze_conditional_top8.py,
+4468,PROTOCOL_conditional_top8.md,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/PROTOCOL_conditional_top8.md,
+4469,conditional_top8/run_manifest.json,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/conditional_top8/run_manifest.json,
+4469,conditional_top8_analysis/conditional_top8_comparison.json,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/conditional_top8_analysis/conditional_top8_comparison.json,
+4471,scripts/analyze_confirmation.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/scripts/analyze_confirmation.py,
+4471,confirm/PROTOCOL_confirmation_cohorts_2_3.md,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/confirm/PROTOCOL_confirmation_cohorts_2_3.md,
+4472,"confirm/cohort10{2,3}/block{1,2,3}/run_manifest.json",RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block1/; results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block2/; results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort102/block3/; results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block1/; results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block2/; results/ler_tkde_validation_v1/review_closure_v1/confirm/cohort103/block3/,
+4472,confirm/confirmation_scores.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/confirm/confirmation_scores.csv,
+4474,scripts/arms_v2_runner.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/scripts/arms_v2_runner.py,
+4474,scripts/run_four_policy.sh,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/scripts/run_four_policy.sh,
+4474,PROTOCOL.md,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/PROTOCOL.md,
+4475,"cohort10{1,2,3}/run_manifest.json",RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101/; results/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort102/; results/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort103/,
+4475,analysis/validation.json,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/validation.json,
+4477,scripts/analyze_four_policy.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/scripts/analyze_four_policy.py,
+4477,scripts/rc_common.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/scripts/rc_common.py,
+4478,analysis/policy_scores.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/policy_scores.csv,
+4478,analysis/paired_contrasts.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/paired_contrasts.csv,
+4481,analysis/repair_outputs.jsonl,PRIVATE_BY_DESIGN,,raw records stay in the private archive; digests in four_policy/analysis/raw_record_hashes.json
+4481,analysis/request_ledger.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/request_ledger.csv,
+4481,analysis/raw_record_hashes.json,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/raw_record_hashes.json,
+4484,analysis/resources.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/resources.csv,
+4484,analysis/memory_profile.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/memory_profile.csv,
+4484,"profile/four_policy_cohort10{1,2,3}_resources.json",RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/four_policy/profile/,
+4486,classAB_v2_oct26/work/classAB_analysis.py,RESOLVED,results/ler_tkde_validation_v1/classAB_v2_oct26/work/classAB_analysis.py,
+4487,rows_recovery.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/classAB_v2_oct26/tables/rows_recovery.csv,bare name; directory from the same sentence
+4487,rows_fourpolicy.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/classAB_v2_oct26/tables/rows_fourpolicy.csv,bare name; directory from the same sentence
+4489,scripts/dataset_statistics.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/scripts/dataset_statistics.py,
+4490,dataset_statistics/dataset_summary.csv,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/dataset_statistics/dataset_summary.csv,
+4490,dataset_statistics/metadata.json,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/dataset_statistics/metadata.json,
+4492,analyze_saved_data.py,RESOLVED,results/ler_tkde_validation_v1/review_closure_v1/s17_verification/analyze_saved_data.py,
+4493,results/penalized_contrasts.csv,TEXT_MISMATCH,results/ler_tkde_validation_v1/review_closure_v1/s17_verification/reproduced_results/penalized_contrasts.csv,tracked as reproduced_results/ inside s17_verification/
+4493,results/policy_outcomes.csv,TEXT_MISMATCH,results/ler_tkde_validation_v1/review_closure_v1/s17_verification/reproduced_results/policy_outcomes.csv,tracked as reproduced_results/ inside s17_verification/
+4493,results/strict_filter.csv,TEXT_MISMATCH,results/ler_tkde_validation_v1/review_closure_v1/s17_verification/reproduced_results/strict_filter.csv,tracked as reproduced_results/ inside s17_verification/
+4531,repair.jsonl,PRIVATE_BY_DESIGN,,raw records stay in the private archive; digests in four_policy/analysis/raw_record_hashes.json
+4532,requests.jsonl,PRIVATE_BY_DESIGN,,raw records stay in the private archive; digests in four_policy/analysis/raw_record_hashes.json
+4557,v2_common.py,RESOLVED,anchored_cascade/tkde_validation/v2_common.py,
+4573,policy_scores.csv,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/policy_scores.csv,bare name; directory from the same sentence
+4576,closure_oct27/outputs/fourpolicy_policy_scores_B.csv,RESOLVED,results/ler_tkde_validation_v1/closure_oct27/outputs/fourpolicy_policy_scores_B.csv,
+4577,results/ler_tkde_validation_v1/,RESOLVED,results/ler_tkde_validation_v1/,evidence root
+4617,dev_evidence_oct27/,RESOLVED,results/ler_tkde_validation_v1/dev_evidence_oct27/DEVELOPMENT_EVIDENCE_REPORT.md,
+4618,work/reconstruct_dev_evidence.py,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/dev_evidence_oct27/work/reconstruct_dev_evidence.py,bare name; directory from the same sentence
+4633,raw_record_hashes.json,RESOLVED_BY_CONTEXT,results/ler_tkde_validation_v1/review_closure_v1/four_policy/analysis/raw_record_hashes.json,bare name; directory from the same sentence
+5451,common_reader_v1/analyze_common_reader.py,RESOLVED,anchored_cascade/tkde_validation/common_reader_v1/analyze_common_reader.py,

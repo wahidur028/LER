@@ -1,0 +1,899 @@
+[
+ {
+  "key": "aghajaniasl2025fairrag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2510.22344"
+   ]
+  ]
+ },
+ {
+  "key": "asai2020pathretriever",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=SJgVHkrYDH"
+   ]
+  ]
+ },
+ {
+  "key": "asai2024selfrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html"
+   ]
+  ]
+ },
+ {
+  "key": "baai2024bgererankerv2m3",
+  "type": "misc",
+  "primary": [
+   [
+    "url",
+    "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+   ]
+  ]
+ },
+ {
+  "key": "bacellar2026bridgerag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2604.03384"
+   ]
+  ]
+ },
+ {
+  "key": "baek2025probingrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.findings-naacl.181/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.findings-naacl.181"
+   ]
+  ]
+ },
+ {
+  "key": "bai2024longbench",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.acl-long.172/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.acl-long.172"
+   ]
+  ]
+ },
+ {
+  "key": "barnett2024sevenfailure",
+  "type": "inproceedings",
+  "primary": []
+ },
+ {
+  "key": "bouchard2026escalation",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2605.06350"
+   ]
+  ]
+ },
+ {
+  "key": "chen2024bgem3",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.findings-acl.137/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.findings-acl.137"
+   ]
+  ]
+ },
+ {
+  "key": "chen2025icr",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=yzloNYH3QN"
+   ]
+  ]
+ },
+ {
+  "key": "chen2025research",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://papers.neurips.cc/paper_files/paper/2025/hash/7b3a0d3a0864b66f229c0a9c84f9e950-Abstract-Conference.html"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.52202/085713-2858"
+   ]
+  ]
+ },
+ {
+  "key": "chu2024beamaggr",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.acl-long.67/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.acl-long.67"
+   ]
+  ]
+ },
+ {
+  "key": "du2025contextlength",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.findings-emnlp.1264/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.findings-emnlp.1264"
+   ]
+  ]
+ },
+ {
+  "key": "fang2020hgn",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2020.emnlp-main.710/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2020.emnlp-main.710"
+   ]
+  ]
+ },
+ {
+  "key": "fang2025kirag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.acl-long.929/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.acl-long.929"
+   ]
+  ]
+ },
+ {
+  "key": "gemmateam2026gemma4",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2607.02770"
+   ]
+  ]
+ },
+ {
+  "key": "guo2026adagate",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2605.05245"
+   ]
+  ]
+ },
+ {
+  "key": "gutierrez2024hipporag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ddc001d07ca4f319af96a3024f6dbd1-Abstract-Conference.html"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.52202/079017-1902"
+   ]
+  ]
+ },
+ {
+  "key": "gutierrez2025hipporag2",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.mlr.press/v267/gutierrez25a.html"
+   ]
+  ]
+ },
+ {
+  "key": "he2024covrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.findings-emnlp.607/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.findings-emnlp.607"
+   ]
+  ]
+ },
+ {
+  "key": "ho2020twowikimultihopqa",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2020.coling-main.580/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2020.coling-main.580"
+   ]
+  ]
+ },
+ {
+  "key": "java2026frugalrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=uQKtwdJN0o"
+   ]
+  ]
+ },
+ {
+  "key": "jeong2024adaptiverag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.naacl-long.389/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.naacl-long.389"
+   ]
+  ]
+ },
+ {
+  "key": "jiang2023flare",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2023.emnlp-main.495/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2023.emnlp-main.495"
+   ]
+  ]
+ },
+ {
+  "key": "jiao2026doctorrag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2604.00865"
+   ]
+  ]
+ },
+ {
+  "key": "jin2025longcontextrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://iclr.cc/virtual/2025/poster/28355"
+   ]
+  ]
+ },
+ {
+  "key": "jin2025searchr1",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=Rwhi91ideu"
+   ]
+  ]
+ },
+ {
+  "key": "joren2025sufficientcontext",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2411.06037"
+   ],
+   [
+    "url",
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/33dffa2e3d2ab74a783d1a8c292f66d9-Abstract-Conference.html"
+   ]
+  ]
+ },
+ {
+  "key": "kirichenko2025abstentionbench",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb122bfc3f0127a94ded048b5b03496f-Abstract-Datasets_and_Benchmarks_Track.html"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.52202/085713-5729"
+   ]
+  ]
+ },
+ {
+  "key": "lahmy2025sealrag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2512.10787"
+   ]
+  ]
+ },
+ {
+  "key": "lee2025setr",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.acl-long.861/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.acl-long.861"
+   ]
+  ]
+ },
+ {
+  "key": "leung2026ragerrors",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2026.eacl-long.147/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2026.eacl-long.147"
+   ]
+  ]
+ },
+ {
+  "key": "lewis2020retrieval",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "li2021hopretriever",
+  "type": "article",
+  "primary": [
+   [
+    "url",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/17568"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.1609/aaai.v35i15.17568"
+   ]
+  ]
+ },
+ {
+  "key": "li2023fe2h",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2205.11729"
+   ],
+   [
+    "url",
+    "https://ieeexplore.ieee.org/document/10096119"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.1109/ICASSP49357.2023.10096119"
+   ]
+  ]
+ },
+ {
+  "key": "li2024selfroute",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.emnlp-industry.66/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.emnlp-industry.66"
+   ]
+  ]
+ },
+ {
+  "key": "li2025searcho1",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.emnlp-main.276/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.emnlp-main.276"
+   ]
+  ]
+ },
+ {
+  "key": "li2026s2grag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2026.acl-long.1185/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2026.acl-long.1185"
+   ]
+  ]
+ },
+ {
+  "key": "li2026stec",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2607.10795"
+   ]
+  ]
+ },
+ {
+  "key": "ling2026thor",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2026.acl-long.935/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2026.acl-long.935"
+   ]
+  ]
+ },
+ {
+  "key": "mavi2024multihop",
+  "type": "article",
+  "primary": [
+   [
+    "doi",
+    "https://doi.org/10.1561/1500000102"
+   ]
+  ]
+ },
+ {
+  "key": "mo2026factgrounding",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2609.17043"
+   ]
+  ]
+ },
+ {
+  "key": "moskvoretskii2025adaptive",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.acl-long.319/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.acl-long.319"
+   ]
+  ]
+ },
+ {
+  "key": "muhamed2026refusalbench",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2026.eacl-long.321/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2026.eacl-long.321"
+   ]
+  ]
+ },
+ {
+  "key": "ollama2026software",
+  "type": "misc",
+  "primary": [
+   [
+    "url",
+    "https://github.com/ollama/ollama"
+   ]
+  ]
+ },
+ {
+  "key": "qian2026budgetaware",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2607.24010"
+   ]
+  ]
+ },
+ {
+  "key": "qwenteam2025qwen3",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2505.09388"
+   ]
+  ]
+ },
+ {
+  "key": "shao2023iterretgen",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2023.findings-emnlp.620/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2023.findings-emnlp.620"
+   ]
+  ]
+ },
+ {
+  "key": "song2025r1searcher",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2503.05592"
+   ]
+  ]
+ },
+ {
+  "key": "song2025trustalign",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4c88827decab6c046b881a2c3a99c76f-Abstract-Conference.html"
+   ]
+  ]
+ },
+ {
+  "key": "srinivasan2024recoverr",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.findings-acl.767/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.findings-acl.767"
+   ]
+  ]
+ },
+ {
+  "key": "su2024dragin",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.acl-long.702/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.acl-long.702"
+   ]
+  ]
+ },
+ {
+  "key": "sun2023rankgpt",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2023.emnlp-main.923/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2023.emnlp-main.923"
+   ]
+  ]
+ },
+ {
+  "key": "sun2025dynamicrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://neurips.cc/virtual/2025/poster/118330"
+   ]
+  ]
+ },
+ {
+  "key": "taguchi2025adaptivek",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.emnlp-main.1017/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.emnlp-main.1017"
+   ]
+  ]
+ },
+ {
+  "key": "tang2025mbarag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.coling-main.218/"
+   ]
+  ]
+ },
+ {
+  "key": "trivedi2022musique",
+  "type": "article",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2022.tacl-1.31/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.1162/tacl_a_00475"
+   ]
+  ]
+ },
+ {
+  "key": "trivedi2023ircot",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2023.acl-long.557/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2023.acl-long.557"
+   ]
+  ]
+ },
+ {
+  "key": "wang2025astuterag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.acl-long.1476/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.acl-long.1476"
+   ]
+  ]
+ },
+ {
+  "key": "wang2025corag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=gUPGGCM4WH"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.52202/085713-2003"
+   ]
+  ]
+ },
+ {
+  "key": "wang2025deepnote",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.findings-emnlp.1073/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.findings-emnlp.1073"
+   ]
+  ]
+ },
+ {
+  "key": "wang2025proprag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.emnlp-main.317/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2025.emnlp-main.317"
+   ]
+  ]
+ },
+ {
+  "key": "wang2026targ",
+  "type": "article",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=L8gYtUZfVU"
+   ]
+  ]
+ },
+ {
+  "key": "wen2025knowyourlimits",
+  "type": "article",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2025.tacl-1.26/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.1162/tacl_a_00754"
+   ]
+  ]
+ },
+ {
+  "key": "wu2025srrag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2504.01018"
+   ]
+  ]
+ },
+ {
+  "key": "xiong2021mdr",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://openreview.net/forum?id=EMHoBG0avc1"
+   ]
+  ]
+ },
+ {
+  "key": "yan2024crag",
+  "type": "misc",
+  "primary": [
+   [
+    "arxiv",
+    "https://arxiv.org/abs/2401.15884"
+   ]
+  ]
+ },
+ {
+  "key": "yang2018hotpotqa",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/D18-1259/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/D18-1259"
+   ]
+  ]
+ },
+ {
+  "key": "zhang2024beamretrieval",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.naacl-long.96/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.naacl-long.96"
+   ]
+  ]
+ },
+ {
+  "key": "zhang2026weakestlink",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2026.acl-long.1937/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2026.acl-long.1937"
+   ]
+  ]
+ },
+ {
+  "key": "zhou2026ralmsknow",
+  "type": "article",
+  "primary": [
+   [
+    "url",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/40822"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.1609/aaai.v40i41.40822"
+   ]
+  ]
+ },
+ {
+  "key": "zhuang2024efficientrag",
+  "type": "inproceedings",
+  "primary": [
+   [
+    "url",
+    "https://aclanthology.org/2024.emnlp-main.199/"
+   ],
+   [
+    "doi",
+    "https://doi.org/10.18653/v1/2024.emnlp-main.199"
+   ]
+  ]
+ }
+]

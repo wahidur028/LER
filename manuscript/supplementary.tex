@@ -357,6 +357,9 @@ refuses to emit a registry when files known to contain identifiers yield none.
 
 \textbf{Step 3.} Exclude all matched questions: 945 (HotpotQA), 972 (2Wiki), 858
 (MuSiQue), from universes of 7{,}405 / 12{,}576 / 2{,}417.
+The development reconstruction identifies the same 2{,}775 unique questions
+and confirms zero identifier overlap with the 4{,}500 evaluation questions
+(Section~\ref{sup:dev}).
 
 \textbf{Step 4.} For each dataset, shuffle the eligible identifier list with
 \texttt{random.Random(20260923)}, then take three consecutive disjoint
@@ -4144,21 +4147,118 @@ the complete end-to-end \LER{} pipeline.
 \section{Historical development-phase evidence}\label{sup:dev}
 %==============================================================================
 
-This section preserves development experiments on 900-question cohorts
-(300 per dataset; seeds 42, 43 and 44) used earlier in the project. It contains
-the comparison with the prior global-search system and the observations that
-motivated local repair. Some development runs include a preliminary re-read of
-$\E_0$ before augmentation. Stage-2-only was also evaluated in development,
-including seeds 43 and 44, and the project history places its selection before
-the frozen-cohort campaign. Later ablations checked that choice; they are not the
-sole evidence for its selection. Broader project-history exposure applies as
-disclosed in Section~\ref{sup:disclosure}.
+This section separates recorded development observations from the retrospective
+reconstruction performed on 27 October 2026. The live development sample contains
+300 questions (100 per dataset); the \texttt{dev300} cohorts contain 900 questions
+each (300 per dataset; seeds 42, 43 and 44). These overlapping samples contain
+2{,}775 unique questions: 945 HotpotQA, 972 2WikiMultihopQA and 858 MuSiQue.
+None occurs in the 4{,}500-question evaluation. This separation concerns the
+identified method-development samples; broader project exposure and unknown
+model pretraining exposure remain as disclosed in Section~\ref{sup:disclosure}.
+
+Historical answer scores below retain the development scorer: a single
+2WikiMultihopQA reference and the supplied MuSiQue aliases. Some runs include
+a preliminary re-read of $\E_0$ before augmentation. Stage-2-only was also
+evaluated during development, including seeds 43 and 44. These historical
+title-based implementations differ from the final passage-faithful method.
+
+\subsection{Recorded diagnosis and retrospective classification}
+\label{sup:dev-diagnosis}
+
+The 11 September live run records 94 initial abstentions among 300 questions.
+The title-based diagnosis dated 22 September identifies 30 abstentions with
+all supporting-document titles selected and 64 (68.1\%) with at least one
+omitted title available in the pool. Of those 64, 57 omit exactly one
+supporting-document title. These observations motivate reconsidering discarded
+passages. The dated design document cites the diagnosis before the full
+development repair runs were scored; exact run start times within
+22--23 September are not archived.
+
+The 27 October reconstruction checks passage identity using the recorded
+selected titles and benchmark contexts. It assigns Class A when all annotated
+support is identifiable in the selection, and Class B when at least one
+supporting passage is definitely omitted. When a selected title matches
+multiple pool passages and completeness cannot be resolved, the case remains
+undetermined. Thus the live sample contains 29 Class A, 64 Class B and one
+undetermined abstention (Table~\ref{tab:dev-diagnosis}). The historical
+30/64 split is a title-level result, not an exact passage-level partition.
+The closed pools contain all annotated support by construction; Class C
+does not occur. These records do not establish reader-visible support.
+
+\begin{table*}[!tbp]
+\centering
+\caption{Retrospective development diagnosis (27 October 2026).
+Class percentages use initial abstentions. Title-level columns use the
+backbone's actual selection. The unique-sample row follows the fixed
+record-selection rule described in the text.}
+\label{tab:dev-diagnosis}
+\footnotesize
+\renewcommand{\arraystretch}{1.10}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lr@{\hspace{10pt}}r@{\hspace{10pt}}rrrc@{}}
+\toprule
+Sample & \shortstack{Total\\questions} & \shortstack{Initial\\abstentions}
+& \shortstack{Class A\\$n$ (\%)}
+& \shortstack{Class B\\$n$ (\%)}
+& \shortstack{Undetermined\\$n$ (\%)}
+& \shortstack{Title coverage\\full / partial / none} \\
+\midrule
+Live development & 300 & 94 & 29 (30.9) & 64 (68.1) & 1 (1.1) & 30 / 64 / 0 \\
+Seed 42 & 900 & 302 & 71 (23.5) & 202 (66.9) & 29 (9.6) & 100 / 199 / 3 \\
+Seed 43 & 900 & 280 & 83 (29.6) & 179 (63.9) & 18 (6.4) & 101 / 177 / 2 \\
+Seed 44 & 900 & 306 & 87 (28.4) & 196 (64.1) & 23 (7.5) & 110 / 194 / 2 \\
+\midrule
+Unique sample & 2{,}775 & 896 & 252 (28.1) & 585 (65.3) & 59 (6.6) & 311 / 578 / 7 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The unique-sample row keeps one recorded baseline outcome per question,
+using the fixed priority seed 42, live sample, seed 43, then seed 44.
+This is a record-selection rule, not a claim about chronological execution
+order: seeds 43 and 44 reuse cached June baseline answers whose reader version
+is not identified in the rows. Twelve repeated questions change abstention
+status; 896 abstain under the stated rule, whereas 900 distinct questions
+abstain in at least one recorded execution. All 59 unresolved unique-sample
+cases involve ambiguous MuSiQue titles. These pooled class counts are
+retrospective; the 1{,}462 abstentions and 72.2\% Class B proportion in
+Section~\ref{sup:heldout} describe the separate evaluation population.
+
+The recorded title-link and conditioned-scoring pilots motivate using selected
+evidence to identify additions. Development comparisons do not isolate
+conditioned scoring against question-only ranking; the later matched-selection
+study addresses that contrast (Section~\ref{sup:four-policy}). The conditional
+trigger already appears in the 11 September run and predates the evidence-location
+diagnosis. The historical results therefore support development motivation,
+without attributing every design choice to that diagnosis.
+
+\subsection{Seed-42 incumbent reconstruction defect}
+\label{sup:dev-incumbents}
+
+The historical seed-42 repair runner rebuilt the initial selection from
+normalized identifiers and silently dropped unmapped passages on 80 of 302
+triggers. Forty-five of those triggers lost a selected supporting-document
+title, and four
+entered repair with no initial passage. The rebuilt selections contain all,
+some or no supporting-document titles in 84 / 200 / 18 cases; the backbone's
+actual selections give 100 / 199 / 3. Table~\ref{tab:dev-diagnosis} uses the
+actual backbone selections and separately accounts for passage ambiguity.
+The live sample and seeds 43--44 retain matching incumbent titles, although
+title agreement alone does not establish exact passage-text preservation.
+
+The seed-42 repair scores in Tables~\ref{tab:dev3-hist},
+\ref{tab:controls-hist} and~\ref{tab:devbaselines-hist} remain recorded outcomes
+of the defective historical runner. Reclassifying its initial support does
+not correct those generated answers. These comparisons do not establish the
+performance of the final passage-preserving implementation; its separate
+evaluation appears in Section~\ref{sup:heldout}.
 
 \subsection{Three development cohorts}
 
 \begin{table*}[!tbp]
 \caption{Historical implementation: development cohorts, end-to-end macro $F_1$ (900 questions each). ``Prior''
-is the superseded conditional beam-search system, run only on seed 42.}
+is the superseded conditional beam-search system, run only on seed 42.
+Seed-42 repair includes the defect in Section~\ref{sup:dev-incumbents}.}
 \label{tab:dev3-hist}
 \centering\footnotesize
 \renewcommand{\arraystretch}{1.10}
@@ -4176,7 +4276,7 @@ Mean & 0.5050 & & 0.6171 & $+0.112$ & 296 $\rightarrow$ 172 \\
 \end{tabular*}
 \end{table*}
 
-With the first stage removed (the final configuration), seeds 43 and 44 score 0.6270
+With the preliminary re-read removed, seeds 43 and 44 score 0.6270
 ($+0.1170$ [0.098, 0.137]) and 0.6091 ($+0.1139$ [0.095, 0.133]). The archived frozen-cohort mean of $+0.118$ is similar in magnitude. This is not an
 exact configuration-matched replication of every preliminary two-stage run.
 
@@ -4184,7 +4284,8 @@ exact configuration-matched replication of every preliminary two-stage run.
 
 \begin{table*}[!tbp]
 \caption{Historical implementation: same 302 abstentions (seed 42), different recovery branch. Trigger-subset
-scoring. Retrieval calls are per trigger.}
+scoring. Retrieval calls are per trigger. Repair uses the defective
+incumbent reconstruction in Section~\ref{sup:dev-incumbents}.}
 \label{tab:controls-hist}
 \centering\footnotesize
 \renewcommand{\arraystretch}{1.10}
@@ -4215,7 +4316,8 @@ harm from global search or passage preservation by the historical local method.
 
 \begin{table*}[!tbp]
 \caption{Historical implementation: seed-averaged development comparison. Every always-on variant of the prior
-system scores below the plain RAG baseline it was built to improve.}
+system scores below the plain RAG baseline it was built to improve.
+The repair mean includes the seed-42 defect (Section~\ref{sup:dev-incumbents}).}
 \label{tab:devbaselines-hist}
 \centering\footnotesize
 \renewcommand{\arraystretch}{1.10}
@@ -4237,8 +4339,9 @@ Prior system, always-on, connections only & 0.402 & 398 \\
 \end{table*}
 
 The archived always-on variants score approximately 0.40--0.44 compared with
-approximately 0.50 for the RAG baseline. This development result motivated
-conditional rather than always-on intervention. The archived combined retrieval
+approximately 0.50 for the RAG baseline. These results are consistent with
+conditional intervention, which predates the evidence-location diagnosis.
+The archived combined retrieval
 setting used a dense model without its tokenizer, yielding uninformative
 dense scores; it is not a test of a functioning sparse--dense combination.
 The reported 0.86
@@ -4370,7 +4473,7 @@ Earlier three-block confirmation (16 October protocol)
 Complete four-policy selection (19 October; Section~\ref{sup:four-policy})
 & \path{scripts/arms_v2_runner.py}; \path{scripts/run_four_policy.sh}; \path{PROTOCOL.md}
 & \path{cohort10{1,2,3}/run_manifest.json}, completed status records and \path{analysis/validation.json}. \\
-Four-policy accuracy and intervals
+Original four-policy accuracy and intervals
 & \path{scripts/analyze_four_policy.py}; \path{scripts/rc_common.py}
 & \path{analysis/policy_scores.csv} (18{,}000 rows); cohort/dataset summaries and \path{analysis/paired_contrasts.csv}. \\
 Four-policy repairs and requests
@@ -4467,8 +4570,13 @@ inference execution.
 \noindent\textbf{Statistical reanalysis.}
 Use the per-question score rows for the named study, verify unique
 question--policy keys and the reported cohort--dataset counts, and retain
-the paired question structure. The four-policy \path{policy_scores.csv}
-contains primary- and alternative-normalization scores, predicted answers and source flags.
+the paired question structure. The original four-policy \path{policy_scores.csv} contains scores under
+both normalizers, predicted answers and source flags, but retains single-answer
+2WikiMultihopQA references (A/C). For the primary alias-inclusive contrasts,
+use \path{closure_oct27/outputs/fourpolicy_policy_scores_B.csv}, relative to
+\path{results/ler_tkde_validation_v1/}. This 18{,}000-row export contains
+identifiers and scores without answer text; it supports statistical reanalysis,
+not raw-response re-scoring.
 Apply the study-specific weighting, bootstrap seeds, replicate counts and
 interval families in Section~\ref{sup:protocol}; the exploratory penalty
 analysis has its own procedure in Section~\ref{sup:penalty}. Aggregate
@@ -4505,6 +4613,16 @@ must be obtained and reconstructed under their original access terms.
 This snapshot limitation is separate from the coverage of the later
 four-policy records.
 
+The 27 October development reconstruction is retained as
+\path{dev_evidence_oct27/} within the study's report directory. Its
+\path{work/reconstruct_dev_evidence.py} script, 3{,}000 question-execution rows,
+population identifiers, cohort/dataset summaries, chronology, validation and
+hash inventories support the diagnosis in Section~\ref{sup:dev}.
+The row export supports count and identifier-overlap checks. Reconstructing
+passage identity or re-scoring historical answers additionally requires the
+listed benchmark inputs, original selections/responses and imported scorer
+and bootstrap modules; these are not all bundled with the reconstruction.
+
 The retained four-policy export contains its protocol, three completed
 manifests/status files, selected source scripts, 18{,}000 per-question
 score rows, 5{,}848 repair-output rows, 9{,}603 ledger rows, and validation
@@ -4538,6 +4656,9 @@ passage-faithful results use their own recorded executions and are not
 combined into a single evaluation.
 
 \subsection{Historical evidence-path defects}
+The separate seed-42 development defect affects 80 of 302 repair triggers
+(Section~\ref{sup:dev-incumbents}). The counts below concern the historical
+4{,}500-question evaluation.
 Historical candidate deduplication by title prevented 1{,}328 passages in 440
 trigger pools from reaching the cross-encoder; 243 triggers had a gold passage
 in one of these hidden groups. Historical repair reconstructed incumbents from
