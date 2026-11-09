@@ -1,0 +1,27 @@
+Item HV169
+
+Question:
+Which film has the director who is older, Lukket Avdeling or The Heart Of St. Pauli?
+
+Answer to judge:
+The Heart Of St. Pauli
+
+Passages shown to the system (exactly as displayed):
+
+[1] Lukket avdeling
+Lukket avdeling is a 1972 Norwegian drama film directed by Arnljot Berg. It was entered into the 22nd Berlin International Film Festival.
+
+[2] The Heart of St. Pauli
+The Heart of St. Pauli is a 1957 West German musical film directed by Eugen York and starring Hans Albers, Hansjörg Felmy and Jürgen Wilke. The film is set in the St. Pauli district of Hamburg and was an attempt to capitlise on the success of Alber's earlier starring role in" Große Freiheit Nr. 7". It was made by the Hamburg- based studio Real Film.
+
+[3] Arnljot Berg
+Arnljot Berg( 22 October 1931 – 9 December 1982) was a Norwegian film director. He directed eight films between 1966 and 1974. His 1972 film" Lukket avdeling" was entered into the 22nd Berlin International Film Festival and his 1974 film" Bobby's War" was entered into the 24th Berlin International Film Festival.
+
+[4] The Secret of St. Pauli
+The Secret of St. Pauli( German: Das Geheimnis von St. Pauli) is a 1926 German silent film directed by Rolf Randolf and starring Maria Matray, Hanni Weisse and Ernst Rückert. The film's sets were designed by the art director Robert A. Dietrich.
+
+[5] Eugen York
+Eugen York( 26 November 1912 – 18 November 1991) was a German film director. He directed 35 films between 1938 and 1984. He was born in Rybinsk, Russian Empire and died in Berlin, Germany.
+
+[6] Hotel St. Pauli
+Hotel St. Pauli is a 1988 Norwegian drama film by Svend Wam, based upon the novel" Jord!" by Erland Kiøsterud. The movie is set in Copenhagen, Hamburg and the roads in between. It is about sex and violence in the Hamburg red light district of St. Pauli.

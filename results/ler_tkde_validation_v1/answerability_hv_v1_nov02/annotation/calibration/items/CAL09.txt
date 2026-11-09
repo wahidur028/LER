@@ -1,0 +1,27 @@
+Item CAL09
+
+Question:
+Who is the maternal grandfather of Prince Ferdinand, Duke Of Alençon?
+
+Answer to judge:
+the second son of Francis, Duke of Saxe-Coburg-Saalfeld and Countess Augusta Reuss of Ebersdorf
+
+Passages shown to the system (exactly as displayed):
+
+[1] Prince Ferdinand, Duke of Alençon
+Ferdinand Philippe Marie d'Orléans, duc d'Alençon (12 July 1844 – 29 June 1910) was the son of Louis Charles Philippe Raphael d'Orléans, Duke of Nemours and Princess Victoria of Saxe-Coburg and Gotha (a first cousin of Britain's Queen Victoria).
+
+[2] Françoise d'Alençon
+Françoise d'Alençon (1490 – September 14, 1550) was the eldest daughter of René of Alençon and Margaret of Lorraine, and the younger sister and despoiled heiress of Charles IV, Duke of Alençon. The sister and heiress of Charles IV of Alençon, she was despoiled of her heritage by her sister-in-law Marguerite of Angoulême, sister of King Francis I of France. Her son Antoine, however, went on to marry Jeanne III of Navarre, born of the second marriage of Marguerite with Henry II of Navarre. The grandson of Françoise and Marguerite, Henry de Bourbon, would become King of France and Navarre.
+
+[3] John I, Duke of Alençon
+John I of Alençon, called the Sage( 1385 – 25 October 1415), was a French nobleman, killed at the Battle of Agincourt. John was born in Château d' Essay, the son of Peter II of Alençon and Marie de Chamaillard. In 1404, he succeeded his father as Count of Alençon and Perche. He was made Duke of Alençon in 1414. He commanded the second division of the French army at the Battle of Agincourt. When the English broke through the first division, he led a countercharge. He is sometimes credited with killing Edward, Duke of York, wounding Humphrey, Duke of Gloucester, and cutting an ornament from the crown of Henry V of England; but he was then overpowered by the King's bodyguard, and slain by the Welsh nobleman Dafydd Gam before he could yield himself.
+
+[4] René, Duke of Alençon
+René of Alençon( 1454 – 1 November 1492, Chateau d' Alençon, age 37– 38), was the son of John II of Alençon and Marie of Armagnac.
+
+[5] Princess Victoria of Saxe-Coburg and Gotha
+Princess Victoria of Saxe-Coburg and Gotha (Victoria Franziska Antonia Juliane Luise; 14 February 1822 – 10 November 1857) was the daughter of Prince Ferdinand of Saxe-Coburg and Gotha and Princess Maria Antonia Koháry. Her father was the second son of Francis, Duke of Saxe-Coburg-Saalfeld and Countess Augusta Reuss of Ebersdorf.
+
+[6] Charles III, Count of Alençon
+Charles III of Alençon( 1337 – 5 July 1375, Lyon) was the eldest son of Charles II of Alençon and Maria de la Cerda. He succeeded his father as Count of Alençon in 1346, but resigned the county to his brother Peter II of Alençon in 1361 to take up an ecclesiastical career. On 13 July 1365, he was made Archbishop of Lyon. As archbishop, he firmly resisted royal encroachment on his rights as Primate of France.

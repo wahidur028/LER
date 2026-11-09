@@ -1,0 +1,4 @@
+Item HV224
+
+Reference answer:
+2 million

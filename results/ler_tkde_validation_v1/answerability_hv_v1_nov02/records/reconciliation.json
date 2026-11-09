@@ -1,0 +1,36 @@
+{
+ "inputs_hash_checked": 35,
+ "requests_hash_ok": 10598,
+ "requests": 10598,
+ "triggers": 1462,
+ "admissions": 658,
+ "overlap_exact": 501,
+ "block_in_every_prompt": 658,
+ "clipped_passages": 66,
+ "overlap_partial": 96,
+ "overlap_zero": 61,
+ "by_cohort": {
+  "101": {
+   "exact": 153,
+   "partial": 24,
+   "zero": 15
+  },
+  "102": {
+   "exact": 168,
+   "partial": 35,
+   "zero": 24
+  },
+  "103": {
+   "exact": 180,
+   "partial": 37,
+   "zero": 22
+  }
+ },
+ "by_dataset": {
+  "hotpotqa": 116,
+  "2wiki": 356,
+  "musique": 186
+ },
+ "exact_D": 501,
+ "scorer": "variant B: score_v2.GoldV2 + archived 2Wiki alias patch, scorer 'project'; em_D/f1_D: scorer 'official'"
+}

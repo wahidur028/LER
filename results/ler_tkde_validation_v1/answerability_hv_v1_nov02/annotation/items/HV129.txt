@@ -1,0 +1,27 @@
+Item HV129
+
+Question:
+What body of water does the river that Toongabbie Creek flows into flow into?
+
+Answer to judge:
+Port Jackson
+
+Passages shown to the system (exactly as displayed):
+
+[1] Toongabbie Creek
+Toongabbie Creek, an urban watercourse that is part of the Parramatta River catchment, is located in Greater Western Sydney, New South Wales, Australia.
+
+[2] Minnehaha Creek
+Minnehaha Creek is a 22-mile-long (35 km) tributary of the Mississippi River that flows east from Gray's Bay Dam on Lake Minnetonka through the suburban cities of Minnetonka, Hopkins, Saint Louis Park, and Edina, and the city of Minneapolis. The creek flows over Minnehaha Falls in Minnehaha Park near its mouth at the Mississippi River.
+
+[3] Murrah River
+Formed by the confluence of the Mumbulla Creek and Dry River, approximately southeast by south of Quaama, the Murrah River flows generally east, before flowing into Murrah Lagoon and reaching its mouth into the Tasman Sea of the South Pacific Ocean north of Murrah Beach. The length of the course of the river varies between and .
+
+[4] Range Creek
+Range Creek, rising in the Book Cliffs in Emery County, Utah, is a high tributary of the Colorado River. It flows into the Green River, a major tributary of the Colorado. The creek flows year around.
+
+[5] Parramatta River
+The Parramatta River is an intermediate tide dominated, drowned valley estuary located in Sydney, New South Wales, Australia. With an average depth of , the Parramatta River is the main tributary of Sydney Harbour, a branch of Port Jackson. Secondary tributaries include the smaller Lane Cove and Duck rivers.
+
+[6] Blaxland Creek
+Blaxland Creek rises in the western suburbs of Sydney, about east south-east of and flows generally north by east, and then north-east by east before reaching its confluence with South Creek, in the suburb of . The creek has a course of approximately .

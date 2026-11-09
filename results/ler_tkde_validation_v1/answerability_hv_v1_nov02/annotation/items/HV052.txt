@@ -1,0 +1,28 @@
+Item HV052
+
+Question:
+Who is the paternal grandfather of Prince William, Duke Of Cumberland?
+
+Answer to judge:
+Elector of Hanover
+
+Passages shown to the system (exactly as displayed):
+
+[1] Prince William, Duke of Cumberland
+Prince William Augustus, Duke of Cumberland, (26 April 1721 – 31 October 1765), was the third and youngest son of King George II of Great Britain and Ireland and his wife,
+Caroline of Ansbach. He was Duke of Cumberland from 1726. He is best remembered for his role in putting down the Jacobite Rising at the Battle of Culloden in 1746, which made him immensely popular throughout Britain. He is often referred to by the nickname given to him by his Tory opponents: 'Butcher' Cumberland. Despite his triumph at Culloden, he had a largely unsuccessful military career. Between 1748 and 1755 he attempted to enact a series of army reforms that were resisted by the opposition and by the army itself. Following the Convention of Klosterzeven in 1757, he never again held active military command and switched his attentions to politics and horse racing.
+
+[2] John Spencer, 8th Earl Spencer
+Edward John Spencer, 8th Earl Spencer,( 24 January 1924 – 29 March 1992), styled Viscount Althorp until June 1975, was a British peer and nobleman. He was the father of Diana, Princess of Wales, which makes him the maternal grandfather of Prince William, Duke of Cambridge, and Prince Harry, Duke of Sussex, respectively second and sixth in the line of succession to the British throne.
+
+[3] Charles Spencer, 9th Earl Spencer
+Charles Edward Maurice Spencer, 9th Earl Spencer,( born 20 May 1964), styled Viscount Althorp between 1975 and 1992, is a British nobleman, peer, author, journalist, and broadcaster. He is the younger brother of Diana, Princess of Wales, which makes him the maternal uncle of Prince William, Duke of Cambridge, and Prince Harry, Duke of Sussex.
+
+[4] Dorothy Clement
+Dorothy Clement( c. 1715 – c. 1739) was the mistress of Edward Walpole and mother of his four children, including Maria Walpole, who became Duchess of Gloucester and Edinburgh upon her marriage to Prince William Henry, Duke of Gloucester and Edinburgh. Daughter of a Darlington postmaster, she is an ancestor of Prince William, Duke of Cambridge, through her granddaughter Lady Anna Seymour.
+
+[5] Prince William Henry, Duke of Gloucester and Edinburgh
+Prince William, Duke of Gloucester and Edinburgh,( William Henry; 25 November 1743 – 25 August 1805), was a grandson of King George II and a younger brother of King George III of the United Kingdom.
+
+[6] George II of Great Britain
+George II (George Augustus; ; 30 October / 9 November 1683 – 25 October 1760) was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760. George is the most recent British monarch born outside Great Britain: he was born and brought up in northern Germany. The Act of Settlement 1701 and the Acts of Union 1707 positioned his grandmother, Sophia of Hanover, and her Protestant descendants to inherit the British throne. After the deaths of Sophia and Anne, Queen of Great Britain, in 1714, his father, the Elector of Hanover, became George I of Great Britain. In the first years of his father's reign as king, George was associated with opposition politicians, until they rejoined the governing party in 1720. As king from 1727, George exercised little control over British domestic policy, which was largely controlled by the Parliament of Great Britain. As elector, he spent twelve summers in Hanover, where he had more direct control over government policy. He had a difficult relationship with his eldest son, Frederick, who supported the parliamentary opposition. During the War of the Austrian Succession, George participated at the Battle of Dettingen in 1743, and thus became the last British monarch to lead an army in battle. In 1745 supporters of the Catholic claimant to the British throne, James Francis Edward Stuart ("The Old Pretender"), led by James's son Charles Edward Stuart ("The Young Pretender" or "Bonnie Prince Charlie"), attempted and failed to depose George in the last of the Jacobite rebellions. Frederick died unexpectedly in 1751, nine years before his father, so George II was ultimately succeeded by his grandson, George III. For two centuries after George...

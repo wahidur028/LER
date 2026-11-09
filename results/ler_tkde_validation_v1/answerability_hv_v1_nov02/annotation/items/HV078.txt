@@ -1,0 +1,27 @@
+Item HV078
+
+Question:
+How many movies did the "Comic Book Villains" star born on march 20,1970 apprear in since the early 1990s?
+
+Answer to judge:
+over sixty
+
+Passages shown to the system (exactly as displayed):
+
+[1] Michael Rapaport
+Michael David Rapaport (born March 20, 1970) is an American actor, podcast host, director, and comedian.  He has appeared in over sixty films since the early 1990s.  His best known television roles include "Boston Public", "Friends", "The War at Home", "Prison Break", "Justified", and "Atypical" (2017).  Some of his notable film roles include "True Romance" (1993), "Higher Learning" (1995), "Cop Land" (1997), "Deep Blue Sea" (1999), "The 6th Day" (2000), "Dr. Dolittle 2" (2001), "Big Fan" (2009), and "The Heat" (2013).  He also directed the documentary "" (2011).
+
+[2] Comic Book Villains
+Comic Book Villains is a 2002 American black comedy film written and directed by James Robinson and starring DJ Qualls, Donal Logue, Michael Rapaport, Natasha Lyonne and Eileen Brennan.
+
+[3] Twelve Brothers in Silk
+The Twelve Brothers in Silk, also known as The Silk Brothers, is a group of fictional comic book villains, a family of killers that have fought the Birds of Prey in the DC Comics Universe.  They were created by artist Joe Bennett and writer Gail Simone.
+
+[4] Quattro (comics)
+Quattro are a group of comic book villains who first appeared in Malibu Comics' "The Solution" #1.
+
+[5] Boiled Angel
+Boiled Angel was an independent comic book by Florida-based underground comic book artist Mike Diana in the early 1990s.  The comic contained graphic depictions of a variety of taboo and gory subject matters.  It effectively became the first comic book in the United States to cause its creator to be convicted for artistic obscenity.
+
+[6] Deep Six (DC Comics)
+The Deep Six are a fictional team of half-humanoid comic book villains created by Jack Kirby as part of the Jack Kirby's Fourth World set of DC Comics titles.  They first appeared in "The New Gods" #2 (April–May 1971).

@@ -1,0 +1,27 @@
+Item HV248
+
+Question:
+What is the place of birth of the director of film Aurora (2018 Film)?
+
+Answer to judge:
+Davao City
+
+Passages shown to the system (exactly as displayed):
+
+[1] Aurora (2018 film)
+Aurora is a 2018 Filipino horror thriller film written and directed by Yam Laranas and starring Anne Curtis. It serves as an official entry to the 2018 Metro Manila Film Festival and marks Curtis' third and last film of 2018, following her box-office hits  and "BuyBust". The film is inspired by the 1987 tragedy of MV Doña Paz.
+
+[2] Amitabh Aurora
+Amitabh Aurora (born 11 June 1981, Allahabad) is an Indian film director, screenwriter and actor. Aurora is best known for his Bongo films in the Swahili language and is cited as having written and directed ‘the first high quality Bongo movie from Zanzibar.’
+
+[3] Anastasia Zyurkalova
+Anastasia Dmytriyevna Zyurkalova( October 23, 1991, Kiev, Ukraine) is a Ukrainian stage and film actress. She is best known for roles in film" Aurora"( 2006) and TV series" The Sniffer"( 2015).
+
+[4] Olav Aaraas
+Olav Aaraas( born 10 July 1950) is a Norwegian historian and museum director. He was born in Fredrikstad. From 1982 to 1993 he was the director of Sogn Folk Museum, from 1993 to 2010 he was the director of Maihaugen and from 2001 he has been the director of the Norwegian Museum of Cultural History. In 2010 he was decorated with the Royal Norwegian Order of St. Olav.
+
+[5] Yam Laranas
+William Laranas (born 12 December 1978 in Davao City) is a Filipino director and cinematographer.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

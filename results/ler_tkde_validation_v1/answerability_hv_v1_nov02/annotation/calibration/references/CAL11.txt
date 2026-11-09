@@ -1,0 +1,8 @@
+Item CAL11
+
+Reference answer:
+built on 16-bit architectures and offered improved graphics and sound
+
+Also accepted:
+- 16-bit
+- 16-bit architecture

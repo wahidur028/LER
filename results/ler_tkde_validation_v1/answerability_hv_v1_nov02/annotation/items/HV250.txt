@@ -1,0 +1,27 @@
+Item HV250
+
+Question:
+What is the date of birth of the director of film Swan Song (1945 Film)?
+
+Answer to judge:
+15 December 1914
+
+Passages shown to the system (exactly as displayed):
+
+[1] Swan Song (1945 film)
+Swan Song (Spanish:El canto del cisne) is a 1945 Argentine romantic drama film directed by Carlos Hugo Christensen and starring Mecha Ortiz, Roberto Escalada and Miguel Gómez Bao. The film portrays the ultimately tragic relationship between a young composer and a more mature woman. For her performance Ortiz was awarded the Argentine Film Academy's Silver Condor prize for Best Actress.
+
+[2] David Otero
+David Otero Martin( Madrid, 17 of April 1980), known as" El Pescao," is a singer, guitarist and a Spanish songwriter, formerly belonging to the pop group El Canto Del Loco.
+
+[3] Dani Martín
+Daniel Martín García( born 19 February 1977) is a Spanish singer. He was the vocalist of the Spanish pop punk band El Canto del Loco( ECDL).
+
+[4] Etan Boritzer
+Etan Boritzer( born 1950) is an American writer of children ’s literature who is best known for his book" What is God?" first published in 1989. His best selling" What is?" illustrated children's book series on character education and difficult subjects for children is a popular teaching guide for parents, teachers and child- life professionals. Boritzer gained national critical acclaim after" What is God?" was published in 1989 although the book has caused controversy from religious fundamentalists for its universalist views. The other current books in the" What is?" series include What is Love?, What is Death?, What is Beautiful?, What is Funny?, What is Right?, What is Peace?, What is Money?, What is Dreaming?, What is a Friend?, What is True?, What is a Family?, What is a Feeling?" The series is now also translated into 15 languages. Boritzer was first published in 1963 at the age of 13 when he wrote an essay in his English class at Wade Junior High School in the Bronx, New York on the assassination of John F. Kennedy. His essay was included in a special anthology by New York City public school children compiled and published by the New York City Department of Education. Boritzer now lives in Venice, California and maintains his publishing office there also. He has helped numerous other authors to get published through" How to Get Your Book Published!" programs. Boritzer is also a yoga teacher who teaches regular classes locally and guest- teaches nationally. He is also recognized nationally as an erudite speaker on" The Teachings of the Buddha."
+
+[5] Carlos Hugo Christensen
+Carlos Hugo Christensen (Santiago del Estero, 15 December 1914 - Rio de Janeiro, 30 November 1999) was an Argentine film director, screenwriter and film producer. He was of Danish descent through his paternal side. Christensen directed 54 different films between 1946 and his retirement. In the mid 1950s he relocated to Brazil where he established his own film studio, Carlos Hugo Christensen Produções Cinematográficas. He retired from film in 1996 and died three years later of a heart attack in Brazil.
+
+[6] Mecha Ortiz
+Mecha Ortiz( née María Mercedes Varela Nimo Domínguez Castro; 1900 – 1987) was a classic Argentine actress who appeared in film between 1937 and 1981, during the. At the 1944 Argentine Film Critics Association Awards, Ortiz won the Silver Condor Award for Best Actress for her performance in" Safo, historia de una pasión"( 1943) and won it again in 1946 for her performance in" El canto del cisne"( 1945). She was known as the Argentine Greta Garbo and for playing mysterious characters, who suffered by past misfortunes in love, mental disorders, or forbidden love. " Safo, historia de una pasión" was the first erotic Argentine film, though there was no nudity. She also played in the first film in which a woman struck a man and the first film with a lesbian romance. In 1981, she was awarded the Grand Prize for actresses from the National Endowment for the Arts.

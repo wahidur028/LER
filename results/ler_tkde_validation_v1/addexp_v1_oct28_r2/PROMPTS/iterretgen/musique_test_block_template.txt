@@ -1,0 +1,3 @@
+{EVIDENCE: top-5 rendered as [i] title / body}
+Question: {QUESTION}
+Let's think step by step.

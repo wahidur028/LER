@@ -1,0 +1,27 @@
+Item HV200
+
+Question:
+When is Princess Luise Of Anhalt-Bernburg's mother's birthday?
+
+Answer to judge:
+14 September 1768
+
+Passages shown to the system (exactly as displayed):
+
+[1] Princess Luise of Anhalt-Bernburg
+Princess Luise of Anhalt-Bernburg (30 October 1799, Ballenstedt – 9 December 1882, Eller, Düsseldorf) was a German Princess. As the daughter of Alexius Frederick Christian, Duke of Anhalt-Bernburg and his wife Marie Friederike of Hesse-Kassel, she was a Princess of Anhalt-Bernburg and member of the House of Ascania. By her 21 November 1817 marriage to Prince Frederick of Prussia she was a princess of Prussia. She had two children: Prince Alexander of Prussia (21 June 1820, Berlin – 4 January 1896, Berlin) and Prince George of Prussia (12 February 1826, Düsseldorf – 2 May 1902, Berlin).
+
+[2] Louise of Anhalt-Dessau (1709–1732)
+Louise, Princess of Anhalt- Bernburg( née Princess Louise of Anhalt- Dessau; 21 August 1709 – 29 July 1732) was the first wife and consort of Victor Frederick, Prince of Anhalt- Bernburg.
+
+[3] Prince Alexander of Prussia
+Prince Friedrich Wilhelm Ludwig" Alexander" of Prussia( 21 June 1820 – 4 January 1896) was the eldest child of Prince Frederick of Prussia and his wife, Princess Luise of Anhalt- Bernburg.
+
+[4] Henry IV, Prince of Anhalt-Bernburg
+Henry IV, Prince of Anhalt- Bernburg( died 7 July 1374) was a German prince of the House of Ascania and ruler of the principality of Anhalt- Bernburg. He was the second son of Bernhard III, Prince of Anhalt- Bernburg, by his first wife Agnes, daughter of Rudolf I, Duke of Saxe- Wittenberg.
+
+[5] Alexius Frederick Christian, Duke of Anhalt-Bernburg
+Alexius Frederick Christian of Anhalt- Bernburg( 12 June 1767 – 24 March 1834), was a German prince of the House of Ascania. From 1796 until 1807 he was Reigning prince of the principality of Anhalt- Bernburg, and from 1807 until 1834 the first Duke of the Duchy of Anhalt- Bernburg.
+
+[6] Marie Friederike of Hesse-Kassel
+Marie Frederike of Hesse-Kassel (14 September 1768, Hanau – 17 April 1839, Hanau) was a German noblewoman and by marriage Princess and later Duchess of Anhalt-Bernburg. She was a daughter of William I, Elector of Hesse, and his wife, Princess Wilhelmina Caroline of Denmark.

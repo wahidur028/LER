@@ -1,0 +1,27 @@
+Item HV010
+
+Question:
+Which film has the director died earlier, High Wall or Love By Request?
+
+Answer to judge:
+High Wall
+
+Passages shown to the system (exactly as displayed):
+
+[1] Love by Request
+Love by Request is a 1983 Soviet comedy film directed by Sergey Mikaelyan. It was entered into the 33rd Berlin International Film Festival, where Yevgeniya Glushenko won the Silver Bear for Best Actress.
+
+[2] High Wall
+High Wall is a 1947 film noir, starring Robert Taylor, Audrey Totter and Herbert Marshall. It was directed by Curtis Bernhardt from a screenplay by Sydney Boehm and Lester Cole, based on a play by Alan R. Clark and Bradbury Foote.
+
+[3] Curtis Bernhardt
+Curtis Bernhardt( 15 April 1899 – 22 February 1981) was a German film director born in Worms, Germany, under the name Kurt Bernhardt. He trained as an actor in Germany, and performed on the stage, before starting as a film director in 1924, with" Nameless Heroes". Other films include" A Stolen Life"( 1946) and" Sirocco"( 1951). Bernhardt made films in Germany from 1925 until 1933, when he was forced to flee the Nazi regime — who briefly had him arrested — because he was Jewish. Bernhardt directed films in France and England before moving on to Hollywood to work for Warner Brothers in 1940. He produced and directed his last Hollywood picture," Kisses for My President"( 1964), about the nation's first female Chief Executive starring Polly Bergen and Fred MacMurray. He is interred at Glendale's Forest Lawn Memorial Park Cemetery, near his wife, Pearl Argyle Wellman Bernhardt.
+
+[4] Witold Leszczyński
+Witold Leszczyński( 16 August 1933 – 1 September 2007) was a Polish film director and screenwriter. In 1967 he graduated from the National Film School in Łódź. He directed over thirty films between 1959 and 2007. Most known for" Żywot MateuszaMatthew's Days") based on a novel by Norwegian writer Tarjei Vesaas," Konopielka", adapted from the novel of Edward Redliński," Siekierezada" based on a novel by Edward Stachura and many others films. He received numerous awards, including Grand Prix at the Polish Film Festival in 1986. The director died during the shoot of his film" Stary człowiek i pies The Old Man and the Dog") in 2007.
+
+[5] Sergey Mikaelyan
+Sergey Gerasimovich Mikaelyan ( 1 November 1923 – 10 December 2016) was a Soviet film director and winner of the USSR State Prize( 1976). He directed ten films between 1965 and 1986. His 1983 film" Vlyublyon po sobstvennomu zhelaniyu" was entered into the 33rd Berlin International Film Festival.
+
+[6] Le Masque de la Méduse
+Le masque de la Méduse is a 2009 fantasy horror film directed by Jean Rollin. The film is a modern-day telling of the Greek mythological tale of the Gorgon and was inspired by the 1964 classic Hammer Horror film of the same name and the 1981 cult classic" Clash of the Titans". It was Rollin's final film, as the director died in 2010.

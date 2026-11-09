@@ -1,0 +1,355 @@
+{
+ "model": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/models/hf/mistralai/Mistral-7B-Instruct-v0.2",
+ "torch": "2.4.0+cu121",
+ "cases": [
+  {
+   "dataset": "musique",
+   "demo_index": 0,
+   "query": "In which year did the publisher of In Cold Blood form?",
+   "docs": [
+    "Glacier\nEven at high latitudes, glacier formation is not inevitable. Areas of the Arctic, such as Banks Island, and the McMurdo Dry Valleys in Antarctica are considered polar deserts where glaciers cannot form because they receive little snowfall despite the bitter cold. Cold air, unlike warm air, is unable to transport much water vapor. Even during glacial periods of the Quaternary, Manchuria, lowland Siberia, and central and northern Alaska, though extraordinarily cold, had such light snowfall that glaciers could not form.",
+    "The Fifth Witness\nThe Fifth Witness is the 23rd novel by American author Michael Connelly and features the fourth starring appearance of Los Angeles criminal defense attorney Michael \"Mickey\" Haller. \"The Fifth Witness\" was published in the United States on April 5, 2011.",
+    "Blood of Tyrants\nBlood of Tyrants is the eighth novel in the \"Temeraire\" alternate history/fantasy series by American author Naomi Novik. It was first published by Voyager Books in August 2013. This installment features the adventures of William Laurence and his dragon, Temeraire, in Japan, China, and Russia, as they attempt to muster up new allies in the year 1812.",
+    "Cold Tom\nCold Tom is a fantasy novel by Sally Prue, published on January 31, 2002 by Oxford University Press and aimed at teens and young adults. \"Cold Tom\" won the Branford Boase Award and the Smarties Prize Silver Award both in 2002.",
+    "Jehovah's Witnesses\nThough Jehovah's Witnesses do not accept blood transfusions of whole blood, they may accept some blood plasma fractions at their own discretion. The Watch Tower Society provides pre-formatted durable power of attorney documents prohibiting major blood components, in which members can specify which allowable fractions and treatments they will personally accept. Jehovah's Witnesses have established Hospital Liaison Committees as a cooperative arrangement between individual Jehovah's Witnesses and medical professionals and hospitals.",
+    "The Wall Street Journal\nThe Wall Street Journal is an American business - focused, English - language international daily newspaper based in New York City. The Journal, along with its Asian and European editions, is published six days a week by Dow Jones & Company, a division of News Corp. The newspaper is published in the broadsheet format and online."
+   ],
+   "source_order": [
+    2,
+    1,
+    5,
+    4,
+    0,
+    3
+   ],
+   "source_scores": [
+    2.86328125,
+    8.2109375,
+    14.1484375,
+    2.697265625,
+    2.919921875,
+    5.1328125
+   ],
+   "source_prompt": "[INST] Here are some paragraphs:\n\n[1] Glacier\nEven at high latitudes, glacier formation is not inevitable. Areas of the Arctic, such as Banks Island, and the McMurdo Dry Valleys in Antarctica are considered polar deserts where glaciers cannot form because they receive little snowfall despite the bitter cold. Cold air, unlike warm air, is unable to transport much water vapor. Even during glacial periods of the Quaternary, Manchuria, lowland Siberia, and central and northern Alaska, though extraordinarily cold, had such light snowfall that glaciers could not form.\n\n[2] The Fifth Witness\nThe Fifth Witness is the 23rd novel by American author Michael Connelly and features the fourth starring appearance of Los Angeles criminal defense attorney Michael \"Mickey\" Haller. \"The Fifth Witness\" was published in the United States on April 5, 2011.\n\n[3] Blood of Tyrants\nBlood of Tyrants is the eighth novel in the \"Temeraire\" alternate history/fantasy series by American author Naomi Novik. It was first published by Voyager Books in August 2013. This installment features the adventures of William Laurence and his dragon, Temeraire, in Japan, China, and Russia, as they attempt to muster up new allies in the year 1812.\n\n[4] Cold Tom\nCold Tom is a fantasy novel by Sally Prue, published on January 31, 2002 by Oxford University Press and aimed at teens and young adults. \"Cold Tom\" won the Branford Boase Award and the Smarties Prize Silver Award both in 2002.\n\n[5] Jehovah's Witnesses\nThough Jehovah's Witnesses do not accept blood transfusions of whole blood, they may accept some blood plasma fractions at their own discretion. The Watch Tower Society provides pre-formatted durable power of attorney documents prohibiting major blood components, in which members can specify which allowable fractions and treatments they will personally accept. Jehovah's Witnesses have established Hospital Liaison Committees as a cooperative arrangement between individual Jehovah's Witnesses and medical professionals and hospitals.\n\n[6] The Wall Street Journal\nThe Wall Street Journal is an American business - focused, English - language international daily newspaper based in New York City. The Journal, along with its Asian and European editions, is published six days a week by Dow Jones & Company, a division of News Corp. The newspaper is published in the broadsheet format and online.\n\nPlease answer the following question based on the information in the paragraphs above.\n\nQuery: In which year did the publisher of In Cold Blood form?[/INST]",
+   "source_doc_spans": [
+    [
+     12,
+     147
+    ],
+    [
+     149,
+     219
+    ],
+    [
+     221,
+     325
+    ],
+    [
+     327,
+     397
+    ],
+    [
+     399,
+     525
+    ],
+    [
+     527,
+     601
+    ]
+   ],
+   "source_query_span": [
+    603,
+    637
+   ]
+  },
+  {
+   "dataset": "musique",
+   "demo_index": 1,
+   "query": "Who was in charge of the city where The Killing of a Sacred Deer was filmed?",
+   "docs": [
+    "Battle of Warburg\nThe Battle of Warburg was a battle fought on 31 July 1760 during the Seven Years' War. The Battle was a victory for the Hanoverians and the British against the French. British general John Manners, Marquess of Granby achieved some fame for charging at the head of the British cavalry and losing his hat and wig during the charge. The French lost 1500 men, killed and wounded, around 2,000 prisoners and ten pieces of artillery.",
+    "Muntjac\nMuntjacs ( MUN-jahk), also known as barking deer and Mastreani deer, are small deer of the genus Muntiacus native to south Asia. Muntjacs are thought to have begun appearing 15\u201335 million years ago, with remains found in Miocene deposits in France, Germany and Poland. It is listed as Least Concern by the IUCN.",
+    "London\nHerds of red and fallow deer also roam freely within much of Richmond and Bushy Park. A cull takes place each November and February to ensure numbers can be sustained. Epping Forest is also known for its fallow deer, which can frequently be seen in herds to the north of the Forest. A rare population of melanistic, black fallow deer is also maintained at the Deer Sanctuary near Theydon Bois. Muntjac deer, which escaped from deer parks at the turn of the twentieth century, are also found in the forest. While Londoners are accustomed to wildlife such as birds and foxes sharing the city, more recently urban deer have started becoming a regular feature, and whole herds of fallow and white-tailed deer come into residential areas at night to take advantage of the London's green spaces."
+   ],
+   "source_order": [
+    0,
+    2,
+    1
+   ],
+   "source_scores": [
+    18.0625,
+    0.6416015625,
+    12.1171875
+   ],
+   "source_prompt": "[INST] Here are some paragraphs:\n\n[1] Battle of Warburg\nThe Battle of Warburg was a battle fought on 31 July 1760 during the Seven Years' War. The Battle was a victory for the Hanoverians and the British against the French. British general John Manners, Marquess of Granby achieved some fame for charging at the head of the British cavalry and losing his hat and wig during the charge. The French lost 1500 men, killed and wounded, around 2,000 prisoners and ten pieces of artillery.\n\n[2] Muntjac\nMuntjacs ( MUN-jahk), also known as barking deer and Mastreani deer, are small deer of the genus Muntiacus native to south Asia. Muntjacs are thought to have begun appearing 15\u201335 million years ago, with remains found in Miocene deposits in France, Germany and Poland. It is listed as Least Concern by the IUCN.\n\n[3] London\nHerds of red and fallow deer also roam freely within much of Richmond and Bushy Park. A cull takes place each November and February to ensure numbers can be sustained. Epping Forest is also known for its fallow deer, which can frequently be seen in herds to the north of the Forest. A rare population of melanistic, black fallow deer is also maintained at the Deer Sanctuary near Theydon Bois. Muntjac deer, which escaped from deer parks at the turn of the twentieth century, are also found in the forest. While Londoners are accustomed to wildlife such as birds and foxes sharing the city, more recently urban deer have started becoming a regular feature, and whole herds of fallow and white-tailed deer come into residential areas at night to take advantage of the London's green spaces.\n\nPlease answer the following question based on the information in the paragraphs above.\n\nQuery: Who was in charge of the city where The Killing of a Sacred Deer was filmed?[/INST]",
+   "source_doc_spans": [
+    [
+     12,
+     127
+    ],
+    [
+     129,
+     228
+    ],
+    [
+     230,
+     414
+    ]
+   ],
+   "source_query_span": [
+    416,
+    459
+   ]
+  },
+  {
+   "dataset": "hotpotqa",
+   "demo_index": 1,
+   "query": "Between Chinua Achebe and Rachel Carson, who had more diverse jobs?",
+   "docs": [
+    "Rachel Carson\nRachel Louise Carson (May 27, 1907 \u2013 April 14, 1964) was an American marine biologist, author, and conservationist whose book \"Silent Spring\" and other writings are credited with advancing the global environmental movement.",
+    "Rachel Carson House (Colesville, Maryland)\nThe Rachel Carson House is a historic house at 11701 Berwick Road in Colesville, Maryland, an unincorporated area near Silver Spring, Maryland.  Built in 1956, this typical suburban ranch-style house was where writer Rachel Carson wrote her classic work \"Silent Spring\" in 1962.  The house was designated a National Historic Landmark in 1991 for its association with Carson.",
+    "Rachel Carson Prize (environmentalist award)\nThe Rachel Carson Prize (\"Rachel Carson-prisen\") is an international environmental award, established in Stavanger, Norway in 1991 to commemorate the achievements of environmentalist Rachel Carson and to award efforts in her spirit.  The prize is awarded to a woman who has distinguished herself in outstanding work for the environment in Norway or internationally.",
+    "Ruth Jury Scott\nRuth Jury Scott (27 March 1909 \u2013 18 June 2003) was a lifelong environmental activist, naturalist, and conservationist.  Scott was a close friend and colleague to Rachel Carson due to their shared passion for educating others about the environment as well as the deadly effects of chemical pesticides.  She later served on the executive committee of the Rachel Carson Trust for the Living Environment, Inc.",
+    "Anthills of the Savannah\nAnthills of the Savannah is a 1987 novel by Nigerian writer Chinua Achebe.  It was his fifth novel, first published in the UK 21 years after Achebe's previous one (\"A Man of the People\" in 1966), and was credited with having \"revived his reputation in Britain\".  A finalist for the 1987 Booker Prize for Fiction, \"Anthills of the Savannah\" has been described as the \"most important novel to come out of Africa in the [1980s]\".  Critics praised the novel upon its release.",
+    "Chinua Achebe\nChinua Achebe ( , born Albert Chin\u1ee5al\u1ee5m\u1ecdg\u1ee5 Achebe; 16 November 1930 \u2013 21 March 2013) was a Nigerian novelist, poet, professor, and critic.  His first novel \"Things Fall Apart\" (1958), often considered his best, is the most widely read book in modern African literature.  He won the Man Booker International Prize in 2007."
+   ],
+   "source_order": [
+    5,
+    4,
+    3,
+    2,
+    0,
+    1
+   ],
+   "source_scores": [
+    3.142578125,
+    2.322265625,
+    3.904296875,
+    7.62109375,
+    8.375,
+    10.796875
+   ],
+   "source_prompt": "[INST] Here are some paragraphs:\n\n[1] Rachel Carson\nRachel Louise Carson (May 27, 1907 \u2013 April 14, 1964) was an American marine biologist, author, and conservationist whose book \"Silent Spring\" and other writings are credited with advancing the global environmental movement.\n\n[2] Rachel Carson House (Colesville, Maryland)\nThe Rachel Carson House is a historic house at 11701 Berwick Road in Colesville, Maryland, an unincorporated area near Silver Spring, Maryland.  Built in 1956, this typical suburban ranch-style house was where writer Rachel Carson wrote her classic work \"Silent Spring\" in 1962.  The house was designated a National Historic Landmark in 1991 for its association with Carson.\n\n[3] Rachel Carson Prize (environmentalist award)\nThe Rachel Carson Prize (\"Rachel Carson-prisen\") is an international environmental award, established in Stavanger, Norway in 1991 to commemorate the achievements of environmentalist Rachel Carson and to award efforts in her spirit.  The prize is awarded to a woman who has distinguished herself in outstanding work for the environment in Norway or internationally.\n\n[4] Ruth Jury Scott\nRuth Jury Scott (27 March 1909 \u2013 18 June 2003) was a lifelong environmental activist, naturalist, and conservationist.  Scott was a close friend and colleague to Rachel Carson due to their shared passion for educating others about the environment as well as the deadly effects of chemical pesticides.  She later served on the executive committee of the Rachel Carson Trust for the Living Environment, Inc.\n\n[5] Anthills of the Savannah\nAnthills of the Savannah is a 1987 novel by Nigerian writer Chinua Achebe.  It was his fifth novel, first published in the UK 21 years after Achebe's previous one (\"A Man of the People\" in 1966), and was credited with having \"revived his reputation in Britain\".  A finalist for the 1987 Booker Prize for Fiction, \"Anthills of the Savannah\" has been described as the \"most important novel to come out of Africa in the [1980s]\".  Critics praised the novel upon its release.\n\n[6] Chinua Achebe\nChinua Achebe ( , born Albert Chin\u1ee5al\u1ee5m\u1ecdg\u1ee5 Achebe; 16 November 1930 \u2013 21 March 2013) was a Nigerian novelist, poet, professor, and critic.  His first novel \"Things Fall Apart\" (1958), often considered his best, is the most widely read book in modern African literature.  He won the Man Booker International Prize in 2007.\n\nPlease answer the following question based on the information in the paragraphs above.\n\nQuery: Between Chinua Achebe and Rachel Carson, who had more diverse jobs?[/INST]",
+   "source_doc_spans": [
+    [
+     12,
+     81
+    ],
+    [
+     83,
+     199
+    ],
+    [
+     201,
+     292
+    ],
+    [
+     294,
+     401
+    ],
+    [
+     403,
+     555
+    ],
+    [
+     557,
+     672
+    ]
+   ],
+   "source_query_span": [
+    674,
+    714
+   ]
+  },
+  {
+   "dataset": "2wiki",
+   "demo_index": 2,
+   "query": "Which film has the director who was born later, El Extrano Viaje or Love In Pawn?",
+   "docs": [
+    "W. Augustus Barratt\nW. Augustus Barratt( 1873- 1947) was a Scottish- born, later American, songwriter and musician.",
+    "El extra\u00f1o viaje\nEl extra\u00f1o viaje is a 1964 Spanish black drama film directed by Fernando Fern\u00e1n G\u00f3mez. Famous film director Jess Franco acts as the brother of the protagonist. The film was a huge flop on its limited release. It was voted seventh best Spanish film by professionals and critics in 1996 Spanish cinema centenary.",
+    "Luck in Pawn\nLuck in Pawn is a 1919 American silent romance film starring Marguerite Clark and directed by Walter Edwards. It was produced by Famous Players- Lasky and distributed through Paramount Pictures. The film is based on a play by Marvin Taylor,\" Luck in Pawn\", and ran briefly on Broadway in 1919. The film is listed as being preserved at the Library of Congress and New Zealand Film Archive.",
+    "The Strange Case of the Man and the Beast\nThe Strange Case of the Man and the Beast( Spanish: El Extra\u00f1o caso del hombre y la bestia) is a 1951 Argentine film.",
+    "Love in Pawn\nLove in Pawn is a 1953 British comedy film directed by Charles Saunders and starring Bernard Braden and Barbara Kelly.",
+    "Rafaela Aparicio\nRafaela D\u00edaz Valiente( 9 April 1906 \u2013 9 June 1996) better known as Rafaela Aparicio was a famous Spanish film and theatre actress. She made more than 100 films. The most remembered are Carlos Saura's\" Anna and the WolvesMama Turns 100\" and Fernando Fern\u00e1n G\u00f3mez's\" El extra\u00f1o viaje\". She died of a stroke in Madrid in a retirement home."
+   ],
+   "source_order": [
+    1,
+    3,
+    5,
+    2,
+    4,
+    0
+   ],
+   "source_scores": [
+    2.064453125,
+    19.546875,
+    5.33984375,
+    6.26953125,
+    4.25390625,
+    5.9375
+   ],
+   "source_prompt": "[INST] Here are some paragraphs:\n\n[1] W. Augustus Barratt\nW. Augustus Barratt( 1873- 1947) was a Scottish- born, later American, songwriter and musician.\n\n[2] El extra\u00f1o viaje\nEl extra\u00f1o viaje is a 1964 Spanish black drama film directed by Fernando Fern\u00e1n G\u00f3mez. Famous film director Jess Franco acts as the brother of the protagonist. The film was a huge flop on its limited release. It was voted seventh best Spanish film by professionals and critics in 1996 Spanish cinema centenary.\n\n[3] Luck in Pawn\nLuck in Pawn is a 1919 American silent romance film starring Marguerite Clark and directed by Walter Edwards. It was produced by Famous Players- Lasky and distributed through Paramount Pictures. The film is based on a play by Marvin Taylor,\" Luck in Pawn\", and ran briefly on Broadway in 1919. The film is listed as being preserved at the Library of Congress and New Zealand Film Archive.\n\n[4] The Strange Case of the Man and the Beast\nThe Strange Case of the Man and the Beast( Spanish: El Extra\u00f1o caso del hombre y la bestia) is a 1951 Argentine film.\n\n[5] Love in Pawn\nLove in Pawn is a 1953 British comedy film directed by Charles Saunders and starring Bernard Braden and Barbara Kelly.\n\n[6] Rafaela Aparicio\nRafaela D\u00edaz Valiente( 9 April 1906 \u2013 9 June 1996) better known as Rafaela Aparicio was a famous Spanish film and theatre actress. She made more than 100 films. The most remembered are Carlos Saura's\" Anna and the WolvesMama Turns 100\" and Fernando Fern\u00e1n G\u00f3mez's\" El extra\u00f1o viaje\". She died of a stroke in Madrid in a retirement home.\n\nPlease answer the following question based on the information in the paragraphs above.\n\nQuery: Which film has the director who was born later, El Extrano Viaje or Love In Pawn?[/INST]",
+   "source_doc_spans": [
+    [
+     12,
+     55
+    ],
+    [
+     57,
+     142
+    ],
+    [
+     144,
+     246
+    ],
+    [
+     248,
+     300
+    ],
+    [
+     302,
+     340
+    ],
+    [
+     342,
+     461
+    ]
+   ],
+   "source_query_span": [
+    463,
+    508
+   ]
+  },
+  {
+   "dataset": "musique",
+   "demo_index": 2,
+   "query": "Where on the Avalon Peninsula is the city that Signal Hill overlooks?",
+   "docs": [
+    "Citadel of Besan\u00e7on\nThe Citadel of Besan\u00e7on () is a 17th-century fortress in Franche-Comt\u00e9, France. It is one of the finest masterpieces of military architecture designed by S\u00e9bastien Le Prestre de Vauban. The Citadel occupies on Mount Saint-Etienne, one of the seven hills that protect Besan\u00e7on, the capital of Franche-Comt\u00e9. Mount Saint-Etienne occupies the neck of an oxbow formed by the river Doubs, giving the site a strategic importance that Julius Caesar recognised as early as 58 BC. The Citadel overlooks the old quarter of the city, which is located within the oxbow, and has views of the city and its surroundings.",
+    "Stubel Hill\nStubel Hill (, \u2018Stubelski Halm\u2019 \\'stu-bel-ski 'h&lm\\) is the ice-covered hill rising to 485 m and forming the north extremity of Marescot Ridge on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Bransfield Strait to the north.",
+    "Christ of the Ohio\nChrist of the Ohio is a statue of Jesus Christ in Troy, Indiana in the United States. It is located on Fulton Hill, which overlooks the Ohio River.",
+    "Seattle\nThe city itself is hilly, though not uniformly so. Like Rome, the city is said to lie on seven hills; the lists vary, but typically include Capitol Hill, First Hill, West Seattle, Beacon Hill, Queen Anne, Magnolia, and the former Denny Hill. The Wallingford, Mount Baker, and Crown Hill neighborhoods are technically located on hills as well. Many of the hilliest areas are near the city center, with Capitol Hill, First Hill, and Beacon Hill collectively constituting something of a ridge along an isthmus between Elliott Bay and Lake Washington. The break in the ridge between First Hill and Beacon Hill is man-made, the result of two of the many regrading projects that reshaped the topography of the city center. The topography of the city center was also changed by the construction of a seawall and the artificial Harbor Island (completed 1909) at the mouth of the city's industrial Duwamish Waterway, the terminus of the Green River. The highest point within city limits is at High Point in West Seattle, which is roughly located near 35th Ave SW and SW Myrtle St. Other notable hills include Crown Hill, View Ridge/Wedgwood/Bryant, Maple Leaf, Phinney Ridge, Mt. Baker Ridge and Highlands/Carkeek/Bitterlake.",
+    "Avalon Hill\nMonarch sold Avalon Hill to Hasbro Games on August 4, 1998 for $6 million. Hasbro, largely seeking a computer gaming software company and known games to convert to interactive computer games per an Arcadia Investment Corp. investment analyst, purchased the rights to the Avalon Hill trademarks, copyrights, inventory, tooling and divisions, Avalon Hill Software and Victory Games. Avalon Hill Games, Inc. was incorporated by Hasbro on .",
+    "Eildon Hill\nEildon Hill lies just south of Melrose, Scotland in the Scottish Borders, overlooking the town. The name is usually pluralised into \"the Eildons\" or \"Eildon Hills\", because of its triple peak. The high eminence overlooks Teviotdale to the South. The north hilltop (of three peaks) is surrounded by over of ramparts, enclosing an area of about 16\u00a0ha (40\u00a0acres) in which at least 300 level platforms have been cut into the rock to provide bases for turf or timber-walled houses, forming one of the largest hill forts known in Scotland. A Roman army signalling station was later constructed on the same site as this hill fort.",
+    "Abrit Nunatak\nAbrit Nunatak (; \\'nu-na-tak a-'brit\\) is the rocky hill rising to over 400 m east of Laclav\u00e8re Plateau on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Mott Snowfield to the north and Retizhe Cove to the southeast.",
+    "Avalon International Breads\nAvalon International Breads adheres to a triple bottom line philosophy, which it interprets as consisting of \"Earth\", \"Community\", and \"Employees\". As of February 2015, it employs a total of 56 people, 90% of whom are Detroit residents. The bakery has three locations: its original building at 422 W. Willis in Midtown/Cass Corridor; its Eat Well, Do Good Cafe at Henry Ford Hospital in New Center; and its Avalon City Ovens production facility on Detroit's East Side. Financially, the bakery has grown steadily, recording profits of $60,000 in 2006 and $2.2 million in 2011.",
+    "Urguri Nunatak\nUrguri Nunatak (, \u2018Nunatak Urguri\u2019 \\'nu-na-tak ur-'gu-ri\\) is the rocky hill rising to 560 m in the east foothills of Laclav\u00e8re Plateau on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Mott Snowfield to the north.",
+    "Mannersdorf am Leithagebirge\nMannersdorf am Leithagebirge is a town in Austria. It is located in the district of Bruck an der Leitha in the state of Lower Austria. Mannersdorf is seated at the base of a range of wooded hills called the Leitha Mountains (\"Leithagebirge\"), from which it receives its full name. It overlooks an agricultural plain, through which flows the Leitha River, about two miles away.",
+    "City of Broken Hill\nThe City of Broken Hill is a local government area in the Far West region of New South Wales, Australia. The area contains an isolated mining city, Broken Hill, located in the outback of New South Wales and is surrounded by the Unincorporated Far West Region. The City is located adjacent to the Silver City and Barrier Highways and the Broken Hill railway line.",
+    "La Aguilera\nLa Aguilera is a small Spanish village about 7\u00a0km from Aranda de Duero in the province of Burgos. Wine cellars and \"merenderos\" (personal BBQ areas) built into the side of a hill overlook the village. It is located in the grape-growing region of the Ribera del Duero wine region.",
+    "Svetlya Peak\nSvetlya Peak is a peak on the Antarctic Peninsula of Antarctica. The rocky, partly ice-free peak, rising to 550 m, is at the east extremity of Poibrene Heights on Blagoevgrad Peninsula, Oscar II Coast in Graham Land. It overlooks Vaughan Inlet to the northeast.",
+    "KOAI\nKOAI (95.1/94.9 FM \"The Oasis\") is a classic hits radio station serving the Phoenix metropolitan area and licensed to Sun City West, Arizona. The station is owned by Sun City Holdings under the name of \"Sun City Communications,\" and is part of the Great Hill Partners investment portfolio. It is licensed to and operated by Riviera Broadcast Group. Its studios are located on 7th Street in Midtown Phoenix, while its transmitter is located in Crown King, Arizona (producing a rimshot signal from 50 miles northwest of Phoenix).",
+    "San Pedro Valley Observatory\nSan Pedro Valley Observatory, originally called Vega-Bray Observatory is an astronomical observatory located on a small hill overlooking the San Pedro River Valley, just east of Benson, Arizona (USA). Founded in 1990 by Max Bray, an optician and Dr. Eduardo Vega, a pathologist, it is home to the Hoot-Vega Radio Telescope.",
+    "Coro Gulf\nCoro Gulf is located near Coro, a city in Falc\u00f3n State of Venezuela. This gulf is located south of the Paraguana Peninsula, one of the largest peninsulas in Venezuela by size."
+   ],
+   "source_order": [
+    0,
+    5,
+    6,
+    1,
+    3,
+    12,
+    4,
+    8,
+    9,
+    7,
+    10,
+    11,
+    15,
+    14,
+    2,
+    13
+   ],
+   "source_scores": [
+    6.9375,
+    5.26953125,
+    1.322265625,
+    4.671875,
+    3.35546875,
+    5.765625,
+    5.47265625,
+    2.1171875,
+    3.26953125,
+    2.611328125,
+    1.90234375,
+    1.830078125,
+    3.6015625,
+    0.599609375,
+    1.400390625,
+    1.4150390625
+   ],
+   "source_prompt": "[INST] Here are some paragraphs:\n\n[1] Citadel of Besan\u00e7on\nThe Citadel of Besan\u00e7on () is a 17th-century fortress in Franche-Comt\u00e9, France. It is one of the finest masterpieces of military architecture designed by S\u00e9bastien Le Prestre de Vauban. The Citadel occupies on Mount Saint-Etienne, one of the seven hills that protect Besan\u00e7on, the capital of Franche-Comt\u00e9. Mount Saint-Etienne occupies the neck of an oxbow formed by the river Doubs, giving the site a strategic importance that Julius Caesar recognised as early as 58 BC. The Citadel overlooks the old quarter of the city, which is located within the oxbow, and has views of the city and its surroundings.\n\n[2] Stubel Hill\nStubel Hill (, \u2018Stubelski Halm\u2019 \\'stu-bel-ski 'h&lm\\) is the ice-covered hill rising to 485 m and forming the north extremity of Marescot Ridge on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Bransfield Strait to the north.\n\n[3] Christ of the Ohio\nChrist of the Ohio is a statue of Jesus Christ in Troy, Indiana in the United States. It is located on Fulton Hill, which overlooks the Ohio River.\n\n[4] Seattle\nThe city itself is hilly, though not uniformly so. Like Rome, the city is said to lie on seven hills; the lists vary, but typically include Capitol Hill, First Hill, West Seattle, Beacon Hill, Queen Anne, Magnolia, and the former Denny Hill. The Wallingford, Mount Baker, and Crown Hill neighborhoods are technically located on hills as well. Many of the hilliest areas are near the city center, with Capitol Hill, First Hill, and Beacon Hill collectively constituting something of a ridge along an isthmus between Elliott Bay and Lake Washington. The break in the ridge between First Hill and Beacon Hill is man-made, the result of two of the many regrading projects that reshaped the topography of the city center. The topography of the city center was also changed by the construction of a seawall and the artificial Harbor Island (completed 1909) at the mouth of the city's industrial Duwamish Waterway, the terminus of the Green River. The highest point within city limits is at High Point in West Seattle, which is roughly located near 35th Ave SW and SW Myrtle St. Other notable hills include Crown Hill, View Ridge/Wedgwood/Bryant, Maple Leaf, Phinney Ridge, Mt. Baker Ridge and Highlands/Carkeek/Bitterlake.\n\n[5] Avalon Hill\nMonarch sold Avalon Hill to Hasbro Games on August 4, 1998 for $6 million. Hasbro, largely seeking a computer gaming software company and known games to convert to interactive computer games per an Arcadia Investment Corp. investment analyst, purchased the rights to the Avalon Hill trademarks, copyrights, inventory, tooling and divisions, Avalon Hill Software and Victory Games. Avalon Hill Games, Inc. was incorporated by Hasbro on .\n\n[6] Eildon Hill\nEildon Hill lies just south of Melrose, Scotland in the Scottish Borders, overlooking the town. The name is usually pluralised into \"the Eildons\" or \"Eildon Hills\", because of its triple peak. The high eminence overlooks Teviotdale to the South. The north hilltop (of three peaks) is surrounded by over of ramparts, enclosing an area of about 16\u00a0ha (40\u00a0acres) in which at least 300 level platforms have been cut into the rock to provide bases for turf or timber-walled houses, forming one of the largest hill forts known in Scotland. A Roman army signalling station was later constructed on the same site as this hill fort.\n\n[7] Abrit Nunatak\nAbrit Nunatak (; \\'nu-na-tak a-'brit\\) is the rocky hill rising to over 400 m east of Laclav\u00e8re Plateau on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Mott Snowfield to the north and Retizhe Cove to the southeast.\n\n[8] Avalon International Breads\nAvalon International Breads adheres to a triple bottom line philosophy, which it interprets as consisting of \"Earth\", \"Community\", and \"Employees\". As of February 2015, it employs a total of 56 people, 90% of whom are Detroit residents. The bakery has three locations: its original building at 422 W. Willis in Midtown/Cass Corridor; its Eat Well, Do Good Cafe at Henry Ford Hospital in New Center; and its Avalon City Ovens production facility on Detroit's East Side. Financially, the bakery has grown steadily, recording profits of $60,000 in 2006 and $2.2 million in 2011.\n\n[9] Urguri Nunatak\nUrguri Nunatak (, \u2018Nunatak Urguri\u2019 \\'nu-na-tak ur-'gu-ri\\) is the rocky hill rising to 560 m in the east foothills of Laclav\u00e8re Plateau on Trinity Peninsula in Graham Land, Antarctica. It is overlooking Mott Snowfield to the north.\n\n[10] Mannersdorf am Leithagebirge\nMannersdorf am Leithagebirge is a town in Austria. It is located in the district of Bruck an der Leitha in the state of Lower Austria. Mannersdorf is seated at the base of a range of wooded hills called the Leitha Mountains (\"Leithagebirge\"), from which it receives its full name. It overlooks an agricultural plain, through which flows the Leitha River, about two miles away.\n\n[11] City of Broken Hill\nThe City of Broken Hill is a local government area in the Far West region of New South Wales, Australia. The area contains an isolated mining city, Broken Hill, located in the outback of New South Wales and is surrounded by the Unincorporated Far West Region. The City is located adjacent to the Silver City and Barrier Highways and the Broken Hill railway line.\n\n[12] La Aguilera\nLa Aguilera is a small Spanish village about 7\u00a0km from Aranda de Duero in the province of Burgos. Wine cellars and \"merenderos\" (personal BBQ areas) built into the side of a hill overlook the village. It is located in the grape-growing region of the Ribera del Duero wine region.\n\n[13] Svetlya Peak\nSvetlya Peak is a peak on the Antarctic Peninsula of Antarctica. The rocky, partly ice-free peak, rising to 550 m, is at the east extremity of Poibrene Heights on Blagoevgrad Peninsula, Oscar II Coast in Graham Land. It overlooks Vaughan Inlet to the northeast.\n\n[14] KOAI\nKOAI (95.1/94.9 FM \"The Oasis\") is a classic hits radio station serving the Phoenix metropolitan area and licensed to Sun City West, Arizona. The station is owned by Sun City Holdings under the name of \"Sun City Communications,\" and is part of the Great Hill Partners investment portfolio. It is licensed to and operated by Riviera Broadcast Group. Its studios are located on 7th Street in Midtown Phoenix, while its transmitter is located in Crown King, Arizona (producing a rimshot signal from 50 miles northwest of Phoenix).\n\n[15] San Pedro Valley Observatory\nSan Pedro Valley Observatory, originally called Vega-Bray Observatory is an astronomical observatory located on a small hill overlooking the San Pedro River Valley, just east of Benson, Arizona (USA). Founded in 1990 by Max Bray, an optician and Dr. Eduardo Vega, a pathologist, it is home to the Hoot-Vega Radio Telescope.\n\n[16] Coro Gulf\nCoro Gulf is located near Coro, a city in Falc\u00f3n State of Venezuela. This gulf is located south of the Paraguana Peninsula, one of the largest peninsulas in Venezuela by size.\n\nPlease answer the following question based on the information in the paragraphs above.\n\nQuery: Where on the Avalon Peninsula is the city that Signal Hill overlooks?[/INST]",
+   "source_doc_spans": [
+    [
+     12,
+     180
+    ],
+    [
+     182,
+     268
+    ],
+    [
+     270,
+     314
+    ],
+    [
+     316,
+     626
+    ],
+    [
+     628,
+     742
+    ],
+    [
+     744,
+     912
+    ],
+    [
+     914,
+     1003
+    ],
+    [
+     1005,
+     1192
+    ],
+    [
+     1194,
+     1290
+    ],
+    [
+     1292,
+     1402
+    ],
+    [
+     1404,
+     1494
+    ],
+    [
+     1496,
+     1583
+    ],
+    [
+     1585,
+     1675
+    ],
+    [
+     1677,
+     1812
+    ],
+    [
+     1814,
+     1911
+    ],
+    [
+     1913,
+     1966
+    ]
+   ],
+   "source_query_span": [
+    1968,
+    2008
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "checks": {
+  "selection_rows_eq_triggers": true,
+  "all_arms_present": true,
+  "icr_all_candidates_finite": true,
+  "evidence_e0_plus_2_candidates": true,
+  "title_free_rankings_cover_candidates": true,
+  "no_request_errors": true,
+  "no_context_overflow_risk": true
+ },
+ "selection": {
+  "S_LER": {
+   "selection_s_mean": 0.22767416616120645,
+   "read_wall_s_mean": 8.127303306373857,
+   "reader_calls_mean": 1.3548387096774193,
+   "prompt_tokens_mean": 1394.1612903225807,
+   "answered": 20
+  },
+  "S_APPEND2": {
+   "selection_s_mean": 0.0,
+   "read_wall_s_mean": 8.420434822358432,
+   "reader_calls_mean": 1.5161290322580645,
+   "prompt_tokens_mean": 1617.9032258064517,
+   "answered": 16
+  },
+  "S_ICR_Q": {
+   "selection_s_mean": 0.35465699434280396,
+   "read_wall_s_mean": 10.435318869448476,
+   "reader_calls_mean": 1.8064516129032258,
+   "prompt_tokens_mean": 2000.5806451612902,
+   "answered": 7
+  },
+  "T_COND": {
+   "selection_s_mean": 0.18768999905836198,
+   "read_wall_s_mean": 8.753234577635604,
+   "reader_calls_mean": 1.5161290322580645,
+   "prompt_tokens_mean": 1545.774193548387,
+   "answered": 17
+  },
+  "T_QONLY": {
+   "selection_s_mean": 0.12074310032110061,
+   "read_wall_s_mean": 9.06188381234965,
+   "reader_calls_mean": 1.5483870967741935,
+   "prompt_tokens_mean": 1663.258064516129,
+   "answered": 15
+  }
+ },
+ "icr": {
+  "n_tokens_max": 3231,
+  "selector_forward_s_mean": 0.3545370514114057,
+  "n_candidates": {
+   "6": 20,
+   "16": 11
+  }
+ },
+ "iterretgen": {
+  "questions": 36,
+  "iterations": 108,
+  "parse_status": {
+   "marker": 108
+  },
+  "parse_status_by_t": {
+   "1": {
+    "marker": 36
+   },
+   "2": {
+    "marker": 36
+   },
+   "3": {
+    "marker": 36
+   }
+  },
+  "empty_answers": 0,
+  "raw_chars_mean": 584.1944444444445,
+  "raw_chars_max": 1195,
+  "prompt_tokens_mean": 2866.777777777778,
+  "prompt_tokens_max": 4263,
+  "ce_pairs_truncated_by_t": {
+   "1": 7,
+   "2": 27,
+   "3": 25
+  },
+  "ce_pairs_total_by_t": {
+   "1": 480,
+   "2": 480,
+   "3": 480
+  },
+  "wall_s_per_iteration_mean": 5.884985079747383,
+  "done_reasons": {
+   "stop": 108
+  },
+  "errors": 0,
+  "overflow": 0,
+  "endpoint_prefix_ok": true
+ },
+ "backbone": {
+  "questions": 36,
+  "triggers": 31
+ },
+ "gpu_mem_mib_max": 26919
+}

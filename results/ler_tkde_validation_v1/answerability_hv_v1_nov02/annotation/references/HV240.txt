@@ -1,0 +1,4 @@
+Item HV240
+
+Reference answer:
+48.8 percent

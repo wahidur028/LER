@@ -1,0 +1,171 @@
+{
+ "all_pass": true,
+ "n": 33,
+ "results": [
+  {
+   "test": "cut:'Paris is the capital.\\nSo'",
+   "pass": true,
+   "detail": "('Paris is the capital.\\nSo the answer is Paris.', 'marker')"
+  },
+  {
+   "test": "parse:'Paris is the capital.\\nSo'",
+   "pass": true,
+   "detail": "Paris"
+  },
+  {
+   "test": "cut:'A.\\nSo the answer is 1979'",
+   "pass": true,
+   "detail": "('A.\\nSo the answer is 1979', 'marker')"
+  },
+  {
+   "test": "parse:'A.\\nSo the answer is 1979'",
+   "pass": true,
+   "detail": "1979"
+  },
+  {
+   "test": "cut:'**So the answer is: \"El '",
+   "pass": true,
+   "detail": "('**So the answer is: \"El Extraño Viaje\".**', 'marker')"
+  },
+  {
+   "test": "parse:'**So the answer is: \"El '",
+   "pass": true,
+   "detail": "El Extraño Viaje"
+  },
+  {
+   "test": "cut:'so the answer is   yes'",
+   "pass": true,
+   "detail": "('so the answer is   yes', 'marker')"
+  },
+  {
+   "test": "parse:'so the answer is   yes'",
+   "pass": true,
+   "detail": "yes"
+  },
+  {
+   "test": "cut:'Reasoning only.\\nFinal: B'",
+   "pass": true,
+   "detail": "('Reasoning only.\\nFinal: Berlin', 'no_marker')"
+  },
+  {
+   "test": "parse:'Reasoning only.\\nFinal: B'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "cut:'Luca Guadagnino'",
+   "pass": true,
+   "detail": "('Luca Guadagnino', 'no_marker')"
+  },
+  {
+   "test": "parse:'Luca Guadagnino'",
+   "pass": true,
+   "detail": "Luca Guadagnino"
+  },
+  {
+   "test": "cut:'Based on the provided te'",
+   "pass": true,
+   "detail": "('Based on the provided text, the spouse of the actor is not mentioned.', 'no_marker')"
+  },
+  {
+   "test": "parse:'Based on the provided te'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "cut:''",
+   "pass": true,
+   "detail": "('', 'empty')"
+  },
+  {
+   "test": "parse:''",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "query t=1 is q",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "query t>1 is y || q",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "evidence format = GroundedReader.format_evidence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "hotpotqa: no placeholder",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "hotpotqa: 3 demonstrations",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "test": "hotpotqa: ends with test block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "hotpotqa: demo knowledge has 5 passages each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "2wiki: no placeholder",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "2wiki: 3 demonstrations",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "test": "2wiki: ends with test block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "2wiki: demo knowledge has 5 passages each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "musique: no placeholder",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "musique: 3 demonstrations",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "test": "musique: ends with test block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "musique: demo knowledge has 5 passages each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "body view = body only",
+   "pass": true,
+   "detail": "Body text."
+  },
+  {
+   "test": "original keeps title",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

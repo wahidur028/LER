@@ -1,0 +1,27 @@
+Item HV121
+
+Question:
+Where does the director of film Cursed For Gold work at?
+
+Answer to judge:
+ambassador of France at large
+
+Passages shown to the system (exactly as displayed):
+
+[1] Cursed for Gold
+Cursed for Gold  is a 2008 French documentary film written and directed by the French writer and novelist Olivier Weber, former war correspondent, dealing with the new gold rush destroying the Amazon rainforest.
+
+[2] Michael Govan
+Michael Govan( born 1963) is the director of the Los Angeles County Museum of Art since 2006. Prior to this, Govan worked as the director of the Dia Art Foundation in New York City.
+
+[3] Brian Kennedy (gallery director)
+Brian Patrick Kennedy( born 5 November 1961) is an Irish- born art museum director who has worked in Ireland and Australia, and now lives and works in the United States. He is currently the director of the Peabody Essex Museum. He was the director of the Toledo Museum of Art in Ohio from 2010 to 2019. He was the director of the Hood Museum of Art from 2005 to 2010, and the National Gallery of Australia( Canberra) from 1997- 2004.
+
+[4] Dana Blankstein
+Dana Blankstein- Cohen( born March 3, 1981) is the director of the Israeli Academy of Film and Television. She is a film director, and an Israeli culture entrepreneur.
+
+[5] Olivier Weber
+Olivier Weber (born 1958) is an award-winning French writer, novelist and reporter at large, known primarily for his coverage of the wars in Iraq and Afghanistan. He has been a war correspondent for twenty-five years, especially in Central Asia, Africa, Middle-East and Iraq. He is an assistant professor at the Institut d'études politiques de Paris, president of the Prize Joseph Kessel and today ambassador of France at large. Weber has won several national and international awards of literature and journalism, in particular for his stories on Afghanistan and for his books on wars. His novels, travels writing books and essays have been translated in a dozen of languages.
+
+[6] Jason Moore (director)
+Jason Moore( born October 22, 1970) is an American director of film, theatre and television.

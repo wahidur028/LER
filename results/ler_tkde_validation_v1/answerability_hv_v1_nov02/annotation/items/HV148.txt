@@ -1,0 +1,27 @@
+Item HV148
+
+Question:
+Which film has the director born first, Donogoo Tonka or The Afternoon Of A Torturer?
+
+Answer to judge:
+Donogoo Tonka
+
+Passages shown to the system (exactly as displayed):
+
+[1] Donogoo Tonka
+Donogoo Tonka is a 1936 German comedy film directed by Reinhold Schünzel and starring Anny Ondra, Viktor Staal and Will Dohm. It is based on a play of the same name by Jules Romains. A separate French- language version" Donogoo" was also made. The film was produced by UFA at the Babelsberg Studios in Berlin, with sets designed by Otto Hunte and Willy Schiller.
+
+[2] The Afternoon of a Torturer
+The Afternoon of a Torturer is a 2001 Romanian biography film directed by Lucian Pintilie.
+
+[3] Henry Moore (cricketer)
+Henry Walter Moore( 1849 – 20 August 1916) was an English- born first- class cricketer who spent most of his life in New Zealand.
+
+[4] Reinhold Schünzel
+Reinhold Schünzel (7 November 1888 – 11 November 1954) was a German actor and director, active in both Germany and the United States. The son of a German father and a Jewish mother, he was born in St. Pauli, the poorest part of Hamburg. Despite being Jewish, Schünzel was allowed by the Nazis to continue making films for several years until he eventually left to live abroad.
+
+[5] Lucian Pintilie
+Lucian Pintilie (9 November 1933 – 16 May 2018) was a Romanian film director and screenwriter.
+
+[6] John McMahon (Surrey and Somerset cricketer)
+John William Joseph McMahon( 28 December 1917 – 8 May 2001) was an Australian- born first- class cricketer who played for Surrey and Somerset in England from 1947 to 1957.

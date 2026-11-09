@@ -1,0 +1,27 @@
+Item HV228
+
+Question:
+When was the improvisational troupe, which trained Amy Sedaris, Paul Dinello, and Stephen Colber, founded?
+
+Answer to judge:
+December 16, 1959
+
+Passages shown to the system (exactly as displayed):
+
+[1] Exit 57
+Exit 57 is a 30-minute sketch comedy series that aired on the American television channel Comedy Central from 1995 to 1996; its cast was composed of comedians Amy Sedaris, Paul Dinello, Stephen Colbert, Jodi Lennon, and Mitch Rouse, all of whom had previously studied improv at The Second City in Chicago.  In 1999 Sedaris, Dinello, Colbert and Rouse would also create the Comedy Central show "Strangers with Candy".
+
+[2] Paul Dinello
+Paul Dinello (born November 28, 1962) is an American comedian, actor, writer, director, and producer.  He is best known for his role as Geoffrey Jellineck on Comedy Central's "Strangers with Candy".  Currently he is a writer and supervising producer for "The Late Show with Stephen Colbert", where he has made several on-camera appearances.
+
+[3] Wigfield
+Wigfield: The Can Do Town That Just May Not is a satirical novel by comedians Amy Sedaris, Paul Dinello, and Stephen Colbert, three of the four creators of the Comedy Central show "Strangers with Candy".  It was first published on May 7, 2003 by Hyperion Books.
+
+[4] Mike Nichols
+Mike Nichols (born Mikhail Igor Peschkowsky; November 6, 1931 – November 19, 2014) was an American film and theatre director, producer, actor and comedian.  He was noted for his ability to work across a range of genres and an aptitude for getting the best out of actors regardless of their acting experience.  Nichols began his career in the 1950s with the comedy improvisational troupe, The Compass Players, predecessor of The Second City, in Chicago.  He then teamed up with his improv partner, Elaine May, to form the comedy duo Nichols and May.  Their live improv acts were a hit on Broadway resulting in three albums, with their debut album winning a Grammy Award.
+
+[5] The Second City
+The Second City is an improvisational comedy enterprise, best known as the first ever on-going improvisational theater troupe based in Chicago.  It also has programs that run out of Toronto and Los Angeles.  The Second City Theatre opened on December 16, 1959, and has since become one of the most influential and prolific comedy theatres in the world.
+
+[6] Josie Lawrence
+Josie Lawrence (born Wendy Lawrence; 6 June 1959) is an English comedian and actress best known for her work with the Comedy Store Players improvisational troupe, the television series "Whose Line Is It Anyway? " and as Manda Best in "EastEnders".  Lawrence currently plays Barbara, a synthetic marriage counsellor in the Channel 4 TV series "Humans".

@@ -1,0 +1,27 @@
+Item HV230
+
+Question:
+The younger brother, who became king, of Princess Mafalda of Savoy reigned for how many days?
+
+Answer to judge:
+34
+
+Passages shown to the system (exactly as displayed):
+
+[1] Princess Mafalda of Savoy
+Princess Mafalda of Savoy (2 November 1902 – 27 August 1944) was the second daughter of King Victor Emmanuel III of Italy and his wife Elena of Montenegro.  The future King Umberto II of Italy was her younger brother.
+
+[2] Umberto II of Italy
+Umberto II (Italian: "Umberto Nicola Tommaso Giovanni Maria di Savoia" ; 15 September 190418 March 1983), was the last King of Italy.  He reigned for 34 days, from 9 May 1946 to 12 June 1946, although he had been "de facto" head of state since 1944, and was nicknamed the May King (Italian: Re di Maggio ).
+
+[3] SS Principessa Mafalda
+The SS Principessa Mafalda was an Italian transatlantic ocean liner built for the Navigazione Generale Italiana (NGI) company.  Named after Princess Mafalda of Savoy, second daughter of King Victor Emmanuel III, the ship entered NGI's South American service between Genoa and Buenos Aires in 1909.  At the time of her completion she was the largest Italian passenger ship afloat.  The "Mafalda" was known for her luxury and was the preferred mode of travel for such celebrities of the day as Carlos Gardel.
+
+[4] Princess Caroline Napoléon
+Princess Caroline Marie Constance Napoléon (born 24 October 1980 in Paris) is a member of the House of Bonaparte, which reigned as Emperors of the French twice during the 19th century.  She is the first child and eldest daughter of Prince Charles Napoléon and his first wife Princess Béatrice of Bourbon-Two Sicilies.  Her younger brother is Jean-Christophe, Prince Napoléon, and younger half-sister is Princess Sophie Napoléon.
+
+[5] Louis Victor, Prince of Carignano
+Louis Victor of Savoy (25 September 1721 – 16 December 1778) headed a French cadet branch of the Italian dynasty which reigned over the Kingdom of Sardinia, being known as the Prince of Carignano from 1741 till his death.  Upon extinction of the senior line of the family, his great-grandson succeeded to the royal throne as King Charles Albert of Sardinia, while his great-great-grandson, Victor Emmanuel II, became King of Italy.
+
+[6] Marie Joséphine of Savoy
+Marie Joséphine Louise of Savoy (Italian: "Maria Giuseppina Luigia" ; 2 September 1753 – 13 November 1810) was a Princess of France and Countess of Provence by marriage to the future King Louis XVIII of France.  She was by Bourbon Royalists regarded as titular Queen of France from the death of her husband's nephew, the titular King Louis XVII of France in 1795, when her husband assumed the title of King, until her death, but in reality never had this title, as she died before he truly became King in 1814.

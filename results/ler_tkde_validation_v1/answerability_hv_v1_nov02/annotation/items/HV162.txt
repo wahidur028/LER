@@ -1,0 +1,27 @@
+Item HV162
+
+Question:
+Who directed the Hindi remake of the Korean film that starred Uhm Jung-hwa, Kim Sang-kyung, and Song Young-Chang?
+
+Answer to judge:
+Ribhu Dasgupta
+
+Passages shown to the system (exactly as displayed):
+
+[1] Montage (2013 film)
+Montage () is a 2013 South Korean thriller film starring Uhm Jung-hwa, Kim Sang-kyung, and Song Young-chang.  The movie was officially remade in Hindi as "Te3n" in 2016.
+
+[2] Uhm Jung-hwa
+Uhm Jung-hwa (; born August 17, 1969) is a South Korean actress, singer, and lingerie designer.  Uhm began her career as a chorus member of MBC, one of the three major South Korean broadcasting companies, from 1987 until 1990.  She made her film debut in a 1991 to 1994 film "Marriage Story", and released her first studio album "Sorrowful Secret" the same year.
+
+[3] Venus Talk
+Venus Talk (; lit.  "The Laws of Pleasures") is a 2014 South Korean film about the sex and love lives of three women in their forties, played by Uhm Jung-hwa, Moon So-ri and Jo Min-su.  The romantic dramedy is directed by Kwon Chil-in.  The screenplay by Lee Soo-ah won the Grand Prize at the 1st Lotte Entertainment Script Contest.  It was released in theaters on February 13, 2014.
+
+[4] Seducing Mr. Perfect
+Seducing Mr. Perfect (Mr. 로빈 꼬시기), alternatively known as "Seducing Mr. Robin", is a South Korean film, released on December 7, 2006.  It was written and directed by Sang-woo Kim and stars Uhm Jung-hwa as Min Joon and Daniel Henney as Robin Heiden.
+
+[5] Te3n
+Teen (stylised as Te3n; तीन is Hindi for "Three") is an Indian Hindi-language thriller film written and directed by Ribhu Dasgupta.  This remake of the 2013 South Korean film "Montage" stars Amitabh Bachchan, Nawazuddin Siddiqui, Sabyasachi Chakraborty, Padmavathi Rao, and Vidya Balan in the lead roles.  It was released on 10 June 2016.  Though praised for acting and storyline by critics and audience, the film was a commercial failure at the box office.
+
+[6] Wonderful Nightmare
+Wonderful Nightmare (; lit.  Miss Wife) is a 2015 South Korean romantic comedy film starring Uhm Jung-hwa and Song Seung-heon.

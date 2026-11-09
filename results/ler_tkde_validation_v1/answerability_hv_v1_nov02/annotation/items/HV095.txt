@@ -1,0 +1,27 @@
+Item HV095
+
+Question:
+Which film whose director is younger, Jeedar or The Rebel Set?
+
+Answer to judge:
+Jeedar
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Rebel Set
+The Rebel Set is a 1959 American crime drama film directed by Gene Fowler Jr. It was later featured and riffed on" Mystery Science Theater 3000" in Season 4.
+
+[2] Jeedar
+Jeedar( Punjabi:) is a 1981 Pakistani action film. Directed by Kaifee, also known as simply Kaifi and produced by Amina Fyaz. The film starring Sultan Rahi, Anjuman, Mustafa Qureshi, Adeeb.
+
+[3] Gene Fowler Jr.
+Gene Fowler Jr.( 27 May 1917 – 11 May 1998), the eldest son of journalist and author Gene Fowler, was a prominent Hollywood film editor. His work included films of Fritz Lang and Samuel Fuller and movies like Stanley Kramer's" It's a Mad, Mad, Mad, Mad World"( 1963), John Cassavetes'" A Child Is Waiting"( 1963) and" Hang' Em High"( 1968). He was also the director of feature films as well as numerous television programs. While the majority of his directorial work is regarded as minor efforts( Leonard Maltin lists only three of his seven features in his compendium), two of his films," I Was a Teenage Werewolf"( 1957) and" I Married a Monster from Outer Space"( 1958), have gained some critical attention in retrospect. Gene Fowler Jr. was married to film editor Marjorie Fowler from 1944 until his death. He died in Woodland Hills, California of natural causes. His brother Will Fowler( 1922–2004) was a Hollywood screenwriter.
+
+[4] Oryn the Rebel
+Oryn the Rebel( born Mahmood Abdul- Ghafur) is an American rapper from Boston, Massachusetts and a frequent collaborator with many internationally established and up- and- coming acts. Oryn the Rebel is also known as a founding member of multi-genre fusion group Project Hybrid. He has been notably featured on the" Underground Heat" mixtapes hosted by New York DJ Grandmaster Caz. Oryn the Rebel originally went by the name Oryn, or O- ry -n, until Leo the Godless, a Malden- Revere- based rapper gave him the title" the Rebel".
+
+[5] Kaifee
+" Kaifi", real name Kifayat Hussain Bhatti,( 13 March 1943, Gujrat – 13 March 2009, Lahore) was the younger brother of the legendary Punjabi singer and actor Inayat Hussain Bhatti. Both brothers worked with each other to make some highly successful films in Pakistan. Kaifee himself was a film actor and a film director.
+
+[6] Vadim Vlasov
+Vadim Nikolayevich Vlasov( born 19 December 1980) is a former Russian football player. He is a younger brother of Dmitri Vlasov.

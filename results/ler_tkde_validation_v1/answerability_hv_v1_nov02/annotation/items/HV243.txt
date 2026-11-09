@@ -1,0 +1,27 @@
+Item HV243
+
+Question:
+What type of film is Jordan Roberts 2017 film release?
+
+Answer to judge:
+3D computer-animated comedy film
+
+Passages shown to the system (exactly as displayed):
+
+[1] Jordan Roberts (writer)
+Jordan Roberts (born Bruce Robert Jordan; June 19, 1957) is an American screenwriter and film director, known for co-writing the screenplays for the Academy Award-winning animated Disney film "Big Hero 6" (2014), for which he was nominated for the Annie Award for Writing in a Feature Production and "Ferdinand" (2017).  He also wrote and directed "Around the Bend" (2004), "3,2,1... Frankie Go Boom" (2012), and "Burn Your Maps" (2016).
+
+[2] Burn Your Maps
+Burn Your Maps is a 2016 American adventure comedy-drama film written and directed by Jordan Roberts, based on the short story of the same name by Robyn Joy Leff.  The film stars Vera Farmiga, Jacob Tremblay, Suraj Sharma, Ramón Rodríguez, Virginia Madsen, and Marton Csokas.
+
+[3] Around the Bend
+Around the Bend is a 2004 road movie written and directed by Jordan Roberts.  The film is inspired by the relationship between Roberts and the absentee, criminally insane, substance-abusing father he barely knew, Robert Stone Jordan (born: Robert Samuel Jordan), a self-styled indie film director/producer in his later years.  In the 1970s Bob Jordan toured with Leon Russell for a film project that he thoroughly bungled due to his drug-induced manic behavior.  In the 1990s he produced and directed one of the first digitally captured film experiments based on the characters in Alice in Wonderland, often known as "Through the Looking Glass".  His last known film project, "Meth" filmed in and around Palmdale/Lancaster CA involved a film "completion fund" scam where he ran off with the Sony Camera equipment loaned to him and the money he had collected from several investors.  Upon returning to CA, he would die in 2001 awaiting a liver transplant, without ever contacting his sons.  Christopher Walken bore an uncanny resemblance to Robert Jordan both in the physical and in his ability to appear menacing and unpredictable.
+
+[4] You're Not You
+You're Not You is a 2014 American drama film directed by George C. Wolfe and written by Jordan Roberts and Shana Feste, based on a novel of the same name by Michelle Wildgen.  The film stars Hilary Swank, Emmy Rossum and Josh Duhamel.
+
+[5] 3,2,1... Frankie Go Boom
+3,2,1... Frankie Go Boom is a 2012 film directed by Jordan Roberts and stars Charlie Hunnam, Chris O'Dowd, Lizzy Caplan, and Ron Perlman.
+
+[6] Ferdinand (film)
+Ferdinand is an upcoming 2017 American 3D computer-animated comedy film produced by Blue Sky Studios and 20th Century Fox Animation.  It is based on Munro Leaf's children's book "The Story of Ferdinand" and directed by Carlos Saldanha, and stars the voices of John Cena, Kate McKinnon, Gina Rodriguez, Daveed Diggs, Gabriel Iglesias, Bobby Cannavale, David Tennant, and Anthony Anderson.

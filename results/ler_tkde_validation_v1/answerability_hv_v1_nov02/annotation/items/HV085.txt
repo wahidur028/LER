@@ -1,0 +1,27 @@
+Item HV085
+
+Question:
+which is larger Asante Traditional Buildings or Gulangyu?
+
+Answer to judge:
+Gulangyu
+
+Passages shown to the system (exactly as displayed):
+
+[1] Asante Traditional Buildings
+Asante Traditional Buildings is a World Heritage Site in Ghana, which is a collection of 13 traditionally built buildings from the time of the Ashanti Empire in the area.
+
+[2] Gulangyu
+The Gulangyu, Gulang Island or Kulangsu is a pedestrian-only island off the coast of Xiamen, Fujian Province in southerneastern China.  A UNESCO World Cultural Heritage Site, the island is about 2 km2 in area, and is reached by a 5-minute ferry ride from downtown Xiamen.  Although only about 20,000 people live on the island, Gulangyu is a major domestic tourist destination, attracting more than 10 million visitors per year, and making it one of China's most visited tourist attractions.  Gulangyu not only bans cars, but also bicycles.  The only vehicles permitted are small electric buggies and electric government service vehicles.
+
+[3] Groups of Traditional Buildings
+Groups of Traditional Buildings (伝統的建造物群 , Dentōteki Kenzōbutsu-gun ) is a Japanese category of historic preservation introduced by a 1975 amendment of the law which mandates the protection of groups of traditional buildings which, together with their environment, form a beautiful scene.  They can be post towns, castle towns, mining towns, merchant quarters, ports, farming or fishing villages, etc.  The Japanese government's Agency for Cultural Affairs recognizes and protects the country's cultural properties under the Law for the Protection of Cultural Properties.
+
+[4] Cultural Property (Japan)
+A Cultural Property (文化財 , bunkazai ) is administered by the Japanese government's Agency for Cultural Affairs, and includes tangible properties (structures and works of art or craft); intangible properties (performing arts and craft techniques); folk properties both tangible and intangible; monuments historic, scenic and natural; cultural landscapes; and groups of traditional buildings.  Buried properties and conservation techniques are also protected.  Together these cultural properties are to be preserved and utilized as the heritage of the Japanese people.
+
+[5] Imanishi family's House
+The Imanishi Family Residence (今西家住宅 , Imanishi-ke jūtaku ) is one of a Group of Traditional Buildings in Imai-cho, Kashihara, Nara Prefecture Japan.  It dates to 1650 and has been designated an Important Cultural Property.
+
+[6] Omodos
+Omodos () is a village in the Troödos Mountains of Cyprus.  It is also located in the Limassol District of Cyprus and is 80 kilometers from the city of Nicosia.  The village produces a lot of wine and holds a wine festival every August.  You can visit a 17th-century stone-built monastery via a cobblestone path and sample local wine for free at many outlets.  You will also find a good mix of restaurants including traditional tavernas and a few modern bars housed in traditional buildings.

@@ -1,0 +1,8 @@
+study,arm,population,units,executions,selector,selector_input,reader,max_added,runner,output
+1,S_LER,4500 eval (cohorts 101-103),1462 abstentions,3,LER-v2 conditioned CE + link prior,q + title-bearing E0 digest; title. body,GroundedReader P1 + retry,2,selection_runner.py,runs/study12/exec{e}/cohort{c}
+1,S_APPEND2,same,same,3,backbone question-only CE order (reused),q; title. body (recorded),same,2,selection_runner.py,same
+1,S_ICR_Q,same,same,3,ICR masked_NA_calibration (Gemma 4 E4B-it bf16),q; [i] title\nbody (pool order),same,2,selection_runner.py,same
+2,T_COND,same,same,3,conditioned CE without titles; no link prior,q + body-only E0 digest; body,same,2,selection_runner.py,same
+2,T_QONLY,same,same,3,question-only CE rescored without titles,q; body,same,2,selection_runner.py,same
+3,LER (fresh full pipeline),S5 300,300 questions,3,uniform backbone Top-4 + LER_k2 on fresh abstentions,as frozen S5,GroundedReader / backbone reader as frozen,2,uniform_v2_runner.py + arms_v2_runner.py,runs/study3/exec{e}/ler_backbone + ler_repair
+3,IRG_T1/T2/T3 (one trajectory),S5 300,300 questions,3,shared CE over own pool; query y_{t-1} q; top 5 replaced per iteration,3-shot CoT prompt (paper demos + filled knowledge),Iter-RetGen CoT generation (1 call per iteration),5 per iteration,iterretgen_runner.py,runs/study3/exec{e}/iterretgen

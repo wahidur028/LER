@@ -1,0 +1,27 @@
+Item HV279
+
+Question:
+How many Grammy awards were won by an album named after the Joni Mitchell song from Love Actually?
+
+Answer to judge:
+2
+
+Passages shown to the system (exactly as displayed):
+
+[1] Both Sides Now (Joni Mitchell album)
+Both Sides Now is a concept album by Canadian singer-songwriter Joni Mitchell released in 2000.  It is her seventeenth studio album.  The album won two Grammy awards in 2001 for Best Traditional Pop Vocal Album and Best Instrumental Arrangement Accompanying Vocalist(s) for the song "Both Sides, Now".
+
+[2] Both Sides, Now
+"Both Sides, Now" is a song by Joni Mitchell, and one of her best-known songs.  First recorded by Judy Collins in 1967, it subsequently appeared on Mitchell's 1969 album "Clouds".  She re-recorded the song in a lusher, orchestrated version for her 2000 album "Both Sides Now"; this version was subsequently featured on the soundtrack to the 2003 film "Love Actually" and was performed by Sara Bareilles during the 89th Academy Awards' "In Memoriam" homage.
+
+[3] Gary Burden
+Gary Burden is an American artist specializing in the field of album covers.  He is considered as one of the pioneers of the concept of album cover art.  In the 1960s and 1970s he designed covers for many rock stars, such as Mama Cass, Crosby Stills Nash and Young, Joni Mitchell, The Doors, The Eagles and Jackson Browne.  He created album covers for Neil Young for 35 years.  His works were nominated four times for the Grammy Awards.  and in 2010, he won the 52nd Grammy Awards for Best Boxed or Special Limited Edition Packaging for the Neil Young "The Archives Vol.  1 1963–1972".  The titles of creative director, art director and designer are mutually shared amongst Gary Burden, Jenice Heo and Neil Young who collaborated throughout the design process.
+
+[4] Steady On (Shawn Colvin album)
+Steady On is the 1989 debut album by American singer-songwriter Shawn Colvin.  In addition to launching Colvin's career the album won the award for Best Contemporary Folk Album at the 33rd Grammy Awards in February 1991. " Allmusic" calls the album, "a must have for anyone who loves acoustic music created in the grand tradition of Joni Mitchell and James Taylor."  Notable guest appearances include Suzanne Vega and Bruce Hornsby.
+
+[5] Song to a Seagull
+Song to a Seagull (also known as Joni Mitchell) is the debut album by Canadian singer-songwriter Joni Mitchell.  Produced by David Crosby, the album was recorded in 1967 at Sunset Sound and released in March 1968 by record label Reprise.
+
+[6] Dreamland (Joni Mitchell album)
+Dreamland is a compilation album by Canadian singer-songwriter Joni Mitchell, released in 2004 by Rhino.  The songs for the album were selected by the singer herself.  The booklet contains an essay by Cameron Crowe on Mitchell's career and several paintings by Joni Mitchell.  s of 2007 , the album has sold 78,000 copies in the US.

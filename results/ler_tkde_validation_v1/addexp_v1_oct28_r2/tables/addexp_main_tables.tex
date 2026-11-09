@@ -1,0 +1,73 @@
+\begin{table}[!tbp]
+\centering
+\caption{Matched selectors on 4{,}500 questions with fresh repair responses on 1{,}462 recorded abstentions, averaged over three executions. $F_1$ and EM: end-to-end dataset macros. Other columns: per-abstention means of support completion, answered share, selection time, repair time, reader tokens and reader calls. Append two reuses the recorded question-only order, so its selection time is zero in this study. ICR-Q also runs two attention forward passes (2{,}635 tokens per abstention) on a separate 16\,GB selector model.}
+\label{tab:addexp-selection}
+\scriptsize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\columnwidth}
+{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Selector & $F_1$ & EM & Compl.\,\% & Ans.\,\% & Sel.\,s & Repair\,s & Tokens & Calls \\
+\midrule
+Append two & 0.5891 & 0.4950 & 51.2 & 29.6 & 0.00 & 10.33 & 3{,}020 & 1.73 \\
+ICR-Q & 0.5839 & 0.4904 & 51.0 & 27.3 & 0.34 & 10.75 & 3{,}089 & 1.74 \\
+\LER{} & 0.6355 & 0.5388 & 72.0 & 44.2 & 0.22 & 9.74 & 2{,}727 & 1.58 \\
+\midrule
+\multicolumn{9}{@{}l@{}}{\textit{Paired $F_1$ difference [95\% CI]; [Bonferroni CI, $m=5$] where marked}} \\
+\multicolumn{9}{@{}l@{}}{\LER{} $-$ ICR-Q (primary): $+0.0516$ $[+0.0448,\,+0.0586]$; $[+0.0427,\,+0.0609]$} \\
+\multicolumn{9}{@{}l@{}}{\LER{} $-$ Append two (replication): $+0.0465$ $[+0.0396,\,+0.0533]$} \\
+\multicolumn{9}{@{}l@{}}{ICR-Q $-$ Append two: $-0.0052$ $[-0.0117,\,+0.0013]$} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!tbp]
+\centering
+\caption{Title-metadata sensitivity on the same 4{,}500 questions. Titles and metadata are removed from selector inputs only; the reader always sees original passages. The conditioned, titles-removed selector has no link prior. Compl.: annotated support complete after repair, per abstention.}
+\label{tab:addexp-title}
+\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\columnwidth}
+{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Conditioned} & \multicolumn{2}{c}{Question only} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Selector input & $F_1$ & Compl.\,\% & $F_1$ & Compl.\,\% \\
+\midrule
+Titles shown & 0.6355 & 72.0 & 0.5891 & 51.2 \\
+Titles removed & 0.6167 & 63.4 & 0.5855 & 50.3 \\
+\midrule
+\multicolumn{5}{@{}l@{}}{\textit{Paired $F_1$ difference [95\% CI]; [Bonferroni CI, $m=5$]}} \\
+\multicolumn{5}{@{}l@{}}{$d_{\mathrm{full}}$ (reference): $+0.0465$ $[+0.0396,\,+0.0533]$} \\
+\multicolumn{5}{@{}l@{}}{$d_{\mathrm{removed}}$: $+0.0312$ $[+0.0243,\,+0.0381]$; $[+0.0222,\,+0.0402]$} \\
+\multicolumn{5}{@{}l@{}}{Change: $-0.0153$ $[-0.0220,\,-0.0087]$; $[-0.0241,\,-0.0067]$} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!tbp]
+\centering
+\caption{Closed-pool Iter-RetGen adaptation and a fresh \LER{} pipeline on 300 questions, three executions. Answers were identical across executions. Scores: end-to-end dataset macros. Ans.: questions answered; Zero: answered with $F_1=0$. Resources: per-question means including cross-encoder time, with models loaded. Iter-RetGen endpoints are cumulative.}
+\label{tab:addexp-iterative}
+\scriptsize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\columnwidth}
+{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+System & $F_1$ & EM & Ans.\,\% & Zero\,\% & Tokens & Calls & Time\,s \\
+\midrule
+\LER{} pipeline & 0.6262 & 0.5333 & 82.3 & 13.7 & 2{,}435 & 1.77 & 8.53 \\
+Iter-RetGen $T{=}1$ & 0.5822 & 0.4767 & 100.0 & 30.3 & 3{,}428 & 1.00 & 4.81 \\
+Iter-RetGen $T{=}2$ & 0.6728 & 0.5767 & 100.0 & 23.0 & 6{,}752 & 2.00 & 9.42 \\
+Iter-RetGen $T{=}3$ & 0.6426 & 0.5433 & 100.0 & 24.3 & 10{,}091 & 3.00 & 14.15 \\
+\midrule
+\multicolumn{8}{@{}l@{}}{\textit{Paired $F_1$ difference [95\% CI]; [Bonferroni CI, $m=5$] where marked}} \\
+\multicolumn{8}{@{}l@{}}{\LER{} $-$ $T{=}2$ (primary): $-0.0466$ $[-0.0889,\,-0.0045]$; $[-0.1029,\,+0.0080]$} \\
+\multicolumn{8}{@{}l@{}}{\LER{} $-$ $T{=}3$ (primary): $-0.0164$ $[-0.0562,\,+0.0235]$; $[-0.0701,\,+0.0358]$} \\
+\multicolumn{8}{@{}l@{}}{\LER{} $-$ $T{=}1$ (secondary): $+0.0440$ $[-0.0004,\,+0.0886]$} \\
+\bottomrule
+\end{tabular*}
+\end{table}

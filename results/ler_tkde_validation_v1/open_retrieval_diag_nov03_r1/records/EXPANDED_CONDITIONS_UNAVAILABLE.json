@@ -1,0 +1,78 @@
+{
+ "per_question_records_for_expanded_conditions": "NOT SAVED by the diagnostic (it wrote aggregate counts only).",
+ "conditions": [
+  {
+   "P": 20,
+   "R": 10,
+   "strategy": "cond",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  },
+  {
+   "P": 20,
+   "R": 10,
+   "strategy": "qonly",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": "candidate pool and support reach (fusion of saved P50 lists)"
+  },
+  {
+   "P": 20,
+   "R": 20,
+   "strategy": "cond",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  },
+  {
+   "P": 20,
+   "R": 20,
+   "strategy": "qonly",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": "candidate pool and support reach (fusion of saved P50 lists)"
+  },
+  {
+   "P": 50,
+   "R": 10,
+   "strategy": "cond",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  },
+  {
+   "P": 50,
+   "R": 10,
+   "strategy": "qonly",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  },
+  {
+   "P": 50,
+   "R": 20,
+   "strategy": "cond",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  },
+  {
+   "P": 50,
+   "R": 20,
+   "strategy": "qonly",
+   "per_question_available": false,
+   "aggregate_cells_available": true,
+   "partial_recomputation": null
+  }
+ ],
+ "missing_fields": [
+  "retrieved IDs before/after deduplication",
+  "novel candidates added (per question)",
+  "conditioned cross-encoder scores over expanded candidates",
+  "final selected additions",
+  "augmented passage IDs",
+  "expanded-pool and final-selection completeness per question"
+ ],
+ "how_to_obtain": "re-run the diagnostic with per-question logging (BM25 + BGE-M3 retrieval and the cross-encoder; GPU). Not done: outside this request."
+}

@@ -1,0 +1,27 @@
+Item HV179
+
+Question:
+What is the place of birth of the director of film A Man Called Ove?
+
+Answer to judge:
+Lidingö
+
+Passages shown to the system (exactly as displayed):
+
+[1] A Man Called Ove
+A Man Called Ove  is a Swedish comedy-drama film which was released to cinemas in Sweden 25 December 2015. The film was written and directed by Hannes Holm, and is based on author Fredrik Backman's 2012 book of the same name. In the leading role as Ove is Rolf Lassgård. The film was nominated for six awards, winning two, at the 51st Guldbagge Awards in 2016. It was nominated for the Best Foreign Language Film and Best Makeup and Hairstyling categories at the 89th Academy Awards.
+
+[2] Fredrik Backman
+Fredrik Backman( born 2 June 1981) is a Swedish columnist, blogger and writer. He is the author of" A Man Called Ove"( 2012)," My Grandmother Asked Me to Tell You She's Sorry"( 2013)," Britt- Marie Was Here"( 2014)," Beartown"( 2017), and" Us Against You"( 2018). They were number one bestsellers in his native Sweden. They have been published around the world in more than twenty- five languages.
+
+[3] Love Larson
+Love Larson( born June 11, 1978) is a Swedish Make- up artist and hair stylist. He is best known for his works in" Skyfall"( 2012)," The 100- Year- Old Man Who Climbed Out the Window and Disappeared"( 2013), and" A Man Called Ove"( 2015). He received his first Oscar nomination Academy Award for Best Makeup and Hairstyling at the 88th Academy Awards along with Eva von Bahr.
+
+[4] Eva von Bahr
+Eva Elisabet von Bahr( born December 17, 1968) is a Swedish make- up artist and hair stylist. She is best known for her works in( 2007)," The Girl with the Dragon Tattoo"( 2011)," The 100- Year- Old Man Who Climbed Out the Window and Disappeared"( 2013), and" A Man Called Ove"( 2015). She received her first Oscar nomination Academy Award for Best Makeup and Hairstyling at the 88th Academy Awards along with Love Larson.
+
+[5] Hannes Holm
+Hannes Martin Holm (born 26 November 1962 in Lidingö), is a Swedish director and screenwriter. He makes almost all of his films with Måns Herngren.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

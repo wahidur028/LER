@@ -1,0 +1,27 @@
+Item HV273
+
+Question:
+Tritonia and Phyteuma are both names for a what of plants?
+
+Answer to judge:
+flowering plants
+
+Passages shown to the system (exactly as displayed):
+
+[1] Phyteuma
+Phyteuma is a genus of flowering plants in the family Campanulaceae, native to Europe and Morocco.
+
+[2] Tritonia (plant)
+Tritonia (flame freesia) is a genus of flowering plants in the iris family first described as a genus in 1802.  They are naturally distributed across southern Africa, with a high concentration of species in Cape Province of western South Africa.  The genus is closely related to the genus "Ixia".
+
+[3] Tritoniopsis
+Tritoniopsis is a genus of flowering plants in the family Iridaceae, first described as a genus in 1926.  The entire genus is endemic to Cape Province in South Africa.  The genus name refers to the African genus "Tritonia" and is combined with the Greek word "opsis", meaning "look-alike".
+
+[4] Zygotritonia
+Zygotritonia is a genus of herbaceous, perennial and bulbous plants in the Iris family (Iridaceae).  It contains four species distributed in Tropical Africa.  The genus name is derived from the word zygomorphic (meaning bilabiate), and the apparent resemblance to some species in the genus "Tritonia".
+
+[5] Thonningia
+Thonningia is a monotypic genus of flowering plants in the family Balanophoraceae containing the single species Thonningia sanguinea.  It is distributed throughout much of southern and western Africa, particularly the tropical regions.  Common names for the plant include ground pineapple.  A familiar plant to humans, it has an extremely long list of common names in many African languages.  Many names are inspired by the resemblance of the plant's inflorescence to a pineapple or palm tree.  Some of the names can be translated as pineapple of the bush (from Anyi), duiker's kolanut (from Igala), and crown of the ground (from Yoruba).
+
+[6] Vascular plant
+Vascular plants (from Latin "vasculum": duct), also known as tracheophytes (from the equivalent Greek term "trachea") and also higher plants, form a large group of plants (c. 308,312 accepted known species ) that are defined as those land plants that have lignified tissues (the xylem) for conducting water and minerals throughout the plant.  They also have a specialized non-lignified tissue (the phloem) to conduct products of photosynthesis.  Vascular plants include the clubmosses, horsetails, ferns, gymnosperms (including conifers) and angiosperms (flowering plants).  Scientific names for the group include Tracheophyta and Tracheobionta.

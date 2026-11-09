@@ -1,0 +1,27 @@
+Item HV113
+
+Question:
+When did Eleanor Of Lancaster's mother die?
+
+Answer to judge:
+3 December 1322
+
+Passages shown to the system (exactly as displayed):
+
+[1] Eleanor of Lancaster
+Eleanor of Lancaster, Countess of Arundel (sometimes called Eleanor Plantagenet; 11 September 1318 – 11 January 1372) was the fifth daughter of Henry, 3rd Earl of Lancaster and Maud Chaworth.
+
+[2] Eleanor of Viseu
+Eleanor of Viseu( 2 May 1458 – 17 November 1525) was a Portuguese" infanta"( princess) and later queen consort of Portugal. To distinguish her from other infantas of the same name, she is commonly known as Eleanor of Viseu( after her father's title) or Eleanor of Lancaster(" Lancaster", a name used by some Portuguese royals after her great- grandmother Queen Philippa of Lancaster). In Portugal, she is known universally as" Rainha Dona Leonor". She is considered one of the most notable Portuguese queen consorts. She was the second of only two queen consorts of Portugal who were not foreigners.
+
+[3] Eleanor of England, Queen of Castile
+Eleanor of England( c. 1161 – 31 October 1214), was Queen of Castile and Toledo as wife of Alfonso VIII of Castile. She was the sixth child and second daughter of Henry II, King of England, and Eleanor of Aquitaine.
+
+[4] Eleanor of England, Countess of Leicester
+Eleanor of England( also called Eleanor Plantagenet and Eleanor of Leicester)( 1215 – 13 April 1275) was the youngest child of John, King of England and Isabella of Angoulême.
+
+[5] Maud Chaworth
+Maud de Chaworth (2 February 1282 – 3 December 1322) was an English noblewoman and wealthy heiress. She was the only child of Patrick de Chaworth. Sometime before 2 March 1297, she married Henry, 3rd Earl of Lancaster, by whom she had seven children.
+
+[6] Elizabeth of Lancaster, Duchess of Exeter
+Elizabeth of Lancaster( bf. 21 February 1363 – 24 November 1426) was the third child of John of Gaunt, 1st Duke of Lancaster, and his first wife Blanche of Lancaster.

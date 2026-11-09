@@ -1,0 +1,27 @@
+Item HV074
+
+Question:
+Which film has the director who was born earlier, Hostage For A Day or Buck And The Preacher?
+
+Answer to judge:
+Buck And The Preacher
+
+Passages shown to the system (exactly as displayed):
+
+[1] Buck and the Preacher
+Buck and the Preacher is a 1972 American Western film released by Columbia Pictures, written by Ernest Kinoy and directed by Sidney Poitier. Poitier also stars in the film alongside Harry Belafonte and Ruby Dee. This is the first film Sidney Poitier directed. Vincent Canby of" The New York Times" said Poitier" showed a talent for easy, unguarded, rambunctious humor missing from his more stately movies". This film broke Hollywood Western traditions by casting black actors as central characters and portraying both tension and solidarity between African Americans and Native Americans in the late 19th century. The notable blues musicians Sonny Terry, Brownie McGhee, and Don Frank Brooks performed in the film's soundtrack, composed by jazz great Benny Carter.
+
+[2] Hostage for a Day
+Hostage for a Day is a 1994 Canadian-American comedy film directed by John Candy, in his only directorial effort. Though the film is also billed as "starring" Candy, it in fact only features him as a minor character, as a Russian hostage taker. Produced with a mostly Canadian cast, the film was released one month after Candy's death.
+
+[3] Enrique Lucero
+Enrique Lucero( October 9, 1920 – May 9, 1989) was a Mexican film actor. Notable for such films as" Macario"( 1960) and" Two Mules for Sister Sara"( 1970). He also played" Indian Chief" in" Buck and the Preacher"( 1972), Sidney Poitier's directorial debut.
+
+[4] John Candy
+John Franklin Candy (October 31, 1950 – March 4, 1994) was a Canadian actor and comedian, known mainly for his work in Hollywood films. Candy rose to fame as a member of the Toronto branch of the Second City and its related "Second City Television" series, and through his appearances in such comedy films as "StripesSplashCool RunningsSummer RentalHome AloneThe Great OutdoorsSpaceballs", and "Uncle Buck", as well as more dramatic roles in "Only the Lonely" and "JFK". One of his most renowned onscreen performances was as Del Griffith, the talkative shower-curtain ring salesman in the John Hughes comedy "Planes, Trains and Automobiles". In addition to his work as an actor, Candy was a co-owner of the Toronto Argonauts of the Canadian Football League from 1991 until his death, and the team won the 1991 Grey Cup under his ownership. While filming the Western parody "Wagons East", Candy died of a heart attack in Durango, Mexico, on March 4, 1994, aged 43. His final two films, "Wagons East" and "Canadian Bacon", are dedicated to his memory.
+
+[5] Sidney Poitier
+Sir Sidney Poitier,( born February 20, 1927) is a Bahamian- American actor and film director. He received two nominations for the Academy Award for Best Actor, winning one, the first black actor to win that award. He was also nominated six times for each of the Golden Globe for Best Actor and the British Academy of Film and Television Arts Award( BAFTA) for Best Foreign Actor, winning each once. From 1997 to 2007, he served as the Bahamian Ambassador to Japan. His family lived in the Bahamas but Poitier was born in Miami while they were visiting, thereby acquiring American citizenship. He grew up in the Bahamas, moving to New York when he was 16. He joined the North American Negro Theatre landing his breakthrough film role in 1950 as an incorrigible high school student in" Blackboard Jungle"( 1955). In 1958 Poitier starred with Tony Curtis in the critically acclaimed" The Defiant Ones" as chained- together convicts who escape and must cooperate. Each received a nomination for the Academy Award for Best Actor, with Poitier's being the first for a black actor, as well as nominations for the BAFTAs, which Poitier won. In 1964 he won the Academy Award for Best Actor and the Golden Globe Award for Best Actor for his role in" Lilies of the Field"( 1963) in which he played a handyman who stays with and helps a group of German- speaking nuns build a chapel. Poitier also received critical acclaim for" A Raisin in the Sun"( 1961) and" A Patch of Blue"( 1965). He continued to break ground in three successful 1967 films, each dealing with issues of race and race relations:" To Sir, with LoveGuess Who's Coming to Dinner", and" In the Heat of the Night", making him the top box- office star of that year. He received nominations for the Golden Globes and BAFTAs for the latter film, but...
+
+[6] Edward Yates
+Edward J. Yates( September 16, 1918 – June 2, 2006) was an American television director who was the director of the ABC television program" American Bandstand" from 1952 until 1969.

@@ -1,0 +1,27 @@
+Item HV032
+
+Question:
+William McGrath was a loyalist from Northern Ireland, and was known for opposing what? 
+
+Answer to judge:
+a united Ireland
+
+Passages shown to the system (exactly as displayed):
+
+[1] William McGrath
+William McGrath (11 December 1916 – 1992) was a loyalist from Northern Ireland who founded the far-right organisation Tara in the 1960s, having also been prominent in the Orange Order until his expulsion due to his paedophilia.  A house master in Kincora Boys' Home in East Belfast, in 1981 he was jailed for four years for paedophile activities at the Home.
+
+[2] Tara (Northern Ireland)
+Tara was an Ulster loyalist movement in Northern Ireland that espoused a brand of evangelical Protestantism.  Preaching a hard-line and somewhat esoteric brand of loyalism, Tara enjoyed some influence in the late 1960s before declining amid a high-profile sex abuse scandal involving its leader William McGrath.
+
+[3] Ulster loyalism
+Ulster loyalism is a political ideology found primarily among working class Ulster Protestants in Northern Ireland, whose status as a part of the United Kingdom has remained controversial.  Most Ulster Protestants are descendants of settlers from Great Britain in the 17th and 18th centuries.  Like unionists, loyalists are attached to the British monarchy, support the continued existence of Northern Ireland, and oppose a united Ireland.  Ulster loyalism has been described as a kind of ethnic nationalism and "a variation of British nationalism".  It is strongly associated with paramilitarism.
+
+[4] Operation Demetrius
+Operation Demetrius was a British Army operation in Northern Ireland on 9–10 August 1971, during the Troubles.  It involved the mass arrest and internment (imprisonment without trial) of 342 people suspected of being involved with the Irish Republican Army (IRA), which was waging a campaign for a united Ireland against the British state.  It was proposed by the Northern Ireland Government and approved by the British Government.  Armed soldiers launched dawn raids throughout Northern Ireland, sparking four days of violence in which 20 civilians, two IRA members and two British soldiers were killed.  All of those arrested were Irish nationalists, the vast majority of them Catholic.  Due to faulty intelligence, many had no links with the IRA.  Ulster loyalist paramilitaries were also carrying out acts of violence, which were mainly directed against Catholics and Irish nationalists, but no loyalists were included in the sweep.
+
+[5] Flag of Northern Ireland
+The official flag of Northern Ireland is the Union Flag of the United Kingdom.  From 1953 until 1973, the Ulster Banner (also known as the Ulster flag) was used by the Parliament of Northern Ireland; however, since its abolition use of the flag has been limited to representing Northern Ireland in certain sports, at the Commonwealth of Nations, at some local councils and at some other organisations and occasions.  Despite this, the Ulster Banner is still commonly seen and referred to as the flag of Northern Ireland, especially by those from the unionist and loyalist communities.
+
+[6] Northern Ireland national under-19 football team
+The Northern Ireland national under-19 football team (also known as Northern Ireland under-19, under-19s or U19) represents Northern Ireland in association football at under-19 level.  It is controlled by the Irish Football Association and began under the name of Ireland Youth when the Home Nations first held a round robin of friendly matches in 1948.  The same year they entered the first International Youth Tournament, now the UEFA European Under-19 Football Championship.  Their best performance was in 1963 when they finished as runner-up.  The team evolved into the Northern Ireland under-18 team then the current under-19 team.  As well as the UEFA Under-19 Championships the team also enters the annual Milk Cup (currently as an under-20 side).  In addition, the team plays regular friendlies, sometimes as an under-20 or under-18 team by agreement of the opposing association.

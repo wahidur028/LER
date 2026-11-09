@@ -1,0 +1,27 @@
+Item HV259
+
+Question:
+Which film has the director born earlier, Recollections Of The Yellow House or Khodahafez Rafigh?
+
+Answer to judge:
+Recollections Of The Yellow House
+
+Passages shown to the system (exactly as displayed):
+
+[1] Khodahafez Rafigh
+Khodahafez Rafigh is a 1970 Iranian film. It was the debut feature by the Iranian director Amir Naderi, and starred Zakaria Hashemi, Jalal Pishvaian and Saeed Rad. The plot follows three friends, Jalal, Naser and Khosrow, who organize the burglary of a jewelry shop. Greed, betrayal and revenge quickly overcome their friendship. The title means" Goodbye Friend" in English.
+
+[2] Recollections of the Yellow House
+Recollections of the Yellow House is a 1989 Portuguese film directed by João César Monteiro.
+
+[3] George Gittoes
+George Noel Gittoes( born 7 December 1949) is an Australian artist, film producer, director and writer. In 1970, he was a founder of the Yellow House Artist Collective in Sydney. After the Yellow House finished, he established himself in Bundeena and since then has produced a large and varied output of drawings, paintings, films, and writings. Gittoes ’ work has consistently expressed his social, political and humanitarian concern at the effects of injustice and conflict. Until the mid-1980s, this work was chiefly done in Australia. But in 1986 he travelled to Nicaragua, and since then the focus of Gittoes ’ work has been largely international. He has travelled to and worked in many regions of conflict, including the Philippines, Somalia, Cambodia, Rwanda, Bosnia, Bougainville, and South Africa. In recent years his work has especially centred on the Middle East, with repeated visits to Israel and Palestine, Iraq, and Afghanistan. In 2011, he established a new Yellow House, a multidisciplinary arts centre in Jalalabad, Afghanistan. Among many prizes, Gittoes has twice been awarded the Blake Prize for Religious Art.
+
+[4] Sarah M. Broom
+Sarah Monique Broom( born December 31, 1979) is an American writer. Her first book," The Yellow House", was published in 2019.
+
+[5] Amir Naderi
+Amir Naderi, born 15 August 1946, in Abadan) is an Iranian film director, screenwriter, and photographer. He is best known for" The Runner" and" Vegas: Based on a True Story".
+
+[6] João César Monteiro
+João César Monteiro Santos was a Portuguese film director, actor, writer and film critic. He was born in Figueira da Foz on February 2, 1939 and died of cancer in Lisbon on February 3, 2003.

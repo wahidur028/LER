@@ -1,0 +1,27 @@
+Item HV176
+
+Question:
+The eastern coast of Ivan Zammit's birth city is located along what body of water? 
+
+Answer to judge:
+Grand Harbour
+
+Passages shown to the system (exactly as displayed):
+
+[1] Ivan Zammit
+Ivan Zammit (born 17 March 1972 in Valletta, Malta) is a former professional footballer, currently the head coach at Maltese First Division side Gżira United.
+
+[2] Adriatic Sea
+The Adriatic Sea is a body of water separating the Italian Peninsula from the Balkan peninsula and the Apennine Mountains from the Dinaric Alps and adjacent ranges.  The Adriatic is the northernmost arm of the Mediterranean Sea, extending from the Strait of Otranto (where it connects to the Ionian Sea) to the northwest and the Po Valley.  The countries with coasts on the Adriatic are Albania, Bosnia and Herzegovina, Croatia, Italy, Montenegro and Slovenia.  The Adriatic contains over 1,300 islands, mostly located along its eastern, Croatian coast.  It is divided into three basins, the northern being the shallowest and the southern being the deepest, with a maximum depth of 1233 m .  The Otranto Sill, an underwater ridge, is located at the border between the Adriatic and Ionian Seas.  The prevailing currents flow counterclockwise from the Strait of Otranto, along the eastern coast and back to the strait along the western (Italian) coast.  Tidal movements in the Adriatic are slight, although larger amplitudes are known to occur occasionally.  The Adriatic's salinity is lower than the Mediterranean's because the Adriatic collects a third of the fresh water flowing into the Mediterranean, acting as a dilution basin.  The surface water temperatures generally range from 30 C in summer to 12 C in winter, significantly moderating the Adriatic Basin's climate.
+
+[3] Caucasian Riviera
+Caucasian Riviera is located along the eastern coast of the Black Sea under the Caucasus Mountains.  It runs from Novorossiysk, Russia to Sarpi, Georgia.  The area is divided into five regions, of which four (Adjara, Guria, Samegrelo, and Abkhazia) are located in Georgia, and one (the Black Sea coast of Krasnodar Krai) is in Russia.  Caucasian Riviera is 600 km long, 350 km of which belongs to Russia and 250 km to Georgia.  The coast is located on the same latitude as the French Riviera, the Italian Riviera, New York City and the Korean Peninsula.
+
+[4] List of monarchs of Prussia
+The monarchs of Prussia were members of the House of Hohenzollern who were the hereditary rulers of the former German state of Prussia from its founding in 1525 as the Duchy of Prussia.  The Duchy had evolved out of the Teutonic Order, a Roman Catholic crusader state and theocracy located along the eastern coast of the Baltic Sea.  The Teutonic Knights were under the leadership of a Grand Master, the last of whom, Albert, converted to Protestantism and secularized the lands, which then became the Duchy of Prussia.  The Duchy was initially a vassal of the Kingdom of Poland, as a result of the terms of the Prussian Homage whereby Albert was granted the Duchy as part of the terms of peace following the Prussian War.  When the main line of Prussian Hohenzollerns died out in 1618, the Duchy passed to a different branch of the family, who also reigned as Electors of Brandenburg in the Holy Roman Empire.  While still nominally two different territories, Prussia under the suzerainty of Poland and Brandenburg under the suzerainty of the Holy Roman Empire, the two states are known together historiographically as Brandenburg-Prussia.  Following the Second Northern War, a series of treaties freed the Duchy of Prussia from any vassalage to any other state, making it a fully sovereign Duchy in its own right.  This complex situation (where the Hohenzollern ruler of the independent Duchy of Prussia was also a subject of the Holy Roman Emperor as Elector of Brandenburg) laid the eventual groundwork for the establishment of the Kingdom of Prussia in 1701.  For diplomatic reasons, the rulers of the state were known as the King in Prussia from 1701 to 1772; largely because they still owed fealty to the Emperor as Electors of Brandenburg, the "King in Prussia" title (as opposed to "King of ...
+
+[5] Valletta
+Valletta ( ; ] ) is the capital city of Malta, colloquially known as Il-Belt (] ; lit.  "The City") in Maltese.  Geographically, it is located in the South Eastern Region, in the central-eastern portion of the main island of Malta having its western coast with access to the Marsamxett Harbour and its eastern coast in the Grand Harbour.  The historical city has a population of 6,444 (as of March 2014), while the metropolitan area around it has a population of 393,938.  Valletta is the southernmost capital of Europe and the second southernmost capital of the European Union after Nicosia.
+
+[6] Bombay Hook National Wildlife Refuge
+The Bombay Hook National Wildlife Refuge is a 15,978 acre National Wildlife Refuge located along the eastern coast of Kent County, Delaware, United States, on Delaware Bay.  It was established on March 16, 1937 as a refuge and breeding ground for migratory and wintering waterfowl along the Atlantic Flyway.  The Refuge was purchased from local land owners with federal duck stamp funds.

@@ -1,0 +1,27 @@
+Item HV015
+
+Question:
+What year was the 2nd wife of the leader of the hussites born?
+
+Answer to judge:
+c. 1430
+
+Passages shown to the system (exactly as displayed):
+
+[1] George of Poděbrady
+George of Kunštát and Poděbrady (23 April 1420 – 22 March 1471), also known as Poděbrad or Podiebrad (Czech: "Jiří z Poděbrad" ; German: "Georg von Podiebrad" ), was King of Bohemia (1458–1471).  He was leader of the Hussites.  He is known for his idea and attempt to establish common European institutions.  It is seen as the first historical vision of European unity.
+
+[2] Alice Faye
+Alice Faye (born Alice Jeane Leppert; May 5, 1915 – May 9, 1998) was an American actress and singer, described by "The New York Times" as "one of the few movie stars to walk away from stardom at the peak of her career". She was the 2nd wife of actor and comedian Phil Harris.
+
+[3] Rosmah Mansor
+Datin Paduka Seri Hajjah Rosmah Mansor (born 10 December 1951) is the 2nd wife of Najib Razak, who is the sixth Prime Minister of Malaysia.  She was educated at the University of Malaya, and at Louisiana State University in the United States, where she graduated in 1978.
+
+[4] Lyman Paine
+George Lyman Paine Jr. (November 16, 1901 – July 1, 1978), known as Lyman Paine, was an American architect and radical left activist.  He is known for his work with the Correspondence Publishing Committee with his 2nd wife Frances Drake Paine, and was closely associated with James Boggs and Grace Lee Boggs.
+
+[5] Joanna of Rožmitál
+Joanna of Rožmitál (c. 1430 – 12 November 1475) was Queen consort of Bohemia as the second wife of George of Poděbrady.
+
+[6] Charles Bierer Wrightsman
+Charles Bierer Wrightsman (13 June 1895 – 27 May 1986 in Manhattan) was an American oil executive and arts patron.  His 2nd wife Jayne was also an arts patron.

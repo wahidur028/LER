@@ -1,0 +1,27 @@
+Item HV021
+
+Question:
+Which film whose director is younger, Mommy Is At The Hairdresser'S or Down Three Dark Streets?
+
+Answer to judge:
+Mommy Is At The Hairdresser'S
+
+Passages shown to the system (exactly as displayed):
+
+[1] Mommy Is at the Hairdresser's
+Mommy Is at the Hairdresser's  is a 2008 drama directed by Léa Pool.
+
+[2] Down Three Dark Streets
+Down Three Dark Streets is a 1954 film noir crime film directed by Arnold Laven and starring Broderick Crawford and Ruth Roman. The screenplay was written by Gordon Gordon and Mildred Gordon, based on their novel "Case File FBI".
+
+[3] Élie Dupuis
+Élie Dupuis is a Canadian musician, film and television performer from the Canadian province of Quebec, best known for his role in the Léa Pool film" Mommy Is at the Hairdresser's( Maman est chez le coiffeur)". His work as a performer has been recognized by popular Quebec entertainment media such as the French- language version of Canoe.ca.
+
+[4] The Hairdresser
+The Hairdresser is a 2010 German comedy film directed by Doris Dörrie.
+
+[5] Arnold Laven
+Arnold Laven (February 3, 1922 – September 13, 2009) was an American film and television director and producer. He was one of the founders and principals of the American film and television production company Levy-Gardner-Laven. Laven was a producer of, among other things, the western television series "The Rifleman" and "The Big Valley". He also directed motion pictures, including "Without Warning!The RackThe Monster That Challenged the WorldGeronimoRough Night in Jericho", and "Sam Whiskey". In the 1970s and early 1980s, Laven directed dozens of episodes of television series, including episodes of "MannixThe A-TeamHill Street BluesThe Six Million Dollar ManFantasy IslandThe Rockford Files" and "CHiPs".
+
+[6] Léa Pool
+Léa Pool C.M.( born 8 September 1950) is a Swiss- Canadian filmmaker who also teaches film at UQAM. She has directed several feature films, including" Anne Trister"( 1986) and" Set Me Free( Emporte- moi)"( 1999), both of which screened at the prestigious Berlin International Film Festival, where the latter won the Special Prize of the Ecumenical Jury.

@@ -1,0 +1,27 @@
+Item HV079
+
+Question:
+Which film has the director who died later, Angelique And The King or Going Hollywood?
+
+Answer to judge:
+Going Hollywood
+
+Passages shown to the system (exactly as displayed):
+
+[1] Angelique and the King
+Angelique and the King( French: Angélique et le Roy), Italian: Angelica alla corte del re) is a 1966 historical adventure film directed by Bernard Borderie. It stars Michèle Mercier. It was made as a co-production between France, Italy and West Germany. It was shot at the Billancourt Studios in Paris. Location shooting took place at Versailles, the Abbey of Fontenay, the Château de Chantilly and Senlis. The film's sets were designed by the art director Robert Giordani.
+
+[2] Going Hollywood
+Going Hollywood is a 1933 American pre-Code musical film directed by Raoul Walsh and starring Marion Davies and Bing Crosby. It was written by Donald Ogden Stewart and based on a story by Frances Marion. " Going Hollywood" was released by Metro- Goldwyn- Mayer on December 22, 1933.
+
+[3] Raoul Walsh
+Raoul A. Walsh( March 11, 1887 December 31, 1980) was an American film director, actor, founding member of the Academy of Motion Picture Arts and Sciences( AMPAS) and the brother of the silent screen actor George Walsh. He was known for portraying John Wilkes Booth in the silent classic" The Birth of a Nation"( 1915) and for directing such films as" The Big Trail"( 1930), starring John Wayne," High Sierra"( 1941), starring Ida Lupino and Humphrey Bogart; and" White Heat"( 1949), starring James Cagney and Edmond O'Brien. He directed his last film in 1964.
+
+[4] D.King
+Justin Busia( born November 27, 1989), also known as D. King or DK, is an American rapper, songwriter, and recording artist in the hip hop genre. The name" D. King" or" DK" is short for" Don and the King".
+
+[5] Bernard Borderie
+Bernard Borderie( 10 June 1924 in Paris – 28 May 1978 in Paris), son of Raymond Borderie, one of the producers of" Les Enfants du ParadisChildren of Paradise", 1945), was a French film director and screenwriter.
+
+[6] Drew Esocoff
+Drew Esocoff( born c. 1957) is an American television sports director, who as of 2006 has been the director of NBC Sunday Night Football.

@@ -1,0 +1,69 @@
+% Draft text for the author. Not inserted into any manuscript file.
+% Numbers from outputs/SUMMARY.json (residual_abstention_nov06, 2026-11-06). Table: table_residual_abstentions.tex
+
+% ---------------------------------------------------------------- main text (Results or Discussion)
+\smallskip\noindent\emph{Residual abstentions.}
+\LER{} leaves 804 of the 1{,}462 initial abstentions unanswered.
+Table~\ref{tab:residual-abstentions} assigns each to the first stage
+at which it fails, using the annotated support and the logged repair
+prompts. In 404 cases (50.2\%), some annotated supporting text is
+absent from the repair prompt. Most are selection misses: in 329 cases
+at most two supporting passages were missing, yet the two additions did
+not include them all. Only 58 cases, all MuSiQue questions, need more
+than two additions, and 17 lose supporting text beyond the
+1{,}800-character display limit. In the other 400 cases (49.8\%),
+every annotated supporting text and the gold answer string appear in
+the prompt, yet no answer is admitted. The reader writes
+\texttt{NOT\_FOUND} on both attempts in 372 cases, returns no answer line
+in 18 and gives an answer that fails the lexical admission check in 10.
+MuSiQue accounts for 531 of the 804 cases and for 354 of the 387
+selection and budget failures; 2WikiMultihopQA compositional and
+inference questions account for 142 of the 372 double abstentions.
+Additional evidence alone does not recover most cases: whole-pool
+rereading displays the complete support for 384 of the 387 selection
+and budget cases but answers 116. Of the 804, 495 receive no answer in
+any saved execution (Supplement~S\,X).
+
+% ---------------------------------------------------------------- supplement section
+\subsection{Residual abstentions}\label{sup:residual}
+Among the 329 selection misses, 197 lacked one supporting passage and
+132 lacked two. The two additions supplied 72 of these 461 passages,
+leaving 389 missing after repair. For 372 of the 389, the title does not
+appear in the initial evidence, so the link prior cannot promote the
+passage; in 137 cases a linked non-supporting passage occupies a slot,
+and in 175 an unlinked non-supporting passage receives a higher
+conditioned score. Of the 389 missing passages, 68 rank third in the
+\LER{} ordering and 195 rank seventh or lower; in 149 of the 329 cases,
+every missing passage ranks seventh or lower. Completing the support from the \LER{} ranking
+would need three or four additions in 88 cases and more than six in 176.
+With two additions, question-only ordering would complete 53 of these
+cases and conditioned scoring without the link prior 34; both rules
+lose other cases that \LER{} completes. The 58 budget cases are MuSiQue
+questions missing three (56) or four (2) supporting passages.
+
+Reader-stage failures concentrate in Class~A: 252 of the 400
+visible-support cases are Class~A, against 141 of the 631
+visible-support questions that \LER{} answers. By question type, they
+concentrate in 2WikiMultihopQA compositional (114) and inference (28),
+MuSiQue two-hop (95) and HotpotQA bridge (49) questions. Every request
+ended normally and none was flagged for context-overflow risk. The 18
+outputs without an answer line consist only of the line
+``Support:''. Of the 10 rejected answers, 1 is
+benchmark-exact and 5 have $F_1 \ge 0.5$. A separate execution of the
+same policy on the same triggers answered 41 of the 804 and left 53 of
+the 658 recovered questions unanswered.
+
+These counts rely on annotated support. They do not show that every
+visible-support abstention is a reader error: some questions may be
+unanswerable as written or carry incomplete annotations, and an
+abstention is then appropriate. Whole-pool, ranking-policy and
+common-reader executions are separate policies, so the ``no answer in
+any saved execution'' count is descriptive.
+
+% ---------------------------------------------------------------- replacement for the existing supplement sentence
+% Current: "For \LER{}, 404 of 804 final abstentions lack complete visible support, consistent with its two-passage budget."
+% Suggested:
+For \LER{}, 404 of 804 final abstentions lack complete visible support:
+58 need more than two additions, 329 are selection misses within the
+two-passage budget and 17 lose supporting text beyond the display limit
+(Supplement~\ref{sup:residual}).

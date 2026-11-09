@@ -1,0 +1,27 @@
+Item HV277
+
+Question:
+What type of building does Jim Bartels and ʻIolani Palace have in common?
+
+Answer to judge:
+museum
+
+Passages shown to the system (exactly as displayed):
+
+[1] Jim Bartels
+Henry James "Jim" Nape Bartels (July 25, 1945 – April 20, 2003) was a Hawaiian museum curator and historian, who was the curator of ʻIolani Palace and later Washington Place.
+
+[2] ʻIolani Palace
+The ʻ Iolani Palace was the royal residence of the rulers of the Kingdom of Hawaii beginning with Kamehameha III under the Kamehameha Dynasty (1845) and ending with Queen Liliʻuokalani (1893) under the Kalākaua Dynasty, founded by her brother, King David Kalākaua.  It is located in the capitol district of downtown Honolulu in the U.S. state of Hawaiʻ i.  It is now a National Historic Landmark listed on the National Register of Historic Places.  After the monarchy was overthrown in 1893, the building was used as the capitol building for the Provisional Government, Republic, Territory, and State of Hawaiʻ i until 1969.  The palace was restored and opened to the public as a museum in 1978.  The 'Iolani Palace is the only royal palace on US soil.
+
+[3] Guitar and Lute Workshop
+The Guitar and Lute Workshop (GLW) was a manufacturer of custom guitars, ukuleles, and period stringed instruments based in Honolulu, Hawaii between 1970 and 1976.  The workshop was known primarily for the talented luthiers employed in either construction of guitars, or the musicians that taught at the workshop or that used guitars made at the workshop.  Additionally, an independent piano restoration and tuning business operated above the workshop floor and studios for at least two years.  The GLW was notable as a nexus of activity supporting native Hawaiian musical cultural discovery during the Second Hawaiian Renaissance of the 1970s, with key Hawaiian musicians such as Keola Beamer and Kapono Beamer gaining starts in their careers at the GLW, as well as musical instrument restoration for instruments of Hawaiian royalty (of the Kingdom of Hawaii), now curated by ʻIolani Palace.  Additionally, the GLW's focus on traditional period stringed instruments was, in part, responsible for the resurgent interest in the viol and traditional luthierie methods within the western United States in the early 1970s.
+
+[4] Building typology
+Building typology refers to the study and documentation of a set of buildings which have similarities in their type of function or form.  There are two ways of looking at the term "building typology".  The first is a functional typology that categorizes buildings into groups by the similarity of their use.  A functional building typology under this definition may create groups such as hospitals, schools, and shopping centers (see more examples in the list of building types by use).  The second is a typology that groups buildings according to their forms, which is explained is this article.  Formal building typology may be based on configuration, format, or relationships of building to streets and each other.  Any single functional type can be subdivided into formal types.  For example, the residential functional type may be further subdivided into formal categories such as high rise towers, single family homes, duplexes, and townhouses.  The townhouse building is one formal type that has a specific configuration: single units are placed side-by-side with others, vertically oriented up to four stories tall, and facing the street.  Many more variations of this formal type are found around the world, each with variations that are the result of local materials, cultural habits, age and technology.  Documenting a type is the process of discovering the elements of similar forms which are the same.  Usually building types are distinguished by their basic form, site configuration, and scale, but not their specific architectural style, color, or even precise use.and are related to the era, the culture, and the environment in which they arise.
+
+[5] Kathleen S. Bartels
+Kathleen S. Bartels is the current director of the Vancouver Art Gallery in Vancouver, BC.  Since 2001, Bartels’ direction has guided the Gallery’s growth in its arts programs and exhibitions.  She is also leading the Gallery’s current initiative to build a new and expanded building.
+
+[6] German submarine U-139 (1940)
+German submarine "U-139" was a Type IID U-boat of Nazi Germany's "Kriegsmarine" during World War II.  Her keel was laid down on 20 November 1939 by Deutsche Werke in Kiel as yard number 268.  She was launched on 28 July 1940 and commissioned on 24 July 1940 with "Kapitänleutnant" Robert Bartels in command.

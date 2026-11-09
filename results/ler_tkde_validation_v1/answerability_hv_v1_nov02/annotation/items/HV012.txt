@@ -1,0 +1,27 @@
+Item HV012
+
+Question:
+Which film has the director who was born earlier, Day Of The Cobra or Time Of Roses?
+
+Answer to judge:
+Day Of The Cobra
+
+Passages shown to the system (exactly as displayed):
+
+[1] Time of Roses
+Time of Roses is a 1969 Finnish science fiction film directed by Risto Jarva, about an innocent girl glamour model legend and a journalist trying to find out her true essence for a biography. The story is set in the year 2012. The script was written by Peter von Bagh, Jarva, and Jaakko Pakkasvirta. The girl was played by Ritva Veps ä and the muckraking journalist( transparently based on Veikko Ennala) taking a foray into idealism by Arto Tuominen. The film premiered 2 July 1969.
+
+[2] Day of the Cobra
+Day of the Cobra is a 1980 Italian" poliziottesco" film directed by Enzo G. Castellari.
+
+[3] Mad Cobra
+Ewart Everton Brown( born 31 March 1968), better known by his stage name of Mad Cobra or simply Cobra is a Jamaican reggae musician.
+
+[4] Enzo G. Castellari
+Enzo Girolami Castellari( born 29 July 1938) is an Italian director, screenwriter and actor.
+
+[5] Risto Jarva
+Risto Antero Jarva( 15 July 1934, Helsinki – 16 December 1977, Helsinki) was a Finnish filmmaker. His last film was" Jäniksen vuosi The Year of the Hare"). He died in a car accident on his way back from a private showing of the film, and the subsequent party. Jarva usually approached his long films and short documentary films from some social problem and from one or more possible ways to solve it. Such problems included the widespread use of cars, the position of women, city planning, pollution, the role of gossip magazines' journalists, and the Finnish society's remaining ideological divides. His 1967 film" The Diary of a Worker" was entered into the 5th Moscow International Film Festival. Jarva worked as an artistic professor of the film from 1970 to 1975 and as the Helsinki Applied Arts and Industry College's senior teacher from 1975 to 1977.
+
+[6] Edward Yates
+Edward J. Yates( September 16, 1918 – June 2, 2006) was an American television director who was the director of the ABC television program" American Bandstand" from 1952 until 1969.

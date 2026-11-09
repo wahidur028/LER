@@ -1,0 +1,27 @@
+Item HV198
+
+Question:
+Which film whose director is younger, American Hustle or The Fair Cheat?
+
+Answer to judge:
+American Hustle
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Fair Cheat
+The Fair Cheat is a 1923 American silent comedy film directed by Burton L. King and starring Edmund Breese, Wilfred Lytell and Dorothy Mackaill.
+
+[2] American Hustle
+American Hustle is a 2013 American black comedy crime film directed by David O. Russell. It was written by Eric Warren Singer and Russell, inspired by the FBI Abscam operation of the late 1970s and early 1980s. It stars Christian Bale and Amy Adams as two con artists who are forced by an FBI agent( Bradley Cooper) to set up an elaborate sting operation on corrupt politicians, including the mayor of Camden, New Jersey( Jeremy Renner). Jennifer Lawrence plays the unpredictable wife of Bale's character. Principal photography on the film began on March 8, 2013, in Boston and Worcester, Massachusetts, and New York City. " American Hustle" had its nationwide release in the United States on December 13, 2013. It opened to wide acclaim from critics, who praised its screenplay and ensemble cast. The film received ten nominations at the 86th Academy Awards, including Best Picture, Best Director, Best Original Screenplay, Best Actor( Bale), Best Actress( Adams), Best Supporting Actor( Cooper), and Best Supporting Actress( Lawrence), but did not win in any category. It received three BAFTA Awards, three Golden Globe Awards, including Best Motion Picture – Musical or Comedy, and the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.
+
+[3] David O. Russell
+David Owen Russell( born August 20, 1958) is an American film director, screenwriter, and producer. His early directing career includes the comedy films" Spanking the Monkey"( 1994)," Flirting with Disaster"( 1996)," Three Kings"( 1999), and" I ♥ Huckabees"( 2004). Three of Russell's more recent films – the biographical sports drama" The Fighter"( 2010), the romantic comedy- drama" Silver Linings Playbook"( 2012), and the comedy- drama crime film" American Hustle"( 2013) – were commercially successful and acclaimed by critics, having earned Russell three Academy Award nominations for Best Director, as well as a Best Adapted Screenplay nomination for" Silver Linings Playbook" and a Best Original Screenplay nomination for" American Hustle". Russell received his seventh Golden Globe nomination for the semi-biographical comedy- drama" Joy"( 2015).
+
+[4] Katt Williams: American Hustle
+Katt Williams: American Hustle, also known as American Hustle: The Movie, is a 2007 comedy film directed by Brit McAdams, and written by Brit McAdams and Katt Williams. The film was R-rated for its sexual content, drug use, and profanity.
+
+[5] Burton L. King
+Burton L. King( August 25, 1877 – May 4, 1944) was an American film actor and director. One of his best- known productions was" The Lost Battalion"( 1919).
+
+[6] Vadim Vlasov
+Vadim Nikolayevich Vlasov( born 19 December 1980) is a former Russian football player. He is a younger brother of Dmitri Vlasov.

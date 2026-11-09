@@ -1,0 +1,27 @@
+Item HV031
+
+Question:
+What was the rank of the leader of the army defeated by West Saxon forces?
+
+Answer to judge:
+Viking leader commonly referred to as a king
+
+Passages shown to the system (exactly as displayed):
+
+[1] Odda, Ealdorman of Devon
+Odda, also known as Oddune, was a ninth-century ealdorman of Devon.  He is known for his victory at the Battle of Cynwit in 878, where his West Saxon forces defeated a Viking army led by Ubba, brother of the Viking chiefs Ivar the Boneless and Halfdan Ragnarsson.
+
+[2] Bagsecg
+Bagsecg (also known as Bægsecg or Bagsec) (died 8 January 871) was a Viking leader commonly referred to as a king.  In 870 or 871 he led The Great Summer Army to England.  His forces joined those of the Great Danish Army which had already overrun much of England.  He and Halfdan Ragnarsson became the leaders of a joint invasion of the Kingdom of Wessex.  He was killed at the Battle of Ashdown, fighting a West Saxon Army led by King Ethelred and his younger brother, the future Alfred the Great.
+
+[3] Russian Civil War
+The Russian Civil War (Russian: Гражда́нская война́ в Росси́и , "Grazhdanskaya voyna v Rossiyi" ; November 1917 – October 1922) was a multi-party war in the former Russian Empire immediately after the Russian Revolutions of 1917, as many factions vied to determine Russia's political future.  The two largest combatant groups were the Red Army, fighting for the Bolshevik form of socialism led by Vladimir Lenin, and the loosely allied forces known as the White Army, which included diverse interests favoring monarchism, capitalism and alternative forms of socialism, each with democratic and antidemocratic variants.  In addition, rival militant socialists and nonideological Green armies fought against both the Bolsheviks and the Whites.  Eight foreign nations intervened against the Red Army, notably the Allied Forces and the pro-German armies.  The Red Army defeated the White Armed Forces of South Russia in Ukraine and the army led by Admiral Aleksandr Kolchak in Siberia in 1919.  The remains of the White forces commanded by Pyotr Nikolayevich Wrangel were beaten in Crimea and evacuated in late 1920.  Lesser battles of the war continued on the periphery for two more years, and minor skirmishes with the remnants of the White forces in the Far East continued well into 1923.  The war ended in 1923 in the sense that Red control of the newly formed Soviet Union was now assured, although armed national resistance in Central Asia was not completely crushed until 1934.  There were an estimated 7,000,000–12,000,000 casualties during the war, mostly civilians.  The Russian Civil War has been described by some as the greatest national catastrophe that Europe had yet seen.
+
+[4] Æthelwulf
+Æthelwulf (Old English for "Noble Wolf"; died 13 January 858) was King of Wessex from 839 to 858.  In 825, his father, King Egbert, defeated King Beornwulf of Mercia, ending a long Mercian dominance over Anglo-Saxon England south of the Humber.  Egbert sent Æthelwulf with an army to Kent, where he expelled the Mercian sub-king and was himself appointed sub-king.  After 830, Egbert maintained good relations with Mercia, and this was continued by Æthelwulf when he became king in 839, the first son to succeed his father as West Saxon king since 641.
+
+[5] Ubba
+Ubba, also known as Hubba, Ubbe, and Ubbi, was a mid-ninth-century Viking chieftain and one of the commanders of the Great Army, a coalition of Norse warriors that in AD 865 invaded the Anglo-Saxon kingdoms of Northumbria, Mercia, East Anglia and Wessex.
+
+[6] West Saxon dialect
+West Saxon was one of four distinct dialects of Old English.  The three others were Kentish, Mercian and Northumbrian (the latter two were similar and are known as the Anglian dialects).  West Saxon was the language of the kingdom of Wessex, and was the basis for successive widely used literary forms of Old English: the Early West Saxon of Alfred the Great's time, and the Late West Saxon of the late 10th and 11th centuries.

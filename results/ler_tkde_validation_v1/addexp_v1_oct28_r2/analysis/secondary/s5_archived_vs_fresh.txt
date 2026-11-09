@@ -1,0 +1,11 @@
+archived (0.6103910311910311, {'hotpotqa': 0.7243, '2wiki': 0.6536, 'musique': 0.4533})
+fresh (0.6262261072261072, {'hotpotqa': 0.7397, '2wiki': 0.6836, 'musique': 0.4554})
+archived backbone (0.5206953046953047, {'hotpotqa': 0.691, '2wiki': 0.4836, 'musique': 0.3875})
+fresh backbone (0.5281250971250971, {'hotpotqa': 0.6863, '2wiki': 0.4967, 'musique': 0.4014})
+keys same True triggers old/new 91 89 both 86
+e0 same 300 backbone answer same 276 final same 269
+repair added same 86 of 86 repair ans same 77
+changed n 31 sum delta F1 4.751 up 16 down 6
+ours_backbone 2026-10-04T12:22:09+0000 c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb {'num_ctx': 32768, 'K': 4, 'doc_order': 'rerank', 'select': 'topk'} {'n/uniform_v2_runner.py': '7b5d5ca5', 'alidation/v2_common.py': '01a58aa7', 'agents/answer_agent.py': '9f7843b9'}
+ours_ler 2026-10-04T12:51:44+0000 c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb {'num_ctx': 32768} {'E_V1/cascade_runner.py': 'c426326f', 'D_CASCADE_V1/reader.py': '3fbf799d', 'tion/arms_v2_runner.py': 'fd32d133', 'alidation/v2_common.py': '01a58aa7', 'agents/answer_agent.py': '9f7843b9'}
+fresh 2026-10-29T08:39:06+0000 c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb {'n/uniform_v2_runner.py': '7b5d5ca5', 'alidation/v2_common.py': '01a58aa7', 'agents/answer_agent.py': '9f7843b9'}

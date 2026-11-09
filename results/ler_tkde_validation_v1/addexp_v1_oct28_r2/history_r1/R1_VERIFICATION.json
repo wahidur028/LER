@@ -1,0 +1,280 @@
+{
+ "all_pass": true,
+ "n": 42,
+ "labels_changed": [
+  [
+   "B",
+   "em",
+   "LER_minus_ICRQ"
+  ],
+  [
+   "B",
+   "em",
+   "d_removed"
+  ],
+  [
+   "B",
+   "em",
+   "change"
+  ],
+  [
+   "B",
+   "em",
+   "LER_minus_IRG_T2"
+  ],
+  [
+   "B",
+   "em",
+   "LER_minus_IRG_T3"
+  ],
+  [
+   "D",
+   "em",
+   "LER_minus_ICRQ"
+  ],
+  [
+   "D",
+   "em",
+   "d_removed"
+  ],
+  [
+   "D",
+   "em",
+   "change"
+  ],
+  [
+   "D",
+   "em",
+   "LER_minus_IRG_T2"
+  ],
+  [
+   "D",
+   "em",
+   "LER_minus_IRG_T3"
+  ]
+ ],
+ "checks": [
+  {
+   "check": "B: exactly the five protocol F1 contrasts are primary",
+   "pass": true,
+   "detail": [
+    "LER_minus_ICRQ",
+    "LER_minus_IRG_T2",
+    "LER_minus_IRG_T3",
+    "change",
+    "d_removed"
+   ]
+  },
+  {
+   "check": "B: no EM contrast is primary",
+   "pass": true,
+   "detail": 10
+  },
+  {
+   "check": "B: secondary F1 contrasts stay secondary",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "B: every number and non-label field equals the original",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "B: only the five EM labels changed",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "B: frozen scoring script hash recorded unchanged in the original",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B: scorer inputs unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B: scorer role",
+   "pass": true,
+   "detail": "primary"
+  },
+  {
+   "check": "D: exactly the five protocol F1 contrasts are primary",
+   "pass": true,
+   "detail": [
+    "LER_minus_ICRQ",
+    "LER_minus_IRG_T2",
+    "LER_minus_IRG_T3",
+    "change",
+    "d_removed"
+   ]
+  },
+  {
+   "check": "D: no EM contrast is primary",
+   "pass": true,
+   "detail": 10
+  },
+  {
+   "check": "D: secondary F1 contrasts stay secondary",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "D: every number and non-label field equals the original",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "D: only the five EM labels changed",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "D: frozen scoring script hash recorded unchanged in the original",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D: scorer inputs unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D: scorer role",
+   "pass": true,
+   "detail": "sensitivity"
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "40 rows, 12 columns"
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: family column follows the rule",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: Bonferroni status consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "20 rows, 11 columns"
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: family column follows the rule",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: Bonferroni status consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "20 rows, 11 columns"
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: family column follows the rule",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: Bonferroni status consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "top-level: EM rows of the five contrasts keep their intervals, marked descriptive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "top-level: all other secondary rows stay blank, as in the original",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "top-level: exactly five primary rows carry the primary scorer role",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "all other package files are byte-identical to the original",
+   "pass": true,
+   "detail": "119 identical; []"
+  },
+  {
+   "check": "predictions byte-identical",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "check": "resources byte-identical",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "check": "populations and admissions byte-identical",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "tables and claims byte-identical",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "check": "frozen protocol and code byte-identical",
+   "pass": true,
+   "detail": 6
+  },
+  {
+   "check": "no description places EM in the primary family",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "original zip hash unchanged",
+   "pass": true,
+   "detail": "099291dee766f0a6"
+  },
+  {
+   "check": "original directory matches its package manifest",
+   "pass": true,
+   "detail": 127
+  },
+  {
+   "check": "frozen code hashes verify",
+   "pass": true,
+   "detail": 37
+  },
+  {
+   "check": "frozen input hashes verify",
+   "pass": true,
+   "detail": 41
+  },
+  {
+   "check": "initial input hashes verify",
+   "pass": true,
+   "detail": 16
+  },
+  {
+   "check": "saved run files verify",
+   "pass": true,
+   "detail": 72
+  },
+  {
+   "check": "protocol stamp verifies",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

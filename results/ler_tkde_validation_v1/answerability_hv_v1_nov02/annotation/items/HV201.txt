@@ -1,0 +1,27 @@
+Item HV201
+
+Question:
+When was the defending titlist of 2009–10 Biathlon World Cup – Pursuit Men born? 
+
+Answer to judge:
+27 January 1974
+
+Passages shown to the system (exactly as displayed):
+
+[1] 2009–10 Biathlon World Cup – Pursuit Men
+The 2009–10 Biathlon World Cup – Pursuit Men started on December 13, 2009 in Hochfilzen and finished on March 20, 2010 in Oslo.  Defending titlist is Ole Einar Bjørndalen of Norway.
+
+[2] 2009–10 Biathlon World Cup – Individual Men
+The 2009–10 Biathlon World Cup – Individual Men will start at Thursday December 3, 2009 in Östersund and will finish Thursday February 18, 2009 in Vancouver at the olympic Biathlon event.  Defending titlist is Michael Greis of Germany.
+
+[3] 2008–09 Biathlon World Cup – Pursuit Men
+The 2008-09 Biathlon World Cup/Pursuit Men started at Sunday December 7, 2008 in Östersund and will finish Saturday March 28, 2009 in Khanty-Mansiysk.  Defending titlist is Ole Einar Bjørndalen of Norway.
+
+[4] 2010–11 Biathlon World Cup – Pursuit Men
+The 2010–11 Biathlon World Cup – Pursuit Men will start at Sunday December 5, 2009 in Östersund and will finish Saturday March 19, 2011 in Oslo.  Defending titlist is Martin Fourcade of France.
+
+[5] Ole Einar Bjørndalen
+Ole Einar Bjørndalen (born 27 January 1974) is a Norwegian professional biathlete, often referred to by the nickname "The King of Biathlon".  He is the most medaled Olympian in the history of the Winter Olympic Games, with 13 medals.  He is also the most successful biathlete of all time at the Biathlon World Championships, having won 45 medals, more than double that of any other biathlete except Martin Fourcade.  With 95 World Cup wins, Bjørndalen is ranked first all-time for career victories on the Biathlon World Cup tour, more than twice that of anyone else but Fourcade.  He has won the Overall World Cup title six times, in 1997–98, in 2002–03, in 2004–05, in 2005–06, in 2007–08 and in 2008–09, the same as Martin Fourcade and female record holder Magdalena Forsberg.
+
+[6] 2009–10 Biathlon World Cup – Relay Men
+The 2009–10 Biathlon World Cup – Relay Men will start at Sunday December 6, 2009 in Östersund and will finish Friday February 26, 2009 in Vancouver at the olympic Biathlon event.  Defending titlist is Austrian team.

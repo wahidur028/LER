@@ -1,0 +1,27 @@
+Item HV267
+
+Question:
+What was the name of one of Top Dog's cast members in the Walker, Texas Ranger?
+
+Answer to judge:
+Chuck Norris
+
+Passages shown to the system (exactly as displayed):
+
+[1] Top Dog (1995 film)
+Top Dog is a 1995 buddy cop action comedy film directed by Aaron Norris and starring Chuck Norris. Written by Aaron Norris and Tim Grayem, it was Norris' last film to release theatrically before he shifted to direct-to-video films for several years.
+
+[2] Walker, Texas Ranger
+Name Portrayed by Occupation Seasons Pilot 5 6 7 8 Cordell Walker Chuck Norris Texas Ranger Main James Trivette Clarence Gilyard Texas Ranger Main Alexandra Cahill Sheree J. Wilson Assistant District Attorney Main CD Parker Gailard Sartain former Texas Ranger, bar owner Main Noble Willingham Main Raymond Firewalker Floyd Westerman, Apesanahkwat Walker's uncle Main Guest Trent Malloy Jimmy Wlcek karate instructor, private detective Recurring Main Carlos Sandoval Marco Sanchez police detective Recurring Main Francis Gage Judson Mills Texas Ranger Main Sydney Cooke Nia Peeples Texas Ranger Main
+
+[3] Sheree J. Wilson
+Sheree Julienne Wilson (born December 12, 1958) is an American actress, producer, businesswoman, and model. She is best known for her roles as April Stevens Ewing on the American primetime television series Dallas (1986 -- 1991) and as Alex Cahill - Walker on the television series Walker, Texas Ranger (1993 -- 2001).
+
+[4] Sheree J. Wilson
+Sheree Julienne Wilson (born on December 12, 1958) is an American actress, producer, businesswoman, and model. She is best known for her roles as April Stevens Ewing on the American primetime television series Dallas (1986 -- 1991) and as Alex Cahill - Walker on the television series Walker, Texas Ranger (1993 -- 2001).
+
+[5] Scott Cooley
+Scott Cooley (1845 – June 1876) was an Old West Texas Ranger and later outlaw, best known for his association with gunman Johnny Ringo.
+
+[6] Lourene George
+Lourene Walker Barto (née Lourene Walker George; July 1, 1913 – July 23, 2004) is a former Republican member of the Pennsylvania House of Representatives.

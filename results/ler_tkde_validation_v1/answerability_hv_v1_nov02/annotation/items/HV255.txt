@@ -1,0 +1,27 @@
+Item HV255
+
+Question:
+Immanuel Lutheran School is affiliated with the denomination that has how many members?
+
+Answer to judge:
+1 million
+
+Passages shown to the system (exactly as displayed):
+
+[1] Immanuel Lutheran School (Perryville, Missouri)
+Immanuel Lutheran School is located in Perryville, Missouri.  It is a private school that serves 211 students in grades PK and K-8.  Immanuel Lutheran School is coed and is affiliated with the Lutheran Church–Missouri Synod.
+
+[2] Lutheran Church–Missouri Synod
+The Lutheran Church–Missouri Synod (LCMS), often referred to simply as the Missouri Synod, is a traditional, confessional Lutheran denomination in the United States.  With 2.1 million members, it is both the eighth-largest Protestant denomination and the second-largest Lutheran body in the U.S., the largest being Evangelical Lutheran Church in America.  The LCMS was organized in 1847 at a meeting in Chicago, Illinois, as the German Evangelical Lutheran Synod of Missouri, Ohio, and Other States, a name which reflected the geographic locations of the founding congregations.  The LCMS is headquartered in Kirkwood, Missouri.
+
+[3] Immanuel Lutheran Church (Hodgkins, Illinois)
+Immanuel Lutheran Church is a congregation of the Lutheran Church–Missouri Synod, located in Hodgkins, Illinois.  The congregation was organized on December 31, 1911.  Immanuel is an LCMS member, located in the Northern Illinois District in Circuit 19.  As of 2006, Immanuel reported having 152 baptized members, and 122 confirmed members.  Rev. Adam A. Dietrich was the interim pastor from 1976 through 2011.  Rev. Walter D. Otten, formerly of St. Paul's Brookfield, IL, accepted a call Immanuel and was installed on December 4, 2011.  Rev. Otten served until June 30, 2013, when he retired.  In January 2014, the Rev. Eric N. Andersen was installed as Pastor.
+
+[4] Gutnius Lutheran Church
+The Gutnius Lutheran Church, formerly the Wabag Lutheran Church, is a Lutheran body existing in Papua New Guinea.  "Gutnius" means "Good News" in Tok Pisin.  It was established by the Lutheran Church–Missouri Synod in 1948, shortly after the Australian administration of the Territory of Papua and New Guinea permitted missionary activity to spread into the western highlands.  The church counts 125.000 parishioners, largely confined to Enga Province in the western highlands.  It operates Immanuel Lutheran Hospital and St. Paul's Lutheran Secondary School (Pausa) at Wapenamanda, Enga Province.  The church has other health and educational institutions as well.
+
+[5] Immanuel Lutheran Church
+Immanuel Church or Immanuel Lutheran Church, Immanuel Evangelical Church, or Immanuel Evangelical Lutheran Church may refer to:
+
+[6] Lincoln Lutheran Middle/High School
+Lincoln Lutheran is a private middle school and high school in Lincoln, Nebraska, United States, operated by the Lincoln Lutheran School Association, which is composed of seven Lutheran congregations in the Lincoln area.  It is accredited by the Nebraska Department of Education (NDE), National Lutheran School Accreditation, and AdvancedED.  It is also affiliated with the Lutheran Church–Missouri Synod (LCMS).

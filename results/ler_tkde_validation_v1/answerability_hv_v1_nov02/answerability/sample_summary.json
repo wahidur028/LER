@@ -1,0 +1,60 @@
+{
+ "source": {
+  "file": "musique_full_v1.0_dev.jsonl",
+  "sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "mirrors": [
+   "huggingface.co/datasets/voidful/MuSiQue",
+   "huggingface.co/datasets/bdsaglam/musique"
+  ],
+  "official_release": "github.com/StonyBrookNLP/musique (Google Drive musique_v1.0.zip; unreachable from this server)"
+ },
+ "frame": {
+  "file": "reports/recover_untouched_test_v1/exposure_cascade/untouched_musique.txt",
+  "pairs": 1559,
+  "by_hop": {
+   "2hop": 744,
+   "3hop": 542,
+   "4hop": 273
+  }
+ },
+ "sample": {
+  "pairs": 400,
+  "instances": 800,
+  "by_hop": {
+   "2hop": 191,
+   "3hop": 139,
+   "4hop": 70
+  },
+  "seed": 20261103
+ },
+ "overlap_counts": {
+  "cohort101": 118,
+  "cohort102": 138,
+  "cohort103": 129,
+  "exposure_cascade_dev": 0,
+  "exposure_project_wide": 400,
+  "e4_300": 31,
+  "router_dev300": 0,
+  "dcr_dev1": 0,
+  "dcr_test2": 0,
+  "dcr_test3": 0,
+  "reader_failures_dev1": 0,
+  "reader_failures_test2": 0,
+  "reader_failures_test3": 0,
+  "learned_scorer_val500": 0,
+  "learned_scorer_train3000": 0,
+  "official_random500_s42": 97,
+  "official_random500_s314": 74,
+  "official_random500_s2026": 77
+ },
+ "properties": {
+  "answer_string_in_U_context": 90,
+  "context_equals_MuSiQue_Ans_dev": 0
+ },
+ "supporting_missing_in_U": {
+  "2": 190,
+  "1": 200,
+  "3": 9,
+  "4": 1
+ }
+}

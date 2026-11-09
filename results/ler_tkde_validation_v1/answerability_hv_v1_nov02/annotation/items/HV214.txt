@@ -1,0 +1,27 @@
+Item HV214
+
+Question:
+Which film has the director born earlier, Légère Et Court Vêtue or Kl Special Force?
+
+Answer to judge:
+Légère Et Court Vêtue
+
+Passages shown to the system (exactly as displayed):
+
+[1] KL Special Force
+KL Special Force is a 2018 Malaysian action film directed by Syafiq Yusof. The film stars Rosyam Nor, Syamsul Yusof, and Fattah Amin. It was released on 8 March 2018 and co-produced by Skop Productions, Damofa Productions and Viper Studios.
+
+[2] Légère et court vêtue
+Légère et court vêtue, is a French comedy film from 1953, directed by Jean Laviron, written by Jean Guitton, starring Madeleine Lebeau and Louis de Funès. The scenario was based on the work of Jean Guitton –" Un amour fouA crazy love").
+
+[3] Guy Henri
+Guy Henri( also spelled" Guy- Henry" or" Guy Henry", 6 January 1922 – 9 July 2002) was a French actor, notable for roles in films including the uncredited appearance in" Légère et court vêtue". He was active from 1940 to 1970.
+
+[4] Syafiq Yusof
+Mohd Syafiq bin Mohd Yusof( born 7 December 1992) is a Malaysian actor, director, screenwriter and filmmaker. He is a younger brother of award- winning actor Syamsul Yusof and son of veteran actor Yusof Haslam. Initially began his career by making short films, his directorial debut," SAM: Saya Amat Mencintaimu" was released in 2012. Since then, he directed seven notable films which all of them became commercial success.
+
+[5] Jean Laviron
+Jean Laviron( 26 April 1915, in Paris – 15 February 1987, in Fresneaux- Montchevreuil) was a French film director and screenwriter.
+
+[6] Jacques Décombe
+Jacques Décombe is a French author, actor and director born in 1953.

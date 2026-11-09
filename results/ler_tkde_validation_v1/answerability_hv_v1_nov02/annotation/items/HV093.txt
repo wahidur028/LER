@@ -1,0 +1,27 @@
+Item HV093
+
+Question:
+Which film has the director who was born earlier, On My Skin or A Secret?
+
+Answer to judge:
+A Secret
+
+Passages shown to the system (exactly as displayed):
+
+[1] On My Skin (2018 film)
+On My Skin is an Italian drama film directed by Alessio Cremonini, starring Alessandro Borghi. The film is based on the real story of the last days of Stefano Cucchi, a 31- year- old building surveyor who died in 2009 during preventive custody, victim of police brutality.
+
+[2] On My Skin
+On My Skin( also known as" Upon My Skin") is a 2003 Italian crime- drama film written and directed by Valerio Jalongo. It was screened in competition at the 2003 Turin Film Festival.
+
+[3] A Secret
+A Secret is a 2007 French film directed and written by Claude Miller. The screenplay was based on the novel by Philippe Grimbert.
+
+[4] Alessandro Borghi (actor)
+Alessandro Borghi( born 19 September 1986) is an Italian actor. He has appeared in more than twenty films since 2006. He is part of the main cast of" Suburra" and. He won the David di Donatello for Best Actor in 2019 for his portrayal of building surveyor Stefano Cucchi, a victim of police brutality, in the film" On My Skin".
+
+[5] Valerio Jalongo
+Valerio Jalongo( born 11 May 1960) is an Italian film director and screenwriter.
+
+[6] Claude Miller
+Claude Miller( 20 February 1942 – 4 April 2012) was a French film director, producer and screenwriter.

@@ -1,0 +1,27 @@
+Item HV039
+
+Question:
+"Waputik" is the Stoney Indian word for a large hoofed mammal endemic to what continet?
+
+Answer to judge:
+North America
+
+Passages shown to the system (exactly as displayed):
+
+[1] Waputik Mountains
+The Waputik Mountains are a mountain range of the Canadian Rockies, located on the Continental Divide between Banff and Yoho National Park.  Covering an area of 1069 sqkm , the range is located west of the Howse, Blaeberry and Amiskwi Rivers and east of the Bow and Mistaya Rivers and south to Kicking Horse Pass. Named in 1884 by George M. Dawson, "waputik" is the Stoney Indian word for white goat.
+
+[2] Mountain goat
+The mountain goat ("Oreamnos americanus"), also known as the Rocky Mountain goat, is a large hoofed mammal endemic to North America.  A subalpine to alpine species, it is a sure-footed climber commonly seen on cliffs and ice.
+
+[3] Megacerops
+Megacerops ("large-horned face", from "méga-" "large" + "kéras" "horn" + "ōps" "face") is an extinct genus of the prehistoric odd-toed ungulate (hoofed mammal) family Brontotheriidae, an extinct group of rhinoceros-like browsers related to horses.  It was endemic to North America during the Late Eocene epoch (38–33.9 mya), existing for approximately .
+
+[4] Chaba Peak
+Chaba Peak is located on the border of Alberta and British Columbia.  It was named in 1920 by the Interprovincial Boundary Survey.  Chaba is the Stoney Indian word for beaver.
+
+[5] Sunwapta
+Sunwapta is a Stoney Indian word meaning "turbulent river" or "radiating waves" (as in ripples, small waves in a circular shape created after dropping an object in water).
+
+[6] Neptuak Mountain
+Neptuak Mountain was named by Samuel E.S. Allen in 1894.  "Neptuak" is the Stoney Indian word for "nine" as Neptuak Mountain is peak #9 in the Valley of the Ten Peaks.  It is located on the Continental Divide, which is also the British Columbia-Alberta border in this region, and is in the Bow Range of the Park Ranges of the Canadian Rockies.

@@ -1,0 +1,27 @@
+Item HV227
+
+Question:
+Which film has the director who is older, Hangman'S Knot or Last Foxtrot In Burbank?
+
+Answer to judge:
+Hangman'S Knot
+
+Passages shown to the system (exactly as displayed):
+
+[1] Hangman's Knot
+Hangman's Knot is a 1952 American Technicolor Western film written and directed by Roy Huggins and starring Randolph Scott, Donna Reed, and Claude Jarman, Jr. The film is about a group of Confederate soldiers, unaware that the Civil War is over, who intercept a shipment of gold escorted by Union cavalry troops and are then pursued by a renegade posse. " Hangman's Knot" was filmed on location in the Alabama Hills in Lone Pine, California.
+
+[2] Last Foxtrot in Burbank
+Last Foxtrot in Burbank is a 1973 film directed by Charles Band. It is a spoof of" Last Tango in Paris".
+
+[3] Dave Markey
+David Markey( born December 3, 1963 in Burbank, California, United States) is an American film director.
+
+[4] Charles Band
+Charles Robert Band( born December 27, 1951) is an American film producer and director, known for his work on horror comedy movies. His most famous films are those in the" Puppet Master" franchise and the" Subspecies" series, made by his company Full Moon Features. Before Full Moon Features, his earlier( and now defunct) company Empire Pictures made films like" Ghoulies" and the cult classic" Re- Animator". One of the few non-horror films he worked on was the" Prehysteria!" trilogy, which was made by his family- oriented company Moonbeam Entertainment.
+
+[5] Roy Huggins
+Roy Huggins( July 18, 1914 – April 3, 2002) was an American novelist and an influential writer/ creator and producer of character- driven television series, including" Maverick The Fugitive", and" The Rockford Files". A noted writer and producer using his own name, much of his later television scriptwriting was done using the pseudonyms Thomas Fitzroy, John Thomas James, and John Francis O' Mara.
+
+[6] Elliot Silverstein
+Elliot Silverstein( born August 3, 1927, in Boston, Massachusetts) is an American director, who is best known for being the director of the movie" Cat Ballou"( 1965).

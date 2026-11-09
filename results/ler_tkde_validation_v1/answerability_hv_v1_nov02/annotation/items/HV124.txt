@@ -1,0 +1,27 @@
+Item HV124
+
+Question:
+Which film has the director born later, Bride For Sale or Veena Meettiya Vilangukal?
+
+Answer to judge:
+Veena Meettiya Vilangukal
+
+Passages shown to the system (exactly as displayed):
+
+[1] Veena Meettiya Vilangukal
+Veena Meettiya Vilangukal is a 1990 Indian Malayalam film, directed by Cochin Haneefa, starring Rahman, Madhu and Jayabharathi in the lead roles.
+
+[2] Bride for Sale
+Bride for Sale is a 1949 American romantic comedy film distributed by RKO Radio Pictures, directed by William D. Russell, and starring Claudette Colbert, Robert Young and George Brent. The music score is by Frederick Hollander.
+
+[3] Cochin Haneefa
+Salim Ahmed Ghouse( 22 April 1951 – 2 February 2010), better known by his stage name Cochin Haneefa, was an Indian film actor, director, and screenwriter. He started his career in the 1970s mainly portraying villainous roles, before going on to become one of the most popular comedians of Malayalam cinema. He has acted in more than 300 films in Malayalam and Tamil. As a director he is best known for the films" Aankiliyude Tharattu"( 1987) and" Vatsalyam"( 1993).
+
+[4] W. Augustus Barratt
+W. Augustus Barratt( 1873- 1947) was a Scottish- born, later American, songwriter and musician.
+
+[5] William D. Russell (director)
+William D. Russell( April 30, 1908- April 1, 1968) was an American film and television director. Born in Indianapolis, Indiana on April 30, 1908, he began his Hollywood career with the 1945 film" Hollywood Victory Caravan". His career in film ended with his last film, 1951's" Best of the Badmen". In the early fifties he began directing for television with Screen Gems, and his many credits include episodes of" Father Knows Best"( he was with the show from 1954 to 1956)," Dennis the MenacePerry MasonHazelBewitchedthe Farmer's Daughter" and" Family Affair". Russell was nominated for three Emmys, first for" You Are There" in 1953, second for" the Farmer's Daughter" in 1964, and later for" Family Affair" in 1967. His directorial career ended shortly before his death in April 1968.
+
+[6] Jacques Décombe
+Jacques Décombe is a French author, actor and director born in 1953.

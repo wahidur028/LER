@@ -1,0 +1,27 @@
+Item HV254
+
+Question:
+Luisa Miller is an opera with three acts, whereas Don Quichotte is an opera with how many acts?
+
+Answer to judge:
+5
+
+Passages shown to the system (exactly as displayed):
+
+[1] Luisa Miller
+Luisa Miller is an opera in three acts by Giuseppe Verdi to an Italian libretto by Salvadore Cammarano, based on the play "Kabale und Liebe" ("Intrigue and Love") by the German dramatist Friedrich von Schiller.
+
+[2] Don Quichotte
+Don Quichotte ("Don Quixote") is an opera in five acts by Jules Massenet to a French libretto by Henri Caïn.  It was first performed on 19 February 1910 at the Opéra de Monte-Carlo.
+
+[3] Margherita Roberti
+Margherita Roberti (b. 1925) is an American operatic soprano who had an active international career that spanned from 1948 to 1988.  Although she performed throughout the world, Roberti achieved her greatest success and popularity in Italy.  A dramatic soprano, Roberti drew particular acclaim for her portrayals of Verdi heroines.  Among her signature roles are Amelia in "Un ballo in maschera", Elisabetta in "Don Carlos", Elena in "I vespri siciliani", Odabella in "Attila", and the title role in "Luisa Miller".  In 1970 she was awarded Order of knight by the Italian government president Giuseppe Sargat
+
+[4] Loretta Di Franco
+Loretta Di Franco is an American operatic soprano who is chiefly known for her more than 900 performances at the Metropolitan Opera from 1961-1995.  Originally a member of the Met's opera chorus, she eventually was promoted to singing small comprimario roles beginning with one of the pages in Wagner's "Tannhäuser" and the peasant girl in "The Marriage of Figaro" in 1961.  She went on to win the Metropolitan Opera National Council Auditions in 1965 which led to her first substantial role, Chloe in "The Queen of Spades".  She continued to appear annually at the Met for the next 30 years, performing both leading and supporting roles.  Some of the parts she performed at the Met included Annina in "La traviata", both the Aunt and Barena in Janáček's "Jenůfa", Barbarina and Marcellina in "The Marriage of Figaro", Berta in "The Barber of Seville", Countess Ceprano in "Rigoletto", the Dew Fairy and the Sandman in "Hansel and Gretel", Feklusa in "Káťa Kabanová", the First Lady in "The Magic Flute", the Flower Seller in Britten's "Death in Venice", Frasquita in "Carmen", Gerhilde in "Die Walküre", Giannetta in "L'elisir d'amore", Helen in "Mourning Becomes Electra", Ines in "Il trovatore", Jouvenot in "Adriana Lecouvreur", Kate Pinkerton in "Madama Butterfly", Laura in "Luisa Miller", Lauretta in "Gianni Schichi", Lisa in "La sonnambula", Marianne in "Der Rosenkavalier", Marthe in "Faust", Musetta in "La bohème", Oscar in "Un ballo in maschera", Samaritana in "Francesca da Rimini", Woglinde in both "Das Rheingold" and "Götterdämmerung", Xenia in "Boris Godunov", Zerlina in "Don Giovanni", and title role in "Lucia di Lammermoor".  In 1991 she created the role of the Woman with Child in the world premiere of John Corigliano's "The Ghosts of Versailles".
+
+[5] Barbara Frittoli
+Barbara Frittoli (born 19 April 1967) is an Italian operatic soprano who has sung leading roles in opera houses throughout Europe and in the United States.  She was born in Milan and graduated from the Milan Conservatory.  She made her Metropolitan Opera debut in 1995 as Micaela in "Carmen" and has gone on to sing in over 80 performances there including Donna Elvira in "Don Giovanni", Fiordiligi in "Così fan tutte", Angelica in "Suor Angelica", Desdemona in "Otello", the title role in "Luisa Miller", Amelia in "Simon Boccanegra", Vitellia in "La clemenza di Tito" and Alicia Ford in "Falstaff".
+
+[6] Richard Mohr
+Richard Mohr (June 13, 1919 in Springfield, Ohio – November 23, 2002 in West Milford, New Jersey) was one of RCA Victor’s most prominent producers of classical and operatic music recordings from 1943 through 1977.  His producing credits included recording the casts of the world premieres of Samuel Barber's "Vanessa" and Gian Carlo Menotti's "Amahl and the Night Visitors," as well as the first LP recordings of "Ernani," "Luisa Miller" and "Lucrezia Borgia" and three versions each of "Rigoletto," "Aida," "La Traviata" and "Il Trovatore."

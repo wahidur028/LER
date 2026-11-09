@@ -1,0 +1,27 @@
+Item HV043
+
+Question:
+Which film whose director was born first, Meri Jung or La Fille Du Torrent?
+
+Answer to judge:
+La Fille Du Torrent
+
+Passages shown to the system (exactly as displayed):
+
+[1] Meri Jung
+Meri Jung is a 1985 Indian Hindi movie produced by N N Sippy and directed by Subhash Ghai. The film stars Anil Kapoor, Meenakshi Sheshadri, Nutan, Amrish Puri, Javed Jaffrey( in his debut film), A. K. Hangal, Iftekhar, Kushboo and Parikshit Sahni. The film's music is by Laxmikant Pyarelal and lyrics wrote by Anand Bakshi. The film was a huge box office success and was critically acclaimed. It was a breakthrough performance for Anil Kapoor and put him into the big league. Kapoor's performance in the film is considered to be one of his best and he received his first Filmfare Award nomination; under the Best Actor Category. The film was also nominated under the Best Film category.
+
+[2] La fille du torrent
+La fille du torrent( French for" The daughter of the torrent") is a 1962 French comedy- drama film written and directed by Hans Herwig.
+
+[3] Subhash Ghai
+Subhash Ghai( born 24 January 1945) is an Indian film director, producer and screenwriter, known for his works predominantly in Hindi cinema. His most notable works include' Kalicharan'( 1976),' Vishwanath'( 1978)," Maeri"( 1976)," Karz"( 1980)," Hero"( 1983)," Meri Jung"( 1985)," Karma"( 1986)," Ram Lakhan"( 1989)," Saudagar"( 1991)," Khalnayak"( 1993)," Pardes"( 1997)," Taal"( 1999), and Black& White( 2008). In 1982, he started Mukta Arts Private Limited which, in 2000, became a public company, with Subhash Ghai as its executive chairman. In 2006, he received the National Film Award, for producing the social problem film" Iqbal", in the same year he founded the Whistling Woods International film and media institution in Mumbai. In 2015, he received the IIFA Award for outstanding contribution to Indian Cinema.
+
+[4] Meri Jung Ka Elaan
+Meri Jung Ka Elaan is a 2000 Bollywood action film starring Dharmendra.
+
+[5] Hans Herwig
+Hans Herwig( 10 April 1909 Vienna – 5 October 1967 Germany) was an Austrian film producer and director.
+
+[6] Kim Gi-jung
+Kim Gi-jung or Kim Ki-jung( or; born 14 August 1990) is a male South Korean badminton player. He competed at the Rio 2016 Summer Olympics in themen's doubles event.

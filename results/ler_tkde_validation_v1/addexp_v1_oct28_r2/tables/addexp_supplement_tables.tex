@@ -1,0 +1,65 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Secondary per-dataset $F_1$ differences with nominal 95\% CIs. Studies 1 and 2: 1{,}500 questions per dataset; Study 3: 100.}
+\label{tab:addexp-datasets}
+\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\textwidth}
+{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Contrast & HotpotQA & 2WikiMultihopQA & MuSiQue \\
+\midrule
+\LER{} $-$ ICR-Q & $+0.0179$ $[+0.0108,\,+0.0254]$ & $+0.1038$ $[+0.0876,\,+0.1203]$ & $+0.0331$ $[+0.0224,\,+0.0444]$ \\
+$d_{\mathrm{full}}$ & $+0.0162$ $[+0.0097,\,+0.0231]$ & $+0.1045$ $[+0.0884,\,+0.1210]$ & $+0.0187$ $[+0.0078,\,+0.0298]$ \\
+$d_{\mathrm{removed}}$ & $+0.0134$ $[+0.0061,\,+0.0209]$ & $+0.0663$ $[+0.0508,\,+0.0823]$ & $+0.0138$ $[+0.0030,\,+0.0247]$ \\
+Change & $-0.0028$ $[-0.0107,\,+0.0050]$ & $-0.0382$ $[-0.0516,\,-0.0249]$ & $-0.0049$ $[-0.0177,\,+0.0078]$ \\
+\LER{} $-$ $T{=}2$ & $-0.0170$ $[-0.0757,\,+0.0381]$ & $-0.0230$ $[-0.0852,\,+0.0373]$ & $-0.0998$ $[-0.1974,\,-0.0046]$ \\
+\LER{} $-$ $T{=}3$ & $-0.0328$ $[-0.0912,\,+0.0214]$ & $-0.0072$ $[-0.0599,\,+0.0445]$ & $-0.0091$ $[-0.1017,\,+0.0834]$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{table*}[!tbp]
+\centering
+\caption{Within-class $F_1$ differences on recorded abstentions, averaged over three executions. Macro: mean over the nine cohort-by-dataset strata; intervals are for the macro estimate. The six-contrast family was enumerated after the primary results were available.}
+\label{tab:addexp-classes}
+\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\textwidth}
+{@{\extracolsep{\fill}}llrrcc@{}}
+\toprule
+Class ($n$) & Contrast & Macro & Pooled & 95\% CI & Bonferroni CI ($m=6$) \\
+\midrule
+Class A (406) & \LER{} $-$ ICR-Q & $+0.0188$ & $+0.0178$ & $[+0.0007,\,+0.0372]$ & $[-0.0048,\,+0.0441]$ \\
+Class A (406) & $d_{\mathrm{removed}}$ & $+0.0165$ & $+0.0120$ & $[-0.0005,\,+0.0340]$ & $[-0.0062,\,+0.0400]$ \\
+Class A (406) & Change & $+0.0108$ & $+0.0091$ & $[-0.0146,\,+0.0366]$ & $[-0.0224,\,+0.0468]$ \\
+Class B (1056) & \LER{} $-$ ICR-Q & $+0.2517$ & $+0.2131$ & $[+0.2084,\,+0.2945]$ & $[+0.1937,\,+0.3097]$ \\
+Class B (1056) & $d_{\mathrm{removed}}$ & $+0.1483$ & $+0.1282$ & $[+0.1006,\,+0.1955]$ & $[+0.0842,\,+0.2108]$ \\
+Class B (1056) & Change & $-0.0814$ & $-0.0686$ & $[-0.1286,\,-0.0339]$ & $[-0.1448,\,-0.0191]$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{table*}[!tbp]
+\centering
+\caption{Sensitivity excluding 2WikiMultihopQA bridge-comparison questions. Strata keep equal weight, so these are conditional-population scores. Bonferroni intervals use $m=5$.}
+\label{tab:addexp-bridge}
+\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{0.98\textwidth}
+{@{\extracolsep{\fill}}lrrrcc@{}}
+\toprule
+Contrast & Retained & Excluded & Difference & 95\% CI & Bonferroni CI \\
+\midrule
+\LER{} $-$ ICR-Q & 4{,}171 & 329 & $+0.0289$ & $[+0.0231,\,+0.0350]$ & $[+0.0212,\,+0.0368]$ \\
+$d_{\mathrm{full}}$ & 4{,}171 & 329 & $+0.0233$ & $[+0.0176,\,+0.0291]$ & $[+0.0158,\,+0.0310]$ \\
+$d_{\mathrm{removed}}$ & 4{,}171 & 329 & $+0.0135$ & $[+0.0076,\,+0.0194]$ & $[+0.0057,\,+0.0214]$ \\
+Change & 4{,}171 & 329 & $-0.0098$ & $[-0.0161,\,-0.0035]$ & $[-0.0180,\,-0.0016]$ \\
+\LER{} $-$ $T{=}2$ & 276 & 24 & $-0.0446$ & $[-0.0891,\,-0.0001]$ & $[-0.1049,\,+0.0133]$ \\
+\LER{} $-$ $T{=}3$ & 276 & 24 & $-0.0158$ & $[-0.0567,\,+0.0256]$ & $[-0.0714,\,+0.0375]$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}

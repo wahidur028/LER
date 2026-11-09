@@ -1,0 +1,5995 @@
+{
+ "checks": {
+  "corpus_identical_P20_P50_hotpotqa": {
+   "pass": true
+  },
+  "pid_map_identical_P20_P50_hotpotqa": {
+   "pass": true
+  },
+  "corpus_identical_P20_P50_2wiki": {
+   "pass": true
+  },
+  "pid_map_identical_P20_P50_2wiki": {
+   "pass": true
+  },
+  "corpus_identical_P20_P50_musique": {
+   "pass": true
+  },
+  "pid_map_identical_P20_P50_musique": {
+   "pass": true
+  },
+  "P20_run_complete_and_gold_unused": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:cessa_phase1/agents/answer_agent.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:cessa_phase1/retrieval/bm25_retriever.py": {
+   "pass": true
+  },
+  "P20_code_hash_unchanged:cessa_phase1/retrieval/hf_dense_retriever.py": {
+   "pass": true
+  },
+  "P20_cohort_hash:2wiki": {
+   "pass": true
+  },
+  "P20_cohort_hash:hotpotqa": {
+   "pass": true
+  },
+  "P20_cohort_hash:musique": {
+   "pass": true
+  },
+  "P50_run_complete_and_gold_unused": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:cessa_phase1/agents/answer_agent.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:cessa_phase1/retrieval/bm25_retriever.py": {
+   "pass": true
+  },
+  "P50_code_hash_unchanged:cessa_phase1/retrieval/hf_dense_retriever.py": {
+   "pass": true
+  },
+  "P50_cohort_hash:2wiki": {
+   "pass": true
+  },
+  "P50_cohort_hash:hotpotqa": {
+   "pass": true
+  },
+  "P50_cohort_hash:musique": {
+   "pass": true
+  },
+  "P20_fusion_recomputed_from_saved_scores": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_pool_equals_fused_order": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_pool_size_equals_P": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_backbone_ce_covers_pool": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_backbone_ce_order_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_e0_is_top4_backbone_ce": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_trigger_is_backbone_abstention": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_repair_row_for_non_trigger": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_trigger_without_repair_row": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_repair_e0_equals_backbone_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_ler_candidates_equal_pool_minus_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_linked_flag_recomputed": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_ler_ranking_order_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_added_equals_top2_by_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_evidence_equals_e0_plus_added": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_added_within_pool_outside_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_repair_retrieval_calls_zero": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_ce_pairs_equal_P_minus_4": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_request_logs_found": {
+   "pass": true,
+   "failures": 0
+  },
+  "P20_trigger_count": {
+   "pass": true,
+   "triggers": 711
+  },
+  "P50_fusion_recomputed_from_saved_scores": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_pool_equals_fused_order": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_pool_size_equals_P": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_backbone_ce_covers_pool": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_backbone_ce_order_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_e0_is_top4_backbone_ce": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_trigger_is_backbone_abstention": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_repair_row_for_non_trigger": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_trigger_without_repair_row": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_repair_e0_equals_backbone_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_ler_candidates_equal_pool_minus_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_linked_flag_recomputed": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_ler_ranking_order_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_added_equals_top2_by_rule": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_evidence_equals_e0_plus_added": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_added_within_pool_outside_e0": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_repair_retrieval_calls_zero": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_ce_pairs_equal_P_minus_4": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_request_logs_found": {
+   "pass": true,
+   "failures": 0
+  },
+  "P50_trigger_count": {
+   "pass": true,
+   "triggers": 707
+  },
+  "no_passage_matches_two_groups_of_one_question": {
+   "pass": true,
+   "count": 0
+  },
+  "diag_cells_n_and_original_completion_recomputed": {
+   "pass": true,
+   "mismatches": [],
+   "cells": 26
+  },
+  "P20_outcome_by_class_matches_scores_json": {
+   "pass": true,
+   "recomputed": {
+    "A": {
+     "n": 60,
+     "answered": 23,
+     "exact": 12
+    },
+    "B": {
+     "n": 83,
+     "answered": 42,
+     "exact": 28
+    },
+    "C": {
+     "n": 568,
+     "answered": 14,
+     "exact": 1
+    }
+   }
+  },
+  "P50_outcome_by_class_matches_scores_json": {
+   "pass": true,
+   "recomputed": {
+    "A": {
+     "n": 68,
+     "answered": 25,
+     "exact": 11
+    },
+    "B": {
+     "n": 161,
+     "answered": 78,
+     "exact": 48
+    },
+    "C": {
+     "n": 478,
+     "answered": 13,
+     "exact": 1
+    }
+   }
+  },
+  "diag_replay_count_recorded": {
+   "pass": true,
+   "recorded": {
+    "recorded_added_reproduced": 1418,
+    "triggers": 1418
+   },
+   "note": "GPU re-scoring match as logged by the diagnostic; not re-runnable on CPU"
+  },
+  "triggers_total_1418": {
+   "pass": true,
+   "P20": 711,
+   "P50": 707
+  },
+  "diag_cells_internally_consistent": {
+   "pass": true,
+   "problems": []
+  },
+  "retrieval_lists_identical_across_P20_P50_executions": {
+   "pass": true,
+   "sparse_top20_ids_equal_across_runs": 1500,
+   "dense_top20_ids_equal_across_runs": 1500,
+   "pool20_from_P50_lists_equals_recorded_P20_pool": 1500,
+   "P50_pool_first20_equals_P20_pool_in_order": 31,
+   "P50_pool_first20_same_set_as_P20_pool": 80,
+   "P20_pool_subset_of_P50_pool": 1500,
+   "questions": 1500,
+   "max_abs_score_diff": {
+    "sparse": 0.0,
+    "dense": 0.0
+   }
+  },
+  "fusion_from_saved_P50_lists_reproduces_every_P20_pool": {
+   "pass": true
+  },
+  "question_only_P20_reach_recomputed_matches_diag": {
+   "pass": true,
+   "mismatches": []
+  },
+  "P20_visibility_proxy_validated_on_original_selection": {
+   "pass": true,
+   "final_complete": 110,
+   "text_visible": 110,
+   "display_infeasible": 10
+  },
+  "P50_visibility_proxy_validated_on_original_selection": {
+   "pass": true,
+   "final_complete": 160,
+   "text_visible": 160,
+   "display_infeasible": 10
+  },
+  "no_gold_group_with_several_passages_among_triggers": {
+   "pass": true,
+   "count": 0
+  },
+  "transitions_class_A_all_unchanged_complete": {
+   "pass": true
+  },
+  "transitions_class_C_original_zero": {
+   "pass": true
+  },
+  "qonly_P20_selector_miss_nonnegative": {
+   "pass": true
+  },
+  "diag_gold_never_reaches_retrieval_or_selection_calls": {
+   "pass": true,
+   "tainted_names": [
+    "GoldV2",
+    "cell",
+    "cls",
+    "g",
+    "gold",
+    "groups",
+    "k",
+    "out",
+    "pid",
+    "rep_",
+    "res",
+    "v"
+   ],
+   "sink_calls_with_tainted_args": []
+  },
+  "NEGATIVE_taint_check_flags_injected_gold_flow": {
+   "pass": true,
+   "flagged": [
+    {
+     "call": "retrieve",
+     "line": 5,
+     "tainted_args": [
+      "q2"
+     ]
+    },
+    {
+     "call": "ler_select",
+     "line": 6,
+     "tainted_args": [
+      "new"
+     ]
+    }
+   ]
+  },
+  "selection_and_retrieval_functions_read_no_gold_fields": {
+   "pass": true,
+   "hits": {}
+  },
+  "open_domain_runner_does_not_import_scorer": {
+   "pass": true
+  },
+  "about_half_trace_recomputed": {
+   "pass": true,
+   "visible_exact": 486,
+   "visible": 1031
+  },
+  "closed_pool_class_B_515_of_1056": {
+   "pass": true
+  },
+  "original_RESULTS_md_numbers_match_records": {
+   "pass": true,
+   "stated_values": 62,
+   "mismatches": {}
+  }
+ },
+ "n_checks": 91,
+ "n_pass": 91,
+ "populations": {
+  "P20_triggers": 711,
+  "P50_triggers": 707,
+  "trigger_rows_total": 1418,
+  "distinct_questions": 756,
+  "triggered_at_both": 662,
+  "only_P20": 49,
+  "only_P50": 45,
+  "both_same_e0": 208,
+  "both_class_transition": {
+   "A->A": 52,
+   "A->B": 3,
+   "B->B": 82,
+   "C->A": 10,
+   "C->B": 57,
+   "C->C": 458
+  }
+ },
+ "recomputed_cells_original_selection": {
+  "P20|A|2wiki": {
+   "n": 11,
+   "pool": 11,
+   "answered": 2,
+   "exact": 0,
+   "infeasible_k2": 0,
+   "text_visible": 11,
+   "visible_exact": 0,
+   "visible_answered": 2,
+   "implication_risk": 1,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|A|all": {
+   "n": 60,
+   "pool": 60,
+   "answered": 23,
+   "exact": 12,
+   "infeasible_k2": 0,
+   "text_visible": 60,
+   "visible_exact": 12,
+   "visible_answered": 23,
+   "implication_risk": 1,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|A|hotpotqa": {
+   "n": 31,
+   "pool": 31,
+   "answered": 15,
+   "exact": 7,
+   "infeasible_k2": 0,
+   "text_visible": 31,
+   "visible_exact": 7,
+   "visible_answered": 15,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|A|musique": {
+   "n": 18,
+   "pool": 18,
+   "answered": 6,
+   "exact": 5,
+   "infeasible_k2": 0,
+   "text_visible": 18,
+   "visible_exact": 5,
+   "visible_answered": 6,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|B|2wiki": {
+   "n": 24,
+   "pool": 22,
+   "answered": 18,
+   "exact": 11,
+   "infeasible_k2": 0,
+   "text_visible": 22,
+   "visible_exact": 11,
+   "visible_answered": 18,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|B|all": {
+   "n": 83,
+   "pool": 50,
+   "answered": 42,
+   "exact": 28,
+   "infeasible_k2": 0,
+   "text_visible": 50,
+   "visible_exact": 28,
+   "visible_answered": 40,
+   "implication_risk": 1,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|B|hotpotqa": {
+   "n": 20,
+   "pool": 16,
+   "answered": 15,
+   "exact": 13,
+   "infeasible_k2": 0,
+   "text_visible": 16,
+   "visible_exact": 13,
+   "visible_answered": 15,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|B|musique": {
+   "n": 39,
+   "pool": 12,
+   "answered": 9,
+   "exact": 4,
+   "infeasible_k2": 0,
+   "text_visible": 12,
+   "visible_exact": 4,
+   "visible_answered": 7,
+   "implication_risk": 1,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|C|2wiki": {
+   "n": 263,
+   "pool": 0,
+   "answered": 3,
+   "exact": 0,
+   "infeasible_k2": 1,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 53,
+   "display_infeasible": 8,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|C|all": {
+   "n": 568,
+   "pool": 0,
+   "answered": 14,
+   "exact": 1,
+   "infeasible_k2": 39,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 54,
+   "display_infeasible": 9,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|C|hotpotqa": {
+   "n": 57,
+   "pool": 0,
+   "answered": 2,
+   "exact": 0,
+   "infeasible_k2": 0,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|C|musique": {
+   "n": 248,
+   "pool": 0,
+   "answered": 9,
+   "exact": 1,
+   "infeasible_k2": 38,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 1,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P20|all|all": {
+   "n": 711,
+   "pool": 110,
+   "answered": 79,
+   "exact": 41,
+   "infeasible_k2": 39,
+   "text_visible": 110,
+   "visible_exact": 40,
+   "visible_answered": 63,
+   "implication_risk": 56,
+   "display_infeasible": 10,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|A|2wiki": {
+   "n": 15,
+   "pool": 15,
+   "answered": 1,
+   "exact": 0,
+   "infeasible_k2": 0,
+   "text_visible": 15,
+   "visible_exact": 0,
+   "visible_answered": 1,
+   "implication_risk": 1,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|A|all": {
+   "n": 68,
+   "pool": 68,
+   "answered": 25,
+   "exact": 11,
+   "infeasible_k2": 0,
+   "text_visible": 68,
+   "visible_exact": 11,
+   "visible_answered": 25,
+   "implication_risk": 1,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|A|hotpotqa": {
+   "n": 31,
+   "pool": 31,
+   "answered": 15,
+   "exact": 4,
+   "infeasible_k2": 0,
+   "text_visible": 31,
+   "visible_exact": 4,
+   "visible_answered": 15,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|A|musique": {
+   "n": 22,
+   "pool": 22,
+   "answered": 9,
+   "exact": 7,
+   "infeasible_k2": 0,
+   "text_visible": 22,
+   "visible_exact": 7,
+   "visible_answered": 9,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|B|2wiki": {
+   "n": 52,
+   "pool": 46,
+   "answered": 37,
+   "exact": 20,
+   "infeasible_k2": 0,
+   "text_visible": 46,
+   "visible_exact": 20,
+   "visible_answered": 37,
+   "implication_risk": 1,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|B|all": {
+   "n": 161,
+   "pool": 92,
+   "answered": 78,
+   "exact": 48,
+   "infeasible_k2": 0,
+   "text_visible": 92,
+   "visible_exact": 47,
+   "visible_answered": 73,
+   "implication_risk": 2,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|B|hotpotqa": {
+   "n": 29,
+   "pool": 23,
+   "answered": 23,
+   "exact": 18,
+   "infeasible_k2": 0,
+   "text_visible": 23,
+   "visible_exact": 18,
+   "visible_answered": 22,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|B|musique": {
+   "n": 80,
+   "pool": 23,
+   "answered": 18,
+   "exact": 10,
+   "infeasible_k2": 0,
+   "text_visible": 23,
+   "visible_exact": 9,
+   "visible_answered": 14,
+   "implication_risk": 1,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|C|2wiki": {
+   "n": 235,
+   "pool": 0,
+   "answered": 5,
+   "exact": 0,
+   "infeasible_k2": 1,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 52,
+   "display_infeasible": 8,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|C|all": {
+   "n": 478,
+   "pool": 0,
+   "answered": 13,
+   "exact": 1,
+   "infeasible_k2": 34,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 53,
+   "display_infeasible": 9,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|C|hotpotqa": {
+   "n": 36,
+   "pool": 0,
+   "answered": 1,
+   "exact": 0,
+   "infeasible_k2": 0,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 0,
+   "display_infeasible": 0,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|C|musique": {
+   "n": 207,
+   "pool": 0,
+   "answered": 7,
+   "exact": 1,
+   "infeasible_k2": 33,
+   "text_visible": 0,
+   "visible_exact": 0,
+   "visible_answered": 0,
+   "implication_risk": 1,
+   "display_infeasible": 1,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  },
+  "P50|all|all": {
+   "n": 707,
+   "pool": 160,
+   "answered": 116,
+   "exact": 60,
+   "infeasible_k2": 34,
+   "text_visible": 160,
+   "visible_exact": 58,
+   "visible_answered": 98,
+   "implication_risk": 56,
+   "display_infeasible": 10,
+   "final_complete_not_visible": 0,
+   "visible_not_final_complete": 0,
+   "proxy_violation": 0
+  }
+ },
+ "question_only_P20_fusion": {
+  "P20|A|2wiki|R10": {
+   "n": 11,
+   "reach": 11,
+   "n_novel_eq_R": 11,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 2,
+   "first20_set_equal": 2,
+   "novel_sum": 110,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 11
+  },
+  "P20|A|2wiki|R20": {
+   "n": 11,
+   "reach": 11,
+   "n_novel_eq_R": 11,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 0,
+   "first20_set_equal": 0,
+   "novel_sum": 220,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 11
+  },
+  "P20|A|all|R10": {
+   "n": 60,
+   "reach": 60,
+   "n_novel_eq_R": 60,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 12,
+   "first20_set_equal": 19,
+   "novel_sum": 600,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 60
+  },
+  "P20|A|all|R20": {
+   "n": 60,
+   "reach": 60,
+   "n_novel_eq_R": 60,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 2,
+   "first20_set_equal": 5,
+   "novel_sum": 1200,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 60
+  },
+  "P20|A|hotpotqa|R10": {
+   "n": 31,
+   "reach": 31,
+   "n_novel_eq_R": 31,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 5,
+   "first20_set_equal": 8,
+   "novel_sum": 310,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 31
+  },
+  "P20|A|hotpotqa|R20": {
+   "n": 31,
+   "reach": 31,
+   "n_novel_eq_R": 31,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 2,
+   "first20_set_equal": 4,
+   "novel_sum": 620,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 31
+  },
+  "P20|A|musique|R10": {
+   "n": 18,
+   "reach": 18,
+   "n_novel_eq_R": 18,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 5,
+   "first20_set_equal": 9,
+   "novel_sum": 180,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 18
+  },
+  "P20|A|musique|R20": {
+   "n": 18,
+   "reach": 18,
+   "n_novel_eq_R": 18,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 0,
+   "first20_set_equal": 1,
+   "novel_sum": 360,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 18
+  },
+  "P20|B|2wiki|R10": {
+   "n": 24,
+   "reach": 24,
+   "n_novel_eq_R": 24,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 7,
+   "first20_set_equal": 11,
+   "novel_sum": 240,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 24
+  },
+  "P20|B|2wiki|R20": {
+   "n": 24,
+   "reach": 24,
+   "n_novel_eq_R": 24,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 2,
+   "first20_set_equal": 4,
+   "novel_sum": 480,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 24
+  },
+  "P20|B|all|R10": {
+   "n": 83,
+   "reach": 83,
+   "n_novel_eq_R": 83,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 17,
+   "first20_set_equal": 24,
+   "novel_sum": 830,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 83
+  },
+  "P20|B|all|R20": {
+   "n": 83,
+   "reach": 83,
+   "n_novel_eq_R": 83,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 6,
+   "first20_set_equal": 11,
+   "novel_sum": 1660,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 83
+  },
+  "P20|B|hotpotqa|R10": {
+   "n": 20,
+   "reach": 20,
+   "n_novel_eq_R": 20,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 6,
+   "first20_set_equal": 7,
+   "novel_sum": 200,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 20
+  },
+  "P20|B|hotpotqa|R20": {
+   "n": 20,
+   "reach": 20,
+   "n_novel_eq_R": 20,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 3,
+   "first20_set_equal": 5,
+   "novel_sum": 400,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 20
+  },
+  "P20|B|musique|R10": {
+   "n": 39,
+   "reach": 39,
+   "n_novel_eq_R": 39,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 4,
+   "first20_set_equal": 6,
+   "novel_sum": 390,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 39
+  },
+  "P20|B|musique|R20": {
+   "n": 39,
+   "reach": 39,
+   "n_novel_eq_R": 39,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 1,
+   "first20_set_equal": 2,
+   "novel_sum": 780,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 39
+  },
+  "P20|C|2wiki|R10": {
+   "n": 263,
+   "reach": 13,
+   "n_novel_eq_R": 263,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 72,
+   "first20_set_equal": 114,
+   "novel_sum": 2630,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 13
+  },
+  "P20|C|2wiki|R20": {
+   "n": 263,
+   "reach": 18,
+   "n_novel_eq_R": 263,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 33,
+   "first20_set_equal": 60,
+   "novel_sum": 5260,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 18
+  },
+  "P20|C|all|R10": {
+   "n": 568,
+   "reach": 49,
+   "n_novel_eq_R": 568,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 127,
+   "first20_set_equal": 201,
+   "novel_sum": 5680,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 49
+  },
+  "P20|C|all|R20": {
+   "n": 568,
+   "reach": 77,
+   "n_novel_eq_R": 568,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 47,
+   "first20_set_equal": 90,
+   "novel_sum": 11360,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 77
+  },
+  "P20|C|hotpotqa|R10": {
+   "n": 57,
+   "reach": 11,
+   "n_novel_eq_R": 57,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 15,
+   "first20_set_equal": 18,
+   "novel_sum": 570,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 11
+  },
+  "P20|C|hotpotqa|R20": {
+   "n": 57,
+   "reach": 18,
+   "n_novel_eq_R": 57,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 3,
+   "first20_set_equal": 7,
+   "novel_sum": 1140,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 18
+  },
+  "P20|C|musique|R10": {
+   "n": 248,
+   "reach": 25,
+   "n_novel_eq_R": 248,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 40,
+   "first20_set_equal": 69,
+   "novel_sum": 2480,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 25
+  },
+  "P20|C|musique|R20": {
+   "n": 248,
+   "reach": 41,
+   "n_novel_eq_R": 248,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 11,
+   "first20_set_equal": 23,
+   "novel_sum": 4960,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 41
+  },
+  "P20|all|all|R10": {
+   "n": 711,
+   "reach": 192,
+   "n_novel_eq_R": 711,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 156,
+   "first20_set_equal": 244,
+   "novel_sum": 7110,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 192
+  },
+  "P20|all|all|R20": {
+   "n": 711,
+   "reach": 220,
+   "n_novel_eq_R": 711,
+   "n_novel_gt_R": 0,
+   "dropped_any": 0,
+   "first20_order_equal": 55,
+   "first20_set_equal": 106,
+   "novel_sum": 14220,
+   "reach_and_infeasible": 0,
+   "reach_and_feasible": 220
+  }
+ },
+ "transitions": [
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 11,
+   "original_complete": 11,
+   "expanded_complete": 11,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 11,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 11,
+   "original_complete": 11,
+   "expanded_complete": 11,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 11,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 11,
+   "original_complete": 11,
+   "expanded_complete": 11,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 11,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 11,
+   "original_complete": 11,
+   "expanded_complete": 11,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 11,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 18,
+   "original_complete": 18,
+   "expanded_complete": 18,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 18,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 18,
+   "original_complete": 18,
+   "expanded_complete": 18,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 18,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 18,
+   "original_complete": 18,
+   "expanded_complete": 18,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 18,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 18,
+   "original_complete": 18,
+   "expanded_complete": 18,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 18,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 60,
+   "original_complete": 60,
+   "expanded_complete": 60,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 60,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 60,
+   "original_complete": 60,
+   "expanded_complete": 60,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 60,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 60,
+   "original_complete": 60,
+   "expanded_complete": 60,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 60,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 60,
+   "original_complete": 60,
+   "expanded_complete": 60,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 60,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 20,
+   "original_complete": 16,
+   "expanded_complete": 15,
+   "net": -1,
+   "gained": [
+    0,
+    4
+   ],
+   "lost": [
+    1,
+    5
+   ],
+   "unchanged_complete": [
+    11,
+    15
+   ],
+   "unchanged_incomplete": [
+    0,
+    4
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 20,
+   "original_complete": 16,
+   "expanded_complete": 15,
+   "net": -1,
+   "gained": [
+    0,
+    4
+   ],
+   "lost": [
+    1,
+    5
+   ],
+   "unchanged_complete": [
+    11,
+    15
+   ],
+   "unchanged_incomplete": [
+    0,
+    4
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 20,
+   "original_complete": 16,
+   "expanded_complete": 14,
+   "net": -2,
+   "gained": [
+    0,
+    4
+   ],
+   "lost": [
+    2,
+    6
+   ],
+   "unchanged_complete": [
+    10,
+    14
+   ],
+   "unchanged_incomplete": [
+    0,
+    4
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 20,
+   "original_complete": 16,
+   "expanded_complete": 15,
+   "net": -1,
+   "gained": [
+    0,
+    4
+   ],
+   "lost": [
+    1,
+    5
+   ],
+   "unchanged_complete": [
+    11,
+    15
+   ],
+   "unchanged_incomplete": [
+    0,
+    4
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 24,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    2
+   ],
+   "unchanged_complete": [
+    20,
+    22
+   ],
+   "unchanged_incomplete": [
+    0,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 24,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    2
+   ],
+   "unchanged_complete": [
+    20,
+    22
+   ],
+   "unchanged_incomplete": [
+    0,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 24,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    2
+   ],
+   "unchanged_complete": [
+    20,
+    22
+   ],
+   "unchanged_incomplete": [
+    0,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 24,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": [
+    0,
+    2
+   ],
+   "lost": [
+    0,
+    2
+   ],
+   "unchanged_complete": [
+    20,
+    22
+   ],
+   "unchanged_incomplete": [
+    0,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 39,
+   "original_complete": 12,
+   "expanded_complete": 9,
+   "net": -3,
+   "gained": [
+    0,
+    9
+   ],
+   "lost": [
+    3,
+    12
+   ],
+   "unchanged_complete": [
+    0,
+    9
+   ],
+   "unchanged_incomplete": [
+    18,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 39,
+   "original_complete": 12,
+   "expanded_complete": 10,
+   "net": -2,
+   "gained": [
+    0,
+    10
+   ],
+   "lost": [
+    2,
+    12
+   ],
+   "unchanged_complete": [
+    0,
+    10
+   ],
+   "unchanged_incomplete": [
+    17,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 39,
+   "original_complete": 12,
+   "expanded_complete": 8,
+   "net": -4,
+   "gained": [
+    0,
+    8
+   ],
+   "lost": [
+    4,
+    12
+   ],
+   "unchanged_complete": [
+    0,
+    8
+   ],
+   "unchanged_incomplete": [
+    19,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 39,
+   "original_complete": 12,
+   "expanded_complete": 10,
+   "net": -2,
+   "gained": [
+    0,
+    10
+   ],
+   "lost": [
+    2,
+    12
+   ],
+   "unchanged_complete": [
+    0,
+    10
+   ],
+   "unchanged_incomplete": [
+    17,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 83,
+   "original_complete": 50,
+   "expanded_complete": 46,
+   "net": -4,
+   "gained": [
+    0,
+    33
+   ],
+   "lost": [
+    4,
+    37
+   ],
+   "unchanged_complete": [
+    13,
+    46
+   ],
+   "unchanged_incomplete": [
+    0,
+    33
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 83,
+   "original_complete": 50,
+   "expanded_complete": 47,
+   "net": -3,
+   "gained": [
+    0,
+    33
+   ],
+   "lost": [
+    3,
+    36
+   ],
+   "unchanged_complete": [
+    14,
+    47
+   ],
+   "unchanged_incomplete": [
+    0,
+    33
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 83,
+   "original_complete": 50,
+   "expanded_complete": 44,
+   "net": -6,
+   "gained": [
+    0,
+    33
+   ],
+   "lost": [
+    6,
+    39
+   ],
+   "unchanged_complete": [
+    11,
+    44
+   ],
+   "unchanged_incomplete": [
+    0,
+    33
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 83,
+   "original_complete": 50,
+   "expanded_complete": 47,
+   "net": -3,
+   "gained": [
+    0,
+    33
+   ],
+   "lost": [
+    3,
+    36
+   ],
+   "unchanged_complete": [
+    14,
+    47
+   ],
+   "unchanged_incomplete": [
+    0,
+    33
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 57,
+   "original_complete": 0,
+   "expanded_complete": 22,
+   "net": 22,
+   "gained": 22,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 35,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 57,
+   "original_complete": 0,
+   "expanded_complete": 11,
+   "net": 11,
+   "gained": 11,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 46,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 57,
+   "original_complete": 0,
+   "expanded_complete": 24,
+   "net": 24,
+   "gained": 24,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 33,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 57,
+   "original_complete": 0,
+   "expanded_complete": 17,
+   "net": 17,
+   "gained": 17,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 40,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 263,
+   "original_complete": 0,
+   "expanded_complete": 97,
+   "net": 97,
+   "gained": 97,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 166,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 263,
+   "original_complete": 0,
+   "expanded_complete": 12,
+   "net": 12,
+   "gained": 12,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 251,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 263,
+   "original_complete": 0,
+   "expanded_complete": 116,
+   "net": 116,
+   "gained": 116,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 147,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 263,
+   "original_complete": 0,
+   "expanded_complete": 15,
+   "net": 15,
+   "gained": 15,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 248,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 248,
+   "original_complete": 0,
+   "expanded_complete": 26,
+   "net": 26,
+   "gained": 26,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 222,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 248,
+   "original_complete": 0,
+   "expanded_complete": 9,
+   "net": 9,
+   "gained": 9,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 239,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 248,
+   "original_complete": 0,
+   "expanded_complete": 28,
+   "net": 28,
+   "gained": 28,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 220,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 248,
+   "original_complete": 0,
+   "expanded_complete": 14,
+   "net": 14,
+   "gained": 14,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 234,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 568,
+   "original_complete": 0,
+   "expanded_complete": 145,
+   "net": 145,
+   "gained": 145,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 423,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 568,
+   "original_complete": 0,
+   "expanded_complete": 32,
+   "net": 32,
+   "gained": 32,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 536,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 568,
+   "original_complete": 0,
+   "expanded_complete": 168,
+   "net": 168,
+   "gained": 168,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 400,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 568,
+   "original_complete": 0,
+   "expanded_complete": 46,
+   "net": 46,
+   "gained": 46,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 522,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 31,
+   "original_complete": 31,
+   "expanded_complete": 31,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 31,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 15,
+   "original_complete": 15,
+   "expanded_complete": 15,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 15,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 15,
+   "original_complete": 15,
+   "expanded_complete": 15,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 15,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 15,
+   "original_complete": 15,
+   "expanded_complete": 15,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 15,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 15,
+   "original_complete": 15,
+   "expanded_complete": 15,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 15,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 22,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 22,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 22,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 22,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 22,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 22,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 22,
+   "original_complete": 22,
+   "expanded_complete": 22,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 22,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 68,
+   "original_complete": 68,
+   "expanded_complete": 68,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 68,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 68,
+   "original_complete": 68,
+   "expanded_complete": 68,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 68,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 68,
+   "original_complete": 68,
+   "expanded_complete": 68,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 68,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 68,
+   "original_complete": 68,
+   "expanded_complete": 68,
+   "net": 0,
+   "gained": 0,
+   "lost": 0,
+   "unchanged_complete": 68,
+   "unchanged_incomplete": 0,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 29,
+   "original_complete": 23,
+   "expanded_complete": 21,
+   "net": -2,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    2,
+    8
+   ],
+   "unchanged_complete": [
+    15,
+    21
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 29,
+   "original_complete": 23,
+   "expanded_complete": 23,
+   "net": 0,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    0,
+    6
+   ],
+   "unchanged_complete": [
+    17,
+    23
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 29,
+   "original_complete": 23,
+   "expanded_complete": 21,
+   "net": -2,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    2,
+    8
+   ],
+   "unchanged_complete": [
+    15,
+    21
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 29,
+   "original_complete": 23,
+   "expanded_complete": 22,
+   "net": -1,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    1,
+    7
+   ],
+   "unchanged_complete": [
+    16,
+    22
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 52,
+   "original_complete": 46,
+   "expanded_complete": 46,
+   "net": 0,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    0,
+    6
+   ],
+   "unchanged_complete": [
+    40,
+    46
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 52,
+   "original_complete": 46,
+   "expanded_complete": 46,
+   "net": 0,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    0,
+    6
+   ],
+   "unchanged_complete": [
+    40,
+    46
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 52,
+   "original_complete": 46,
+   "expanded_complete": 46,
+   "net": 0,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    0,
+    6
+   ],
+   "unchanged_complete": [
+    40,
+    46
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 52,
+   "original_complete": 46,
+   "expanded_complete": 46,
+   "net": 0,
+   "gained": [
+    0,
+    6
+   ],
+   "lost": [
+    0,
+    6
+   ],
+   "unchanged_complete": [
+    40,
+    46
+   ],
+   "unchanged_incomplete": [
+    0,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 80,
+   "original_complete": 23,
+   "expanded_complete": 17,
+   "net": -6,
+   "gained": [
+    0,
+    17
+   ],
+   "lost": [
+    6,
+    23
+   ],
+   "unchanged_complete": [
+    0,
+    17
+   ],
+   "unchanged_incomplete": [
+    40,
+    57
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 80,
+   "original_complete": 23,
+   "expanded_complete": 22,
+   "net": -1,
+   "gained": [
+    0,
+    22
+   ],
+   "lost": [
+    1,
+    23
+   ],
+   "unchanged_complete": [
+    0,
+    22
+   ],
+   "unchanged_incomplete": [
+    35,
+    57
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 80,
+   "original_complete": 23,
+   "expanded_complete": 15,
+   "net": -8,
+   "gained": [
+    0,
+    15
+   ],
+   "lost": [
+    8,
+    23
+   ],
+   "unchanged_complete": [
+    0,
+    15
+   ],
+   "unchanged_incomplete": [
+    42,
+    57
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 80,
+   "original_complete": 23,
+   "expanded_complete": 21,
+   "net": -2,
+   "gained": [
+    0,
+    21
+   ],
+   "lost": [
+    2,
+    23
+   ],
+   "unchanged_complete": [
+    0,
+    21
+   ],
+   "unchanged_incomplete": [
+    36,
+    57
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 161,
+   "original_complete": 92,
+   "expanded_complete": 84,
+   "net": -8,
+   "gained": [
+    0,
+    69
+   ],
+   "lost": [
+    8,
+    77
+   ],
+   "unchanged_complete": [
+    15,
+    84
+   ],
+   "unchanged_incomplete": [
+    0,
+    69
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 161,
+   "original_complete": 92,
+   "expanded_complete": 91,
+   "net": -1,
+   "gained": [
+    0,
+    69
+   ],
+   "lost": [
+    1,
+    70
+   ],
+   "unchanged_complete": [
+    22,
+    91
+   ],
+   "unchanged_incomplete": [
+    0,
+    69
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 161,
+   "original_complete": 92,
+   "expanded_complete": 82,
+   "net": -10,
+   "gained": [
+    0,
+    69
+   ],
+   "lost": [
+    10,
+    79
+   ],
+   "unchanged_complete": [
+    13,
+    82
+   ],
+   "unchanged_incomplete": [
+    0,
+    69
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 161,
+   "original_complete": 92,
+   "expanded_complete": 89,
+   "net": -3,
+   "gained": [
+    0,
+    69
+   ],
+   "lost": [
+    3,
+    72
+   ],
+   "unchanged_complete": [
+    20,
+    89
+   ],
+   "unchanged_incomplete": [
+    0,
+    69
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 36,
+   "original_complete": 0,
+   "expanded_complete": 18,
+   "net": 18,
+   "gained": 18,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 18,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 36,
+   "original_complete": 0,
+   "expanded_complete": 5,
+   "net": 5,
+   "gained": 5,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 31,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 36,
+   "original_complete": 0,
+   "expanded_complete": 21,
+   "net": 21,
+   "gained": 21,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 15,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 36,
+   "original_complete": 0,
+   "expanded_complete": 7,
+   "net": 7,
+   "gained": 7,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 29,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 235,
+   "original_complete": 0,
+   "expanded_complete": 96,
+   "net": 96,
+   "gained": 96,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 139,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 235,
+   "original_complete": 0,
+   "expanded_complete": 10,
+   "net": 10,
+   "gained": 10,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 225,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 235,
+   "original_complete": 0,
+   "expanded_complete": 103,
+   "net": 103,
+   "gained": 103,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 132,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 235,
+   "original_complete": 0,
+   "expanded_complete": 18,
+   "net": 18,
+   "gained": 18,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 217,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 207,
+   "original_complete": 0,
+   "expanded_complete": 17,
+   "net": 17,
+   "gained": 17,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 190,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 207,
+   "original_complete": 0,
+   "expanded_complete": 5,
+   "net": 5,
+   "gained": 5,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 202,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 207,
+   "original_complete": 0,
+   "expanded_complete": 24,
+   "net": 24,
+   "gained": 24,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 183,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 207,
+   "original_complete": 0,
+   "expanded_complete": 7,
+   "net": 7,
+   "gained": 7,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 200,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 478,
+   "original_complete": 0,
+   "expanded_complete": 131,
+   "net": 131,
+   "gained": 131,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 347,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 478,
+   "original_complete": 0,
+   "expanded_complete": 20,
+   "net": 20,
+   "gained": 20,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 458,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 478,
+   "original_complete": 0,
+   "expanded_complete": 148,
+   "net": 148,
+   "gained": 148,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 330,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 478,
+   "original_complete": 0,
+   "expanded_complete": 32,
+   "net": 32,
+   "gained": 32,
+   "lost": 0,
+   "unchanged_complete": 0,
+   "unchanged_incomplete": 446,
+   "exact": true
+  }
+ ],
+ "budget_decomposition": [
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 20,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 5,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    5,
+    5
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 20,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 5,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 5,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 20,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 20,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 5,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 5,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 24,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    2,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 24,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 2,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 24,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    2,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 24,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 2,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 39,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 30,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    30,
+    30
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 39,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 29,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 29,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 39,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 31,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    31,
+    31
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 39,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 29,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 29,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 83,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 37,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    37,
+    37
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 83,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 36,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 36,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 83,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 39,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    39,
+    39
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 83,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 36,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 36,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 57,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 32,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    3,
+    3
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 57,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 46,
+   "b_plus_c": 0,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 0,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 57,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 30,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    3,
+    3
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 57,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 39,
+   "b_plus_c": 1,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 1,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 263,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 155,
+   "b_plus_c": 11,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    10,
+    11
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 263,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 250,
+   "b_plus_c": 1,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 1,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 263,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 133,
+   "b_plus_c": 14,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    13,
+    14
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 263,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 245,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 3,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 248,
+   "infeasible_k2": 38,
+   "a_support_absent_from_candidates": 198,
+   "b_plus_c": 24,
+   "b_needs_more_than_2": [
+    0,
+    24
+   ],
+   "c_selector_miss": [
+    0,
+    24
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 248,
+   "infeasible_k2": 38,
+   "a_support_absent_from_candidates": 223,
+   "b_plus_c": 16,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 16,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 248,
+   "infeasible_k2": 38,
+   "a_support_absent_from_candidates": 186,
+   "b_plus_c": 34,
+   "b_needs_more_than_2": [
+    0,
+    34
+   ],
+   "c_selector_miss": [
+    0,
+    34
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 248,
+   "infeasible_k2": 38,
+   "a_support_absent_from_candidates": 207,
+   "b_plus_c": 27,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 27,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 568,
+   "infeasible_k2": 39,
+   "a_support_absent_from_candidates": 385,
+   "b_plus_c": 38,
+   "b_needs_more_than_2": [
+    0,
+    38
+   ],
+   "c_selector_miss": [
+    0,
+    38
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 568,
+   "infeasible_k2": 39,
+   "a_support_absent_from_candidates": 519,
+   "b_plus_c": 17,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 17,
+   "exact": true
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 568,
+   "infeasible_k2": 39,
+   "a_support_absent_from_candidates": 349,
+   "b_plus_c": 51,
+   "b_needs_more_than_2": [
+    0,
+    39
+   ],
+   "c_selector_miss": [
+    12,
+    51
+   ],
+   "exact": false
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 568,
+   "infeasible_k2": 39,
+   "a_support_absent_from_candidates": 491,
+   "b_plus_c": 31,
+   "b_needs_more_than_2": 0,
+   "c_selector_miss": 31,
+   "exact": true
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 29,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 8,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    8,
+    8
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 29,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 29,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 8,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    8,
+    8
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 29,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 7,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    7,
+    7
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 52,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 52,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 52,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 52,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    6,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 80,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 63,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    63,
+    63
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 80,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 58,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    58,
+    58
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 80,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 65,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    65,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 80,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 59,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    59,
+    59
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 161,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 77,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    77,
+    77
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 161,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 70,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    70,
+    70
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 161,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 79,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    79,
+    79
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 161,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 0,
+   "b_plus_c": 72,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    72,
+    72
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "n": 36,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 15,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    3,
+    3
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "n": 36,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 29,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    2,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "n": 36,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 12,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    3,
+    3
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "n": 36,
+   "infeasible_k2": 0,
+   "a_support_absent_from_candidates": 27,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": [
+    0,
+    0
+   ],
+   "c_selector_miss": [
+    2,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "n": 235,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 126,
+   "b_plus_c": 13,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    12,
+    13
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "n": 235,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 223,
+   "b_plus_c": 2,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    1,
+    2
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "n": 235,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 113,
+   "b_plus_c": 19,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    18,
+    19
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "n": 235,
+   "infeasible_k2": 1,
+   "a_support_absent_from_candidates": 211,
+   "b_plus_c": 6,
+   "b_needs_more_than_2": [
+    0,
+    1
+   ],
+   "c_selector_miss": [
+    5,
+    6
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "n": 207,
+   "infeasible_k2": 33,
+   "a_support_absent_from_candidates": 159,
+   "b_plus_c": 31,
+   "b_needs_more_than_2": [
+    0,
+    31
+   ],
+   "c_selector_miss": [
+    0,
+    31
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "n": 207,
+   "infeasible_k2": 33,
+   "a_support_absent_from_candidates": 199,
+   "b_plus_c": 3,
+   "b_needs_more_than_2": [
+    0,
+    3
+   ],
+   "c_selector_miss": [
+    0,
+    3
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "n": 207,
+   "infeasible_k2": 33,
+   "a_support_absent_from_candidates": 144,
+   "b_plus_c": 39,
+   "b_needs_more_than_2": [
+    0,
+    33
+   ],
+   "c_selector_miss": [
+    6,
+    39
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "n": 207,
+   "infeasible_k2": 33,
+   "a_support_absent_from_candidates": 189,
+   "b_plus_c": 11,
+   "b_needs_more_than_2": [
+    0,
+    11
+   ],
+   "c_selector_miss": [
+    0,
+    11
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "n": 478,
+   "infeasible_k2": 34,
+   "a_support_absent_from_candidates": 300,
+   "b_plus_c": 47,
+   "b_needs_more_than_2": [
+    0,
+    34
+   ],
+   "c_selector_miss": [
+    13,
+    47
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "n": 478,
+   "infeasible_k2": 34,
+   "a_support_absent_from_candidates": 451,
+   "b_plus_c": 7,
+   "b_needs_more_than_2": [
+    0,
+    7
+   ],
+   "c_selector_miss": [
+    0,
+    7
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "n": 478,
+   "infeasible_k2": 34,
+   "a_support_absent_from_candidates": 269,
+   "b_plus_c": 61,
+   "b_needs_more_than_2": [
+    0,
+    34
+   ],
+   "c_selector_miss": [
+    27,
+    61
+   ],
+   "exact": false
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "n": 478,
+   "infeasible_k2": 34,
+   "a_support_absent_from_candidates": 427,
+   "b_plus_c": 19,
+   "b_needs_more_than_2": [
+    0,
+    19
+   ],
+   "c_selector_miss": [
+    0,
+    19
+   ],
+   "exact": false
+  }
+ ],
+ "visibility_bounds": [
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": true,
+   "measured_visible": 31
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": true,
+   "measured_visible": 11
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": true,
+   "measured_visible": 18
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 60,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    60,
+    60
+   ],
+   "measured": true,
+   "measured_visible": 60
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 60,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    60,
+    60
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 60,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    60,
+    60
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 60,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    60,
+    60
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 60,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    60,
+    60
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 16,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    16,
+    16
+   ],
+   "measured": true,
+   "measured_visible": 16
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 14,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    14,
+    14
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": true,
+   "measured_visible": 22
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 12,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    11,
+    12
+   ],
+   "measured": true,
+   "measured_visible": 12
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 9,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    8,
+    9
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 10,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    9,
+    10
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 8,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    7,
+    8
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 10,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    9,
+    10
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 50,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    49,
+    50
+   ],
+   "measured": true,
+   "measured_visible": 50
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    45,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 47,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    46,
+    47
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 44,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    43,
+    44
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 47,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    46,
+    47
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 11,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    11,
+    11
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 24,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    24,
+    24
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 17,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    17,
+    17
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 97,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    89,
+    97
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 12,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    4,
+    12
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 116,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    108,
+    116
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    7,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 26,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    25,
+    26
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 9,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    8,
+    9
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 28,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    27,
+    28
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 14,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    13,
+    14
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 145,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    136,
+    145
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 32,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    23,
+    32
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 168,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    159,
+    168
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    37,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "all",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 110,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    100,
+    110
+   ],
+   "measured": true,
+   "measured_visible": 110
+  },
+  {
+   "P": 20,
+   "class": "all",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 251,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    241,
+    251
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "all",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 139,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    129,
+    139
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "all",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 272,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    262,
+    272
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 20,
+   "class": "all",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 153,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    143,
+    153
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": true,
+   "measured_visible": 31
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 31,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    31,
+    31
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": true,
+   "measured_visible": 15
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    15,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": true,
+   "measured_visible": 22
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 68,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    68,
+    68
+   ],
+   "measured": true,
+   "measured_visible": 68
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 68,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    68,
+    68
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 68,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    68,
+    68
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 68,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    68,
+    68
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "A",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 68,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    68,
+    68
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 23,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    23,
+    23
+   ],
+   "measured": true,
+   "measured_visible": 23
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 21,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    21,
+    21
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 23,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    23,
+    23
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 21,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    21,
+    21
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    22,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    46,
+    46
+   ],
+   "measured": true,
+   "measured_visible": 46
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    46,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    46,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    46,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 46,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    46,
+    46
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 23,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    22,
+    23
+   ],
+   "measured": true,
+   "measured_visible": 23
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 17,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    16,
+    17
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 22,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    21,
+    22
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 15,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    14,
+    15
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 21,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    20,
+    21
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 92,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    91,
+    92
+   ],
+   "measured": true,
+   "measured_visible": 92
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 84,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    83,
+    84
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 91,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    90,
+    91
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 82,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    81,
+    82
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "B",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 89,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    88,
+    89
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+10",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    18,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+10",
+   "passage_complete": 5,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    5,
+    5
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "cond+20",
+   "passage_complete": 21,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    21,
+    21
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "hotpotqa",
+   "condition": "qonly+20",
+   "passage_complete": 7,
+   "display_infeasible_in_cell": 0,
+   "support_text_visible_bounds": [
+    7,
+    7
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+10",
+   "passage_complete": 96,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    88,
+    96
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+10",
+   "passage_complete": 10,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    2,
+    10
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "cond+20",
+   "passage_complete": 103,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    95,
+    103
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "2wiki",
+   "condition": "qonly+20",
+   "passage_complete": 18,
+   "display_infeasible_in_cell": 8,
+   "support_text_visible_bounds": [
+    10,
+    18
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+10",
+   "passage_complete": 17,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    16,
+    17
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+10",
+   "passage_complete": 5,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    4,
+    5
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "cond+20",
+   "passage_complete": 24,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    23,
+    24
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "musique",
+   "condition": "qonly+20",
+   "passage_complete": 7,
+   "display_infeasible_in_cell": 1,
+   "support_text_visible_bounds": [
+    6,
+    7
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 0,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    0,
+    0
+   ],
+   "measured": true,
+   "measured_visible": 0
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 131,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    122,
+    131
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 20,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    11,
+    20
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 148,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    139,
+    148
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "C",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 32,
+   "display_infeasible_in_cell": 9,
+   "support_text_visible_bounds": [
+    23,
+    32
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "all",
+   "dataset": "all",
+   "condition": "original_LER",
+   "passage_complete": 160,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    150,
+    160
+   ],
+   "measured": true,
+   "measured_visible": 160
+  },
+  {
+   "P": 50,
+   "class": "all",
+   "dataset": "all",
+   "condition": "cond+10",
+   "passage_complete": 283,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    273,
+    283
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "all",
+   "dataset": "all",
+   "condition": "qonly+10",
+   "passage_complete": 179,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    169,
+    179
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "all",
+   "dataset": "all",
+   "condition": "cond+20",
+   "passage_complete": 298,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    288,
+    298
+   ],
+   "measured": false,
+   "measured_visible": null
+  },
+  {
+   "P": 50,
+   "class": "all",
+   "dataset": "all",
+   "condition": "qonly+20",
+   "passage_complete": 189,
+   "display_infeasible_in_cell": 10,
+   "support_text_visible_bounds": [
+    179,
+    189
+   ],
+   "measured": false,
+   "measured_visible": null
+  }
+ ],
+ "closed_pool": {
+  "101": {
+   "class_A": 139,
+   "class_A_answered": 46,
+   "class_A_exact": 32,
+   "visible": 319,
+   "visible_exact": 150,
+   "visible_answered": 185,
+   "class_A_visible": 133,
+   "class_A_visible_exact": 32,
+   "class_A_cov_after_full": 139,
+   "class_A_cov_after_full_exact": 32,
+   "class_B": 334,
+   "class_B_answered": 146,
+   "class_B_exact": 120,
+   "class_B_visible": 186,
+   "class_B_visible_exact": 118,
+   "class_B_cov_after_full": 190,
+   "class_B_cov_after_full_exact": 119,
+   "triggers": 473
+  },
+  "102": {
+   "class_B": 351,
+   "class_B_answered": 174,
+   "class_B_exact": 141,
+   "visible": 352,
+   "visible_exact": 163,
+   "visible_answered": 214,
+   "class_B_visible": 212,
+   "class_B_visible_exact": 138,
+   "class_B_cov_after_full": 214,
+   "class_B_cov_after_full_exact": 138,
+   "class_A": 145,
+   "class_A_answered": 53,
+   "class_A_exact": 26,
+   "class_A_visible": 140,
+   "class_A_visible_exact": 25,
+   "class_A_cov_after_full": 145,
+   "class_A_cov_after_full_exact": 26,
+   "triggers": 496
+  },
+  "103": {
+   "class_A": 122,
+   "class_A_answered": 44,
+   "class_A_exact": 25,
+   "visible": 360,
+   "visible_exact": 173,
+   "visible_answered": 232,
+   "class_A_visible": 120,
+   "class_A_visible_exact": 25,
+   "class_A_cov_after_full": 122,
+   "class_A_cov_after_full_exact": 25,
+   "class_B": 371,
+   "class_B_answered": 195,
+   "class_B_exact": 152,
+   "class_B_visible": 240,
+   "class_B_visible_exact": 148,
+   "class_B_cov_after_full": 242,
+   "class_B_cov_after_full_exact": 148,
+   "triggers": 493
+  },
+  "pooled": {
+   "class_A": 406,
+   "class_A_answered": 143,
+   "class_A_exact": 83,
+   "visible": 1031,
+   "visible_exact": 486,
+   "visible_answered": 631,
+   "class_A_visible": 393,
+   "class_A_visible_exact": 82,
+   "class_A_cov_after_full": 406,
+   "class_A_cov_after_full_exact": 83,
+   "class_B": 1056,
+   "class_B_answered": 515,
+   "class_B_exact": 413,
+   "class_B_visible": 638,
+   "class_B_visible_exact": 404,
+   "class_B_cov_after_full": 646,
+   "class_B_cov_after_full_exact": 405,
+   "triggers": 1462
+  }
+ }
+}

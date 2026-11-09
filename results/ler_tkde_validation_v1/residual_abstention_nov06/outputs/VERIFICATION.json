@@ -1,0 +1,1063 @@
+{
+ "checks": [
+  {
+   "group": "V1",
+   "check": "cohort 101: status.txt says COMPLETE",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: model digest is the expected Gemma digest",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: backbone.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: repair.jsonl hash listed in variant-B rescoring originals_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: repair.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: requests.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: hotpotqa question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: 2wiki question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: musique question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: four-policy repair.jsonl hash in raw_record_hashes.json",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101 execution 1: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101 execution 2: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101 execution 3: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: triggers equal scores.json",
+   "pass": true,
+   "got": 473,
+   "want": 473
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: LER_MATCHED reasons equal scores.json",
+   "pass": true,
+   "got": {
+    "answered_grounded": 192,
+    "model_abstained": 259,
+    "rejected_ungrounded": 22
+   },
+   "want": {
+    "answered_grounded": 192,
+    "model_abstained": 259,
+    "rejected_ungrounded": 22
+   }
+  },
+  {
+   "group": "V1",
+   "check": "cohort 101: POOL_MATCHED admitted equals scores.json",
+   "pass": true,
+   "got": 230,
+   "want": 230
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: status.txt says COMPLETE",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: model digest is the expected Gemma digest",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: backbone.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: repair.jsonl hash listed in variant-B rescoring originals_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: repair.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: requests.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: hotpotqa question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: 2wiki question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: musique question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: four-policy repair.jsonl hash in raw_record_hashes.json",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102 execution 1: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102 execution 2: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102 execution 3: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: triggers equal scores.json",
+   "pass": true,
+   "got": 496,
+   "want": 496
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: LER_MATCHED reasons equal scores.json",
+   "pass": true,
+   "got": {
+    "answered_grounded": 227,
+    "model_abstained": 253,
+    "rejected_ungrounded": 16
+   },
+   "want": {
+    "answered_grounded": 227,
+    "model_abstained": 253,
+    "rejected_ungrounded": 16
+   }
+  },
+  {
+   "group": "V1",
+   "check": "cohort 102: POOL_MATCHED admitted equals scores.json",
+   "pass": true,
+   "got": 260,
+   "want": 260
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: status.txt says COMPLETE",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: model digest is the expected Gemma digest",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: backbone.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: repair.jsonl hash listed in variant-B rescoring originals_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: repair.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: requests.jsonl hash equals availability_manifest record",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: hotpotqa question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: 2wiki question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: musique question file hash equals run_manifest input",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: four-policy repair.jsonl hash in raw_record_hashes.json",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103 execution 1: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103 execution 2: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103 execution 3: CR-v1 rows.jsonl hash in frozen_before/after",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: triggers equal scores.json",
+   "pass": true,
+   "got": 493,
+   "want": 493
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: LER_MATCHED reasons equal scores.json",
+   "pass": true,
+   "got": {
+    "answered_grounded": 239,
+    "model_abstained": 232,
+    "rejected_ungrounded": 22
+   },
+   "want": {
+    "answered_grounded": 239,
+    "model_abstained": 232,
+    "rejected_ungrounded": 22
+   }
+  },
+  {
+   "group": "V1",
+   "check": "cohort 103: POOL_MATCHED admitted equals scores.json",
+   "pass": true,
+   "got": 257,
+   "want": 257
+  },
+  {
+   "group": "V1",
+   "check": "alias_refs.json hash recorded in classAB_v2_oct26/INPUT_HASHES.sha256",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "RECOVER_ANCHORED_CASCADE_V1/reader.py hash equals the AV2_AV3 run_manifest code hash",
+   "pass": true,
+   "got": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+   "want": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502"
+  },
+  {
+   "group": "V1",
+   "check": "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py hash equals the AV2_AV3 run_manifest code hash",
+   "pass": true,
+   "got": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+   "want": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb"
+  },
+  {
+   "group": "V1",
+   "check": "score_v2.py hash recorded in classAB_v2_oct26/INPUT_HASHES.sha256",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "SUMMARY.json input hashes equal the files analysed now",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V1",
+   "check": "SUMMARY.json was written by the current analyze_residual.py",
+   "pass": true,
+   "got": "daec6f3531b6e749860aa4a993babe0795c4d4ef5a50845b494e122742e4d8e8",
+   "want": "daec6f3531b6e749860aa4a993babe0795c4d4ef5a50845b494e122742e4d8e8"
+  },
+  {
+   "group": "V1",
+   "check": "analyze_residual.py reproduction checks all pass",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "group": "V2",
+   "check": "E0 has 4 passages (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "E0 equals repair-row e0 (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "repair evidence = E0 + added, in order (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "added drawn from pool minus E0 (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "added size = min(k, |pool| - |E0|) (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "no passage in two gold groups (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "added = first k of the logged LER ranking (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "LER ranking = pool minus E0 (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "stage equals analyze_residual stage (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "m0 equals recorded missing_from_E0 (all triggers)",
+   "pass": true,
+   "got": 1462,
+   "want": 1462
+  },
+  {
+   "group": "V2",
+   "check": "unanswered: m0 > k and support complete after repair (order conflict)",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "group": "V2",
+   "check": "unanswered: visible but a gold group absent after repair",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "group": "V2",
+   "check": "unanswered: Class A and not visible but not clip",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "group": "V2",
+   "check": "budget cases all have m0 > k",
+   "pass": true,
+   "got": 58,
+   "want": 58
+  },
+  {
+   "group": "V2",
+   "check": "selection cases all have 1 <= m0 <= k",
+   "pass": true,
+   "got": 329,
+   "want": 329
+  },
+  {
+   "group": "V2",
+   "check": "stage counts (budget, selection, clip, abstained, rejected, malformed)",
+   "pass": true,
+   "got": [
+    58,
+    329,
+    17,
+    372,
+    10,
+    18
+   ],
+   "want": [
+    58,
+    329,
+    17,
+    372,
+    10,
+    18
+   ]
+  },
+  {
+   "group": "V2",
+   "check": "every invisible gold text in the 17 clip cases lies in a selected passage, beyond its first 1,800 characters",
+   "pass": true,
+   "got": {
+    "beyond_clip": 17
+   },
+   "want": {
+    "beyond_clip": 17
+   }
+  },
+  {
+   "group": "V3",
+   "check": "selection-miss cases",
+   "pass": true,
+   "got": 329,
+   "want": 329
+  },
+  {
+   "group": "V3",
+   "check": "missed passages = gold groups still absent after repair",
+   "pass": true,
+   "got": 389,
+   "want": 389
+  },
+  {
+   "group": "V3",
+   "check": "group-level rank distribution (3 / 4-6 / >=7)",
+   "pass": true,
+   "got": [
+    68,
+    126,
+    195
+   ],
+   "want": [
+    68,
+    126,
+    195
+   ]
+  },
+  {
+   "group": "V4",
+   "check": "387 = budget + selection cases",
+   "pass": true,
+   "got": 387,
+   "want": 387
+  },
+  {
+   "group": "V4",
+   "check": "384 of 387 have complete visible support in the POOL_MATCHED prompts",
+   "pass": true,
+   "got": 384,
+   "want": 384
+  },
+  {
+   "group": "V4",
+   "check": "116 of 387 receive an admitted POOL_MATCHED answer",
+   "pass": true,
+   "got": 116,
+   "want": 116
+  },
+  {
+   "group": "V5",
+   "check": "recorded reasons of the 804",
+   "pass": true,
+   "got": {
+    "model_abstained": 744,
+    "rejected_ungrounded": 60
+   },
+   "want": {
+    "model_abstained": 744,
+    "rejected_ungrounded": 60
+   }
+  },
+  {
+   "group": "V5",
+   "check": "model_abstained <=> NOT_FOUND on both attempts",
+   "pass": true,
+   "got": 744,
+   "want": 744
+  },
+  {
+   "group": "V5",
+   "check": "reader_abstained = visible model_abstained",
+   "pass": true,
+   "got": 372,
+   "want": 372
+  },
+  {
+   "group": "V5",
+   "check": "reader_answer_rejected + reader_malformed_output = visible rejected_ungrounded",
+   "pass": true,
+   "got": 28,
+   "want": 28
+  },
+  {
+   "group": "V5",
+   "check": "all 49 no-answer-line rejections are the bare output 'Support:'",
+   "pass": true,
+   "got": 49,
+   "want": 49
+  },
+  {
+   "group": "V5",
+   "check": "no missing / null / empty cross-run answer field (17 slots x 1,462 triggers)",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "group": "V5",
+   "check": "no CR-v1 step error flag",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  }
+ ],
+ "facts": {
+  "V2_clip_invisible_texts": {
+   "beyond_clip": 17
+  },
+  "V3": {
+   "groups_absent_from_E0_before_repair": 461,
+   "supplied_by_the_two_additions": 72,
+   "still_absent_after_repair": 389,
+   "cases_by_groups_absent_after_repair": {
+    "1": 269,
+    "2": 60
+   },
+   "missed_groups_with_more_than_one_member_passage": 0,
+   "missed_groups_with_any_member_linked": 17,
+   "missed_group_best_LER_rank": {
+    "4-6": 126,
+    "3": 68,
+    ">=7": 195
+   },
+   "case_best_missed_LER_rank": {
+    "4-6": 112,
+    "3": 68,
+    ">=7": 149
+   }
+  },
+  "V4": {
+   "n": 387,
+   "pool_visible": 384,
+   "pool_answered": 116,
+   "pool_answered_and_visible": 115,
+   "pool_answered_exact": 72,
+   "by_stage": {
+    "support_absent_selection": {
+     "n": 329,
+     "pool_visible": 326,
+     "pool_answered": 103,
+     "pool_exact": 66
+    },
+    "support_absent_budget": {
+     "n": 58,
+     "pool_visible": 58,
+     "pool_answered": 13,
+     "pool_exact": 6
+    }
+   },
+   "pool_not_visible_reasons": {
+    "beyond_clip": 3
+   }
+  },
+  "V5_reason_x_visibility_x_final_attempt": {
+   "rejected_ungrounded|visible|no_answer_line": 18,
+   "model_abstained|visible|not_found": 372,
+   "model_abstained|not_visible|not_found": 372,
+   "rejected_ungrounded|visible|answer": 10,
+   "rejected_ungrounded|not_visible|no_answer_line": 31,
+   "rejected_ungrounded|not_visible|answer": 1
+  },
+  "V5_stage_x_reason_x_final_attempt": {
+   "reader_malformed_output|rejected_ungrounded|no_answer_line": 18,
+   "reader_abstained|model_abstained|not_found": 372,
+   "support_absent_selection|model_abstained|not_found": 302,
+   "reader_answer_rejected|rejected_ungrounded|answer": 10,
+   "support_absent_selection|rejected_ungrounded|no_answer_line": 26,
+   "support_clipped|model_abstained|not_found": 16,
+   "support_absent_budget|model_abstained|not_found": 54,
+   "support_clipped|rejected_ungrounded|no_answer_line": 1,
+   "support_absent_selection|rejected_ungrounded|answer": 1,
+   "support_absent_budget|rejected_ungrounded|no_answer_line": 4
+  },
+  "V5_cross_run_slots": {
+   "CR-v1 step error flags": 0,
+   "answered::answer": 7440,
+   "slots per trigger": 17,
+   "unanswered::NOT_FOUND": 12543,
+   "answered::NOT_FOUND": 3746,
+   "unanswered::answer": 1125
+  },
+  "identity": [
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl",
+    "role": "AV2_AV3 cohort 101 recovery-study execution (backbone.jsonl)",
+    "sha256": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+    "bytes": 6378033,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl",
+    "role": "AV2_AV3 cohort 101 recovery-study execution (repair.jsonl)",
+    "sha256": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+    "bytes": 4470258,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)",
+     "alias_sensitivity_v1/originals_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/requests.jsonl",
+    "role": "AV2_AV3 cohort 101 recovery-study execution (requests.jsonl)",
+    "sha256": "b5181c8b82a0803d8b4b0351f9684cf7a5dc86e52af5cbf06beafba274e99af3",
+    "bytes": 18031865,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+    "role": "cohort 101 hotpotqa questions and gold annotations",
+    "sha256": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+    "bytes": 3169463,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort101/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+    "role": "cohort 101 2wiki questions and gold annotations",
+    "sha256": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+    "bytes": 2341972,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort101/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+    "role": "cohort 101 musique questions and gold annotations",
+    "sha256": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+    "bytes": 6294498,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort101/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101/repair.jsonl",
+    "role": "four-policy execution cohort 101 (overlay only)",
+    "sha256": "d03760e6c93805fce1a35037f0fe36665d8aba4d68d1ec9aec662041e912cc08",
+    "bytes": 5698699,
+    "recorded_hash_matches": [
+     "review_closure_v1/four_policy/analysis/raw_record_hashes.json"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c101_e1/rows.jsonl",
+    "role": "CR-v1 cohort 101 execution 1 (overlay only)",
+    "sha256": "98fbe1f9b0d8f20292ad791b3ceddd9b765565c51db653dfdbfebda5672b4716",
+    "bytes": 14524635,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c101_e2/rows.jsonl",
+    "role": "CR-v1 cohort 101 execution 2 (overlay only)",
+    "sha256": "e551f037642c2283a7b26f6bbbaac4878ae4a89efcbc82abb908311301d0d47d",
+    "bytes": 14576539,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c101_e3/rows.jsonl",
+    "role": "CR-v1 cohort 101 execution 3 (overlay only)",
+    "sha256": "879f8f4ef5fc3be71e1b108f1d3a74ff3b71e5eaca5f74e43ed517ceb37cdbe8",
+    "bytes": 14520687,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl",
+    "role": "AV2_AV3 cohort 102 recovery-study execution (backbone.jsonl)",
+    "sha256": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+    "bytes": 6381972,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/repair.jsonl",
+    "role": "AV2_AV3 cohort 102 recovery-study execution (repair.jsonl)",
+    "sha256": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+    "bytes": 4608919,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)",
+     "alias_sensitivity_v1/originals_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/requests.jsonl",
+    "role": "AV2_AV3 cohort 102 recovery-study execution (requests.jsonl)",
+    "sha256": "2430c64c2b69fbf7980a74ff96909a9bd1ed4ae0d5f7d6b4232a01bd607773c2",
+    "bytes": 18090591,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl",
+    "role": "cohort 102 hotpotqa questions and gold annotations",
+    "sha256": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+    "bytes": 3112164,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort102/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+    "role": "cohort 102 2wiki questions and gold annotations",
+    "sha256": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+    "bytes": 2308633,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort102/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl",
+    "role": "cohort 102 musique questions and gold annotations",
+    "sha256": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+    "bytes": 6357075,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort102/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort102/repair.jsonl",
+    "role": "four-policy execution cohort 102 (overlay only)",
+    "sha256": "4bcd89d011414a098aba7240acd0ce6af53d983095b55f4e6284cb8f0d30c806",
+    "bytes": 5981819,
+    "recorded_hash_matches": [
+     "review_closure_v1/four_policy/analysis/raw_record_hashes.json"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c102_e1/rows.jsonl",
+    "role": "CR-v1 cohort 102 execution 1 (overlay only)",
+    "sha256": "eac4dc906b67afcd0a6705ae48320010a198a749e53909a5bf6e3d0b13d6e22a",
+    "bytes": 14620979,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c102_e2/rows.jsonl",
+    "role": "CR-v1 cohort 102 execution 2 (overlay only)",
+    "sha256": "c6721b3c9cd68c80ac4e40b2c8ad6cbc2a882998b74fa2f56f36c3b9d5d0ff96",
+    "bytes": 14630816,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c102_e3/rows.jsonl",
+    "role": "CR-v1 cohort 102 execution 3 (overlay only)",
+    "sha256": "505fe263addd05cbca8b51ec5eb34e2f536b76510872a45a61f3bd3ec5190682",
+    "bytes": 14643956,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/backbone.jsonl",
+    "role": "AV2_AV3 cohort 103 recovery-study execution (backbone.jsonl)",
+    "sha256": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+    "bytes": 6395949,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/repair.jsonl",
+    "role": "AV2_AV3 cohort 103 recovery-study execution (repair.jsonl)",
+    "sha256": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+    "bytes": 4652561,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)",
+     "alias_sensitivity_v1/originals_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/requests.jsonl",
+    "role": "AV2_AV3 cohort 103 recovery-study execution (requests.jsonl)",
+    "sha256": "cf5a2c4af0339da1ab20a4033a7e74d2fc2455a8a85dcb07f4379affe63fef1b",
+    "bytes": 18349628,
+    "recorded_hash_matches": [
+     "review_closure_v1/availability_manifest.json (generated 2026-10-08)"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+    "role": "cohort 103 hotpotqa questions and gold annotations",
+    "sha256": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+    "bytes": 3238224,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort103/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+    "role": "cohort 103 2wiki questions and gold annotations",
+    "sha256": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+    "bytes": 2296725,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort103/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+    "role": "cohort 103 musique questions and gold annotations",
+    "sha256": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+    "bytes": 6246512,
+    "recorded_hash_matches": [
+     "AV2_AV3/cohort103/run_manifest.json inputs"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort103/repair.jsonl",
+    "role": "four-policy execution cohort 103 (overlay only)",
+    "sha256": "24a4d95e01c74971ad12bbc28bbc691ba9579900b2c52164e80b33d962abecb5",
+    "bytes": 5956626,
+    "recorded_hash_matches": [
+     "review_closure_v1/four_policy/analysis/raw_record_hashes.json"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c103_e1/rows.jsonl",
+    "role": "CR-v1 cohort 103 execution 1 (overlay only)",
+    "sha256": "5175dc8bc8d9c214c8c34e3ed619e354208c8cfe077cea8f86d0f95b759cfca4",
+    "bytes": 14617751,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c103_e2/rows.jsonl",
+    "role": "CR-v1 cohort 103 execution 2 (overlay only)",
+    "sha256": "a0b2d47da510a5196cb4d3f394a9cb83f3a12a88907441242f445887e975945e",
+    "bytes": 14598665,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/common_reader_v1/c103_e3/rows.jsonl",
+    "role": "CR-v1 cohort 103 execution 3 (overlay only)",
+    "sha256": "c509c1d8fa048017f57b6985ca919d034cfe642a404679a79dfa1494eb558261",
+    "bytes": 14657210,
+    "recorded_hash_matches": [
+     "common_reader_v1_alias_scoring/frozen_{before,after}.sha256"
+    ]
+   },
+   {
+    "path": "reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json",
+    "role": "variant-B 2Wiki alias references",
+    "sha256": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+    "bytes": 117050,
+    "recorded_hash_matches": [
+     "classAB_v2_oct26/INPUT_HASHES.sha256"
+    ]
+   },
+   {
+    "path": "RECOVER_ANCHORED_CASCADE_V1/reader.py",
+    "role": "code used by the run and imported by the analysis (_norm, question_options)",
+    "sha256": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "bytes": 9124,
+    "recorded_hash_matches": [
+     "AV2_AV3 run_manifest code"
+    ]
+   },
+   {
+    "path": "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py",
+    "role": "code used by the run (ler_query, linked, ler_select); documentation only",
+    "sha256": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "bytes": 11092,
+    "recorded_hash_matches": [
+     "AV2_AV3 run_manifest code"
+    ]
+   },
+   {
+    "path": "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py",
+    "role": "gold groups, L3 visibility, scoring (imported)",
+    "sha256": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+    "bytes": 17909,
+    "recorded_hash_matches": [
+     "classAB_v2_oct26/INPUT_HASHES.sha256"
+    ]
+   },
+   {
+    "path": "cessa_phase1/evaluation/benchmark_loader.py",
+    "role": "passage-text reconstruction (imported); verified by output: every rebuilt passage matches its recorded pool hash",
+    "sha256": "20f60689f13cf4200eabf93faede61e96e9f93681105a4e4f1780b8cb5247d68",
+    "bytes": 1230,
+    "recorded_hash_matches": [
+     "no run-time hash record; verified by output (see role)"
+    ]
+   },
+   {
+    "path": "cessa_phase1/evaluation/metrics_answer.py",
+    "role": "project EM/F1 (imported via score_v2); verified by output: 501 exact reproduced",
+    "sha256": "5476d0717ac3209c2ce6826f682d0271cf5f0179b6b9b0c388d967dea8c70424",
+    "bytes": 3268,
+    "recorded_hash_matches": [
+     "no run-time hash record; verified by output (see role)"
+    ]
+   }
+  ]
+ },
+ "verify_script_sha256": "22783a0b25a026fcd5f18b87cdad37b98390ec130143d4bd7693fa47b65b65bf"
+}

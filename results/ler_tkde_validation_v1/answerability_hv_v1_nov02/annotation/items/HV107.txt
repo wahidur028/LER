@@ -1,0 +1,27 @@
+Item HV107
+
+Question:
+The Bodie & Benton Railway was a narrow gauge common carrier railroad in California, from the Mono Mills to a terminus in a ghost town located how many miles away from Lake Tahoe ?
+
+Answer to judge:
+75
+
+Passages shown to the system (exactly as displayed):
+
+[1] Bodie and Benton Railway and Commercial Company
+The Bodie & Benton Railway was a narrow gauge common carrier railroad in California, from the Mono Mills to a terminus in Bodie, now a ghost town, in Mono County.  It was unusual among U.S. railroads in that it was completely isolated from the rest of the railroad system.
+
+[2] Bodie, California
+Bodie ( ) is a ghost town in the Bodie Hills east of the Sierra Nevada mountain range in Mono County, California, United States, about 75 mi southeast of Lake Tahoe.  It is located 12 mi east-southeast of Bridgeport, at an elevation of 8379 feet (2554 m).  As Bodie Historic District, the U.S. Department of the Interior recognizes it as a National Historic Landmark.
+
+[3] Mono Mills, California
+Mono Mills (also, Mono) is a ghost town in Mono County, California.  It is located 9.5 mi east-southeast of Lee Vining, at an elevation of 7356 feet (2242 m).  Mono Mills has nearly vanished.  Its site is along California State Route 120, 9.1 mi east from the junction with U.S. Route 395.
+
+[4] Mono Mills Junction, California
+Mono Mills Junction (may sometimes be referred to as "Benton Junction") is a location within the Mono Basin in central Mono County where the Mono Mills Road California State Route 120, proceeds eastward from U.S. Route 395.  Route 120 accesses the Mono Lake Tufa State Reserve, including Navy Beach and South Tufa along the shores of Mono Lake, and leads through Mono Mills to Benton where it reaches the U.S. Route 6.
+
+[5] Oahu Railway and Land Company
+The Oahu Railway and Land Company, or OR&L, was a narrow gauge common carrier railway that served much of the Hawaiian island of Oahu, and was the largest narrow gauge class one common carrier in the U.S, until its dissolution in 1947.
+
+[6] Sandy River Railroad
+The Sandy River Railroad was a narrow gauge railway built to serve the towns of Strong and Phillips in the Sandy River valley upstream of Farmington.  The Sandy River Railroad was the first narrow gauge common carrier railroad built in the State of Maine.

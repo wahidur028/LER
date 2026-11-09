@@ -1,0 +1,13 @@
+<bos><|turn>user
+ Here are some paragraphs:
+
+[1] {TITLE_1}
+{BODY_1}
+
+[2] {TITLE_2}
+{BODY_2}
+
+Please answer the following question based on the information in the paragraphs above.
+
+Query: N/A<turn|>
+<|turn>model

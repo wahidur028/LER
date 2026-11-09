@@ -1,0 +1,27 @@
+Item HV086
+
+Question:
+Which country the director of film The Taming Of The Snood is from?
+
+Answer to judge:
+American
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Taming of the Snood
+The Taming of the Snood is a 1940 film directed by Jules White. It is the fifth short subject starring Buster Keaton made for Columbia Pictures.
+
+[2] Kate - la bisbetica domata
+Kate- the Taming of the Shrew[" Kate – La bisbetica domata"] is a 2004 stop-motion- musical adaptation film of Shakespeare's" The Taming of the Shrew", directed by Roberto Lione. The film, which uses a stop motion animation based on paper cut -out figures that Lione called" papermotion", claims to be Italy's first feature- length stop- motion animation film.
+
+[3] Giuseppe Mariani
+Giuseppe Mariani was an Italian art director. He was nominated for an Academy Award in the category Best Art Direction for the film" The Taming of the Shrew".
+
+[4] Frivolous Wife
+Frivolous Wife is a 2008 South Korean romantic comedy film based on William Shakespeare's "The Taming of the Shrew".
+
+[5] Jules White
+Jules White (born Julius Weiss; 17 September 190030 April 1985) was a Hungarian-born American film director and producer best known for his short-subject comedies starring The Three Stooges.
+
+[6] Luigi Gervasi
+Luigi Gervasi was an Italian set decorator. He was nominated for an Academy Award in the category Best Art Direction for the film" The Taming of the Shrew".

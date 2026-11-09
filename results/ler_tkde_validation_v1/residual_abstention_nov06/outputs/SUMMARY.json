@@ -1,0 +1,819 @@
+{
+ "stage_overall": {
+  "support_absent_budget": 58,
+  "support_absent_selection": 329,
+  "support_clipped": 17,
+  "reader_abstained": 372,
+  "reader_answer_rejected": 10,
+  "reader_malformed_output": 18
+ },
+ "stage_by_class": {
+  "A": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 0,
+   "support_clipped": 11,
+   "reader_abstained": 233,
+   "reader_answer_rejected": 3,
+   "reader_malformed_output": 16,
+   "n": 263
+  },
+  "B": {
+   "support_absent_budget": 58,
+   "support_absent_selection": 329,
+   "support_clipped": 6,
+   "reader_abstained": 139,
+   "reader_answer_rejected": 7,
+   "reader_malformed_output": 2,
+   "n": 541
+  }
+ },
+ "stage_by_dataset": {
+  "2wiki": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 23,
+   "support_clipped": 16,
+   "reader_abstained": 150,
+   "reader_answer_rejected": 3,
+   "reader_malformed_output": 8,
+   "n": 200
+  },
+  "hotpotqa": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 10,
+   "support_clipped": 0,
+   "reader_abstained": 58,
+   "reader_answer_rejected": 2,
+   "reader_malformed_output": 3,
+   "n": 73
+  },
+  "musique": {
+   "support_absent_budget": 58,
+   "support_absent_selection": 296,
+   "support_clipped": 1,
+   "reader_abstained": 164,
+   "reader_answer_rejected": 5,
+   "reader_malformed_output": 7,
+   "n": 531
+  }
+ },
+ "stage_by_cohort": {
+  "101": {
+   "support_absent_budget": 17,
+   "support_absent_selection": 122,
+   "support_clipped": 8,
+   "reader_abstained": 122,
+   "reader_answer_rejected": 4,
+   "reader_malformed_output": 8,
+   "n": 281
+  },
+  "102": {
+   "support_absent_budget": 17,
+   "support_absent_selection": 109,
+   "support_clipped": 5,
+   "reader_abstained": 128,
+   "reader_answer_rejected": 5,
+   "reader_malformed_output": 5,
+   "n": 269
+  },
+  "103": {
+   "support_absent_budget": 24,
+   "support_absent_selection": 98,
+   "support_clipped": 4,
+   "reader_abstained": 122,
+   "reader_answer_rejected": 1,
+   "reader_malformed_output": 5,
+   "n": 254
+  }
+ },
+ "stage_by_dataset_class": {
+  "hotpotqa/A": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 0,
+   "support_clipped": 0,
+   "reader_abstained": 49,
+   "reader_answer_rejected": 1,
+   "reader_malformed_output": 3,
+   "n": 53
+  },
+  "hotpotqa/B": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 10,
+   "support_clipped": 0,
+   "reader_abstained": 9,
+   "reader_answer_rejected": 1,
+   "reader_malformed_output": 0,
+   "n": 20
+  },
+  "2wiki/A": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 0,
+   "support_clipped": 10,
+   "reader_abstained": 95,
+   "reader_answer_rejected": 0,
+   "reader_malformed_output": 7,
+   "n": 112
+  },
+  "2wiki/B": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 23,
+   "support_clipped": 6,
+   "reader_abstained": 55,
+   "reader_answer_rejected": 3,
+   "reader_malformed_output": 1,
+   "n": 88
+  },
+  "musique/A": {
+   "support_absent_budget": 0,
+   "support_absent_selection": 0,
+   "support_clipped": 1,
+   "reader_abstained": 89,
+   "reader_answer_rejected": 2,
+   "reader_malformed_output": 6,
+   "n": 98
+  },
+  "musique/B": {
+   "support_absent_budget": 58,
+   "support_absent_selection": 296,
+   "support_clipped": 0,
+   "reader_abstained": 75,
+   "reader_answer_rejected": 3,
+   "reader_malformed_output": 1,
+   "n": 433
+  }
+ },
+ "triggers_by_dataset_class": {
+  "hotpotqa/A": {
+   "triggers": 113,
+   "answered": 60
+  },
+  "hotpotqa/B": {
+   "triggers": 76,
+   "answered": 56
+  },
+  "2wiki/A": {
+   "triggers": 145,
+   "answered": 33
+  },
+  "2wiki/B": {
+   "triggers": 411,
+   "answered": 323
+  },
+  "musique/A": {
+   "triggers": 148,
+   "answered": 50
+  },
+  "musique/B": {
+   "triggers": 569,
+   "answered": 136
+  }
+ },
+ "selection_subtypes": {
+  "unlinked_gold_outscored_by_unlinked_passage": 175,
+  "linked_gold_outranked": 17,
+  "unlinked_gold_displaced_by_linked_passage": 137
+ },
+ "selection_missed_gold_ler_rank": {
+  "3": 68,
+  "4": 45,
+  "5": 41,
+  "6": 40,
+  "7": 27,
+  "8": 31,
+  "9": 17,
+  "10": 16,
+  "11": 25,
+  "12": 13,
+  "13": 10,
+  "14": 22,
+  "15": 13,
+  "16": 21
+ },
+ "selection_missed_gold_linked": {
+  "False": 372,
+  "True": 17
+ },
+ "selection_missing_from_E0": {
+  "1": 197,
+  "2": 132
+ },
+ "completion_depth_ler_unanswered_B_not_visible": {
+  "1": 6,
+  "3": 56,
+  "4": 41,
+  "5": 32,
+  "6": 36,
+  ">6": 222
+ },
+ "completion_depth_ler_by_stage": {
+  "support_absent_budget": {
+   "3": 5,
+   "4": 4,
+   "5": 1,
+   "6": 2,
+   ">6": 46
+  },
+  "support_absent_selection": {
+   "3": 51,
+   "4": 37,
+   "5": 31,
+   "6": 34,
+   ">6": 176
+  }
+ },
+ "alt_rule_would_complete_at_k2": {
+  "support_absent_budget": {
+   "question_only": 0,
+   "conditioned_nolink": 0,
+   "n": 58
+  },
+  "support_absent_selection": {
+   "question_only": 53,
+   "conditioned_nolink": 34,
+   "n": 329
+  }
+ },
+ "budget_missing_from_E0": {
+  "3": 56,
+  "4": 2
+ },
+ "rejected_answers": {
+  "n": 10,
+  "exact": 1,
+  "partial_f1_ge_0.5": 5,
+  "f1_zero": 4
+ },
+ "attempt_kinds_unanswered": {
+  "not_found|not_found": 744,
+  "not_found|no_answer_line": 45,
+  "answer": 9,
+  "no_answer_line": 4,
+  "not_found|answer": 2
+ },
+ "done_reasons_unanswered": {
+  "stop|stop": 791,
+  "stop": 13
+ },
+ "overflow_risk_unanswered": 0,
+ "p1_reachability": {
+  "support_absent_budget": {
+   "n": 58,
+   "gold_absent_from_evidence": 40,
+   "gold_absent_from_pool": 0
+  },
+  "support_absent_selection": {
+   "n": 329,
+   "gold_absent_from_evidence": 180,
+   "gold_absent_from_pool": 0
+  },
+  "support_clipped": {
+   "n": 17,
+   "gold_absent_from_evidence": 0,
+   "gold_absent_from_pool": 0
+  },
+  "reader_abstained": {
+   "n": 372,
+   "gold_absent_from_evidence": 0,
+   "gold_absent_from_pool": 0
+  },
+  "reader_answer_rejected": {
+   "n": 10,
+   "gold_absent_from_evidence": 0,
+   "gold_absent_from_pool": 0
+  },
+  "reader_malformed_output": {
+   "n": 18,
+   "gold_absent_from_evidence": 0,
+   "gold_absent_from_pool": 0
+  }
+ },
+ "p1_reachability_answered": {
+  "n": 658,
+  "gold_absent_from_evidence": 7
+ },
+ "quote_location_heuristic": {
+  "support_absent_budget": {
+   "none_quoted": 37,
+   "some_quoted": 21
+  },
+  "support_absent_selection": {
+   "none_quoted": 194,
+   "some_quoted": 134,
+   "all_quoted": 1
+  },
+  "support_clipped": {
+   "some_quoted": 4,
+   "none_quoted": 13
+  },
+  "reader_abstained": {
+   "some_quoted": 169,
+   "all_quoted": 35,
+   "none_quoted": 168
+  },
+  "reader_answer_rejected": {
+   "some_quoted": 8,
+   "none_quoted": 1,
+   "all_quoted": 1
+  },
+  "reader_malformed_output": {
+   "none_quoted": 18
+  }
+ },
+ "by_question_type": {
+  "2wiki/bridge_comparison": {
+   "triggers": 234,
+   "unanswered": 15,
+   "support_absent_selection": 10,
+   "reader_abstained": 5
+  },
+  "2wiki/comparison": {
+   "triggers": 4,
+   "unanswered": 3,
+   "reader_abstained": 3
+  },
+  "2wiki/compositional": {
+   "triggers": 223,
+   "unanswered": 139,
+   "reader_abstained": 114,
+   "support_absent_selection": 6,
+   "support_clipped": 14,
+   "reader_answer_rejected": 3,
+   "reader_malformed_output": 2
+  },
+  "2wiki/inference": {
+   "triggers": 95,
+   "unanswered": 43,
+   "support_absent_selection": 7,
+   "reader_malformed_output": 6,
+   "reader_abstained": 28,
+   "support_clipped": 2
+  },
+  "hotpotqa/bridge": {
+   "triggers": 171,
+   "unanswered": 62,
+   "reader_abstained": 49,
+   "support_absent_selection": 10,
+   "reader_answer_rejected": 1,
+   "reader_malformed_output": 2
+  },
+  "hotpotqa/comparison": {
+   "triggers": 18,
+   "unanswered": 11,
+   "reader_malformed_output": 1,
+   "reader_abstained": 9,
+   "reader_answer_rejected": 1
+  },
+  "musique/2hop": {
+   "triggers": 296,
+   "unanswered": 214,
+   "support_absent_selection": 110,
+   "reader_abstained": 95,
+   "reader_malformed_output": 6,
+   "reader_answer_rejected": 3
+  },
+  "musique/3hop": {
+   "triggers": 242,
+   "unanswered": 174,
+   "support_absent_selection": 107,
+   "reader_abstained": 61,
+   "support_absent_budget": 3,
+   "reader_answer_rejected": 1,
+   "reader_malformed_output": 1,
+   "support_clipped": 1
+  },
+  "musique/4hop": {
+   "triggers": 179,
+   "unanswered": 143,
+   "support_absent_selection": 79,
+   "support_absent_budget": 55,
+   "reader_abstained": 8,
+   "reader_answer_rejected": 1
+  }
+ },
+ "counterfactual_existing_executions": {
+  "support_absent_budget": {
+   "n": 58,
+   "whole_pool_answered": 13,
+   "whole_pool_exact": 6,
+   "fp_LER_k2_rerun_answered": 0,
+   "fp_any_arm_answered": 6,
+   "fp_any_arm_exact": 2,
+   "cr_TOP8_answered_any_execution": 6,
+   "cr_LER_answered_any_execution": 2,
+   "cr_any_unit_answered_any_execution": 9,
+   "cr_any_unit_exact_any_execution": 5,
+   "never_answered_by_any_existing_execution": 40
+  },
+  "support_absent_selection": {
+   "n": 329,
+   "whole_pool_answered": 103,
+   "whole_pool_exact": 66,
+   "fp_LER_k2_rerun_answered": 8,
+   "fp_any_arm_answered": 91,
+   "fp_any_arm_exact": 60,
+   "cr_TOP8_answered_any_execution": 89,
+   "cr_LER_answered_any_execution": 32,
+   "cr_any_unit_answered_any_execution": 114,
+   "cr_any_unit_exact_any_execution": 67,
+   "never_answered_by_any_existing_execution": 175
+  },
+  "support_clipped": {
+   "n": 17,
+   "whole_pool_answered": 1,
+   "whole_pool_exact": 0,
+   "fp_LER_k2_rerun_answered": 1,
+   "fp_any_arm_answered": 3,
+   "fp_any_arm_exact": 1,
+   "cr_TOP8_answered_any_execution": 2,
+   "cr_LER_answered_any_execution": 2,
+   "cr_any_unit_answered_any_execution": 3,
+   "cr_any_unit_exact_any_execution": 1,
+   "never_answered_by_any_existing_execution": 13
+  },
+  "reader_abstained": {
+   "n": 372,
+   "whole_pool_answered": 31,
+   "whole_pool_exact": 18,
+   "fp_LER_k2_rerun_answered": 26,
+   "fp_any_arm_answered": 59,
+   "fp_any_arm_exact": 25,
+   "cr_TOP8_answered_any_execution": 51,
+   "cr_LER_answered_any_execution": 61,
+   "cr_any_unit_answered_any_execution": 101,
+   "cr_any_unit_exact_any_execution": 50,
+   "never_answered_by_any_existing_execution": 251
+  },
+  "reader_answer_rejected": {
+   "n": 10,
+   "whole_pool_answered": 4,
+   "whole_pool_exact": 0,
+   "fp_LER_k2_rerun_answered": 5,
+   "fp_any_arm_answered": 5,
+   "fp_any_arm_exact": 2,
+   "cr_TOP8_answered_any_execution": 6,
+   "cr_LER_answered_any_execution": 6,
+   "cr_any_unit_answered_any_execution": 6,
+   "cr_any_unit_exact_any_execution": 2,
+   "never_answered_by_any_existing_execution": 3
+  },
+  "reader_malformed_output": {
+   "n": 18,
+   "whole_pool_answered": 1,
+   "whole_pool_exact": 1,
+   "fp_LER_k2_rerun_answered": 1,
+   "fp_any_arm_answered": 2,
+   "fp_any_arm_exact": 2,
+   "cr_TOP8_answered_any_execution": 3,
+   "cr_LER_answered_any_execution": 1,
+   "cr_any_unit_answered_any_execution": 4,
+   "cr_any_unit_exact_any_execution": 3,
+   "never_answered_by_any_existing_execution": 13
+  },
+  "all": {
+   "n": 804,
+   "whole_pool_answered": 153,
+   "whole_pool_exact": 91,
+   "fp_LER_k2_rerun_answered": 41,
+   "fp_any_arm_answered": 166,
+   "fp_any_arm_exact": 92,
+   "cr_TOP8_answered_any_execution": 157,
+   "cr_LER_answered_any_execution": 104,
+   "cr_any_unit_answered_any_execution": 237,
+   "cr_any_unit_exact_any_execution": 128,
+   "never_answered_by_any_existing_execution": 495
+  }
+ },
+ "unanswered_reader_outcome_when_support_not_visible": {
+  "model_abstained": 372,
+  "rejected_ungrounded": 32
+ },
+ "visible_support_answered_vs_unanswered": {
+  "hotpotqa": {
+   "answered": {
+    "n": 114,
+    "gold_in_rendered_prompt": 114,
+    "multi_group": 114,
+    "chain_explicit": 51,
+    "mean_gold_groups": 2.0,
+    "mean_prompt_tokens_per_attempt": 990.4,
+    "class_A": 60
+   },
+   "unanswered": {
+    "n": 63,
+    "gold_in_rendered_prompt": 63,
+    "multi_group": 63,
+    "chain_explicit": 24,
+    "mean_gold_groups": 2.0,
+    "mean_prompt_tokens_per_attempt": 1000.6,
+    "class_A": 53
+   }
+  },
+  "2wiki": {
+   "answered": {
+    "n": 353,
+    "gold_in_rendered_prompt": 353,
+    "multi_group": 353,
+    "chain_explicit": 301,
+    "mean_gold_groups": 3.235,
+    "mean_prompt_tokens_per_attempt": 918.2,
+    "class_A": 32
+   },
+   "unanswered": {
+    "n": 161,
+    "gold_in_rendered_prompt": 161,
+    "multi_group": 161,
+    "chain_explicit": 146,
+    "mean_gold_groups": 2.062,
+    "mean_prompt_tokens_per_attempt": 966.0,
+    "class_A": 102
+   }
+  },
+  "musique": {
+   "answered": {
+    "n": 164,
+    "gold_in_rendered_prompt": 164,
+    "multi_group": 164,
+    "chain_explicit": 40,
+    "mean_gold_groups": 2.652,
+    "mean_prompt_tokens_per_attempt": 1003.8,
+    "class_A": 49
+   },
+   "unanswered": {
+    "n": 176,
+    "gold_in_rendered_prompt": 176,
+    "multi_group": 176,
+    "chain_explicit": 19,
+    "mean_gold_groups": 2.46,
+    "mean_prompt_tokens_per_attempt": 982.0,
+    "class_A": 97
+   }
+  },
+  "all": {
+   "answered": {
+    "n": 631,
+    "gold_in_rendered_prompt": 631,
+    "multi_group": 631,
+    "chain_explicit": 392,
+    "mean_gold_groups": 2.861,
+    "mean_prompt_tokens_per_attempt": 953.5,
+    "class_A": 141
+   },
+   "unanswered": {
+    "n": 400,
+    "gold_in_rendered_prompt": 400,
+    "multi_group": 400,
+    "chain_explicit": 189,
+    "mean_gold_groups": 2.228,
+    "mean_prompt_tokens_per_attempt": 978.5,
+    "class_A": 252
+   }
+  }
+ },
+ "whole_pool_visible_for_evidence_stage": {
+  "support_absent_budget": {
+   "n": 58,
+   "pool_visible": 58,
+   "pool_visible_and_unanswered": 45
+  },
+  "support_absent_selection": {
+   "n": 329,
+   "pool_visible": 326,
+   "pool_visible_and_unanswered": 224
+  },
+  "support_clipped": {
+   "n": 17,
+   "pool_visible": 0,
+   "pool_visible_and_unanswered": 0
+  }
+ },
+ "malformed_attempts": {
+  "unanswered_with_any_no_answer_line_attempt": 49,
+  "of_which_retry": 45
+ },
+ "four_policy_LER_k2_rerun_answered_of_804": 41,
+ "four_policy_LER_k2_rerun_unanswered_of_658": 53,
+ "checks": [
+  {
+   "check": "cohort 101: repair rows == backbone triggers",
+   "pass": true,
+   "detail": 473
+  },
+  {
+   "check": "cohort 101: four-policy triggers == AV2_AV3 triggers",
+   "pass": true,
+   "detail": 473
+  },
+  {
+   "check": "cohort 101: rebuilt passage texts match recorded pool hashes",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "cohort 102: repair rows == backbone triggers",
+   "pass": true,
+   "detail": 496
+  },
+  {
+   "check": "cohort 102: four-policy triggers == AV2_AV3 triggers",
+   "pass": true,
+   "detail": 496
+  },
+  {
+   "check": "cohort 102: rebuilt passage texts match recorded pool hashes",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "cohort 103: repair rows == backbone triggers",
+   "pass": true,
+   "detail": 493
+  },
+  {
+   "check": "cohort 103: four-policy triggers == AV2_AV3 triggers",
+   "pass": true,
+   "detail": 493
+  },
+  {
+   "check": "cohort 103: rebuilt passage texts match recorded pool hashes",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "triggers",
+   "pass": true,
+   "detail": {
+    "got": 1462,
+    "want": 1462
+   }
+  },
+  {
+   "check": "answered",
+   "pass": true,
+   "detail": {
+    "got": 658,
+    "want": 658
+   }
+  },
+  {
+   "check": "unanswered",
+   "pass": true,
+   "detail": {
+    "got": 804,
+    "want": 804
+   }
+  },
+  {
+   "check": "benchmark-exact answers (variant B)",
+   "pass": true,
+   "detail": {
+    "got": 501,
+    "want": 501
+   }
+  },
+  {
+   "check": "class A / B / other",
+   "pass": true,
+   "detail": {
+    "got": [
+     406,
+     1056,
+     0
+    ],
+    "want": [
+     406,
+     1056,
+     0
+    ]
+   }
+  },
+  {
+   "check": "answered A / B",
+   "pass": true,
+   "detail": {
+    "got": [
+     143,
+     515
+    ],
+    "want": [
+     143,
+     515
+    ]
+   }
+  },
+  {
+   "check": "exact A / B",
+   "pass": true,
+   "detail": {
+    "got": [
+     86,
+     415
+    ],
+    "want": [
+     86,
+     415
+    ]
+   }
+  },
+  {
+   "check": "Class-B support completed by LER",
+   "pass": true,
+   "detail": {
+    "got": 646,
+    "want": 646
+   }
+  },
+  {
+   "check": "unanswered visible / not visible",
+   "pass": true,
+   "detail": {
+    "got": [
+     400,
+     404
+    ],
+    "want": [
+     400,
+     404
+    ]
+   }
+  },
+  {
+   "check": "unanswered visible A / B",
+   "pass": true,
+   "detail": {
+    "got": [
+     252,
+     148
+    ],
+    "want": [
+     252,
+     148
+    ]
+   }
+  },
+  {
+   "check": "class equals score_v2 evidence_transitions",
+   "pass": true,
+   "detail": {
+    "got": 0,
+    "want": 0
+   }
+  },
+  {
+   "check": "L3 visibility equals score_v2 evidence_transitions",
+   "pass": true,
+   "detail": {
+    "got": 0,
+    "want": 0
+   }
+  },
+  {
+   "check": "every unanswered question has exactly one stage",
+   "pass": true,
+   "detail": {
+    "got": 804,
+    "want": 804
+   }
+  },
+  {
+   "check": "whole-pool unanswered (supplement table)",
+   "pass": true,
+   "detail": {
+    "got": 715,
+    "want": 715
+   }
+  }
+ ],
+ "inputs": {
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/backbone.jsonl": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/repair.jsonl": "f0d793963289c588d89ec11725b1c61636155d7782b80b8c080c70988c0367ef",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort101/requests.jsonl": "b5181c8b82a0803d8b4b0351f9684cf7a5dc86e52af5cbf06beafba274e99af3",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/backbone.jsonl": "85bf2a51f053bf8af01ca580dfdaa655be56f26152a2aa07fd2ae1e2411673c8",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/repair.jsonl": "5490c600556c2c6c7f03cbcc591dce406c6aad25754f8545edeba4a900ea62ea",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort102/requests.jsonl": "2430c64c2b69fbf7980a74ff96909a9bd1ed4ae0d5f7d6b4232a01bd607773c2",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/backbone.jsonl": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/repair.jsonl": "8d2b495b060b86dfb3661364d34ff1e29ae95294383907be3b9dad520de98d0c",
+  "reports/ler_tkde_validation_v1/AV2_AV3/cohort103/requests.jsonl": "cf5a2c4af0339da1ab20a4033a7e74d2fc2455a8a85dcb07f4379affe63fef1b",
+  "reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c101_e1/rows.jsonl": "98fbe1f9b0d8f20292ad791b3ceddd9b765565c51db653dfdbfebda5672b4716",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c101_e2/rows.jsonl": "e551f037642c2283a7b26f6bbbaac4878ae4a89efcbc82abb908311301d0d47d",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c101_e3/rows.jsonl": "879f8f4ef5fc3be71e1b108f1d3a74ff3b71e5eaca5f74e43ed517ceb37cdbe8",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c102_e1/rows.jsonl": "eac4dc906b67afcd0a6705ae48320010a198a749e53909a5bf6e3d0b13d6e22a",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c102_e2/rows.jsonl": "c6721b3c9cd68c80ac4e40b2c8ad6cbc2a882998b74fa2f56f36c3b9d5d0ff96",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c102_e3/rows.jsonl": "505fe263addd05cbca8b51ec5eb34e2f536b76510872a45a61f3bd3ec5190682",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c103_e1/rows.jsonl": "5175dc8bc8d9c214c8c34e3ed619e354208c8cfe077cea8f86d0f95b759cfca4",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c103_e2/rows.jsonl": "a0b2d47da510a5196cb4d3f394a9cb83f3a12a88907441242f445887e975945e",
+  "reports/ler_tkde_validation_v1/common_reader_v1/c103_e3/rows.jsonl": "c509c1d8fa048017f57b6985ca919d034cfe642a404679a79dfa1494eb558261",
+  "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort101/repair.jsonl": "d03760e6c93805fce1a35037f0fe36665d8aba4d68d1ec9aec662041e912cc08",
+  "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort102/repair.jsonl": "4bcd89d011414a098aba7240acd0ce6af53d983095b55f4e6284cb8f0d30c806",
+  "reports/ler_tkde_validation_v1/review_closure_v1/four_policy/cohort103/repair.jsonl": "24a4d95e01c74971ad12bbc28bbc691ba9579900b2c52164e80b33d962abecb5",
+  "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+  "reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+  "reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+  "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96",
+  "reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14",
+  "reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b",
+  "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+  "reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+  "reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+ },
+ "script_sha256": "daec6f3531b6e749860aa4a993babe0795c4d4ef5a50845b494e122742e4d8e8"
+}

@@ -1,0 +1,27 @@
+Item HV172
+
+Question:
+Which film has the director who is older than the other, My Brother From Senegal or Un Asunto Privado? 
+
+Answer to judge:
+My Brother From Senegal
+
+Passages shown to the system (exactly as displayed):
+
+[1] Un Asunto Privado
+Un asunto privado is a Spanish drama film coproduced by Portuguese and Argentine producers. It was filmed in Portugal. It was released in 1996, directed by Imanol Arias, and written by José Ángel Esteban.
+
+[2] My Brother from Senegal
+My Brother from Senegal( French: Mon frangin du Sénégal) is a 1953 French comedy film directed by Guy Lacourt and starring Raymond Bussières, Annette Poivre and Noël Roquevert.
+
+[3] Imanol Arias
+Manuel María Arias Domínguez( born 26 April 1956 in Riaño, León, Spain) better known as Imanol Arias, is a Spanish actor and film director.
+
+[4] Getting My Brother Laid
+Getting My Brother Laid( German title:" Mein Bruder, der Vampir"; literally' My Brother, the Vampire') is a 2001 German film directed by Sven Taddicken.
+
+[5] Guy Lacourt
+Guy Lacourt (7 August 1910 - 15 August 1984) was a French film director, assistant director and unit production manager.
+
+[6] Justin McElroy
+Justin Tyler McElroy( born November 8, 1980) is an American podcaster, comedian, and former video game journalist. He is known for his work on podcasts( such as" My Brother, My Brother and Me The Adventure Zone", and" Sawbones"), his co-starring role in the Seeso television adaptation of" My Brother, My Brother and Me", and for co-founding the video game journalism website" Polygon".

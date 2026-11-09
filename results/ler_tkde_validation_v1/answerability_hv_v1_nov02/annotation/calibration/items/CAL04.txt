@@ -1,0 +1,28 @@
+Item CAL04
+
+Question:
+Which film has the director died later, Variety Jubilee or Northwest Stampede?
+
+Answer to judge:
+Northwest Stampede
+
+Passages shown to the system (exactly as displayed):
+
+[1] Variety Jubilee
+Variety Jubilee is a 1943 British historical musical film directed by Maclean Rogers and starring Reginald Purdell, Ellis Irving and Lesley Brook. It depicts life in a London music hall from 1892 to the Second World War. It was made at the Riverside Studios in Hammersmith. The film was re-released in 1945, to capitalise on the popularity of Ealing's" Champagne Charlie".
+
+[2] Northwest Stampede
+Northwest Stampede is a 1948 contemporary Northwestern film produced and directed by Albert S. Rogell. It stars Joan Leslie and James Craig. The film was shot in Cinecolor in Alberta and features the Calgary Stampede. Joan Leslie had been suspended by Warner Bros. and it was the second of two films she made for
+Eagle-Lion films.
+
+[3] Le Masque de la Méduse
+Le masque de la Méduse is a 2009 fantasy horror film directed by Jean Rollin. The film is a modern-day telling of the Greek mythological tale of the Gorgon and was inspired by the 1964 classic Hammer Horror film of the same name and the 1981 cult classic" Clash of the Titans". It was Rollin's final film, as the director died in 2010.
+
+[4] Querelle
+Querelle is a 1982 West German- French English- language drama film directed by Rainer Werner Fassbinder and starring Brad Davis, adapted from French author Jean Genet's 1947 novel" Querelle of Brest". It marked Fassbinder's final film as a writer/ director; it was posthumously released just months after the director died of a drug overdose in June 1982.
+
+[5] Maclean Rogers
+Maclean Rogers( 13 July 1899 – 4 January 1962) was a British film director and screenwriter.
+
+[6] Albert S. Rogell
+Albert S. Rogell( August 21, 1901 Oklahoma City, Oklahoma- April 7, 1988 Los Angeles, California) was an American film director. Rogell directed more than a hundred movies between 1921 and 1958. He was the brother of producer Sid Rogell.

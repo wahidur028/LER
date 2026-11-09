@@ -1,0 +1,27 @@
+Item CAL24
+
+Question:
+What director worked with Vikram Bhatt on a film starring actors Rajneesh Duggal and Adah Sharma?
+
+Answer to judge:
+Support:
+
+Passages shown to the system (exactly as displayed):
+
+[1] 1920 (film)
+1920 is a 2008 Indian horror film written and directed by Vikram Bhatt.  Filmed in Hindi, the film revolves around the events surrounding a married couple living in a haunted house in the year 1920.  The film stars debutant actors Rajneesh Duggal and Adah Sharma as the married couple and Indraneil Sengupta in a special role.  The film is the first installment of the 1920 (film series), which was a critical and commercial success.  The film was also dubbed into Telugu as "1920 Gayathri".  A sequel, "", was also released to mixed reviews and commercial success in 2012. The film is loosely inspired from the 1973 horror cult classic The Exorcist.
+
+[2] Phhir
+Phhir (English: Again ) is an Indian romance and thriller film starring Rajneesh Duggal, Adah Sharma, and Roshni Chopra.  The film was produced by ASA Productions and Enterprises Pvt. Ltd. and was released on 12 August 2011.
+
+[3] Rajneesh Duggal
+Rajneesh Duggal is an Indian film actor and a former model.  He is the winner of Grasim Mr. India title in 2003 and a runner up in Mr. International.  He is also the winner of Kingfisher Model of the year 2005.  In May 2014, he won the reality stunt show "".  He made his Bollywood debut with Vikram Bhatt's super-hit horror thriller "1920".  He is currently appearing in television series "Aarambh," which marks his television debut.
+
+[4] Spark (2014 film)
+Spark is an Indian drama film written and directed by V. K. Singh, produced by Rekha Yadav and Naresh Gupta.  The film stars Rajneesh Duggal and Subhasree Ganguly in lead roles, with Govind Namdeo, Ashutosh Rana, Rohit Raj and Rati Agnihotri in supporting roles.  The film was released on 2 October 2014.
+
+[5] 1920 (film series)
+1920 is a series of Indian horror films.  It is directed by Vikram Bhatt, Bhushan Patel and Tinu Suresh Desai, in each of three films.  The story is written by Vikram Bhatt, for all three series.  The first film released in 2008 is directed by Vikram Bhatt, the released in 2012 is directed by Bhushan Patel and the third film is directed by Tinu Suresh Desai will be released in 2016.  The two films were commercially successful at the box office.
+
+[6] Be Careful (film)
+Be Careful is a Bollywood film that was released in the end of October 2011.  The movie was directed by Chandrakant Singh and starred Rajneesh Duggal, Tanisha Mukherjee, Kiran Rathod, Zaid Hameed, Shillpi Sharma, while the other members from the cast included Rajpal Yadav, Asrani, Shakti Kapoor, Sanjay Mishra, Tiku Talsania.

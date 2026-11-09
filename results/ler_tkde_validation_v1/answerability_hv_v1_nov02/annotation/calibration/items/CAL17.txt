@@ -1,0 +1,27 @@
+Item CAL17
+
+Question:
+Which film whose director is younger, Kiladigalu or He'S My Girl?
+
+Answer to judge:
+He'S My Girl
+
+Passages shown to the system (exactly as displayed):
+
+[1] Kiladigalu
+Kiladigalu is a 1994 Indian Kannada comedy film directed by Dwarakish and produced by M. K. Srinivasamurthy. Starring Vishnuvardhan and Dwarakish in dual roles, the film also featured Swarna, Sriraksha, Avinash and B. C. Patil in prominent roles. The music for the film was scored by Raj- Koti. The famous cycle- chase sequence from the 1983 Hong Kong movie" Project A", starring Jackie Chan was used in this movie. The same sequence was later used in the 2012 Hindi movie" Barfi!".
+
+[2] He's My Girl
+He's My Girl is a 1987 American comedy film directed by Gabrielle Beaumont and starring David Hallyday and T. K. Carter.
+
+[3] Dwarakish
+Dwarakish( born 19 August 1942; also known as Bungle Shama Rao Dwarakanath) is an Indian actor, director and producer in the Kannada film industry. He was given the name Dwarakish by Kannada film maker C. V. Shivashankar.
+
+[4] He Ain't Heavy, He's My Father
+He Ai n't Heavy, He's My Father, also known as He Ai n't Heavy, He's My Brother( 新難兄難弟), is a 1993 Hong Kong comedy- drama film directed by Peter Chan and Lee Chi -ngai and starring Tony Leung Ka-fai, Tony Leung Chiu- wai, Carina Lau, Anita Yuen and Lawrence Cheng. The title is a pun of" He Ai n't Heavy, He's My Brother", a hit single for The Hollies in 1969 and for Neil Diamond in 1970.
+
+[5] Gabrielle Beaumont
+Gabrielle Beaumont( born 7 April 1942 in London, England) is a British film and television director. Her directing credits range from" Hill Street Blues" to. She is best known for directing, writing and producing the TV special. She and writer/ actor Olaf Pooley both contributed to a film version of Bernard Taylor's" The Godsend". Pooley wrote the screenplay for the film while Beaumont directed it.
+
+[6] Leni Harper
+Leni Harper is a Scottish actress, best known for playing Maddie in" Me And My Girl".

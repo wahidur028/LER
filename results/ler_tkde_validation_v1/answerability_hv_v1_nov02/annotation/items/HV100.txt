@@ -1,0 +1,27 @@
+Item HV100
+
+Question:
+Which film whose director is younger, I Cannot Say "Farewell" or Tanjuska And The 7 Devils?
+
+Answer to judge:
+Tanjuska And The 7 Devils
+
+Passages shown to the system (exactly as displayed):
+
+[1] Tanjuska and the 7 Devils
+Tanjuska and the 7 Devils is a 1993 documentary film by Finnish director Pirjo Honkasalo about a ten- year- old Belarusian girl who is believed to have been possessed by the devil. It is the second part of Honkasalo's" Trilogy of the Sacred and the Satanic", preceded by" Mysterion"( 1991) and followed by" Atman"( 1997). The film won several international awards, including the International Jury Award at the Bombay International Film Festival.
+
+[2] I Cannot Say "Farewell"
+I Cannot Say "Farewell"  is a 1982 romantic drama directed by Boris Durov. The film was very popular in the Soviet Union, seen by 32 million viewers in the first two months of its release and 34.6 million in total, reaching the 4th place at the 1982 Soviet box office.
+
+[3] Mysterion (film)
+Mysterion is a 1991 documentary film by Finnish directors Pirjo Honkasalo and Eira Mollberg about a convent of Russian Orthodox nuns who have dedicated their lives to serving God. It is the first part of Honkasalo's" Trilogy of the Sacred and the Satanic", followed by" Tanjuska and the 7 Devils"( 1993) and" Atman"( 1997). The film won the main prize at the Balticum Film& TV Festival in Denmark in 1992.
+
+[4] Pirjo Honkasalo
+Pirjo Irene Honkasalo( born 22 February 1947) is a Finnish film director who has also worked as a cinematographer, film editor, producer, screenwriter and actress. In 1980 she co-directed" Flame Top" with Pekka Lehto, with whom she worked earlier and later as well. The film was chosen for the 1981 Cannes Film Festival. In the 1990s she focused on feature documentaries such as" The Trilogy of the Sacred and the SatanicMysterionTanjuska and the 7 Devils" and" Atman"). Honkasalo returned to fiction with" Fire- Eater"( 1998) and" Concrete Night"( 2013), both of which were written by Pirkko Saisio. " Concrete Night" won six Jussi Awards in 2014, among them the Jussi for the Best Direction and the Jussi for the Best Film. Its world premiere was at the Toronto International Film Festival in Masters series. Pirjo Honkasalo worked as provincial artist laureate in Central Finland 1974 – 1975. At that time she drove around the area with one- armed scholar who made research of traditional handcrafts. Honkasalo photographed all the interviewees voluntarily. On that journey she met the main characters of her documentary" Their Age". She is the first honorary member of Women in Film& Television Finland. The organisation says that" Honkasalo has made touching films of universal topics" and also spoken out about the gender inequality in film industry. Pirjo Honkasalo and her partner Pirkko Saisio live in Kruununhaka, Helsinki, but they also have apartments in Tavastia, Turku and Madeira. Both of them enjoy travelling and they together have written a travel book" Exit"( 1987). They've raised Saisio's daughter, actress Elsa Saisio, and are one of the best- known lesbian couples in Finland.
+
+[5] Boris Durov
+Boris Valentinovich Durov( 12 March 1937 – 5 April 2007) was a Soviet and Russian film director and screenwriter. His 1979 action film" Pirates of the 20th Century" became the highest- grossing Soviet movie of all time. He was named Merited Artist of the Russian Federation in 2000.
+
+[6] Miloš Zličić
+Miloš Zličić( born 29 December 1999) is a Serbian football forward. He is a younger brother of Lazar Zličić.

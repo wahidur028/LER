@@ -1,0 +1,32 @@
+{
+ "hotpotqa": {
+  "n": 189,
+  "candidates_min_max": [
+   0,
+   6
+  ],
+  "zero_candidate_triggers": 1,
+  "icr_tokens_max": 1959,
+  "icr_tokens_mean": 951.1914893617021
+ },
+ "2wiki": {
+  "n": 556,
+  "candidates_min_max": [
+   6,
+   6
+  ],
+  "zero_candidate_triggers": 0,
+  "icr_tokens_max": 1682,
+  "icr_tokens_mean": 548.1870503597122
+ },
+ "musique": {
+  "n": 717,
+  "candidates_min_max": [
+   13,
+   16
+  ],
+  "zero_candidate_triggers": 0,
+  "icr_tokens_max": 4009,
+  "icr_tokens_mean": 2029.4170153417015
+ }
+}

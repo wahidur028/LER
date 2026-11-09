@@ -1,0 +1,27 @@
+Item HV276
+
+Question:
+Which film has the director who died first, The Fifth Seal or A Place Near Heaven?
+
+Answer to judge:
+A Place Near Heaven
+
+Passages shown to the system (exactly as displayed):
+
+[1] A Place Near Heaven
+A Place Near Heaven( Spanish: Un rincón cerca del cielo) is a 1952 Mexican comedy drama film directed by Rogelio A. González and starring Pedro Infante, Marga López and Andrés Soler. The film's art direction was by Jorge Fernández.
+
+[2] The Fifth Seal
+The Fifth Seal is a 1976 film by Hungarian director Zoltán Fábri based on a novel of the same name by Hungarian author Ferenc Sánta. It won the Golden Prize at the 10th Moscow International Film Festival and it was entered into the 27th Berlin International Film Festival. The film was also selected as the Hungarian entry for the Best Foreign Language Film at the 49th Academy Awards, but was not accepted as a nominee.
+
+[3] Lajos Őze
+Lajos Őze( 27 April 1935 – 21 October 1984) was a Hungarian actor. He appeared in over 80 films between 1955 and 1984. He starred in the 1976 film" The Fifth Seal", which was entered into the 27th Berlin International Film Festival.
+
+[4] Zoltán Fábri
+Zoltán Fábri( 15 October 1917 – 23 August 1994) was a Hungarian film director and screenwriter. His films" The Boys of Paul Street"( 1969) and" Hungarians"( 1978) were nominated for the Academy Award for Best Foreign Language Film. His 1965 film" Twenty Hours" shared the Grand Prix with" War and Peace" at the 4th Moscow International Film Festival. His 1969 film" The Toth Family" was entered into the 7th Moscow International Film Festival. His 1975 film" 141 Minutes from the Unfinished Sentence" was entered into the 9th Moscow International Film Festival, where he won a Special Prize for Directing. Fábri wanted to become an artist from an early age on. He studied painting and graduated at the Hungarian College of Fine Arts. He began working in the Hungarian film industry in 1950 as a production designer. He directed his first film" ViharStorm") in 1951. He became an internationally acclaimed director with his third feature" KörhintaMerry Go- Round") in 1956. He continued directing and writing until the early 1980s. After his retirement from the film industry Fábri taught on the Hungarian University of Theatrical and Film Arts. In his last years he wrote screenplays; they were never made. Fábri was also the president of the Hungarian Film Artist Union from 1959 to 1981. Fábri's style of filmmaking can be described mainly as" classical", using academic techniques of art filmmaking. His greatest influences were the Italian Neorealism and French Poetic Realism. He experimented with narrative and flashback techniques for a while in the 1960s( in his films" Nappali sötétség" and" Húsz óra") and his 1976 film" Az ötödik pecsét" contains some highly surrealist scenes, but overall he never used the mannerisms of modernist film in his works. For this reason the Kádár regime favor...
+
+[5] Rogelio A. González
+Rogelio A. González (January 27, 1920 – May 22, 1984) was a Mexican film director, screenwriter, and actor. González directed 70 films, was nominated for a Silver Ariel four times, and was also nominated for a Golden Ariel for "La culta dama" (1957). His film "Hambre nuestra de cada día" was entered into the 1st Moscow International Film Festival.
+
+[6] Drew Esocoff
+Drew Esocoff( born c. 1957) is an American television sports director, who as of 2006 has been the director of NBC Sunday Night Football.

@@ -1,0 +1,27 @@
+Item HV018
+
+Question:
+Which film has the director who was born earlier, Saatchya Aat Gharat or The Wanton Of Spain?
+
+Answer to judge:
+The Wanton Of Spain
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Wanton of Spain
+The Wanton of Spain is a 1969 Spanish drama film directed by César Fernández Ardavín. The film was selected as the Spanish entry for the Best Foreign Language Film at the 42nd Academy Awards, but was not accepted as a nominee. It was also entered into the 6th Moscow International Film Festival.
+
+[2] Saatchya Aat Gharat
+Saatchya Aat Gharat is a Marathi movie released on 31 May 2004. The film is directed by Sanjay Surkar and produced by Smita Talwalkar. It is partly based upon a 2002 incident in the University of Pune campus when a student was raped by someone posing as a policeman. This was the debut movie for Kartika Rane in Marathi Industry.
+
+[3] César Fernández Ardavín
+César Fernández Ardavín( 22 July 1923 – 7 September 2012) was a Spanish film director and screenwriter. He directed 44 films between 1952 and 1979. His 1959 film" El Lazarillo de Tormes" won the Golden Bear at the 10th Berlin International Film Festival. His 1969 film" The Wanton of Spain" was entered into the 6th Moscow International Film Festival. He was the nephew of the director Eusebio Fernández Ardavín and began his career working for him.
+
+[4] Nishikant Kamat
+Nishikant Kamat is an Indian filmmaker. His native language is Konkani. His debut film," Dombivali Fast" earned him accolades in Marathi cinema, as it went on to become the biggest Marathi film of the year. He remade his film, in Tamil with R. Madhavan in the lead as" Evano Oruvan", which opened to rave reviews. He also acted in the Marathi film" Saatchya Aat Gharat". His Bollywood debut project was based upon the 2006 Mumbai Bombings, titled," Mumbai Meri Jaan", which was filmed in Hindi. He also played a negative role in the movie" Rocky Handsome".
+
+[5] Sanjay Surkar
+Sanjay Surkar( 19 August 1959 27 September 2012) was a Marathi film director. He won three National Film Awards for the films" Rao Saheb"( 1996)," Tu Tithe Mee"( 1998) and" Gharabaher"( 1999) in Best Feature Film in Marathi category. Along with films, Surkar had also worked in television and theatre.
+
+[6] Infanta María Teresa of Spain
+Infanta Maria Teresa of Spain( 12 November 1882 in Madrid, Kingdom of Spain – 23 September 1912 in Madrid, Kingdom of Spain) was the second eldest child and daughter of Alfonso XII of Spain and his second wife Maria Christina of Austria. Maria Teresa was an Infanta of Spain and a member of the House of Bourbon by birth.

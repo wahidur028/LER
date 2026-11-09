@@ -1,0 +1,27 @@
+Item HV116
+
+Question:
+Vincas Kudirka is the author of both the music and lyrics of a national anthem which has how many words?
+
+Answer to judge:
+50
+
+Passages shown to the system (exactly as displayed):
+
+[1] Vincas Kudirka
+Vincas Kudirka (31 December [O.S. 19 December] 1858 – 16 November [O.S. 4 November] 1899 ) was a Lithuanian poet and physician, and the author of both the music and lyrics of the Lithuanian National Anthem, "Tautiška giesmė".  He is regarded in Lithuania as a National Hero.  Kudirka used pen names V. Kapsas, Paežerių Vincas, Vincas Kapsas, P.Vincas, Varpas, Q.D, K., V.K, Perkūnas.
+
+[2] Tautiška giesmė
+Tautiška giesmė ("The National Hymn"; ] ) is the national anthem of Lithuania, also known by its opening words "Lietuva, Tėvyne mūsų" (official translation of the lyrics: "Lithuania, Our Homeland", literally: "Lithuania, Our Fatherland") and as "Lietuvos himnas" (Hymn of Lithuania).  The music and lyrics were written in 1898 by Vincas Kudirka, when Lithuania was still part of the Russian Empire.  The fifty-word poem was a condensation of Kudirka's conceptions of the Lithuanian state, the Lithuanian people, and their past.  Shortly before his death in 1899, the anthem was performed for Lithuanians living in Saint Petersburg, Russia.
+
+[3] Varpas
+Varpas (literally: "The Bell") was a monthly Lithuanian-language newspaper published during the Lithuanian press ban from January 1889 to December 1905.  Because its publication was illegal in Lithuania, then part of the Russian Empire, it was printed in Tilsit (current Sovetsk) and Ragnit (current Neman) in German East Prussia and smuggled into Lithuania by the knygnešiai (book smugglers).  "Varpas", with circulation of about 500–1,000, played a pivotal role in the Lithuanian National Revival. " Tautiška giesmė", one of poems by founder and editor Vincas Kudirka written to commemorate the 10th anniversary of "Varpas", became the Lithuanian national anthem.  Editorial staff of "Varpas" later started two more specialized publications: more practical "Ūkininkas" ("The Farmer", 1890–1905) for less educated peasants and apolitical "Naujienos" ("News", 1901–1903) for general public.
+
+[4] Lithuanian National Revival
+Lithuanian National Revival, alternatively Lithuanian National Awakening (Lithuanian: "Lietuvių tautinis atgimimas" ), was a period of the history of Lithuania in the 19th century at the time when a major part of Lithuanian-inhabited areas belonged to the Russian Empire (the Russian partition of the Polish-Lithuanian Commonwealth).  It was expressed by the rise of self-determination of the Lithuanians that led to formation of the modern Lithuanian nation and culminated in the re-establishment of an independent Lithuanian state.  Most active participants of national revival were Vincas Kudirka, Jonas Basanavičius and others.  The period largely corresponded to the rise of romantic nationalism and other national revivals of the 19th century Europe.
+
+[5] How Many Words
+"How Many Words" is the official second single by the singer-songwriter Blake Lewis, from his debut album "A.D.D. (Audio Day Dream)".  The song was expected to be followed by "Know My Name", and then "Without You".  However, due to being dropped by Arista Records, "How Many Words" is the final single from his debut album.  He is expected to release a single from his second album at the end of 2009.  The single was released to mainstream radio format on March 10, 2008.  Also, an EP featuring remixes of the song was released onto iTunes on May 13, 2008.  Lewis performed the song live on the March 6, 2008 results show of the seventh season of "American Idol".
+
+[6] He Mele Lahui Hawaii
+"He Mele Lāhui Hawaiʻ i" ("The Song of the Hawaiian Nation") was composed by Liliuokalani in November 1866 at the request of Kamehameha V, who wanted a national anthem to replace the British anthem "God Save the King".  It replaced Lunalilo's composition "E Ola Ke Aliʻ i Ke Akua" as the national anthem.  Liliʻ uokalani wrote: "The king was present for the purpose of Criticising my new composition of both words and music, and was liberal in his commendations to me on my success.  He admired not only the beauty of music, but spoke enthusiastically of the appropriate words, so well adapted to the air and to the purpose for which they were written.  This remained in use as our national anthem for some twenty years or more when my brother composed the words "Hawaiʻ i Ponoʻ ī"."

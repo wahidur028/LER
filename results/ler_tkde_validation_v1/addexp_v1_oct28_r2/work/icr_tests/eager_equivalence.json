@@ -1,0 +1,142 @@
+{
+ "model": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/models/hf/gemma-4-E4B-it@ee0ef602",
+ "class": "Gemma4ForConditionalGeneration",
+ "cases": [
+  {
+   "dataset": "musique",
+   "demo_index": 0,
+   "n_docs": 6,
+   "n_tokens": 540,
+   "query_tokens": 34,
+   "layers": 42,
+   "mask_checks_in_rank": 140,
+   "row_sums_custom_minmax": [
+    0.9999998807907104,
+    1.0000001192092896
+   ],
+   "max_abs_diff": 0.203576922416687,
+   "rel_l1_diff": 0.051776427775621414,
+   "uncalibrated_doc_attn_custom": [
+    14.163381576538086,
+    14.594684600830078,
+    29.523006439208984,
+    15.009851455688477,
+    13.546337127685547,
+    60.75926971435547
+   ],
+   "uncalibrated_doc_attn_eager": [
+    14.186845779418945,
+    14.708528518676758,
+    29.4215145111084,
+    14.888782501220703,
+    13.694534301757812,
+    61.27646255493164
+   ],
+   "same_uncalibrated_order": true,
+   "icr_scores": [
+    1.4094985723495483,
+    2.7567853927612305,
+    5.442194938659668,
+    3.129091262817383,
+    1.6207115650177002,
+    0.3341450095176697
+   ],
+   "icr_order": [
+    2,
+    3,
+    1,
+    4,
+    0,
+    5
+   ],
+   "icr_seconds": 1.329066839069128
+  },
+  {
+   "dataset": "musique",
+   "demo_index": 1,
+   "n_docs": 3,
+   "n_tokens": 412,
+   "query_tokens": 39,
+   "layers": 42,
+   "mask_checks_in_rank": 0,
+   "row_sums_custom_minmax": [
+    0.9999998807907104,
+    1.0000001192092896
+   ],
+   "max_abs_diff": 0.01092101912945509,
+   "rel_l1_diff": 0.010218781419098377,
+   "uncalibrated_doc_attn_custom": [
+    25.754486083984375,
+    21.68691635131836,
+    49.441680908203125
+   ],
+   "uncalibrated_doc_attn_eager": [
+    25.728004455566406,
+    21.641036987304688,
+    49.48429870605469
+   ],
+   "same_uncalibrated_order": true,
+   "icr_scores": [
+    12.002731323242188,
+    1.4417498111724854,
+    6.986200332641602
+   ],
+   "icr_order": [
+    0,
+    2,
+    1
+   ],
+   "icr_seconds": 0.18876108527183533
+  },
+  {
+   "dataset": "hotpotqa",
+   "demo_index": 1,
+   "n_docs": 6,
+   "n_tokens": 632,
+   "query_tokens": 37,
+   "layers": 42,
+   "mask_checks_in_rank": 140,
+   "row_sums_custom_minmax": [
+    0.9999998807907104,
+    1.0000001192092896
+   ],
+   "max_abs_diff": 0.1296326369047165,
+   "rel_l1_diff": 0.04566437005996704,
+   "uncalibrated_doc_attn_custom": [
+    3.1180927753448486,
+    10.287710189819336,
+    24.087223052978516,
+    59.99728012084961,
+    24.11715316772461,
+    42.42768096923828
+   ],
+   "uncalibrated_doc_attn_eager": [
+    3.122945785522461,
+    10.302101135253906,
+    23.95477867126465,
+    60.59773254394531,
+    26.879947662353516,
+    39.07939147949219
+   ],
+   "same_uncalibrated_order": true,
+   "icr_scores": [
+    0.76103276014328,
+    -0.27504172921180725,
+    1.9619419574737549,
+    4.900807857513428,
+    3.6926774978637695,
+    6.965259552001953
+   ],
+   "icr_order": [
+    5,
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "icr_seconds": 0.19265948235988617
+  }
+ ],
+ "peak_gpu_gb": 27.945641984
+}

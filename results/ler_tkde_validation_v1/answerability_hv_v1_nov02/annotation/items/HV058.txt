@@ -1,0 +1,27 @@
+Item HV058
+
+Question:
+How many albums have been sold by the band who was supported by Iron Maiden on their World Wide Blitz Tour?
+
+Answer to judge:
+close to 50 million
+
+Passages shown to the system (exactly as displayed):
+
+[1] Killer World Tour
+The Killer World Tour was a concert tour by the heavy metal band Iron Maiden from 17 February 1981 to 15 November 1981.  This would be the band's first world tour, including their debut shows in North America (where they supported Judas Priest on their World Wide Blitz Tour and UFO on select dates) and Japan where they recorded the live release, "Maiden Japan".  On top of this, the band moved into larger venues in the United Kingdom, including the Hammersmith Odeon, London.
+
+[2] Judas Priest
+Judas Priest are an English heavy metal band formed in Birmingham, England, in 1969.  The band have sold close to 50 million albums to date.  They are frequently ranked as one of the greatest metal bands of all time.  Despite an innovative and pioneering body of work in the latter half of the 1970s, the band struggled with indifferent record production, repeated changes of drummer and lack of major commercial success or attention until 1980, when they adopted a more simplified sound on the album "British Steel", which helped shoot them to rock superstar status.  In 1989, they were named as defendants in an unsuccessful lawsuit alleging that subliminal messages on the song "Better By You, Better Than Me" had caused the suicide attempts of two young men.
+
+[3] World Wide Blitz Tour
+The World Wide Blitz Tour was a 1981 concert tour by British heavy metal band Judas Priest where the band toured in Europe as well as the U.S. from February 13 to Deceber 14, 1981 in support of the 1981 album "Point of Entry".
+
+[4] The Raven Age
+The Raven Age is an English heavy metal band formed in London in 2009 by guitarists Dan Wright and George Harris (son of Iron Maiden bassist Steve Harris).  In 2014 the band recorded and released their self-titled EP before supporting Steve Harris British Lion and Tremonti on separate tours.  The band then supported Iron Maiden on The Book of Souls World Tour in 2016.  On 2 August 2016 the band announced their debut album "Darkness Will Rise" would be released in December 2016, but it ended up being released in March 2017.  The band supported Anthrax on the Among The Kings European Tour in 2017.
+
+[5] List of Iron Maiden concert tours
+Iron Maiden are a British heavy metal band, founded in 1975 by bassist Steve Harris in London, England.  After several personnel changes in the 1970s, the band settled on a lineup of Harris, Paul Di'Anno (lead vocals), Dave Murray (lead and rhythm guitars), Dennis Stratton (backing vocals, lead and rhythm guitar) and Clive Burr (drums), before they set out on their first professional tour, the Metal for Muthas Tour which supported the compilation album of the same name.  After taking on a supporting slot with Judas Priest on their British Steel Tour and setting out on their own headline tour in support of their debut album, "Iron Maiden", the band supported Kiss on the European leg of their Unmasked Tour, following which Stratton was dismissed because of musical differences.  Guitarist Adrian Smith was hired, following which Iron Maiden set out on a short series of UK dates before recording their second studio album, "Killers".
+
+[6] Iron Maiden Tour
+The Iron Maiden Tour was a 1980 concert tour by Iron Maiden in support of their eponymous debut album.  The band's first solo headlining tour, it followed the co-headlined Metal for Muthas Tour from earlier in the same year.  The tour commenced with a British leg from 1 April to 23 August, although this included one concert in Finland, before the band supported Kiss on their Unmasked Tour from 24 August to 16 October, immediately following which guitarist Dennis Stratton was sacked and replaced with Adrian Smith.  After Smith was hired, the band decided to undertake another British tour, taking place from 21 November to 21 December.

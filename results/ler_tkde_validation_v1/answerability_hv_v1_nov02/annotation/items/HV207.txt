@@ -1,0 +1,27 @@
+Item HV207
+
+Question:
+John Hatzistergos was a Member of a council that has how many members ?
+
+Answer to judge:
+42
+
+Passages shown to the system (exactly as displayed):
+
+[1] John Hatzistergos
+John Hatzistergos (born 20 August 1960) is a judge of the District Court of New South Wales.  He is a former Australian politician who was a Member of the New South Wales Legislative Council representing the Australian Labor Party between 1999 and 2011, and a minister in various Labor Governments.
+
+[2] New South Wales Legislative Council
+The New South Wales Legislative Council, or upper house, is one of the two chambers of the parliament of the Australian state of New South Wales.  The other is the Legislative Assembly.  Both sit at Parliament House in the state capital, Sydney.  The Assembly is referred to as the lower house and the Council as the upper house.  It is normal for legislation to be first deliberated on and enacted in the lower house, and then considered in the upper house, which acts in the main as a house of review.  The Council has 42 members, elected by proportional representation in which the whole state is treated as a single electorate.  Members serve eight-year terms, which are staggered so that half the Council is up for election every four years—roughly coinciding with elections to the Legislative Assembly.
+
+[3] Madras Legislative Council (1861–91)
+The first Indian Councils Act of 1861 set up the Madras Legislative Council as an advisory body through which the colonial administration obtained advice and assistance.  The Act empowered the provincial Governor to nominate four non-English Indian members to the council for the first time.  Under the Act, the nominated members were allowed to move their own bills and vote on bills introduced in the council.  However, they were not allowed to question the executive, move resolutions or examine the budget and not interfere with the laws passed by the Central Legislature.  The Governor was also the president of the Council and he had complete authority over when, where and how long to convene the Council and what to discuss.  Two members of his Executive Council and the Advocate-General of Madras were also allowed to participate and vote in the Council.  The Indians nominated under this Act were mostly zamindars and "ryotwari" landowners, who often benefited from their association with the colonial government.  Supportive members were often re-nominated for several terms.  G. N. Gajapathi Rao was nominated eight times, Mir Humayun Jah Bahadur was a member for 23 years, T. Rama Rao and P. Chentsal Rao were members for six years each.  Other prominent members during the period included V. Bhashyam Aiyangar, S. Subramania Iyer and C. Sankaran Nair.  The Council met infrequently and in some years (1874 and 1892) was not convened even once.  The maximum of number of times it met in a year was eighteen.  The Governor preferred to convene the Council at his summer retreat Udagamandalam, much to the displeasure of the Indian members.  The few times when the Council met, it was for only a few hours with bills and resolutions being rushed through.
+
+[4] Royal Society of Antiquaries of Ireland
+The Royal Society of Antiquaries of Ireland is a learned society based in Ireland, whose aims are 'to preserve, examine and illustrate all ancient monuments and memorials of the arts, manners and customs of the past, as connected with the antiquities, language, literature and history of Ireland'.  Founded in 1849, it has a countrywide membership from all four provinces of Ireland.  The affairs of the Society are conducted by the President, Officers and Council, whose services are entirely voluntary.  Anyone subscribing to the aims of the Society, subject to approval by Council, may be elected to membership.  Current and past members have included historians, archaeologists and linguists, but the Society firmly believes in the importance of encouraging an informed general public, and many members are non-professionals.
+
+[5] Director of Policy Planning
+The Director of Policy Planning is the United States Department of State official in charge of the Department's internal think tank, the Policy Planning Staff.  In the Department, the Director of Policy Planning has a rank equivalent to Assistant Secretary.  The position has traditionally been held by many members of the U.S. foreign policy establishment.  Former Directors of Policy Planning include two National Security Advisors, a President of the World Bank, and several presidents of the prestigious Council on Foreign Relations.
+
+[6] Smith family (Latter Day Saints)
+The Smith family is the name of an American family with many members prominent in religion and politics.  The family's most famous member was Joseph Smith, Jr., founder of the Latter Day Saint movement.  Many other members of the family took on leadership roles in various churches within the movement.

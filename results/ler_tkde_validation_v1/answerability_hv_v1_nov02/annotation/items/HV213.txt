@@ -1,0 +1,27 @@
+Item HV213
+
+Question:
+Which film has the director who died earlier, Max And Helen or Held Einer Nacht?
+
+Answer to judge:
+Held Einer Nacht
+
+Passages shown to the system (exactly as displayed):
+
+[1] Max and Helen
+Max and Helen is a 1990 American drama film directed by Philip Saville and written by Corey Blechman. It is based on the 1982 book" Max and Helen" by Simon Wiesenthal. The film stars Treat Williams, Alice Krige, Martin Landau, Jonny Phillips, Adam Kotz and Jodhi May. The film premiered on TNT on 8 January 1990.
+
+[2] Held einer Nacht
+Held einer Nacht is a Czech- German comedy film directed by Martin Frič. It was released in 1935.
+
+[3] Philip Saville
+Philip Saville( 28 October 1930 – 22 December 2016), sometimes credited as Philip Savile, was a British television and film director, screenwriter and former actor whose career lasted half a century. The British Film Institute's Screenonline website has described Saville as" one of Britain's most prolific and pioneering television and film directors".
+
+[4] The Fate of a Night
+The Fate of a Night( German: Das Schicksal einer Nacht) is a 1927 German silent film directed by Erich Schönfelder. The film's art direction was by Ernst Stern.
+
+[5] Martin Frič
+Martin Frič( 29 March 1902 – 26 August 1968) was a Czech film director, screenwriter and actor. He had more than 100 directing credits between 1929 and 1968, including feature films, shorts and documentary films. Throughout his life, Frič struggled with alcoholism. On the day of the Warsaw Pact invasion of Czechoslovakia in 1968, he attempted suicide, after battling cancer. He died in the hospital five days later.
+
+[6] G. Marthandan
+G. Marthandan is an Indian film director who works in Malayalam cinema.

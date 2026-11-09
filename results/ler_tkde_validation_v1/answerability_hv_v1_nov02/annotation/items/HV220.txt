@@ -1,0 +1,27 @@
+Item HV220
+
+Question:
+Which film has the director born earlier, Deuces Wild or Cavalcade Of The West?
+
+Answer to judge:
+Cavalcade Of The West
+
+Passages shown to the system (exactly as displayed):
+
+[1] Cavalcade of the West
+Cavalcade of the West is a 1936 American Western film directed by Harry L. Fraser.
+
+[2] Deuces Wild
+Deuces Wild is a 2002 American crime drama film directed by Scott Kalvert and written by Paul Kimatian and Christopher Gambale, who also created the story. It stars Stephen Dorff, Brad Renfro, James Franco, Matt Dillon, and Fairuza Balk, among others. The film is set in 1958 Brooklyn, New York City. Martin Scorsese was originally the executive producer( as a favor to Paul Kimatian), but he eventually removed his name from this film. It was the final film of cinematographer John A. Alonzo before his death in 2001.
+
+[3] Scott Kalvert
+Scott Kalvert( August 15, 1964 – March 5, 2014) was an American film director, known mainly for his 1995 film" The Basketball Diaries", starring Leonardo DiCaprio and Mark Wahlberg, and 2002's" Deuces Wild". He was also a successful music video director, collaborating with artists such as Cyndi Lauper, Jetboy, Snoop Doggy Dogg, DJ Jazzy Jeff and The Fresh Prince, Bobby Brown, Taylor Dayne, Deep Blue Something, Billy Ocean, Marky Mark and the Funky Bunch, LL Cool J, Samantha Fox, Eric B.& Rakim and Salt' n' Pepa. Kalvert was found dead in his home in Woodland Hills, Los Angeles on March 5, 2014 from an apparent suicide. He left behind his wife and two daughters.
+
+[4] Joshua Sinclair
+Joshua Sinclair( born May 7, 1953) is an American writer, producer, actor and director born in New York City.
+
+[5] Harry L. Fraser
+Harry L. Fraser( 31 March 1889 – 8 April 1974) was an American film director and screenplay writer
+
+[6] Fred Roy Krug
+Fred R. Krug is an American film and television producer- director born in Bern, Switzerland.

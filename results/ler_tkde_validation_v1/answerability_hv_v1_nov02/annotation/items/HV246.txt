@@ -1,0 +1,27 @@
+Item HV246
+
+Question:
+What is both Grimaldi's Pizzeria and Papa Gino's primary menu item?
+
+Answer to judge:
+pizza
+
+Passages shown to the system (exactly as displayed):
+
+[1] Grimaldi's Pizzeria
+Grimaldi's Pizzeria is an American pizzeria chain from the New York City area with several restaurants throughout the United States.  It does not sell slices, only whole pies.  The pizzas are cooked by a coal-fired brick oven.
+
+[2] Papa Gino's
+Papa Gino's, Inc. is a restaurant chain based in Dedham, Massachusetts specializing in American-style pizza along with pasta, subs, salads, and a variety of appetizers.  There are over 150 Papa Gino's locations in Connecticut, Maine, Massachusetts, New Hampshire, and Rhode Island.
+
+[3] LaRosa's Pizzeria
+LaRosa's Pizzeria is a chain of pizzerias serving neighborhoods throughout the Cincinnati, Greater Dayton, central Ohio, Northern Kentucky, Southeast Indiana and central Tennessee areas.  It was founded in 1954 by Donald "Buddy" LaRosa, along with partners Richard "Muzzie" Minella, Mike Soldano and Frank "Head" Serraino.  Originally called Papa Gino's, LaRosa later bought out his partners, and changed the name to LaRosa's.
+
+[4] Haab's Restaurant
+Haab's Restaurant is located in downtown Ypsilanti, Michigan, at 18 West Michigan Avenue.  The restaurant has a bar area with an 30 ft African mahagony bar and overhead ceiling fans, and two dining rooms.  The decor is 19th-century with a pressed tin ceiling and features Tiffany lamps and heirlooms from the Haab family.  It has seating for 130.  The menu entrées are mainly steaks, chops, fried chicken and seafood, with the London broil being the most popular menu item.  The front entrance displays an article in "Monthly Detroit" about Detroit area steakhouses in which the author names Haab's as his favorite
+
+[5] Jimboy's Tacos
+In 1949, Jim and Margaret Knudson visited a friend's home for dinner.  They were served tacos for the first time, and having experience in the food business, Jim thought the taco would have universal appeal, and so he developed his own taco recipe, calling it the "TAYCO".  Jim added his recipe to the menu of his restaurant "Jimmy's 49er Cafe" located in Grass Valley, California.  Jim said that his customers were not enthusiastic about trying the menu item.
+
+[6] Whopperito
+The Whopperito is a Tex-Mex Burger King menu item that was introduced in 2016.  It consists of most of the ingredients of the Whopper wrapped inside a tortilla.  Instead of the ketchup, mayonnaise, or mustard, the Whopperito contains queso sauce.  Burger King originally introduced it only at several of their Pennsylvania locations in June; on August 15, they began selling it nationwide.  Leslie Patton of Bloomberg News speculated that the Whopperito represented an attempt by Burger King to compete with Chipotle Mexican Grill.  In a statement, Burger King said that they decided to introduce it nationally after testing the item at local franchises "sparked widespread demand from guests" on social media.  Alex Macedo, the president of Burger King North America, said of the item, "It’s just to get peoples' attention to come in to the restaurants," adding that limited-time menu items like the Whopperito are not just important to boost sales, but "also important for keeping the brand relevant."

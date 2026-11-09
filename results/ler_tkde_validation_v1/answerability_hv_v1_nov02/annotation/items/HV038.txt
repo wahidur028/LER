@@ -1,0 +1,27 @@
+Item HV038
+
+Question:
+Which film has the director who died first, La Otra Imagen or The Gentle Art Of Burglary?
+
+Answer to judge:
+The Gentle Art Of Burglary
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Gentle Art of Burglary
+The Gentle Art of Burglary is a 1916 American silent short comedy directed by Raymond L. Schrock and starring William Garwood, Violet Mersereau and Paddy Sullivan.
+
+[2] La otra imagen
+La otra imagen is a 1973 Spanish film directed by Antoni Ribas. It was entered into the 1973 Cannes Film Festival.
+
+[3] Antoni Ribas
+Antoni Ribas i Piera( 27 October 1935 – 3 October 2007) was a Catalan Spanish film director and screenwriter. He directed 15 films between 1966 and 2007. His 1973 film" La otra imagen" was entered into the 1973 Cannes Film Festival.
+
+[4] Suzette Haden Elgin
+Suzette Haden Elgin( born Patricia Anne Wilkins; November 18, 1936 – January 27, 2015) was an American researcher in experimental linguistics, construction and evolution of languages and poetry and science fiction writer. She founded the Science Fiction Poetry Association and is considered an important figure in the field of science fiction constructed languages. Her best- known non-fiction includes the" Gentle Art of Verbal Self- Defense" series.
+
+[5] Raymond L. Schrock
+Raymond L. Schrock( February 2, 1892 – December 12, 1950) was an American screenwriter. He worked on 155 films between 1915 and 1950. He was born in Goshen, Indiana and died in Hollywood, California from a heart attack.
+
+[6] Elizabeth Strong Worthington
+Elizabeth Strong Worthington (October 5, 1851 – October 2, 1916) was an American writer during the latter part of the 19th century. Her first books, "When Peggy Smiled: A Love Story" and "The Biddy Club", were published in 1888. They were followed, in 1898, by "The Little Brown Dog" and "How to Cook Husbands" (arguably her most popular work). Her final book was "The Gentle Art of Cooking Wives", published in 1900. She sometimes wrote under the pen name Griffith A. Nicholas.

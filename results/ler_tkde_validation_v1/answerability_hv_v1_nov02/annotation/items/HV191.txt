@@ -1,0 +1,27 @@
+Item HV191
+
+Question:
+ The original serialized story of the Bride of Re-Animator film was titled "Herbert West–Reanimator" and written by an American author who achieved posthumous fame through his influential works of what?
+
+Answer to judge:
+horror fiction
+
+Passages shown to the system (exactly as displayed):
+
+[1] Bride of Re-Animator
+Bride of Re-Animator is a 1990 American science-fiction horror film directed by Brian Yuzna and was written by Yuzna, Rick Fry and Woody Keith.  H. P. Lovecraft wrote the original serialized story, titled "Herbert West–Reanimator", from which the characters were derived.  The plot roughly follows episodes "V.  The Horror from the Shadows" and "VI.  The Tomb-Legions" of the original.  The film stars Bruce Abbott, Claude Earl Jones, Fabiana Udenio, David Gale, Kathleen Kinmont, and Jeffrey Combs.
+
+[2] H. P. Lovecraft
+Howard Phillips Lovecraft ( ; August 20, 1890 – March 15, 1937) was an American author who achieved posthumous fame through his influential works of horror fiction.  He was virtually unknown and published only in pulp magazines before he died in poverty, but he is now regarded as one of the most significant 20th-century authors in his genre.  Lovecraft was born in Providence, Rhode Island, where he spent most of his life.  Among his most celebrated tales are "The Call of Cthulhu" and "The Shadow over Innsmouth", both canonical to the Cthulhu Mythos.  Lovecraft was never able to support himself from earnings as author and editor.  He saw commercial success increasingly elude him in this latter period, partly because he lacked the confidence and drive to promote himself.  He subsisted in progressively strained circumstances in his last years; an inheritance was completely spent by the time that he died at age 46.
+
+[3] Herbert West
+Herbert West is a fictional character created by H. P. Lovecraft for his short story "Herbert West—Reanimator", first published in 1922.  There have been several film adaptations of the story including Herbert West as played by Jeffrey Combs in the "Re-Animator (film series)" which include the 1985 "Re-Animator" film and its two sequels, "Bride of Re-Animator" and "Beyond Re-Animator".
+
+[4] Herbert West–Reanimator
+"Herbert West–Reanimator" is a horror short story by American writer H. P. Lovecraft.  It was written between October 1921 and June 1922.  It was first serialized in February through July 1922 in the amateur publication "Home Brew".  The story was the basis of the 1985 horror film "Re-Animator" and its sequels, in addition to numerous other adaptations in various media.
+
+[5] Re-Animator (film series)
+Re-Animator is a film series consisting of three horror films directed by Stuart Gordon and Brian Yuzna.  They are based on the 1922 short story "Herbert West–Reanimator" by H. P. Lovecraft.  The lead character, Herbert West, is portrayed by actor Jeffrey Combs in all three films.
+
+[6] Re-Animator
+Re-Animator, also known as H. P. Lovecraft's Re-Animator, is a 1985 American science-fiction horror comedy film loosely based on the H. P. Lovecraft episodic novella "Herbert West–Reanimator".  Directed by Stuart Gordon and produced by Brian Yuzna, the film stars Jeffrey Combs as Herbert West, a scientist who invents a solution which can re-animate deceased bodies.  He and Dan Cain (Bruce Abbott) begin to test the serum on dead human bodies, and conflict with Dr. Carl Hill (David Gale), who is infatuated with Cain's fiancée (Barbara Crampton) and wants to claim the invention as his own.

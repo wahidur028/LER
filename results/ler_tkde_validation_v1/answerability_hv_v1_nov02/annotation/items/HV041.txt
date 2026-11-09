@@ -1,0 +1,27 @@
+Item HV041
+
+Question:
+in 1999, Spirit Halloween LLC was purchased by a mall retailer that has how many stores in the United States and Canada ?
+
+Answer to judge:
+over 600
+
+Passages shown to the system (exactly as displayed):
+
+[1] Spirit Halloween
+Spirit Halloween LLC is a seasonal retailer that supplies Halloween decorations, costumes and accessories.  It was founded in 1983 and is based in Egg Harbor Township, New Jersey.  In 1999, the store had 60 seasonal locations and was purchased by Spencer Gifts.
+
+[2] Spencer Gifts
+Spencer Gifts LLC, doing business as Spencer's, is a North American mall retailer with over 600 stores in the United States and Canada.  Their stores specialize in novelty and gag gifts, and also sell clothing, band merchandise, sex toys, room decor, collectible figures, fashion and body jewelry, and fantasy and horror items.  The company also owns and operates a seasonal retailer, Spirit Halloween.
+
+[3] Halloween Adventure
+Halloween Adventure Stores (also known as Masquerade, LLC) is a retail store chain specializing in Halloween-related merchandise, they are one of the world's largest costuming companies and arguably the largest chain store specializing in Halloween in the United States.  The company was founded in 1981 by brothers Bruce and Darron Goldman in Philadelphia, Pennsylvania and has locations in Pennsylvania, New York, New Jersey, Delaware, Maryland, Florida, and California.  In 2006 there were over 120 "seasonal stores", using temporary locations in shopping malls that were vacated for seasonal short-term rentals.  Halloween Adventure sells a variety of costumes, masks, makeup, props, hats and other accessories for adults and children.  They also sell online as they found costumers would brouse in-store then search online for the best pricing.  Its main competition for this group is Halloween Thrills.
+
+[4] Rolling Acres Mall
+Rolling Acres Mall was a retail mall located in the Rolling Acres area of Akron, Ohio, United States.  Built in 1975 and expanded several times in its history, it once comprised more than 140 stores, including five anchor stores, a movie theater and a food court.  The mall closed on October 31, 2008, leaving only two of its anchor stores in operation, Sears and JCPenney.  In January 2011, Sears announced their store would close: the Sears store closed in April 2011, while JCPenney converted remaining outlets to "JC's 5 Star Outlet" stores.  In 2013, JCPenney announced that it would close all remaining "JC's Five Star Outlet" stores, including the store at Rolling Acres.  The store shut its doors on December 31, 2013, leaving the mall vacant of retail stores.  The mall currently houses Storage of America and Pinnacle Recycling.  One of the mall's dilapidated entrances appears as the cover art to The Black Keys' single "Gold on the Ceiling".  The mall has been nicknamed "Rotting Acres Mall" during its years of abandonment, in reference to the large amount of black mold growing throughout the mall, and the deterioration of the mall since it closed down.
+
+[5] Walt Whitman Shops
+Walt Whitman Shops (formerly known as Walt Whitman Mall) is a luxury shopping mall located in Huntington Station, New York on Walt Whitman Road (Route 110) and New York Avenue.  It has many stores including main anchors Bloomingdale's, Lord & Taylor, Macy's and Saks Fifth Avenue.  The mall is owned and managed by Melvin Simon and Associates, one of the largest developers of shopping malls in the United States and owner of Long Island's largest mall, Roosevelt Field in Garden City.  Suffolk County Transit, Nassau Inter-County Express and Huntington Area Rapid Transit all have bus routes that service the mall.
+
+[6] FedMart
+FedMart was a chain of discount department stores started by Sol Price, who later founded Price Club.  His first location in San Diego, California was in a converted airport hangar.  It was originally a discount department store open to government employees, who paid a membership fee of $2 per family.  FedMart's first year was highly successful.  Over the next 20 years Fedmart grew to include 45 stores in a chain that generated more than $300 million in annual sales.  The business expanded to several states in the Southwest United States.  Many stores were previous White Front or Two Guys locations.  Price later sold two-thirds of the chain to Hugo Mann, a German retail chain, in 1975 and was forced out of his leadership position the following year.  FedMart went out of business in 1982.

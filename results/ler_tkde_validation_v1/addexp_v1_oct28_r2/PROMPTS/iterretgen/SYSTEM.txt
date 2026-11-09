@@ -1,0 +1,1 @@
+Answer the last question in the same format as the examples: think step by step, then end with "So the answer is" followed by the answer.

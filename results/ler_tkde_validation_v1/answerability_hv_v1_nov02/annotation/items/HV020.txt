@@ -1,0 +1,27 @@
+Item HV020
+
+Question:
+What genre of composers were both Claudio Monteverdi and Georges Bizet? 
+
+Answer to judge:
+composer
+
+Passages shown to the system (exactly as displayed):
+
+[1] Claudio Monteverdi
+Claudio Giovanni Antonio Monteverdi (] ; 15 May 1567 (baptized) – 29 November 1643) was an Italian composer, string player and choirmaster.  A composer of both secular and sacred music, and a pioneer in the development of opera, he is considered a crucial transitional figure between the Renaissance and the Baroque periods of music history.
+
+[2] Georges Bizet
+Georges Bizet (] ; 25 October 18383 June 1875), registered at birth as Alexandre César Léopold Bizet, was a French composer of the romantic era.  Best known for his operas in a career cut short by his early death, Bizet achieved few successes before his final work, "Carmen", which has become one of the most popular and frequently performed works in the entire opera repertoire.
+
+[3] John Whenham
+John Whenham is an English musicologist and academic who specializes in early Italian baroque music.  He earned both a Bachelor of Music and a Master of Music from the University of Nottingham, and a Doctor of Philosophy from the University of Oxford.  He is a leading expert on the life and works of Claudio Monteverdi, and is the author of the books "Duet and Dialogue in the Age of Monteverdi" (Ann Arbor, Michigan: University Microfilms International, 1982) "Monteverdi, 'Orfeo' " (London: Cambridge University Press, 1986), "Monteverdi, Vespers (1610)" (Cambridge University Press, 1997), and "The Cambridge Companion to Monteverdi" (with Richard Wistreich, Cambridge University Press, 2007).  For five years he was co-editor of the journal "Music & Letters".  He currently serves on the board of the Birmingham Early Music Festival and is head of the music history department at the University of Birmingham.
+
+[4] Symphony in C (Bizet)
+The Symphony in C is an early work by the French composer Georges Bizet.  According to "Grove's Dictionary", the symphony "reveals an extraordinarily accomplished talent for a 17-year-old student, in melodic invention, thematic handling and orchestration."  Bizet started work on the symphony in C major on 29 October 1855, four days after turning 17, and finished it roughly a month later.  It was written while he was studying at the Paris Conservatoire under the composer Charles Gounod, and was evidently a student assignment.  Bizet showed no apparent interest in having it performed or published, and the piece was never played in his lifetime.  He used certain material from the symphony in later works, however.  There is no mention of the work in Bizet's letters, and it was unknown to his earlier biographers.  His widow, Geneviève Halévy (1849–1926), gave the manuscript to Reynaldo Hahn, who left it along with other papers to the archives of the conservatory library, where it was found in 1933 by Jean Chantavoine.  Soon thereafter, Bizet's first British biographer Douglas Charles Parker (1885–1970) showed the manuscript to the conductor Felix Weingartner, who led the first performance in Basel, Switzerland, on 26 February 1935.
+
+[5] L'Arlésienne (Bizet)
+Georges Bizet composed L'Arlésienne as incidental music to Alphonse Daudet's play of the same name, usually translated as "The Girl from Arles".  It was first performed on 1 October 1872 at the Vaudeville Theatre (now a cinema known as the Gaumont Opéra).  Bizet's music consists of 27 numbers (some only a few bars) for voice, chorus, and small orchestra, ranging from short solos to longer entr'actes. Bizet himself played the harmonium backstage at the premiere performance.
+
+[6] Roma Symphony (Bizet)
+The Symphony in C "Roma" is the second of Georges Bizet's symphonies.  Unlike his first symphony, also in C major, which was written quickly at the age of 17, "Roma" was written over an eleven-year span, between the ages of 22 and 33 (he died at age 36).  Bizet was never fully satisfied with it, subjecting it to a number of revisions, but died before finishing his definitive version.  All four movements were performed in his lifetime, but never all on the same occasion.  The full symphony in its latest revision was premiered in 1875, after his death.  It is perhaps because of Bizet's dissatisfaction that the work is often said to be "unfinished".  However, in the form in which it exists today, it is a complete work and is fully scored.  It has been recorded a number of times but is not often heard on the concert platform.

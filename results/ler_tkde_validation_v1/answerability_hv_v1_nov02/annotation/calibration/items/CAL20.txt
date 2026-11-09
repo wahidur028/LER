@@ -1,0 +1,27 @@
+Item CAL20
+
+Question:
+Where was the director of film Elinor Norton born?
+
+Answer to judge:
+Support:
+
+Passages shown to the system (exactly as displayed):
+
+[1] Elinor Norton
+Elinor Norton is a 1934 American drama film directed by Hamilton MacFadden and written by Rose Franken and Philip Klein. It is based on the novel, "The State versus Elinor Norton" by Mary Roberts Rinehart. The film stars Claire Trevor, Gilbert Roland, Henrietta Crosman, Hugh Williams and Norman Foster. The film was released on November 2, 1934, by Fox Film Corporation.
+
+[2] Kerry Norton
+Kerry Norton( born on 11 October 1973) in Sunbury- on- Thames, Surrey, England) is an English actress and singer.
+
+[3] Hamilton MacFadden
+Hamilton MacFadden (April 26, 1901 – January 1, 1977) was an American actor, screenwriter and film director. MacFadden's parents were Rev. Robert A. MacFadden and Edith Hamilton MacFadden. His father died in 1909, leaving his mother to support herself and four children. In 1928, she became the first woman to file papers to run for governor of Massachusetts. MacFadden was a 1925 graduate of Harvard University. Soon after graduating, he became producer of the American Theatre Company, which presented plays for 10 weeks in the Boston area. The project was backed by Michael Strange, a writer who made her professional stage debut in the productions. He also served as director of the Community Arts Association in Santa Barbara, California, and the Theatre Guild School of Acting in New York. After starting out on Broadway in the 1920s, he moved into filmmaking in Hollywood. During the early 1930s he was a contract director at Fox. McFadden made a number of films for them including several early entries in the Charlie Chan series such as "Charlie Chan Carries On" (1931). He was released from his Fox contract following the 1934 merger with Twentieth Century Pictures. Thereafter he mixed occasional directing jobs with a number of small supporting appearances in films.
+
+[4] Tim Norton
+Tim Norton( born May 23, 1983) is a former professional baseball player, and current Minor League Coach in the New York Yankees system.
+
+[5] Jeff Norton
+Jeffrey Thomas Norton( born November 25, 1965) is an American former professional ice hockey defenseman who played 15 seasons in the National Hockey League( NHL).
+
+[6] Sassona Norton
+Sassona Norton( born 26 February 1942) is an Israeli- born American sculptor.

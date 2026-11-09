@@ -1,0 +1,27 @@
+Item CAL16
+
+Question:
+Camp Modin moved to the Belgrade Lakes region of Maine from its previous location in what Maine county?
+
+Answer to judge:
+Somerset
+
+Passages shown to the system (exactly as displayed):
+
+[1] Camp Modin
+Camp Modin is the oldest Jewish summer camp in New England.  It was established in 1922 in what is now Lake George Regional Park in Canaan, Maine.  In 1992 the camp moved to Salmon Lake in Maine's Belgrade Lakes region.  An early example of a summer camp intended to provide Jewish children with Hebrew, religious, and cultural education as well as recreation, Camp Modin has been described as "the prototype for camps sponsored by every branch of the community, from socialist Zionists to Orthodox Jews."
+
+[2] Belgrade, Maine
+Belgrade is a town in Kennebec County, Maine, United States.  The population was 3,189 at the 2010 census.  Belgrade's population, however, approximately doubles during the summer months as part-year residents return to seasonal camps located on the shores of Great Pond, Long Pond and Messalonskee Lake.  Belgrade includes the villages of North Belgrade, Belgrade Depot and Belgrade Lakes (or The Village).  Belgrade is included in the Augusta, Maine micropolitan New England City and Town Area.
+
+[3] Oakland, Maine
+Oakland is a town in Kennebec County in the U.S. state of Maine.  The population was 6,240 at the 2010 census.  Gateway to the Belgrade Lakes region, Oakland is 4 miles (6 km) west of Waterville and approximately 18 miles (29 km) north of Augusta, the state capital.
+
+[4] Belgrade Lakes
+The Belgrade Lakes are a chain of lakes around Belgrade, Maine.  The flow sequence is from East Pond to North Pond to Great Pond to Long Pond to Messalonskee Lake and thence via Messalonskee Stream to the Kennebec River at Waterville.  The lakes have long been an important resort area for fishing, boating, and swimming; and shoreline development includes residences for individuals employed in the cities of Waterville and Augusta.
+
+[5] Messalonskee Lake
+Messalonskee Lake is a body of water in the Belgrade Lakes region of Maine.  It is bordered by the towns of Oakland, Sidney, and Belgrade.  The lake is a 9 mile long, narrow, natural creation, resulting from continental collision and glacial scouring.  A dam originally built in the town of Oakland in 1905 increased the lake's size.
+
+[6] Canaan, Maine
+Canaan is a town in Somerset County, Maine, United States.  The population was 2,275 at the 2010 census.

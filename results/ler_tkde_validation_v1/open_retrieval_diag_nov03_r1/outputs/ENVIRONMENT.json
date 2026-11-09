@@ -1,0 +1,178 @@
+{
+ "interpreter": {
+  "path": "/home/jovyan/anaconda3/envs/care/bin/python",
+  "version": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35"
+ },
+ "packages": {
+  "torch": "2.5.1",
+  "transformers": "5.7.0",
+  "numpy": "2.2.5",
+  "tokenizers": "0.22.2",
+  "safetensors": "0.7.0",
+  "sentence-transformers": "5.4.1",
+  "rank-bm25": null,
+  "scipy": "1.15.3"
+ },
+ "original_run": {
+  "command": "cd RECOVER/reports/ler_tkde_validation_v1/open_retrieval_diag_nov03 && /home/jovyan/anaconda3/envs/care/bin/python code/diag_conditioned_retrieval.py > diag.log 2>&1",
+  "started_utc": "2026-11-03T09:36:51Z (session transcript timestamp of the launch command)",
+  "output_written_mtime": "2026-11-03 11:32 (local file mtime of outputs/conditioned_retrieval.json and diag.log)",
+  "cuda_device": "default device (CUDA_VISIBLE_DEVICES not set); the GPU index used is not recorded",
+  "server_gpus_now": [
+   "0, NVIDIA A100-SXM4-40GB, 575.57.08"
+  ],
+  "script_sha256": "e962be583a8591c3d1c6f0d65f25c928f65832f2346c7c18a529b30e911165df"
+ },
+ "configuration": {
+  "pool_sizes_P": [
+   20,
+   50
+  ],
+  "expansion_R": [
+   10,
+   20
+  ],
+  "k": 2,
+  "m_E0": 4,
+  "snippet_chars_ler_query": 220,
+  "reranker_batch_size": 16,
+  "fusion": "fuse(): alpha 0.5, min-max over the union of sparse top-n and dense top-n, sort (-fused, cpid), cut to n",
+  "conditioned_n": "n = P + R, keep the first R candidates not in the original pool",
+  "question_only_n": "n = P + R (a fresh question-only pool replacing the original pool)",
+  "bm25": {
+   "b": 0.75,
+   "k1": 1.5
+  },
+  "dense": {
+   "model": "models/hf/bge-m3-safetensors-tokfix",
+   "max_length": 512,
+   "normalize_embeddings": true,
+   "batch_size": 64
+  },
+  "reranker": {
+   "model": "models/hf/bge-reranker-v2-m3-complete"
+  }
+ },
+ "models": {
+  "models/hf/bge-m3-safetensors-tokfix": {
+   "README.md": {
+    "sha256": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+    "bytes": 15822,
+    "symlink_to": "../bge-m3-safetensors-complete/README.md"
+   },
+   "config.json": {
+    "sha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+    "bytes": 687,
+    "symlink_to": "../bge-m3-safetensors-complete/config.json"
+   },
+   "config_sentence_transformers.json": {
+    "sha256": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+    "bytes": 123,
+    "symlink_to": "../bge-m3-safetensors-complete/config_sentence_transformers.json"
+   },
+   "model.safetensors": {
+    "sha256": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e",
+    "bytes": 2271064456,
+    "symlink_to": "../bge-m3-safetensors-complete/model.safetensors"
+   },
+   "modules.json": {
+    "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "bytes": 349,
+    "symlink_to": "../bge-m3-safetensors-complete/modules.json"
+   },
+   "sentence_bert_config.json": {
+    "sha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+    "bytes": 54,
+    "symlink_to": "../bge-m3-safetensors-complete/sentence_bert_config.json"
+   },
+   "sentencepiece.bpe.model": {
+    "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "bytes": 5069051,
+    "symlink_to": null
+   },
+   "special_tokens_map.json": {
+    "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "bytes": 964,
+    "symlink_to": null
+   },
+   "tokenizer.json": {
+    "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "bytes": 17098108,
+    "symlink_to": null
+   },
+   "tokenizer_config.json": {
+    "sha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+    "bytes": 444,
+    "symlink_to": null
+   }
+  },
+  "models/hf/bge-reranker-v2-m3-complete": {
+   ".gitattributes": {
+    "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "bytes": 1570,
+    "symlink_to": null
+   },
+   "README.md": {
+    "sha256": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+    "bytes": 17229,
+    "symlink_to": null
+   },
+   "config.json": {
+    "sha256": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "bytes": 795,
+    "symlink_to": null
+   },
+   "model.safetensors": {
+    "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "bytes": 2271071852,
+    "symlink_to": null
+   },
+   "sentencepiece.bpe.model": {
+    "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "bytes": 5069051,
+    "symlink_to": null
+   },
+   "special_tokens_map.json": {
+    "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "bytes": 964,
+    "symlink_to": null
+   },
+   "tokenizer.json": {
+    "sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "bytes": 17098273,
+    "symlink_to": null
+   },
+   "tokenizer_config.json": {
+    "sha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4",
+    "bytes": 1173,
+    "symlink_to": null
+   }
+  }
+ },
+ "code_sha256": {
+  "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": "9d37441c5072ece851eb7f9e179eb73155f98b8982c13a4d3316396435f47e19",
+  "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+  "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+  "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+  "cessa_phase1/retrieval/bm25_retriever.py": "4dd7f118c125b451c7c598d30ac90f78abefb7ae942d902fd5faf30bc9309c7a",
+  "cessa_phase1/retrieval/hf_dense_retriever.py": "d5add206de05f21fdb59ed14dc377b7b6592080693f8b2cd3ede2e5445cc128d",
+  "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+  "cessa_phase1/evaluation/benchmark_loader.py": "20f60689f13cf4200eabf93faede61e96e9f93681105a4e4f1780b8cb5247d68",
+  "cessa_phase1/schemas.py": "eef05c0863d7889e217d0b55c85dc07c07557dc03f55f51fb833ae8a182fdd8d",
+  "cessa_phase1/config.py": "70a2070b6b885109c389b6ea1b5c8e4b2b6e835c3157e8dd438db161cd8e90f0"
+ },
+ "index_inputs": {
+  "corpus": {
+   "hotpotqa": "ade679475f10fa9ee3daf3df9fe5b098782a1ba3c460d9837c20ccc92323954c",
+   "2wiki": "f9254d731a223aaed12a470118a4483e0b6727a6fca5260391bb9272f32ca263",
+   "musique": "1ea4b39ed1fac0dcb8a68eca9ad4f31c3e5f4680877e428c0b3c2cee12615372"
+  },
+  "pid_map": {
+   "hotpotqa": "b92d4c8b728e2e707b95e4da57311f86a217807e8fdc971b9587514709d751cf",
+   "2wiki": "1fa089eb16cd8aa5b15dca51262caaf6b890ac32b48608eb91c778fa6d9c1896",
+   "musique": "f9badf8a6c295efa5a8ac90dc6e2ccab459139e81c110da956e8c916fa64587d"
+  },
+  "note": "indexes are built in memory at run time from these corpus files; no index files are saved"
+ }
+}

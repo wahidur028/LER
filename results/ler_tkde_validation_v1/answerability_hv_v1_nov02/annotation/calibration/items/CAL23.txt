@@ -1,0 +1,27 @@
+Item CAL23
+
+Question:
+Which film has the director who is older than the other, My Old Duchess or Crainquebille? 
+
+Answer to judge:
+My Old Duchess
+
+Passages shown to the system (exactly as displayed):
+
+[1] Crainquebille
+Crainquebille( 1922) is a French silent film directed by Jacques Feyder. The film was known as Bill in the US and as Old Bill of Paris and Coster Bill of Paris in the UK. The restored film is now known for its cinematic realism compared to many other films of the silent era.
+
+[2] My Old Duchess
+My Old Duchess is a 1934 British comedy film directed by Lupino Lane and starring George Lacy, Betty Ann Davies and Dennis Hoey. The film was made at Elstree Studios. It was based on an original sketch by Fred Karno. The screenplay concerns a stage manager who disguises himself as a duchess.
+
+[3] My Old Dutch (1926 film)
+My Old Dutch is a 1926 silent film directed by Laurence Trimble and starring May McAvoy and Pat O'Malley. It was produced and distributed by Universal Pictures. Trimble had directed a 1915 British version of" My Old Dutch" that was also released by Universal.
+
+[4] Dan Milne
+Dan Milne is a British actor/ director who is possibly best known for his role in" EastEnders".
+
+[5] Jacques Feyder
+Jacques Feyder( 21 July 1885 – 24 May 1948) was a Belgian actor, screenwriter and film director who worked principally in France, but also in the US, Britain and Germany. He was a director of silent films during the 1920s, and in the 1930s he became associated with the style of poetic realism in French cinema. He adopted French nationality in 1928.
+
+[6] Lupino Lane
+Lupino Lane( 16 June 1892 – 10 November 1959) was an English actor and theatre manager, and a member of the famous Lupino family, which eventually included his cousin, the screenwriter/ director/ actress Ida Lupino. Lane started out as a child performer, known as' Little Nipper', and went on to appear in a wide range of theatrical, music hall and film performances. Increasingly celebrated for his silent comedy short subjects, he is best known in the United Kingdom for playing Bill Snibson in the play and film" Me and My Girl", which popularized the song and dance routine" The Lambeth Walk".

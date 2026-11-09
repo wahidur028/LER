@@ -1,0 +1,27 @@
+Item HV235
+
+Question:
+how many films has the director of "Girl 6" produced since 1983?
+
+Answer to judge:
+over 35
+
+Passages shown to the system (exactly as displayed):
+
+[1] Girl 6
+Girl 6 is a 1996 American comedy-drama film by director Spike Lee about a phone sex operator.  Theresa Randle played the title character, and playwright Suzan-Lori Parks wrote the screenplay.  The soundtrack is composed entirely of songs written by Prince.  The film was screened in the Un Certain Regard section at the 1996 Cannes Film Festival.  Directors Quentin Tarantino and Ron Silver make cameo appearances as film directors at a pair of interesting auditions.  It is the first film directed by Lee in which he did not write the screenplay.
+
+[2] Spike Lee
+Shelton Jackson "Spike" Lee (born March 20, 1957) is an American film director, producer, writer, and actor.  His production company, 40 Acres and a Mule Filmworks, has produced over 35 films since 1983.
+
+[3] Emancipation (Prince album)
+Emancipation is the nineteenth studio album by American recording artist Prince.  It was released on November 19, 1996 by NPG Records and EMI Records.  The title refers to Prince's freedom from his contract with Warner Bros.  Records after 18 years, with which he had a contentious relationship.  The album was Prince's third to be released that year (along with "Chaos and Disorder" and the soundtrack album of the Spike Lee movie "Girl 6"), which made 1996 one of the most prolific years for material released by Prince.
+
+[4] Theresa Randle
+Theresa E. Randle (born December 27, 1964) is an American actress.  She has appeared in films such as "Malcolm X" (1992), "Sugar Hill" (1994), "Beverly Hills Cop III" (1994), "Bad Boys" (1995), "Girl 6" (1996), "Space Jam" (1996), "Spawn" (1997), and "Bad Boys II" (2003).
+
+[5] Final girl
+The final girl is a trope in horror films (particularly slasher films).  It refers to the last woman alive to confront the killer, ostensibly the one left to tell the story.  The final girl has been observed in many films including "Alien" and "Halloween".  The term was coined by Carol J. Clover in her 1992 book "Men, Women, and Chainsaws: Gender in the Modern Horror Film".  Clover suggested that in these films, the viewer began by sharing the perspective of the killer, but experienced a shift in identification to the final girl partway through the film.
+
+[6] Beena Paul
+Beena Paul, also spelled Bina Paul, and also known by her married name Beena Paul Venugopal, is an Indian film editor who works mainly in Malayalam-language films.  A graduate of the University of Delhi, she completed a course on film editing from the Film and Television Institute of India (FTII), Pune, in 1983.  She is the recipient of two National Film Awards and three Kerala State Film Awards.  She has held several positions including the artistic director of International Film Festival of Kerala (IFFK) and the deputy director of Kerala State Chalachitra Academy.  She is married to cinematographer Venu since 1983.

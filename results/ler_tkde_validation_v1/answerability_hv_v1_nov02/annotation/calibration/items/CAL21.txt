@@ -1,0 +1,27 @@
+Item CAL21
+
+Question:
+What type of product is the sponsor of the Premiership Rugby Sevens SeriesSeries ? 
+
+Answer to judge:
+Beer
+
+Passages shown to the system (exactly as displayed):
+
+[1] Premiership Rugby Sevens Series
+The Premiership Rugby Sevens Series (known as the Singha Premiership Rugby 7s Series from 2015, though sponsorship from Singha) is a Rugby Sevens competition for the twelve Aviva Premiership clubs that will play the following season (i.e. the 2010 competition features the teams playing in the Aviva Premiership in the 2010–11 season).  It was started in 2010, as an off-season competition, held during the months of July and August.  Between 2014 and 2016 the competition included the four Welsh regions which compete in the Pro14.
+
+[2] 2010 Premiership Rugby Sevens Series
+The 2010 Premiership Rugby Sevens Series, (known for sponsorship reasons as the 2010 J.P Morgan Asset Management Premiership Rugby 7s Series) was the inaugural Rugby Union 7-a-side competition for the twelve 2010–11 Aviva Premiership Clubs.  It took place during the months of July and August, was sponsored by J.P Morgan Asset Management, and the final was held at the Recreation Ground on 6 August 2010.
+
+[3] 2013 Premiership Rugby Sevens Series
+The 2013 Premiership Rugby Sevens Series (styled for sponsorship reasons as the 2013 J.P Morgan Asset Management Premiership Rugby 7s Series) was the fourth Rugby Union 7-a-side competition for the twelve 2013–14 Aviva Premiership Clubs.  The group stages were run on 1–3 August 2013 and the final at the The Recreation Ground on 9 August 2013.
+
+[4] 2012 Premiership Rugby Sevens Series
+The 2012 Premiership Rugby Sevens Series (styled for sponsorship reasons as the 2012 J.P Morgan Asset Management Premiership Rugby 7s Series) was the third Rugby Union 7-a-side competition for the twelve 2012–13 Aviva Premiership Clubs.  It began on Friday July 13 and lasted 4 weeks, with the final at the The Recreation Ground on Friday 3 August 2012.
+
+[5] Singha
+Singha (Thai: สิงห์ ; ) is a 5% abv pale lager produced by Boon Rawd Brewery.  It is available as a 5% abv draught beer; 3.5% abv Singha Light was introduced in 2006.
+
+[6] World Rugby Sevens Series
+The World Rugby Sevens Series, known officially as the HSBC World Rugby Sevens Series due to sponsorship from banking group HSBC, is an annual series of international rugby sevens tournaments run by World Rugby featuring national sevens teams.  The series, organised for the first time as the World Sevens Series in the 1999–2000 season, was formed to develop an elite-level competition series between rugby nations and develop the sevens game into a viable commercial product for World Rugby.

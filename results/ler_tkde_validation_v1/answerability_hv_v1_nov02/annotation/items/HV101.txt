@@ -1,0 +1,27 @@
+Item HV101
+
+Question:
+In what directional area of Argentia would one find the Rio Hondo Department?
+
+Answer to judge:
+North
+
+Passages shown to the system (exactly as displayed):
+
+[1] Río Hondo Department
+Río Hondo Department (Spanish: "Departamento Río Hondo" ) is a department of Argentina in Santiago del Estero Province.  The capital city of the department is situated in Termas de Río Hondo.
+
+[2] Rio Hondo (Northern New Mexico)
+In northern New Mexico, the Rio Hondo begins high in the Sangre de Cristo Mountains near Taos Ski Valley and flows for approximately 20 mi into the Rio Grande.  Portions of the Rio Hondo are prized as prime spots for bird-watching and fishing.  The river was the subject of a 2005 study by the New Mexico Environment Department Surface Water Quality Bureau into the effects of wastewater from Taos Ski Valley, which is discharged from the Village of Taos Ski Valley Waste Water Treatment Plant.
+
+[3] Rio Hondo (Southern New Mexico)
+The Rio Hondo is a 79 mi river in southern New Mexico which begins at the confluence of the Rio Bonito and Rio Ruidoso rivers near the town of Hondo, New Mexico.  The river flows eastward through the Hondo Valley in the foothills of the Sierra Blanca and Capitan Mountains, roughly paralleling the route of U.S. Route 70 through the towns of Picacho and Tinnie.  Near the community of Riverside the river passes through a deep canyon before entering the rolling hills west of Roswell.
+
+[4] Rio Hondo Preparatory School
+Rio Hondo Preparatory School, familiarly known as Rio Hondo Prep, RHP or simply Rio, is a day school for grades 6–12.  Founded in 1964, it is located in Arcadia, California.
+
+[5] Santiago del Estero Province
+Santiago del Estero (] ), also called "Santiago", is a province in the north of Argentina.  Neighbouring provinces, clockwise from the north, are Salta, Chaco, Santa Fe, Córdoba, Catamarca and Tucumán.
+
+[6] Rio Hondo High School
+Rio Hondo High School is a high school in Rio Hondo, Texas.  It is a part of the Rio Hondo Independent School District.

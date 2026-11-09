@@ -1,0 +1,27 @@
+Item CAL05
+
+Question:
+How many small-box format stores are there for one of Newell Brands' brand that sells scented candles, candleholders, accessories, and dinnerware?
+
+Answer to judge:
+560
+
+Passages shown to the system (exactly as displayed):
+
+[1] Yankee Candle
+The Yankee Candle Company (referred to simply as Yankee Candle) is an American manufacturer and retailer of scented candles, candleholders, accessories, and dinnerware.  Its products are sold by thousands of gift shops nationwide, through catalogs, and online, and in nearly 50 countries around the world.  The company operates about 560 small-box format stores, located in malls across all fifty 50 U.S. states, the District of Columbia, Puerto Rico, and nine locations in Ontario, Canada.  The company is headquartered in South Deerfield, Massachusetts.
+
+[2] Newell Brands
+Newell Brands is an American worldwide marketer of consumer and commercial products with a portfolio of brands including Rubbermaid food storage, home organization and reusable container products; Contigo and Bubba water bottles; Coleman outdoor products; Diamond matches; Sharpie, Expo Markers, PaperMate, Dymo, Elmer's, Krazy Glue, Mr. Sketch, Parker Pens, Uniball, Prismacolor, Rotring, Xacto, Waterman, Berol stationery products; Bicycle and Bee Playing Cards; Aprica, Nuk, Tigex, Babysun, Baby Jogger and Graco children's products; First Alert alarm systems; Calphalon cookware and kitchen electrics; Sunbeam, Rival, Crock-Pot, Holmes, FoodSaver, Oster, Osterizer, Mr. Coffee small kitchen appliances; Yankee Candle candles; and Goody hair care accessories.
+
+[3] Sunbeam Products
+Sunbeam Products is an American brand that has produced electric home appliances since 1910.  Its products have included the Mixmaster mixer, the Sunbeam CG waffle iron, Coffeemaster (1938–1964) and the fully automatic T20 toaster.  Sunbeam was owned by Jarden Consumer Solutions after Jarden's acquisition in 2004.  Since Newell Rubbermaid's purchase of Jarden Corporation, the brand has been owned by the newly formed Newell Brands company.
+
+[4] United States Playing Card Company
+The United States Playing Card Company, established in 1867, produces and distributes many brands of playing cards, including "Bicycle", "Bee", "Hoyle", "Kem", and others, plus novelty and custom cards, and other playing card accessories such as poker chips.  The company was once based in Cincinnati, Ohio, but is now headquartered in the Cincinnati suburb of Erlanger, Kentucky.  It is currently a subsidiary of Newell Brands.
+
+[5] Entenmann's
+Entenmann's is a company that manufactures baked goods and delivers them to supermarkets and other retailers for sale to the public.  The company offers dessert cakes, donuts, cookies, cup cakes, loaf cakes, pies, cereal bars, muffins, Danish pastries, crumb cakes, and buns amongst other baked goods.  In the past several years, they have added designer coffee flavors along with scented candles to their product line in an effort to broaden its appeal.
+
+[6] Glade (brand)
+Glade (/gleɪd/) is an S. C. Johnson & Son brand of household air fresheners that were first introduced in 1956.  The family of products include: Aerosol Sprays, Candles, Car Scented Oil, Carpet & Room, Glass Scents, PlugIns, PlugIns Scented Gel, PlugIns Scented Oil, Press'n Fresh, Secrets, Scented Oil Candles, and Wisp.  Glade is a worldwide brand, known variously around the world as Glade, Gleid, Brise (Germany, France, and the Netherlands), etc.  Brise was renamed in Glade in Germany, France, and the Netherlands in 2012.

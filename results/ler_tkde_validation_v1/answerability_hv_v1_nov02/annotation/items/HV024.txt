@@ -1,0 +1,27 @@
+Item HV024
+
+Question:
+Which film has the director who was born later, La Professoressa Di Scienze Naturali or La Noche Del Hurto?
+
+Answer to judge:
+La Professoressa Di Scienze Naturali
+
+Passages shown to the system (exactly as displayed):
+
+[1] La Noche del hurto
+La Noche del hurto is a 1976 Argentine comedy film directed by Hugo Sofovich.
+
+[2] La professoressa di scienze naturali
+La professoressa di scienze naturali( Professor of Natural Sciences) is a 1976 commedia sexy all'italiana directed by Michele Massimo Tarantini.
+
+[3] W. Augustus Barratt
+W. Augustus Barratt( 1873- 1947) was a Scottish- born, later American, songwriter and musician.
+
+[4] Saturday Night (1950 film)
+Saturday Night( Spanish: La noche del sábado) is a 1950 Spanish drama film directed by Rafael Gil and starring María Félix, Rafael Durán and José María Seoane. The film's sets were designed by Enrique Alarcón.
+
+[5] Hugo Sofovich
+Hugo Alberto Sofovich (December 18, 1939 – January 12, 2003) was an Argentine film director and screenwriter. Although predominantly a screenwriter, Sofovich directed 15 films and script write over 20 films during his career, directed and writing films such as Amante para dos in 1988. In the late 1990s he write several scripts for Argentine television. He died in 2003 from pancreatic cancer. He was the brother of Gerardo Sofovich.
+
+[6] Michele Massimo Tarantini
+Michele Massimo Tarantini( born 7 August 1942) is an Italian film director.

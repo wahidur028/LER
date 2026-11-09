@@ -1,0 +1,46 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/llm/ollama_client.py": "40f7e66d3e601db68220f9cdd35706da20112035b75d0050c90d6262d9c27c03",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/iterretgen_lib.py": "2dfe2458e84bf5d055672fb7aba18ca4ba99a0f49656e842573c50405159e3a2",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/iterretgen_runner.py": "2597ce8cf46b497fb4a21882292e266ea6e5e7ccbe6122e39b087f0831850499"
+  },
+  "config": {
+    "ce_batch": 8,
+    "dataset_file": [
+      "hotpotqa=reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+      "2wiki=reports/experiments/e4_cohort/2wiki_e4.jsonl",
+      "musique=reports/experiments/e4_cohort/musique_e4.jsonl"
+    ],
+    "device": "cuda",
+    "exec_index": 3,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "limit_per_dataset": 0,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete"
+  },
+  "fingerprint": "d335ba6f58600ad091108cb5347c2a984607785b66c9ae1d86c5c962ece6177d",
+  "frozen": {
+    "direct_max_words": 10,
+    "max_chars_per_doc": 1800,
+    "system": "Answer the last question in the same format as the examples: think step by step, then end with \"So the answer is\" followed by the answer.",
+    "t_max": 3,
+    "top_k": 5
+  },
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+    "demo_knowledge": "06caf0490fbde0d5b743fe8ca783465e637b6912a96d5c73ea02beb8b386e21d",
+    "hotpotqa": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+    "musique": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a"
+  },
+  "label": "Iter-RetGen, closed-pool adaptation",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "addexp_v1_oct28.iterretgen_manifest.v1",
+  "started": "2026-10-31T07:00:17+0000"
+}

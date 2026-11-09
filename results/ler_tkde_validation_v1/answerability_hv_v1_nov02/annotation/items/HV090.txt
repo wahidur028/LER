@@ -1,0 +1,27 @@
+Item HV090
+
+Question:
+Which film has the director died later, Rolling In Money or Alyonka?
+
+Answer to judge:
+Rolling In Money
+
+Passages shown to the system (exactly as displayed):
+
+[1] Rolling in Money
+Rolling in Money is a 1934 British comedy film directed by Albert Parker and starring Isabel Jeans, Leslie Sarony and John Loder. The screenplay concerns an impoverished duchess who arranges a marriage for her daughter to a wealthy working- class London barber. It was an adaptation of the play" Mr. Hopkinson" by R. C. Carton.
+
+[2] Alyonka
+Alyonka is a 1961 Soviet comedy film directed by Boris Barnet.
+
+[3] Albert Parker (director)
+Albert Parker( May 11, 1885 – August 10, 1974) was an American film director, producer, screenwriter and actor. He directed 36 films between 1917 and 1938. In the early 1930s Parker left Hollywood for England where he continued to direct films and also opened an actors' agency office. One of his later clients in the 1960s was a young actress named Helen Mirren. He was born in New York City, USA, and died in London, England.
+
+[4] Querelle
+Querelle is a 1982 West German- French English- language drama film directed by Rainer Werner Fassbinder and starring Brad Davis, adapted from French author Jean Genet's 1947 novel" Querelle of Brest". It marked Fassbinder's final film as a writer/ director; it was posthumously released just months after the director died of a drug overdose in June 1982.
+
+[5] Boris Barnet
+Boris Vasilyevich Barnet( 18 June 1902 – 8 January 1965) was a Soviet film director, actor and screenwriter of British origin. He directed 27 films between 1927 and 1963.
+
+[6] Le Masque de la Méduse
+Le masque de la Méduse is a 2009 fantasy horror film directed by Jean Rollin. The film is a modern-day telling of the Greek mythological tale of the Gorgon and was inspired by the 1964 classic Hammer Horror film of the same name and the 1981 cult classic" Clash of the Titans". It was Rollin's final film, as the director died in 2010.

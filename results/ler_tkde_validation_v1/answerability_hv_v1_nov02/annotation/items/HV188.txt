@@ -1,0 +1,27 @@
+Item HV188
+
+Question:
+Which film has the director who is older, Divorce In Montevideo or The Western Whirlwind?
+
+Answer to judge:
+Divorce In Montevideo
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Western Whirlwind
+The Western Whirlwind is a 1927 American Western film directed by Albert S. Rogell and written by Harrison Jacobs. The film stars Jack Hoxie, Margaret Quimby, Claude Payton, Billy Engle, Edith Murgatroyd and Jack Pratt. The film was released on February 20, 1927, by Universal Pictures.
+
+[2] Divorce in Montevideo
+Divorce in Montevideo is a Argentine comedy film directed by Manuel Romero. The tango film premiered in Buenos Aires and starred Enrique Serrano.
+
+[3] Dan Milne
+Dan Milne is a British actor/ director who is possibly best known for his role in" EastEnders".
+
+[4] Manuel Romero
+Manuel Romeo (September 21, 1891 – October 3, 1954 in Buenos Aires) was an Argentine film director, screenwriter, dramatist and score composer, and one of the influential directors in the cinema of Argentina of the classic era. He directed and wrote over films between 1931 and 1951 even composing the musical scores for several. He was a pioneer of Variety Theatre, and one of the few tango lyrical writers that has reached timeless classical success. When he was a teenager, he began his journalist job in the Magacine Fray Mochoy, and in the newspapers Crítica y Última Hora. His first play, "Teatro breve" is from 1919 with the collaboration of Ivo Pelay. He wrote 180 more. In 1922 the most famous, "El bailarín del cabaret", was staged with the César Ratti's company, where Corsini triunfó (had a success) with "Patotero sentimental". In 1923 he travelled to Europe with Luis Bayón Herrera. In Paris, where he acted on several plays, he met Carlos Gardel and the idea of filmmaking was born. He wrote the plot and songs for "Luces de Buenos Aires", directed by the Chilean Adelqui Millar. It starred Gloria Guzmán, Sofía Bozán, Pedro Quartucci and the Julio De Caro musical group. He returned to Buenos Aires, where he introduced the new ideas taken from music hall and varieties shows. He started to work at the Lumitón cinema company, with Enrique Telémaco Susini . With that film company, released in February 1935, "Noches de Buenos Aires", written and directed by Romero, his cinema career began. The film starred Tita Merello, Irma Córdoba, Enrique Serrano and Fernando Ochoa. He filmed very quickly, he only wanted to finish and achieve a good result. His films were rejected by critics and intellectuals as a result, but ordinary people liked his style because they knew him from radio ...
+
+[5] Albert S. Rogell
+Albert S. Rogell( August 21, 1901 Oklahoma City, Oklahoma- April 7, 1988 Los Angeles, California) was an American film director. Rogell directed more than a hundred movies between 1921 and 1958. He was the brother of producer Sid Rogell.
+
+[6] Sebastián Píriz
+Sebastián Gerardo Píriz Ribas( born March 4, 1990 in Montevideo), is a Uruguayan footballer who plays as a central midfielder for River Plate in Montevideo.

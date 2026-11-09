@@ -1,0 +1,27 @@
+Item HV249
+
+Question:
+When was the Russian composer who composed "Prisoner of the Caucasus" born? 
+
+Answer to judge:
+18 January [O.S. 6 January] 1835
+
+Passages shown to the system (exactly as displayed):
+
+[1] Prisoner of the Caucasus (opera)
+Prisoner of the Caucasus ("Кавказский пленник" in Cyrillic, "Kavkazskij plennik" in transliteration) is an opera in three acts, composed by César Cui.  The libretto is credited to Viktor Krylov, and is based on Alexander Pushkin's poem "The Prisoner of the Caucasus".
+
+[2] The Prisoner of the Caucasus (poem)
+The Prisoner of the Caucasus (Russian: Кавказский пленник ), also translated as Captive of the Caucasus, is a narrative poem written by Alexander Pushkin in 1820-21 and published in 1822.  Dedicated to his friend General Nikolay Raevsky, it was inspired by the poet's time spent in Pyatigorsk during his southern exile.
+
+[3] Pyotr Ilyich Tchaikovsky
+Pyotr Ilyich Tchaikovsky ( ; Russian: Пётр Ильи́ч Чайко́вский ; 25 April/7 May 1840 – 25 October/6 November 1893), often anglicized as Peter Ilich Tchaikovsky, was a Russian composer of the romantic period, some of whose works are among the most popular music in the classical repertoire.  He was the first Russian composer whose music made a lasting impression internationally, bolstered by his appearances as a guest conductor in Europe and the United States.  Tchaikovsky was honored in 1884, by Emperor Alexander III, and awarded a lifetime pension.
+
+[4] Alexander Scriabin
+Alexander Nikolayevich Scriabin ( ; Russian: Алекса́ндр Никола́евич Скря́бин , ] ; 6 January 1872 [O.S. 25 December 1871] – 27 April [O.S. 14 April] 1915 ) was a Russian composer and pianist.  Scriabin, who was influenced early in his life by the works of Frédéric Chopin, composed works that are characterised by a highly tonal idiom (these works are associated with his "first stage" of compositional output).  Later in his career, independently of Arnold Schoenberg, Scriabin developed a substantially atonal and much more dissonant musical system, which accorded with his personal brand of mysticism.  Scriabin was influenced by synesthesia, and associated colours with the various harmonic tones of his atonal scale, while his colour-coded circle of fifths was also influenced by theosophy.  He is considered by some to be the main Russian Symbolist composer.
+
+[5] César Cui
+César Antonovich Cui (Russian: Це́зарь Анто́нович Кюи́ ; 18 January [O.S. 6 January] 1835 13 March 1918) was a Russian composer and music critic of French, Polish and Lithuanian descent.  His profession was as an army officer (he rose to the rank of Engineer-General (compared to full general) of The Russian Imperial Army) and a teacher of fortifications, and his avocational life has particular significance in the history of music.  In this sideline he is known as a member of The Five, a group of Russian composers under the leadership of Mily Balakirev dedicated to the production of a specifically Russian type of music.
+
+[6] Alexander Serov
+Alexander Nikolayevich Serov (Russian: Алекса́ндр Никола́евич Серо́в , Saint Petersburg, 23 January [O.S. 11 January] 1820 – Saint Petersburg, 1 February [O.S. 20 January] 1871 ) was a Russian composer and music critic.  He is notable as one of the most important music critics in Russia during the 1850s and 1860s and as the most significant Russian composer in the period between Dargomyzhsky's "Rusalka" and the works of Rimsky-Korsakov, Mussorgsky, and Tchaikovsky.

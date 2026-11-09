@@ -1,0 +1,27 @@
+Item HV164
+
+Question:
+Which film has the director who is older than the other, Corpse For The Lady or Kac Wawa? 
+
+Answer to judge:
+Corpse For The Lady
+
+Passages shown to the system (exactly as displayed):
+
+[1] Kac Wawa
+Kac Wawa is a 2012 Polish comedy film directed by Łukasz Karwowski. It tells the story of a group of men, one of whom is getting married, and therefore the others throw a buck's party for him.
+
+[2] Corpse for the Lady
+Corpse for the Lady is a 1964 Italian comedy film directed by Mario Mattoli and starring Sylva Koscina.
+
+[3] Logan Sandler
+Logan Sandler is an American writer and director who is best known for his first feature film" Live Cargo".
+
+[4] Rufus Norris
+Rufus Norris( born 16 January 1965) is a British theatre and film director, who is currently the Artistic Director of the National Theatre.
+
+[5] Łukasz Karwowski
+Łukasz Karwowski( born December 30, 1965 in Toruń) is a Polish film director, screenwriter and producer. In 1985- 1986, he studied Polish literature at the Nicolaus Copernicus University in Toruń, but subsequently gave it up, and studied first at the National Film and Television School in Beaconsfield, and then at the National Film School in Łódź. In 1992, he made his first important movie," Listopad", which won him critical acclaim. He directed dozens of television commercials, and currently( 2008) works on a new project," American Love".
+
+[6] Mario Mattoli
+Mario Mattòli( 30 November 1898 – 26 February 1980) was an Italian film director and screenwriter. He directed 86 films between 1934 and 1966. His 1939 film" Defendant, Stand Up!" was shown as part of a retrospective on Italian comedy at the 67th Venice International Film Festival.

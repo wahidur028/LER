@@ -1,0 +1,27 @@
+Item HV197
+
+Question:
+Which film has the director died later, The Trip To Bountiful or Too Many Wives?
+
+Answer to judge:
+The Trip To Bountiful
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Trip to Bountiful
+The Trip to Bountiful is a 1985 American drama film directed by Peter Masterson and starring Geraldine Page, John Heard, Carlin Glynn, Richard Bradford and Rebecca De Mornay. It was adapted by Horton Foote from his play of the same name. The film features a soundtrack by J.A.C. Redford featuring Will Thompson's" Softly and Tenderly" sung by Cynthia Clawson. Geraldine Page won the Academy Award for Best Actress for her performance as Mrs. Watts and Horton Foote was nominated for the Academy Award for Best Adapted Screenplay. The film is partially set in the titular community of Bountiful, a fictitious Texas town. Although part of the film is set in Houston, Texas( as was the original play), the movie was shot in Dallas.
+
+[2] Too Many Wives
+Too Many Wives is a 1937 comedy film directed by Ben Holmes and starring Anne Shirley. It lost $35,000.
+
+[3] Too Many Wives (1933 film)
+Too Many Wives is a 1933 British comedy film directed by George King and starring Claude Fleming, Alf Goddard and Jack Hobbs. It was a quota quickie made at Teddington Studios by the British subsidiary of Warner Bros..
+
+[4] Kevin Cooney
+Kevin Cooney( born October 2, 1945) is an American film and television actor. He has appeared in films such as" North Dallas Forty"( 1979)," Deadly Blessing"( 1981)," The Trip to Bountiful"( 1985)," Full Moon in Blue Water"( 1988)," Dead Poets Society"( 1989)," Arctic Blue"( 1993)," Dead Man Walking"( 1995)," Con Air"( 1997)," Clockwatchers"( 1997)," Primary Colors"( 1998)," Legally Blonde"( 2001)," Austin Powers in Goldmember"( 2002), and the television series" Dharma& Greg The King of Queens", and others.
+
+[5] Peter Masterson
+Carlos Bee Masterson Jr.( June 1, 1934 – December 18, 2018) was an American actor, director, producer, and writer.
+
+[6] Ben Holmes
+Ben Holmes( November 6, 1890 – December 2, 1943) was an American film director and screenwriter. He directed 56 films and wrote for 35.

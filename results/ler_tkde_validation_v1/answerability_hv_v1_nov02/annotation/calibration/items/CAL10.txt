@@ -1,0 +1,27 @@
+Item CAL10
+
+Question:
+Cudjoe Kazoola Lewis was brought illegally to the United States on board a ship that was how many feet long?
+
+Answer to judge:
+86
+
+Passages shown to the system (exactly as displayed):
+
+[1] Cudjoe Lewis
+Cudjoe Kazoola Lewis (c. 1840 – 1935), or Cudjo Lewis, was the last known survivor of the Atlantic slave trade between Africa and the United States.  Together with 115 other captives, he was brought illegally to the United States on board the ship "Clotilde" in 1860.  They were landed in the backwaters near Mobile, Alabama and hidden from authorities.  The ship was scuttled to evade discovery.
+
+[2] Clotilde (slave ship)
+The schooner Clotilde (or Clotilda) was the last known U.S. slave ship to bring captives from Africa to the United States, arriving at Mobile Bay in autumn 1859 (some sources give the date as July 9, 1860), with 110-160 slaves.  The ship was a two-masted schooner, 86 ft long with a beam of 23 ft .  The vessel was burned and scuttled at Mobile Bay, soon after.  The sponsors had arranged to buy slaves in Whydah, Dahomey on May 15, 1859.
+
+[3] Type C5 class ship
+The Type C5 ship is a United States Maritime Administration (MARAD) designation for World War II breakbulk cargo and later a container ship for containerization shipments.  The first type C5 class ship was a class of ships constructed and produced in the United States during World War II.  The World War II C5 class ship was dry bulk cargo ship built by Bethlehem Steel in Sparrows Point, Maryland.  Bethlehem Steel built 8 ship in this bulk cargo class and four orders were canceled.  The C5 class ship has a DWT of 24,250 and was 560 feet long.  The C5 was mainly used as iron ore carriers.  The C5 was needed to replace other ships that sank during WW2.  First in her class was the SS "Venore", USMC #1982, delivered on 20 July 1945.  Type C5 class ship designed to fill the need to move iron ore from Santa Cruz, Chile, to Sparrows Point, Md., through the Panama Canal, a round-trip trip 8700 nautical miles.
+
+[4] Type P1 ship
+The Type P1 ship is a United States Maritime Administration (MARAD) designation for World War II passenger ships. P1 was used in World War II, Korean War and Vietnam War.  Type P1 were the smallest of the P class ships, at 400 to 500 feet long.  Two P1-S2-L2 ships were built for the Navy and used as attack transports (APA).  Many P1 type ships were built on type C3-class ship hulls.
+
+[5] Valley Cottage (Georgetown, Maryland)
+Valley Cottage, also known as Wallis House, is a historic home located at Georgetown, Kent County, Maryland, United States.  It is a two-story gambrel roofed structure consisting of a 42 feet long 18th century portion with a 16 feet long extension built in 1954.
+
+[6] Dry Creek Airport (Texas)
+Dry Creek Airport (FAA LID: TS07) is a private airport located in Cypress, Texas, 7 mi northwest of the central business district of Houston, in Harris County, Texas, United States.  It was originally constructed in 1969 by two neighbors, Cleo Bickford and John Kane.  The original runway was 2,300 feet long, and is now 3580 feet long.

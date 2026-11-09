@@ -1,0 +1,27 @@
+Item HV291
+
+Question:
+How many albums did the company who released Tift Merritt's debut album release for Tif Merritt?
+
+Answer to judge:
+2
+
+Passages shown to the system (exactly as displayed):
+
+[1] Tift Merritt
+Catherine Tift Merritt (born January 8, 1975) is an American singer-songwriter and musician.  She has released seven studio albums, two for Lost Highway Records, two for Fantasy Records, and three for Yep Roc Records.
+
+[2] Bramble Rose
+Bramble Rose is the debut album by alternative country artist Tift Merritt.  It was released on Lost Highway Records in 2002.
+
+[3] Yep Roc Records
+Yep Roc Records is an American independent record label based in Hillsborough, North Carolina, and owned by Redeye Distribution.  Since 1997, the label has released albums from North Carolina and international artists, including Aoife O'Donovan, Chatham County Line, Dave Alvin, Gang of Four, Los Straitjackets, Nick Lowe, Paul Weller, Robyn Hitchcock, Ryan Adams, The Apples in Stereo, The Reverend Horton Heat, Mandolin Orange, and Tift Merritt.
+
+[4] Leslie and the Badgers
+Leslie and the Badgers or Leslie Stevens and The Badgers is a Los Angeles-based folk-country band that was formed in 2006 by the songwriter and vocalist Leslie Stevens, formerly of the female fronted punk band Zeitgeist Auto Parts.  The Badgers released their first album, "Leslie and the Badgers", in 2007.  It is currently out of print.  Five songs from the album became the EP "Greetings from..." in 2008.  The band's 2009 release, "Roomful of Smoke", was produced by David Bianco (Bob Dylan, Tom Petty, Tift Merritt). " The Los Angeles Times" said Stevens' voice and writing evokes Patsy Cline while "No Depression" wrote that she calls to mind Emmylou Harris.
+
+[5] Another Country (Tift Merritt album)
+Another Country is a studio album by singer-songwriter Tift Merritt.  It was recorded in the summer of 2007, produced in L.A. by George Drakoulias, and released on February 26, 2008 by Fantasy Records.  For her third album, Tift Merritt took hiatus with a piano in Paris and came home with her most personal and powerful songs to date.  Merritt has described the writing as a plainspoken look at the distance we all attempt to cross: between two people, between one heart and the rest of the world.
+
+[6] Tambourine (album)
+Tambourine is the second album by alternative country artist Tift Merritt.  It was released in 2004 by Lost Highway Records, and earned her a Grammy nomination for Best Country Album.

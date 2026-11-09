@@ -1,0 +1,27 @@
+Item HV234
+
+Question:
+Where does the director of film Six Figures (Film) work at?
+
+Answer to judge:
+National Film Board of Canada (NFB)
+
+Passages shown to the system (exactly as displayed):
+
+[1] Six Figures (film)
+Six Figures is a Canadian psychological thriller film, directed by David Christensen and released in 2005. An adaptation of the novel of the same name by Fred Leebron, the film stars JR Bourne as Warner Lutz, a man struggling with the stresses and frustrations of trying to maintain his upwardly mobile executive lifestyle who becomes the primary suspect when his wife Claire (Caroline Cave) is left comatose by a violent physical attack. The film was Christensen's narrative feature debut following his prior work as a documentary filmmaker, and incorporated some documentary-style filmmaking techniques. The film received a Genie Award nomination for Best Adapted Screenplay at the 26th Genie Awards, and was a finalist for the Rogers Best Canadian Film Award at the Toronto Film Critics Association Awards 2006.
+
+[2] Brian Kennedy (gallery director)
+Brian Patrick Kennedy( born 5 November 1961) is an Irish- born art museum director who has worked in Ireland and Australia, and now lives and works in the United States. He is currently the director of the Peabody Essex Museum. He was the director of the Toledo Museum of Art in Ohio from 2010 to 2019. He was the director of the Hood Museum of Art from 2005 to 2010, and the National Gallery of Australia( Canberra) from 1997- 2004.
+
+[3] Dana Blankstein
+Dana Blankstein- Cohen( born March 3, 1981) is the director of the Israeli Academy of Film and Television. She is a film director, and an Israeli culture entrepreneur.
+
+[4] Jason Moore (director)
+Jason Moore( born October 22, 1970) is an American director of film, theatre and television.
+
+[5] David Christensen
+David Christensen is an Alberta film director and producer who since October 2007 has been an executive producer with the National Film Board of Canada (NFB) at its Northwest Centre, based in Edmonton.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

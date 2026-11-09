@@ -1,0 +1,96 @@
+{
+ "schema_version": "addexp_v1_oct28_r2.s5_runner_comparison.v1",
+ "verdict": "UNVERIFIED",
+ "statement": "Equivalence of the archived and fresh LER runners is not established by these records.",
+ "archived_run": "FULL_V2/e4 (2026-10-04)",
+ "fresh_run": "runs/study3/exec1 (2026-10-29)",
+ "stages": {
+  "backbone": {
+   "code_files_same": [
+    "answer_agent.py",
+    "direct_and_rerank_baselines.py",
+    "support_unit_extractor.py",
+    "uniform_v2_runner.py",
+    "v2_common.py"
+   ],
+   "code_files_differ": {},
+   "manifest_fields_differ": [
+    "started"
+   ],
+   "model_digest_same": true,
+   "requests": {
+    "archived_requests": 386,
+    "fresh_requests": 385,
+    "shared_question_role_keys": 291,
+    "keys_only_archived": 0,
+    "keys_only_fresh": 0,
+    "unpaired_archived_requests": 4,
+    "unpaired_fresh_requests": 3,
+    "pairs": 382,
+    "prompt_same": 382,
+    "system_same": 382,
+    "options_same": 382,
+    "model_same": 382,
+    "response_same": 356,
+    "response_differs_on_same_prompt": 26
+   }
+  },
+  "repair": {
+   "code_files_same": [
+    "answer_agent.py",
+    "cascade_runner.py",
+    "reader.py",
+    "support_unit_extractor.py",
+    "v2_common.py"
+   ],
+   "code_files_differ": {
+    "arms_v2_runner.py": {
+     "archived": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d",
+     "fresh": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762"
+    }
+   },
+   "manifest_fields_differ": [
+    "config.backbone_run",
+    "fingerprint",
+    "inputs.backbone",
+    "started"
+   ],
+   "model_digest_same": true,
+   "requests": {
+    "archived_requests": 149,
+    "fresh_requests": 145,
+    "shared_question_role_keys": 86,
+    "keys_only_archived": 5,
+    "keys_only_fresh": 3,
+    "unpaired_archived_requests": 9,
+    "unpaired_fresh_requests": 5,
+    "pairs": 140,
+    "prompt_same": 140,
+    "system_same": 140,
+    "options_same": 140,
+    "model_same": 140,
+    "response_same": 60,
+    "response_differs_on_same_prompt": 80
+   }
+  }
+ },
+ "repair_runner_source": {
+  "archived": {
+   "commit": "50a0f1c",
+   "sha256": "fd32d13353998b930b71dce005aba10847c964ffd9984b5b42a60916034cb03d"
+  },
+  "fresh": {
+   "commit": "a2c33c7",
+   "sha256": "e72fa2b4fe1a6f3ed8a9a5d94a491efd8a3028a049f5cdfe3ead405526f0e762"
+  },
+  "archived_hash_matches_manifest": true,
+  "fresh_hash_matches_manifest": true,
+  "diff_by_source_reading": "timing fields, a new Q_TOP8_CONDITIONAL arm not used by this run, and added output fields; no line of the LER_k2 selection or reader call changes"
+ },
+ "not_established": [
+  "Reading the arms_v2_runner.py diff is not a behavioural test of the two versions.",
+  "Each manifest hashes only 5 or 6 files, so other modules on the import path are not covered.",
+  "The fresh campaign records Ollama 0.34.2 (ENVIRONMENT.txt); no version recorded at the time of the archived run was found, and neither records server restarts.",
+  "Identical prompts gave different responses, and these records do not show why."
+ ]
+}

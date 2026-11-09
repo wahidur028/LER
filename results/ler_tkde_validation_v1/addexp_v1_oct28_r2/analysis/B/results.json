@@ -1,0 +1,794 @@
+{
+ "variant": "B",
+ "scorer": "project",
+ "m": 5,
+ "scorer_role": "primary",
+ "in_primary_family": true,
+ "primary_family": {
+  "variant": "B",
+  "metric": "f1",
+  "contrasts": [
+   "LER_minus_ICRQ",
+   "d_removed",
+   "change",
+   "LER_minus_IRG_T2",
+   "LER_minus_IRG_T3"
+  ],
+  "m": 5,
+  "bonferroni_level": 0.99,
+  "source": "PROTOCOL.md section 5"
+ },
+ "hashes": {
+  "alias_refs": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda",
+  "alias_patch": "29a5addeac5bb50b7f7e9bf7eb0f1cb9f2c7f44e342d9f30cd07607686f5536a",
+  "score_v2": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+  "this_script": "6339f57f6850cf8b4235e227e0c90689f8fc1cb79514ce8e760e01dc49204597"
+ },
+ "meta": {
+  "study12": {
+   "executions": {
+    "101": [
+     "runs/study12/exec1/cohort101/repair.jsonl",
+     "runs/study12/exec2/cohort101/repair.jsonl",
+     "runs/study12/exec3/cohort101/repair.jsonl"
+    ],
+    "102": [
+     "runs/study12/exec1/cohort102/repair.jsonl",
+     "runs/study12/exec2/cohort102/repair.jsonl",
+     "runs/study12/exec3/cohort102/repair.jsonl"
+    ],
+    "103": [
+     "runs/study12/exec1/cohort103/repair.jsonl",
+     "runs/study12/exec2/cohort103/repair.jsonl",
+     "runs/study12/exec3/cohort103/repair.jsonl"
+    ]
+   },
+   "trigger_rows": 1462
+  },
+  "study3": {
+   "executions": [
+    "runs/study3/exec1",
+    "runs/study3/exec2",
+    "runs/study3/exec3"
+   ]
+  }
+ },
+ "policies": {
+  "S_LER": {
+   "macro_f1": 0.6355202671871131,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7449407235732461,
+    "2wiki": 0.7352547645528037,
+    "musique": 0.42636531343528916
+   },
+   "macro_em": 0.5388148148148147,
+   "per_dataset_em": {
+    "hotpotqa": 0.6017777777777777,
+    "2wiki": 0.668,
+    "musique": 0.3466666666666667
+   }
+  },
+  "S_APPEND2": {
+   "macro_f1": 0.5890537786625442,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7287529607188167,
+    "2wiki": 0.6307179445826505,
+    "musique": 0.40769043068616534
+   },
+   "macro_em": 0.49496296296296294,
+   "per_dataset_em": {
+    "hotpotqa": 0.5888888888888889,
+    "2wiki": 0.566,
+    "musique": 0.33
+   }
+  },
+  "S_ICR_Q": {
+   "macro_f1": 0.583894977104441,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7270048125706685,
+    "2wiki": 0.6314565023212082,
+    "musique": 0.3932236164214462
+   },
+   "macro_em": 0.4904444444444444,
+   "per_dataset_em": {
+    "hotpotqa": 0.5884444444444444,
+    "2wiki": 0.5673333333333334,
+    "musique": 0.31555555555555553
+   }
+  },
+  "T_COND": {
+   "macro_f1": 0.61671489272257,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7417961027619587,
+    "2wiki": 0.6919617464597857,
+    "musique": 0.41638682894596546
+   },
+   "macro_em": 0.5214074074074074,
+   "per_dataset_em": {
+    "hotpotqa": 0.598,
+    "2wiki": 0.6271111111111111,
+    "musique": 0.33911111111111114
+   }
+  },
+  "T_QONLY": {
+   "macro_f1": 0.5855339127487795,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7283718480043706,
+    "2wiki": 0.6256198044511769,
+    "musique": 0.40261008579079094
+   },
+   "macro_em": 0.4916296296296296,
+   "per_dataset_em": {
+    "hotpotqa": 0.5873333333333334,
+    "2wiki": 0.562,
+    "musique": 0.32555555555555554
+   }
+  },
+  "LER": {
+   "macro_f1": 0.6262261072261072,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7396500166500166,
+    "2wiki": 0.6836363636363636,
+    "musique": 0.4553919413919414
+   },
+   "macro_em": 0.5333333333333333,
+   "per_dataset_em": {
+    "hotpotqa": 0.6,
+    "2wiki": 0.64,
+    "musique": 0.36
+   }
+  },
+  "IRG_T1": {
+   "macro_f1": 0.5821890103963331,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7188200012547838,
+    "2wiki": 0.5510024846244526,
+    "musique": 0.4767445453097627
+   },
+   "macro_em": 0.4766666666666666,
+   "per_dataset_em": {
+    "hotpotqa": 0.57,
+    "2wiki": 0.48,
+    "musique": 0.38
+   }
+  },
+  "IRG_T2": {
+   "macro_f1": 0.6727974844219613,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7566042170389997,
+    "2wiki": 0.7066277237255498,
+    "musique": 0.5551605125013341
+   },
+   "macro_em": 0.5766666666666667,
+   "per_dataset_em": {
+    "hotpotqa": 0.62,
+    "2wiki": 0.65,
+    "musique": 0.46
+   }
+  },
+  "IRG_T3": {
+   "macro_f1": 0.6425980483000943,
+   "per_dataset_f1": {
+    "hotpotqa": 0.7724837819185646,
+    "2wiki": 0.6908243978243978,
+    "musique": 0.46448596515732066
+   },
+   "macro_em": 0.5433333333333333,
+   "per_dataset_em": {
+    "hotpotqa": 0.63,
+    "2wiki": 0.63,
+    "musique": 0.37
+   }
+  }
+ },
+ "contrasts": {
+  "f1": {
+   "LER_minus_ICRQ": {
+    "delta": 0.05162529008267207,
+    "ci95": [
+     0.04480994060289079,
+     0.05856768387982809
+    ],
+    "ci_bonferroni": [
+     0.042665158080844354,
+     0.060927810270019846
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_LER": 1,
+     "S_ICR_Q": -1
+    },
+    "family": "primary",
+    "bonferroni_status": "primary_family_m5"
+   },
+   "d_removed": {
+    "delta": 0.031180979973790428,
+    "ci95": [
+     0.024290434668212443,
+     0.03808690948364151
+    ],
+    "ci_bonferroni": [
+     0.022238380646223785,
+     0.04022923825146048
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "T_COND": 1,
+     "T_QONLY": -1
+    },
+    "family": "primary",
+    "bonferroni_status": "primary_family_m5"
+   },
+   "change": {
+    "delta": -0.01528550855077845,
+    "ci95": [
+     -0.021980412617063058,
+     -0.008665761667448363
+    ],
+    "ci_bonferroni": [
+     -0.024124790475073498,
+     -0.006710867273327798
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "T_COND": 1,
+     "T_QONLY": -1,
+     "S_LER": -1,
+     "S_APPEND2": 1
+    },
+    "family": "primary",
+    "bonferroni_status": "primary_family_m5"
+   },
+   "d_full_LER_minus_Append2": {
+    "delta": 0.04646648852456889,
+    "ci95": [
+     0.039551140125676065,
+     0.05329815014764419
+    ],
+    "ci_bonferroni": [
+     0.037381457225901665,
+     0.05567521685230977
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_LER": 1,
+     "S_APPEND2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "ICRQ_minus_Append2": {
+    "delta": -0.005158801558103187,
+    "ci95": [
+     -0.011687214574706721,
+     0.0013276558874185862
+    ],
+    "ci_bonferroni": [
+     -0.013710834017737986,
+     0.003307652408237204
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.1188,
+    "p_bonferroni": 0.594,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_ICR_Q": 1,
+     "S_APPEND2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "LER_minus_IRG_T2": {
+    "delta": -0.04657137719585395,
+    "ci95": [
+     -0.08889825158851782,
+     -0.004474513173360637
+    ],
+    "ci_bonferroni": [
+     -0.10287542853789994,
+     0.00802717763096175
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0308,
+    "p_bonferroni": 0.154,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T2": -1
+    },
+    "family": "primary",
+    "bonferroni_status": "primary_family_m5"
+   },
+   "LER_minus_IRG_T3": {
+    "delta": -0.01637194107398711,
+    "ci95": [
+     -0.056154818611340356,
+     0.02348348069000243
+    ],
+    "ci_bonferroni": [
+     -0.07008887891496586,
+     0.035805353640392
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.4103,
+    "p_bonferroni": 1.0,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T3": -1
+    },
+    "family": "primary",
+    "bonferroni_status": "primary_family_m5"
+   },
+   "LER_minus_IRG_T1": {
+    "delta": 0.044037096829774185,
+    "ci95": [
+     -0.0003713643547739662,
+     0.08860497018025622
+    ],
+    "ci_bonferroni": [
+     -0.01305483687005426,
+     0.10315621054511215
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0514,
+    "p_bonferroni": 0.257,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T1": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "IRG_T3_minus_T2": {
+    "delta": -0.030199436121866836,
+    "ci95": [
+     -0.06000451116378399,
+     -0.0005807893604334076
+    ],
+    "ci_bonferroni": [
+     -0.07036974729217801,
+     0.007730179177547598
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0454,
+    "p_bonferroni": 0.227,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "IRG_T3": 1,
+     "IRG_T2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "IRG_T2_minus_T1": {
+    "delta": 0.09060847402562812,
+    "ci95": [
+     0.05465181361369618,
+     0.12730348927199964
+    ],
+    "ci_bonferroni": [
+     0.04349249277210152,
+     0.1402874992157601
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "IRG_T2": 1,
+     "IRG_T1": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   }
+  },
+  "em": {
+   "LER_minus_ICRQ": {
+    "delta": 0.04837037037037037,
+    "ci95": [
+     0.041555555555555554,
+     0.05518518518518519
+    ],
+    "ci_bonferroni": [
+     0.03955555555555555,
+     0.05748148148148148
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_LER": 1,
+     "S_ICR_Q": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "d_removed": {
+    "delta": 0.029777777777777778,
+    "ci95": [
+     0.02288888888888889,
+     0.03659259259259259
+    ],
+    "ci_bonferroni": [
+     0.020888888888888887,
+     0.03874074074074074
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "T_COND": 1,
+     "T_QONLY": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "change": {
+    "delta": -0.014074074074074072,
+    "ci95": [
+     -0.02074074074074074,
+     -0.007481481481481482
+    ],
+    "ci_bonferroni": [
+     -0.022740740740740742,
+     -0.00548148148148148
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0002,
+    "p_bonferroni": 0.001,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "T_COND": 1,
+     "T_QONLY": -1,
+     "S_LER": -1,
+     "S_APPEND2": 1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "d_full_LER_minus_Append2": {
+    "delta": 0.04385185185185185,
+    "ci95": [
+     0.037037037037037035,
+     0.050666666666666665
+    ],
+    "ci_bonferroni": [
+     0.034666666666666665,
+     0.053037037037037035
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_LER": 1,
+     "S_APPEND2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "ICRQ_minus_Append2": {
+    "delta": -0.004518518518518518,
+    "ci95": [
+     -0.010888888888888889,
+     0.0018518518518518521
+    ],
+    "ci_bonferroni": [
+     -0.013037037037037036,
+     0.0038518518518518524
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.1686,
+    "p_bonferroni": 0.843,
+    "n": 4500,
+    "strata": {
+     "c101|2wiki": 500,
+     "c101|hotpotqa": 500,
+     "c101|musique": 500,
+     "c102|2wiki": 500,
+     "c102|hotpotqa": 500,
+     "c102|musique": 500,
+     "c103|2wiki": 500,
+     "c103|hotpotqa": 500,
+     "c103|musique": 500
+    },
+    "weights": {
+     "S_ICR_Q": 1,
+     "S_APPEND2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "LER_minus_IRG_T2": {
+    "delta": -0.043333333333333335,
+    "ci95": [
+     -0.09000000000000001,
+     0.0033333333333333335
+    ],
+    "ci_bonferroni": [
+     -0.10666666666666667,
+     0.016666666666666666
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0723,
+    "p_bonferroni": 0.36150000000000004,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "LER_minus_IRG_T3": {
+    "delta": -0.01,
+    "ci95": [
+     -0.05666666666666667,
+     0.03666666666666667
+    ],
+    "ci_bonferroni": [
+     -0.07,
+     0.049999999999999996
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.6767,
+    "p_bonferroni": 1.0,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T3": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "LER_minus_IRG_T1": {
+    "delta": 0.05666666666666667,
+    "ci95": [
+     0.009999999999999995,
+     0.10666666666666667
+    ],
+    "ci_bonferroni": [
+     -0.006666666666666668,
+     0.12000000000000001
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0219,
+    "p_bonferroni": 0.1095,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "LER": 1,
+     "IRG_T1": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "IRG_T3_minus_T2": {
+    "delta": -0.03333333333333333,
+    "ci95": [
+     -0.06333333333333334,
+     -0.0033333333333333335
+    ],
+    "ci_bonferroni": [
+     -0.07333333333333333,
+     0.006666666666666665
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0306,
+    "p_bonferroni": 0.153,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "IRG_T3": 1,
+     "IRG_T2": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   },
+   "IRG_T2_minus_T1": {
+    "delta": 0.10000000000000002,
+    "ci95": [
+     0.06333333333333334,
+     0.13999999999999999
+    ],
+    "ci_bonferroni": [
+     0.05000000000000001,
+     0.15
+    ],
+    "m": 5,
+    "bonferroni_level": 0.99,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 300,
+    "strata": {
+     "2wiki": 100,
+     "hotpotqa": 100,
+     "musique": 100
+    },
+    "weights": {
+     "IRG_T2": 1,
+     "IRG_T1": -1
+    },
+    "family": "secondary",
+    "bonferroni_status": "descriptive_m5_tail_quantiles_no_prespecified_family"
+   }
+  }
+ }
+}

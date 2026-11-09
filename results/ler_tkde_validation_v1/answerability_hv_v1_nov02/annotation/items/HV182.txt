@@ -1,0 +1,27 @@
+Item HV182
+
+Question:
+Which film has the director who is older than the other, Images/Reflections or Lower City? 
+
+Answer to judge:
+Images/Reflections
+
+Passages shown to the system (exactly as displayed):
+
+[1] Images/Reflections
+Images/ Reflections is a documentary film on Adoor Gopalakrishnan directed by Girish Kasaravalli. The documentary was first screened in April 2015 in Bangalore.
+
+[2] Lower City
+Lower City is a 2005 Brazilian drama film directed by Sérgio Machado. It was released in Brazil and to international film festivals in 2005, including being screened in the Un Certain Regard section at the 2005 Cannes Film Festival. Its general release in the United States was in 2006 in New York.
+
+[3] Rufus Norris
+Rufus Norris( born 16 January 1965) is a British theatre and film director, who is currently the Artistic Director of the National Theatre.
+
+[4] Logan Sandler
+Logan Sandler is an American writer and director who is best known for his first feature film" Live Cargo".
+
+[5] Girish Kasaravalli
+Girish Kasaravalli( born 3 December 1950) is an Indian film director, in the Kannada cinema, and one of the pioneers of the Parallel Cinema. Known internationally for his works, Kasaravalli has garnered fourteen National Film Awards, including four Best Feature Films;" Ghatashraddha"( 1977)," Tabarana Kathe"( 1986)," Thaayi Saheba"( 1997) and" Dweepa"( 2002). In 2011, he was awarded Padma Shri, the fourth highest civilian award by Government of India. A gold medalist from the Film and Television Institute of India, Pune, The film he made to fulfill his diploma," Avashesh", was awarded the Best Student Film and the National Film Award for Best Short Fiction Film for that year. He has received thirteen National Film Awards.
+
+[6] Sérgio Machado
+Sérgio Machado( born 19 September 1968) is a Brazilian film director and screenwriter. His film" Cidade Baixa" was screened in the Un Certain Regard section at the 2005 Cannes Film Festival.

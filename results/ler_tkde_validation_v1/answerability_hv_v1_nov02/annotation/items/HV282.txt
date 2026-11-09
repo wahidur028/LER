@@ -1,0 +1,27 @@
+Item HV282
+
+Question:
+What mixed martial arts even took place at a closed hotel and casino on the Boardwalk in Atlantic City, owned by Trump Entertainment Resorts?
+
+Answer to judge:
+UFC 50: The War of '04
+
+Passages shown to the system (exactly as displayed):
+
+[1] Trump Entertainment Resorts
+Trump Entertainment Resorts, Inc. was a gaming and hospitality company that owned and operated the now shuttered Trump Taj Mahal hotel and casino, as well as the now shuttered Trump Plaza Hotel and Casino and the Trump Marina located in Atlantic City, New Jersey, United States.  Formerly known as Trump Hotels & Casino Resorts, it was founded in 1995 by Donald Trump, now 45th President of the United States, who has not had any formal role in the company since 2011, if not earlier.  The company filed for bankruptcy in 2004, 2009 and 2014.  It has been a subsidiary of Icahn Enterprises since 2016.
+
+[2] Trump Plaza Hotel and Casino
+Trump Plaza is a closed hotel and casino on the Boardwalk in Atlantic City, New Jersey, owned by Trump Entertainment Resorts.  Designed by architect Martin Stern, Jr., it operated from May 15, 1984 until September 16, 2014.
+
+[3] TEN Atlantic City
+TEN (formerly Revel Casino Hotel Atlantic City) is a closed resort, hotel and casino in Atlantic City, New Jersey, United States.  It is the northernmost casino on the Atlantic City Boardwalk, located on 20 acre of land, adjacent to the Showboat Hotel.  Revel opened on April 2, 2012, and after declaring Chapter 11 bankruptcy for the second time, closed on September 2, 2014.  Revel was the third of four Atlantic City casinos to close in 2014.  It was supposed to open in June 2017 but it didn’t.
+
+[4] Golden Nugget Atlantic City
+Golden Nugget Atlantic City is a hotel, casino, and marina located in Atlantic City, New Jersey.  Opened in 1985 as Trump's Castle, it was renamed Trump Marina in 1997.  Landry's, Inc. purchased the casino from Trump Entertainment Resorts in February 2011, and the sale was approved in late May.  Landry's took control of the property on May 23, 2011.
+
+[5] Caesars Atlantic City
+Caesars Atlantic City is a luxury hotel, casino, and spa resort in Atlantic City, New Jersey.  Like Caesars Palace in Las Vegas, it has an ancient Roman and ancient Greek theme.  Atlantic City's second casino, it opened in 1979 as the Caesars Boardwalk Regency.  The 124720 sqft .  casino has over 3,400 slot machines, and is one of the largest in Atlantic City.  The resort has experienced much expansion and renovation in the past decade, including a new hotel tower, a new parking garage, and a new shopping center, Playground Pier.  Known to many that visit Atlantic City as the present day "Hub" of the boardwalk.
+
+[6] UFC 50
+UFC 50: The War of '04 was a mixed martial arts event held by the Ultimate Fighting Championship on October 22, 2004, at the Trump Plaza in Atlantic City, New Jersey.  The event was broadcast live on pay-per-view in the United States, and later released on DVD.

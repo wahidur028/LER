@@ -1,0 +1,8 @@
+Item HV055
+
+Reference answer:
+Negotiation
+
+Also accepted:
+- ``The Negotiation ''
+- negotiation

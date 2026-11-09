@@ -1,0 +1,27 @@
+Item HV205
+
+Question:
+Which film whose director is younger, Call Of The Flesh or Attila Marcel?
+
+Answer to judge:
+Call Of The Flesh
+
+Passages shown to the system (exactly as displayed):
+
+[1] Attila Marcel
+Attila Marcel is a 2013 French comedy film written and directed by Sylvain Chomet.
+
+[2] Call of the Flesh
+Call of the Flesh is a 1930 American Pre- Code musical film directed by Charles Brabin. The film stars Ramon Novarro, Dorothy Jordan, and Renée Adorée. It featured several songs performed by Novarro and originally included a sequence photographed in Technicolor.
+
+[3] Sylvain Chomet
+Sylvain Chomet( born 10 November 1963) is a French comic writer, animator and film director.
+
+[4] The Call of the Canyon
+The Call of the Canyon is a 1923 American silent Western film directed by Victor Fleming and starring Richard Dix, Lois Wilson, and Marjorie Daw. Based on the novel" The Call of the Canyon" by Zane Grey, the film is about a returning war veteran who is nursed back to health by a compassionate Arizona girl. " The Call of the Canyon" was filmed in Red Rock Crossing in Sedona, Arizona.
+
+[5] Charles Brabin
+Charles J. Brabin( April 17, 1882 – November 3, 1957) was an American film director and screenwriter.
+
+[6] La Bestia humana
+La Bestia humana is a 1957 Argentine film whose story is based on the novel" La Bête Humaine" by the French writer Émile Zola.

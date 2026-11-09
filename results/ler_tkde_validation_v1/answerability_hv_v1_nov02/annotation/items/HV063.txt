@@ -1,0 +1,27 @@
+Item HV063
+
+Question:
+Who employs the author of "Ravenswood: The Steelworkers' Victory and the Revival of American Labor"?
+
+Answer to judge:
+Cornell University School of Industrial and Labor Relations
+
+Passages shown to the system (exactly as displayed):
+
+[1] Ravenswood: The Steelworkers' Victory and the Revival of American Labor
+Ravenswood: The Steelworkers' Victory and the Revival of American Labor is a labor history book by Kate Bronfenbrenner and Tom Juravich.
+
+[2] Tyler Blackburn
+Tyler Blackburn (born October 12, 1986) is an American actor, singer and model. He is best known for playing Caleb Rivers on the hit Freeform series Pretty Little Liars and its spin - off, Ravenswood.
+
+[3] Kate Bronfenbrenner
+Kate Bronfenbrenner (March 23, 1954) is the Director of Labor Education Research at the Cornell University School of Industrial and Labor Relations. She is a leading authority on successful strategies in labor union organizing, and on the effects of outsourcing and offshoring on workers and worker rights.
+
+[4] Albert Métin
+Emile Albert Métin (28 January 1871 – 16 August 1918) was a French professor of history and geography, a prolific author and a politician who was twice Minister of Labor and Social Welfare.
+
+[5] Crawford Vaughan
+Crawford Vaughan (14 July 1874 – 15 December 1947) was an Australian politician, and the Premier of South Australia from 1915 to 1917. He was a member of the South Australian House of Assembly from 1905 to 1918, representing Torrens (1905–1915) and Sturt (1915–1918). Elected for the United Labor Party, he served as Treasurer in the Verran government, succeeded Verran as Labor leader in 1913, and was elected Premier after the Labor victory at the 1915 state election.
+
+[6] Northwestern Elevated Railroad
+The Northwestern Elevated Railroad was the last of the privately constructed rapid transit lines to be built in Chicago. The line ran from the Loop in downtown Chicago north to Wilson Avenue in Chicago's Uptown neighborhood with a branch to Ravenswood and Albany Park that left the main line at Clark Street. The Ravenswood line is now operated as the Brown Line, while the Main Line is used by the Purple and Red Lines.

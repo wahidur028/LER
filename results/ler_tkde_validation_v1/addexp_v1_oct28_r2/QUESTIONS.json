@@ -1,0 +1,24 @@
+{
+ "study12": {
+  "file": "reconciliation/QUESTIONS_primary.json",
+  "sha256": "e41b86bc16545b79a3e7e9997e8e812e555511b76a2c5cb5756a88bdb96d5aa3",
+  "questions": 4500,
+  "triggers": 1462,
+  "triggers_by_cohort": {
+   "101": 473,
+   "102": 496,
+   "103": 493
+  }
+ },
+ "study3": {
+  "file": "reconciliation/QUESTIONS_s5_300.json",
+  "sha256": "119094755ec32ad155364bbd65529c6ed52b3ea85b788666e5c94f4966fe1465",
+  "questions": 300
+ },
+ "smoke_dev_only": {
+  "file": "work/smoke/SMOKE_SET.json",
+  "sha256": "dda53ee88d82a19d902a1dc383f6ac8629f6e7cff7bcede6c09b1fcae276b6b5",
+  "questions": 36,
+  "population": "dev300_seed42"
+ }
+}

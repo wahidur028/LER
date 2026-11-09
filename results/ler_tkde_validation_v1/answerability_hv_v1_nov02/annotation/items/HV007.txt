@@ -1,0 +1,28 @@
+Item HV007
+
+Question:
+Which film has the director born later, Paasa Paravaigal or And The Heavens Above Us?
+
+Answer to judge:
+Paasa Paravaigal
+
+Passages shown to the system (exactly as displayed):
+
+[1] Paasa Paravaigal
+Paasa Paravaigal is 1988 Tamil Family- Drama film was directed by Cochin Haneefa and produced by Murasoli Selvam. The film script were written by M. Karunanidhi. Music by Ilaiyaraaja assets to the film. It stars Sivakumar, Lakshmi, Mohan and Radhika played major role. It is the remake of Moonnu Masangalkku Munpu
+
+[2] And the Heavens Above Us
+And the Heavens Above Us is a 1947 German drama film directed by Josef von Báky and starring Hans Albers, Paul Edwin Roth and Lotte Koch. It was part of the post-war series of rubble films. It was shot at the Tempelhof Studios in Berlin and on location in the city. The film's sets were designed by the art directors Emil Hasler and Walter Kutz.
+
+[3] Annemarie Hase
+Annemarie Hase (1900–1971) was a German actress and cabaret artist. She emerged as a star during the Weimar Republic, but because she was Jewish she faced increasing persecution following the Nazi takeover in 1933. In 1936 she went into exile in Britain, where she remained for the next decade. She was involved with various exile groups, and was employed by the BBC during the Second World War where she worked alongside Bruno Adler.
+Following the Allied victory over the Nazis, and occupation of Germany she returned to Berlin. In 1947 she appeared in the rubble film "And the Heavens Above Us" alongside Hans Albers and Lotte Koch. She forged a career as a character actress, appearing in a number of East German films. She was known for her Socialist political views.
+
+[4] Paul Edwin Roth
+Paul Edwin Roth( 1918–1985) was a German stage, television and film actor. Roth made his screen debut in the rubble film" And the Heavens Above Us"( 1947). He was a regular in West Germany films and television during the post-war years. He was also a notable voice actor, dubbing a number of international stars( particularly American and British) for the German market.
+
+[5] Cochin Haneefa
+Salim Ahmed Ghouse( 22 April 1951 – 2 February 2010), better known by his stage name Cochin Haneefa, was an Indian film actor, director, and screenwriter. He started his career in the 1970s mainly portraying villainous roles, before going on to become one of the most popular comedians of Malayalam cinema. He has acted in more than 300 films in Malayalam and Tamil. As a director he is best known for the films" Aankiliyude Tharattu"( 1987) and" Vatsalyam"( 1993).
+
+[6] Josef von Báky
+Josef von Báky( 23 March 1902, Zombor, Austria- Hungary( now, Slovakia) – 28 July 1966, Munich, Germany) was a Hungarian filmmaker. He was also known as" Josef v. Baky" and" József Baky". He was born in the town of Zombor( Sombor) in the Kingdom of Hungary( now in Vojvodina, Serbia). He worked as an assistant to Géza von Bolváry. He worked as director or producer on no less than 48 films. He died in Munich, Bavaria, Germany. Báky's best known film is" Münchhausen", which was released in 1943. It is a fantasy- comedy and is noted for how it avoids politics of its time. The film was ordered by Nazi propaganda minister Goebbels to celebrate the 25th anniversary of UFA and to compete with Hollywood productions.

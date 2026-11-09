@@ -1,0 +1,27 @@
+Item HV139
+
+Question:
+Which film has the director who is older, The Trip To Marrakesh or The Abdication?
+
+Answer to judge:
+The Trip To Marrakesh
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Abdication
+The Abdication is a 1974 British historical drama film directed by Anthony Harvey and starring Peter Finch, Liv Ullmann, Cyril Cusack, Graham Crowden and James Faulkner. The film's score was composed by Nino Rota. The plot of the film has the abdicated Christina, Queen of Sweden arriving in the Vatican and falling in love with a cardinal.
+
+[2] The Trip to Marrakesh
+The Trip to Marrakesh is a 1949 West German drama film directed by Richard Eichberg and starring Luise Ullrich, Maria Holst and Karl Ludwig Diehl. It was Eichberg's last film and his first in a decade, having spend time abroad since his two part Indian- set" The Tiger of Eschnapur".
+
+[3] The Trip to Spain
+The Trip to Spain is a 2017 British comedy film written and directed by Michael Winterbottom. It is the third installment of Winterbottom's film adaptations of the TV series" The Trip", following" The Trip"( 2011) and" The Trip to Italy"( 2014). The film stars Steve Coogan and Rob Brydon as fictionalized versions of themselves continuing their culinary travels away from home. It was released on 11 August 2017.
+
+[4] Anthony Harvey
+Anthony Harvey (3 June 1930 – 23 November 2017) was a British filmmaker who began his career as a teenage actor, was a film editor in the 1950s and moved into directing in the mid-1960s. Harvey had fifteen film credits as an editor, and he directed thirteen films. The second film that Harvey directed, "The Lion in Winter" (1968), earned him a Directors Guild of America Award and a nomination for the Academy Award for Directing. He died in November 2017 at the age of 87. Harvey's career is also notable for his recurring work with a number of leading actors and directors including Terry-Thomas, Peter Sellers, Katharine Hepburn, Peter O'Toole, Richard Attenborough, Liv Ullman, Sam Waterston, Nick Nolte, the Boulting Brothers, Anthony Asquith, Bryan Forbes and Stanley Kubrick.
+
+[5] Richard Eichberg
+Richard Eichberg( 27 October 1888 – 8 May 1953) was a German film director and producer. He directed 87 films between 1915 and 1949. He also produced 77 films between 1915 and 1950. He was born in Berlin, Germany and died in Munich, Germany.
+
+[6] The Trip to Italy
+The Trip to Italy is a 2014 British comedy film written and directed by Michael Winterbottom. It is the sequel of Winterbottom's TV series" The Trip", and similarly stars Steve Coogan and Rob Brydon as fictionalized versions of themselves. The film had its world premiere at the 2014 Sundance Film Festival on 20 January 2014. Following the premiere, a second TV series, also titled" The Trip to Italy", broadcast on BBC Two.

@@ -1,0 +1,27 @@
+Item HV300
+
+Question:
+Who is the Chief Judge of the Tebesa Nemine's birthplace?
+
+Answer to judge:
+Rosaline Patricia Irorefe Bozimo
+
+Passages shown to the system (exactly as displayed):
+
+[1] Tebesa Nemine
+Tebesa Nemine (born 8 February 1986 in Delta State, Nigeria) is a competitive swimmer from Nigeria and an aspiring Olympian. He is best known for winning 12 gold medals and one silver medal at the KADA 2009 Nigerian National Sports Festival in Kaduna.
+
+[2] Chief Justice of the United States
+The Chief Justice of the United States is the chief judge of the Supreme Court of the United States. As such, he is head of the United States federal court system, which functions as the judicial branch of the nation's federal government. The Chief Justice is one of nine Supreme Court justices; the other eight have the title Associate Justice.
+
+[3] Chief Judge of Rivers State
+As of 2016, Adama Lamikanra is currently the acting Chief Judge of Rivers State. She is preceded by Daisy W. Okocha, the first woman to ever serve in that office.
+
+[4] Jonathan Lippman
+Jonathan Lippman (born May 19, 1945) is an American jurist who served as Chief Judge of the New York Court of Appeals from 2009 through 2015. He is currently Of Counsel in the Litigation & Trial Department of Latham & Watkins’ New York office.
+
+[5] Rosaline Bozimo
+Rosaline Patricia Irorefe Bozimo (born 1 January 1946) is a Nigerian lawyer who was appointed Chief Justice of Delta State with effect from 23 March 2003. She retired on 1 January 2011 and was succeeded by Honorable Justice Abiodun Smith.
+
+[6] Bart Magunda Katureebe
+Bart Magunda Katureebe is a Ugandan judge and the Chief Justice of Uganda. He was appointed to that position on 5 March 2015. Before that, he was a justice of the Supreme Court of Uganda.

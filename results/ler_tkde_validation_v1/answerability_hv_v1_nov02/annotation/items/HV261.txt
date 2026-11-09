@@ -1,0 +1,27 @@
+Item HV261
+
+Question:
+Which film has the director who is older, Paris 36 or On The Milky Road?
+
+Answer to judge:
+On The Milky Road
+
+Passages shown to the system (exactly as displayed):
+
+[1] On the Milky Road
+On the Milky Road is a 2016 film directed by Emir Kusturica, based on his segment in the anthology film" Words with GodsOn the Milky Road" stars Kusturica and Monica Bellucci. It is a three- part narrative following selected critical periods in the life of a man and his country, from a time war, to when he falls in love and ends as a hermit monk.
+
+[2] Paris 36
+Paris 36 is a 2008 French romantic drama film directed by Christophe Barratier. This film is set in 1930s Paris. The song" Loin de Paname"( lyrics by Frank Thomas, music by Reinhardt Wagner), sung by Nora Arnezeder, was nominated for an Oscar for Best Original Song. The film is a co-production of France, Germany, and the Czech Republic.
+
+[3] Frederic Schindler
+Frederic Schindler( born 1980) is a French- Argentinean music supervisor who has worked on over 500 commercials and several films, most notably Aaron Brookner and Jim Jarmusch documentary Uncle Howard, Emir Kusturica feature On The Milky Road. and the Prada L' Homme et la Femme worldwide campaign featuring a bespoke cover by Perfume Genius of the iconic Pop Ballad Ca n't Help Falling in Love. He won a Music Week Sync Award in 2017 for Best Online Advert.
+
+[4] Emir Kusturica
+Emir Kusturica( born 24 November 1954) is a Serbian filmmaker, actor and musician. He also has French citizenship. He has been recognized for several internationally acclaimed feature films, as well as his projects in town- building. He has competed at the Cannes Film Festival on five occasions and won the Palme d' Or twice( for" When Father Was Away on Business" and" Underground"), as well as the Best Director prize for" Time of the Gypsies". Kusturica has also won a Silver Bear at the Berlin Film Festival for" Arizona Dream" and a Silver Lion at the Venice Film Festival for" Black Cat, White Cat". In addition he was also named Commander of the French Ordre des Arts et des Lettres. Since the mid-2000s, Kusturica's primary residence has been in Drvengrad, a town built for his film" Life Is a Miracle", in the Mokra Gora region of Serbia. He had portions of the historic village reconstructed for the film. He has been a member of the Academy of Sciences and Arts of the Republika Srpska since 9 November 2011.
+
+[5] Christophe Barratier
+Christophe Barratier( born 17 June 1963) is a French film producer, director and screenwriter, and lyricist.
+
+[6] Dan Milne
+Dan Milne is a British actor/ director who is possibly best known for his role in" EastEnders".

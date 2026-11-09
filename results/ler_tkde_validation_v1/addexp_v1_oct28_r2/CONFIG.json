@@ -1,0 +1,66 @@
+{
+ "shared": {
+  "ollama_model": "gemma4:latest",
+  "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "num_ctx": 32768,
+  "temperature": 0.0,
+  "top_k": 1,
+  "top_p": 1.0,
+  "seed": 42,
+  "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+  "reader_clip": 1800
+ },
+ "study12": {
+  "arms": [
+   "S_LER",
+   "S_APPEND2",
+   "S_ICR_Q",
+   "T_COND",
+   "T_QONLY"
+  ],
+  "k": 2,
+  "snippet_chars": 220,
+  "repair_ce_batch": 16,
+  "icr_model": "models/hf/gemma-4-E4B-it@ee0ef602",
+  "icr_dtype": "bfloat16",
+  "icr_scoring": "masked_NA_calibration",
+  "icr_display": "title\\nbody[:1800](+...)",
+  "rotation": "(trigger_index + exec_index) mod 5",
+  "executions": 3
+ },
+ "study3": {
+  "ler": {
+   "uniform_v2_runner": {
+    "K": 4,
+    "doc_order": "rerank",
+    "select": "topk",
+    "ce_batch": 8
+   },
+   "arms_v2_runner": "LER_k2"
+  },
+  "iterretgen": {
+   "top_k": 5,
+   "t_max": 3,
+   "ce_batch": 8,
+   "system": "Answer the last question in the same format as the examples: think step by step, then end with \"So the answer is\" followed by the answer.",
+   "direct_max_words": 10
+  },
+  "order": {
+   "1": "LER, IRG",
+   "2": "IRG, LER",
+   "3": "LER, IRG"
+  },
+  "executions": 3
+ },
+ "analysis": {
+  "variant_primary": "B",
+  "variant_sensitivity": "D",
+  "replicates": 20000,
+  "seed": 20261002,
+  "m": 5,
+  "strata": {
+   "study12": "cohort x dataset (9)",
+   "study3": "dataset (3)"
+  }
+ }
+}

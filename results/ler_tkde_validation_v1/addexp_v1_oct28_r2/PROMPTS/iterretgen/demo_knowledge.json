@@ -1,0 +1,284 @@
+{
+ "source": "Shao et al. 2023 (Iter-RetGen), Appendix B Tables 12/16/20",
+ "demo_records_sha256": "d7cb4fc24c540f036c44e8d49ac5fbd23124d9aac35f9aef1ab9502a5df0f956",
+ "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+ "top_k": 5,
+ "datasets": {
+  "hotpotqa": [
+   {
+    "demo_index": 0,
+    "source_id": "5ae69afd5542996d980e7c4d",
+    "source_file": "hotpotqa___hotpot_qa/distractor/0.0.0/1908d6afbbead072334abe2965f91bd2709910ab/hotpot_qa-train-00000-of-00002.arrow",
+    "question": "What is the name of this American musician, singer, actor, comedian, and songwriter, who worked with Modern Records and born in December 5, 1932?",
+    "rationale": "Artists who worked with Modern Records include Etta James, Joe Houston, Little Richard, Ike and Tina Turner and John Lee Hooker in the 1950s and 1960s. Of these Little Richard, born in December 5, 1932, was an American musician, singer, actor, comedian, and songwriter.",
+    "answer": "Little Richard",
+    "top5_pool_index": [
+     7,
+     9,
+     4,
+     1,
+     6
+    ],
+    "top5_scores": [
+     9.278785705566406,
+     4.463796138763428,
+     -0.8387337923049927,
+     -2.9501023292541504,
+     -5.082472324371338
+    ],
+    "top5_titles": [
+     "Little Richard",
+     "Modern Records",
+     "James Cleveland",
+     "Herbert Dreilich",
+     "Doug Hopkins"
+    ],
+    "knowledge": "[1] Little Richard\nRichard Wayne Penniman (born December 5, 1932), known as Little Richard, is an American musician, singer, actor, comedian and songwriter.\n\n[2] Modern Records\nModern Music was an American record company and label formed in 1945 in Los Angeles by the Bihari brothers.  In the 1960s, Modern Records went bankrupt and ceased operations, but the catalogue went with the management into what became Kent Records.  This back catalogue was eventually licensed to the UK label Ace Records in the 1980s and later sold outright during the 1990s.  Modern was also one of the big R&B labels with artists including Etta James, Joe Houston, Little Richard, Ike and Tina Turner and John Lee Hooker in the 1950s and 1960s.  Having started as an R&B label, Modern was later one of the few R&B labels to routinely cover rhythm and blues hits on other labels, apparently in an attempt to broaden their appeal and reach the popular market.  Here, they had less success and the company eventually went bankrupt, although the catalogue was maintained under similar management at Kent Records.  Ace Records of the U.K. now owns the tapes.\n\n[3] James Cleveland\nThe Reverend Dr. James Edward Cleveland (December 5, 1931 – February 9, 1991) was a gospel singer, musician, and composer.  Known as the King of Gospel music, Cleveland was a driving force behind the creation of the modern gospel sound by incorporating traditional black gospel, modern soul, pop, and jazz in arrangements for mass choirs.  Throughout his career, Cleveland appeared on hundreds of recordings and earned 4 grammy awards.  He was the first gospel musician to earn a star on the Hollywood Walk of Fame.\n\n[4] Herbert Dreilich\nHerbert Dreilich (December 5, 1942 – December 12, 2004) was a German-language rock musician.  He was an early pioneer in, and an important contributor to, German-language Rock music.  An accomplished singer, songwriter, and acoustic guitarist, he was best known as lead singer for the group Karat.\n\n[5] Doug Hopkins\nDouglas Owen \"Doug\" Hopkins (April 11, 1961 – December 5, 1993) was an American musician and songwriter.  He co-founded the Gin Blossoms, a popular modern rock band of the early 1990s, with Richard Taylor.  He was the band's lead guitarist and a principal songwriter."
+   },
+   {
+    "demo_index": 1,
+    "source_id": "5a7bf8c95542990527d55437",
+    "source_file": "hotpotqa___hotpot_qa/distractor/0.0.0/1908d6afbbead072334abe2965f91bd2709910ab/hotpot_qa-train-00000-of-00002.arrow",
+    "question": "Between Chinua Achebe and Rachel Carson, who had more diverse jobs?",
+    "rationale": "Chinua Achebe was a Nigerian novelist, poet, professor, and critic. Rachel Carson was an American marine biologist, author, and conservationist. So Chinua Achebe had 4 jobs, while Rachel Carson had 3 jobs. Chinua Achebe had more diverse jobs than Rachel Carson.",
+    "answer": "Chinua Achebe",
+    "top5_pool_index": [
+     5,
+     0,
+     8,
+     4,
+     9
+    ],
+    "top5_scores": [
+     8.783166885375977,
+     7.521475791931152,
+     -0.9292275905609131,
+     -3.6662302017211914,
+     -3.6895127296447754
+    ],
+    "top5_titles": [
+     "Chinua Achebe",
+     "Rachel Carson",
+     "Rachel Carson National Wildlife Refuge",
+     "Anthills of the Savannah",
+     "The Mbari Club"
+    ],
+    "knowledge": "[1] Chinua Achebe\nChinua Achebe ( , born Albert Chinụalụmọgụ Achebe; 16 November 1930 – 21 March 2013) was a Nigerian novelist, poet, professor, and critic.  His first novel \"Things Fall Apart\" (1958), often considered his best, is the most widely read book in modern African literature.  He won the Man Booker International Prize in 2007.\n\n[2] Rachel Carson\nRachel Louise Carson (May 27, 1907 – April 14, 1964) was an American marine biologist, author, and conservationist whose book \"Silent Spring\" and other writings are credited with advancing the global environmental movement.\n\n[3] Rachel Carson National Wildlife Refuge\nThe Rachel Carson National Wildlife Refuge is a 9125 acre National Wildlife Refuge made up of several parcels of land along 50 mi of Maine's southern coast.  Created in 1966, it is named for environmentalist and author Rachel Carson, whose book \"Silent Spring\" raised public awareness of the effects of DDT on migratory songbirds, and of other environmental issues.\n\n[4] Anthills of the Savannah\nAnthills of the Savannah is a 1987 novel by Nigerian writer Chinua Achebe.  It was his fifth novel, first published in the UK 21 years after Achebe's previous one (\"A Man of the People\" in 1966), and was credited with having \"revived his reputation in Britain\".  A finalist for the 1987 Booker Prize for Fiction, \"Anthills of the Savannah\" has been described as the \"most important novel to come out of Africa in the [1980s]\".  Critics praised the novel upon its release.\n\n[5] The Mbari Club\nThe Mbari Club was a centre for cultural activity by African writers, artists and musicians that was founded in Ibadan, Nigeria, in 1961 by Ulli Beier, with the involvement of a group of young writers including Wole Soyinka and Chinua Achebe. \" Mbari\", an Igbo concept related to \"creation\", was suggested as the name by Achebe.  Among other Mbari members were Christopher Okigbo, J. P. Clark and South African writer Ezekiel Mphahlele, Frances Ademola, Demas Nwoko, Mabel Segun, Uche Okeke, Arthur Nortje and Bruce Onobrakpeya."
+   },
+   {
+    "demo_index": 2,
+    "source_id": "5a7952a955429970f5fffe9d",
+    "source_file": "hotpotqa___hotpot_qa/distractor/0.0.0/1908d6afbbead072334abe2965f91bd2709910ab/hotpot_qa-train-00000-of-00002.arrow",
+    "question": "Remember Me Ballin' is a CD single by Indo G that features an American rapper born in what year?",
+    "rationale": "Remember Me Ballin' is the CD single by Indo G featuring Gangsta Boo. Gangsta Boo is Lola Mitchell's stage name, who was born in August 7, 1979, and is an American rapper.",
+    "answer": "1979",
+    "top5_pool_index": [
+     7,
+     1,
+     6,
+     3,
+     8
+    ],
+    "top5_scores": [
+     10.650768280029297,
+     4.97978401184082,
+     -0.9309905767440796,
+     -1.9797052145004272,
+     -4.612946510314941
+    ],
+    "top5_titles": [
+     "Remember Me Ballin'",
+     "Indo G",
+     "Gangsta Boo",
+     "Kap G",
+     "Christmas N Memphis"
+    ],
+    "knowledge": "[1] Remember Me Ballin'\nRemember Me Ballin' is the CD single by Indo G featuring Gangsta Boo.  The song is sampled from Curtis Mayfield's \"Give Me Your Love\" featured on the hit soundtrack, Super Fly.  Like Indo's last single, the song had a video released with it .\n\n[2] Indo G\nIndo G (born c. 1973 Birth Name Tobian Tools ) is an American rapper from Memphis, Tennessee.  First hitting the Memphis rap scene with fellow Memphian, Lil' Blunt, in the mid-1990s, they released two albums on Luke Records, \"Up In Smoke\" (1995) and \"The Antidote\" (1995).  Soon after, Indo G became affiliated with Three 6 Mafia and released \"Angel Dust\" in 1998.  However, the relationship between Three 6 and Indo deteriorated they no longer work together.\n\n[3] Gangsta Boo\nLola Mitchell (born August 7, 1979), better known as her stage name Gangsta Boo or Lady Boo, is an American rapper from Memphis, Tennessee.  She was the first and only female member of the Memphis-based hip hop group Three 6 Mafia.  She left the group following the release of their album \"\", over money disputes.\n\n[4] Kap G\nGeorge Ramirez (born July 31, 1994), better known by his stage name Kap G, is an American rapper born and raised in College Park, Georgia in the Atlanta Metropolitan Area.\n\n[5] Christmas N Memphis\nChristmas N Memphis in a Christmas Special from Memphis rapper Indo G."
+   }
+  ],
+  "2wiki": [
+   {
+    "demo_index": 0,
+    "source_id": "61a46987092f11ebbdaeac1f6bf848b6",
+    "source_file": "parquet/default-28427b2cdf772297/0.0.0/a859584b6747f312c02efa800dcc0a33038f602cb670b65dc6103d3f269c5565/parquet-validation.arrow",
+    "question": "Which film came out first, Blind Shaft or The Mask Of Fu Manchu?",
+    "rationale": "Blind Shaft is a 2003 film, while The Mask Of Fu Manchu opened in New York on December 2, 1932. 2003 comes after 1932. Therefore, The Mask Of Fu Manchu came out earlier than Blind Shaft.",
+    "answer": "The Mask Of Fu Manchu",
+    "top5_pool_index": [
+     2,
+     0,
+     6,
+     5,
+     8
+    ],
+    "top5_scores": [
+     9.698057174682617,
+     9.365428924560547,
+     0.39650994539260864,
+     0.027444422245025635,
+     -1.0880969762802124
+    ],
+    "top5_titles": [
+     "The Mask of Fu Manchu",
+     "Blind Shaft",
+     "The Face of Fu Manchu",
+     "Les Trottoirs de Bangkok",
+     "The Blood of Fu Manchu"
+    ],
+    "knowledge": "[1] The Mask of Fu Manchu\nThe Mask of Fu Manchu is a 1932 pre-Code adventure film directed by Charles Brabin. It was written by Irene Kuhn, Edgar Allan Woolf and John Willard based on the 1932 novel of the same name by Sax Rohmer. Starring Boris Karloff as Fu Manchu, and featuring Myrna Loy as his depraved daughter, the movie revolves around Fu Manchu's quest for the golden sword and mask of Genghis Khan. Lewis Stone plays his nemesis. Dr. Petrie is absent from this film.\n\n[2] Blind Shaft\nBlind Shaft is a 2003 film about a pair of brutal con artists operating in the illegal coal mines of present- day northern China. The film was written and directed by Li Yang( 李杨), and is based on Chinese writer Liu Qingbang's short novel\" Shen MuSacred Wood\").\n\n[3] The Face of Fu Manchu\nThe Face of Fu Manchu is a 1965 thriller film directed by Don Sharp and based on the characters created by Sax Rohmer. It stars Christopher Lee as the eponymous villain, a Chinese criminal mastermind, and Nigel Green as his pursuing rival Nayland Smith, a Scotland Yard detective. The film was a British- West German co-production, and was the first in a five- part series starring Lee and produced by Harry Alan Towers for Constantin Film, the second of which was\" The Brides of Fu Manchu\" released the next year, with the final entry being\" The Castle of Fu Manchu\" in 1969. It was shot in Technicolor and Techniscope, on- location in County Dublin, Ireland.\n\n[4] Les Trottoirs de Bangkok\nLes Trottoirs de Bangkok( English:\" The Sidewalks of Bangkok\", also known as\" Bangkok Interdit\") is a 1984 erotic thriller film directed by Jean Rollin. The film was inspired by the 1932 Boris Karloff classic\" The Mask of Fu Manchu\". In contrast to Rollin's usual themes of vampires, dream- like atmosphere and crumbling châteaus,\" Les Trottoirs des Bangkok\" mixes themes of adventure, crime and mystery with comic book dialogue, while still featuring naked women and sex, which his films were known for.\n\n[5] The Blood of Fu Manchu\nThe Blood of Fu Manchu, also known as Fu Manchu and the Kiss of Death, Kiss of Death, Kiss and Kill( U.S. title) and Against All Odds( original U.S. video title), is a 1968 British adventure crime film directed by Jesús Franco, based on the fictional Asian villain Dr. Fu Manchu created by Sax Rohmer. It was the fourth film in a series, and was preceded by\" The Vengeance of Fu Manchu The Castle of Fu Manchu\" followed in 1969. It was produced by Harry Alan Towers for Udastex Films. It starred Christopher Lee as Dr. Fu Manchu, Richard Greene as Scotland Yard detective Nayland Smith, and Howard Marion- Crawford as Dr. Petrie. The movie was filmed in Spain and Brazil. Shirley Eaton appears in a scene that she claimed she was never paid for; apparently, the director Jesús Franco had inserted some stock footage of her from one of her films(\" The Girl from Rio\"( 1968)) into the film without telling her. She only found out years later that she had been in a Fu Manchu film."
+   },
+   {
+    "demo_index": 1,
+    "source_id": "e2a3bf2a0bdd11eba7f7acde48001122",
+    "source_file": "parquet/default-28427b2cdf772297/0.0.0/a859584b6747f312c02efa800dcc0a33038f602cb670b65dc6103d3f269c5565/parquet-validation.arrow",
+    "question": "When did John V , Prince Of Anhalt-Zerbst's father die?",
+    "rationale": "John was the second son of Ernest I, Prince of Anhalt-Dessau. Ernest I, Prince of Anhalt-Dessau died on 12 June 1516.",
+    "answer": "12 June 1516",
+    "top5_pool_index": [
+     6,
+     9,
+     3,
+     1,
+     5
+    ],
+    "top5_scores": [
+     8.71223258972168,
+     2.614548683166504,
+     2.585639476776123,
+     1.4171209335327148,
+     -0.14420688152313232
+    ],
+    "top5_titles": [
+     "John V, Prince of Anhalt-Zerbst",
+     "Karl I, Prince of Anhalt-Zerbst",
+     "John VI, Prince of Anhalt-Zerbst",
+     "Bernhard VII, Prince of Anhalt-Zerbst",
+     "John II, Prince of Anhalt-Zerbst"
+    ],
+    "knowledge": "[1] John V, Prince of Anhalt-Zerbst\nJohn V of Anhalt-Zerbst (Dessau, 4 September 1504 – Zerbst, 4 February 1551), was a German prince of the House of Ascania and ruler of the principality of Anhalt-Dessau. From 1544, he assumed rule of the re-created principality of Anhalt-Zerbst. John was the second (but eldest surviving) son of Ernest I, Prince of Anhalt-Dessau, by his wife Margarete, daughter of Henry I, Duke of Münsterberg-Oels, and granddaughter of George of Poděbrady, King of Bohemia.\n\n[2] Karl I, Prince of Anhalt-Zerbst\nKarl I of Anhalt- Zerbst( 17 November 1534 in Dessau – 4 May 1561 in Zerbst), was a German prince of the House of Ascania and ruler of the principality of Anhalt- Zerbst. He was the eldest son of John V, Prince of Anhalt- Zerbst, by his wife Margaret, daughter of Joachim I Nestor, Elector of Brandenburg.\n\n[3] John VI, Prince of Anhalt-Zerbst\nJohn VI of Anhalt-Zerbst (Zerbst, 24 March 1621 – Zerbst, 4 July 1667), was a German prince of the House of Ascania and ruler of the principality of Anhalt-Zerbst. He was the only son of Rudolph, Prince of Anhalt-Zerbst, by his second wife Magdalene, daughter of John VII, Count of Oldenburg.\n\n[4] Bernhard VII, Prince of Anhalt-Zerbst\nBernhard VII of Anhalt- Zerbst( 17 March 1540 – 1 March 1570), was a German prince of the House of Ascania and ruler of the principality of Anhalt- Zerbst. He was born and died in Dessau, and was the third and youngest son of John V, Prince of Anhalt- Zerbst by his wife Margaret, daughter of Joachim I Nestor, Elector of Brandenburg.\n\n[5] John II, Prince of Anhalt-Zerbst\nJohn II, Prince of Anhalt- Zerbst( died 11 April 1382) was a German prince of the House of Ascania and ruler of the principality of Anhalt- Zerbst. He was the youngest son of Albert II, Prince of Anhalt- Zerbst, by his second wife Beatrix, daughter of Rudolf I, Elector of Saxony and Duke of Saxe- Wittemberg."
+   },
+   {
+    "demo_index": 2,
+    "source_id": "298f23b8088a11ebbd6eac1f6bf848b6",
+    "source_file": "parquet/default-28427b2cdf772297/0.0.0/a859584b6747f312c02efa800dcc0a33038f602cb670b65dc6103d3f269c5565/parquet-validation.arrow",
+    "question": "Which film has the director who was born later, El Extrano Viaje or Love In Pawn?",
+    "rationale": "The director of El Extrano Viaje is Fernando Fernan Gomez, who was born on 28 August 1921. The director of Love In Pawn is Charles Saunders, who was born on 8 April 1904. 28 August 1921 comes after 8 April 1904. Therefore, Fernando Fernan Gomez was born later than Charles Saunders.",
+    "answer": "El Extrano Viaje",
+    "top5_pool_index": [
+     4,
+     1,
+     5,
+     6,
+     7
+    ],
+    "top5_scores": [
+     8.805644989013672,
+     7.45064115524292,
+     1.6298376321792603,
+     1.5180397033691406,
+     -5.238031387329102
+    ],
+    "top5_titles": [
+     "Love in Pawn",
+     "El extraño viaje",
+     "Rafaela Aparicio",
+     "A Lover in Pawn",
+     "Fernando Fernán Gómez"
+    ],
+    "knowledge": "[1] Love in Pawn\nLove in Pawn is a 1953 British comedy film directed by Charles Saunders and starring Bernard Braden and Barbara Kelly.\n\n[2] El extraño viaje\nEl extraño viaje is a 1964 Spanish black drama film directed by Fernando Fernán Gómez. Famous film director Jess Franco acts as the brother of the protagonist. The film was a huge flop on its limited release. It was voted seventh best Spanish film by professionals and critics in 1996 Spanish cinema centenary.\n\n[3] Rafaela Aparicio\nRafaela Díaz Valiente( 9 April 1906 – 9 June 1996) better known as Rafaela Aparicio was a famous Spanish film and theatre actress. She made more than 100 films. The most remembered are Carlos Saura's\" Anna and the WolvesMama Turns 100\" and Fernando Fernán Gómez's\" El extraño viaje\". She died of a stroke in Madrid in a retirement home.\n\n[4] A Lover in Pawn\nA Lover in Pawn is a 1920 Swedish silent drama film directed by Victor Sjöström.\n\n[5] Fernando Fernán Gómez\nFernando Fernández Gómez (28 August 1921 – 21 November 2007) better known as Fernando Fernán-Gómez was a Spanish actor, screenwriter, film director, theater director and member of the Royal Spanish Academy for seven years. He was born in Argentina while his mother, Spanish actress Carola Fernán-Gómez, was making a tour in Latin America. He would later use her surname for his stage name when he moved to Spain in 1924. After the Spanish Civil War he began to study law but interrupted his studies to work in theater. In 1942 he began to act in movies but also continued working on plays. He formed his own theater company and received awards for directing and writing. In the 1950s he began to direct movies, including the film of his novel, \"El viaje a ninguna parte\". He received praise for his 1958 comedy \"La vida por delante\", which led to a sequel, \"La vida alrededor\". In 1977, he won the Silver Bear for Best Actor at the 27th Berlin International Film Festival for his role in \"The Anchorite\". He won the award again at the 35th Berlin International Film Festival in 1985 for his role in \"Stico\" and finally the Honorary Golden Bear at the 55th Berlin International Film Festival in 2005. Having been very much in demand during the 1970s and 1980s, the 1990s was a less active period for him, but towards the end of his life, he enjoyed something of a revival, featuring in three major projects: \"Todo sobre mi madrePlenilunio\", and a starring role in the hit \"La lengua de las mariposas\". He married María Dolores Pradera in 1945; they divorced in 1959. He married Emma Cohen in 2000. Fernando Fernán Gómez died in Madrid on 21 November 2007 from a heart failure. As he was a lifelong anarchist, his coffin was covered in a black and red anarchist flag."
+   }
+  ],
+  "musique": [
+   {
+    "demo_index": 0,
+    "source_id": "2hop__150490_127418",
+    "source_file": "dgslibisey___mu_si_que/default/0.0.0/c8f4f8c9465fb69d31a8eae894c3fd509c4ca321/mu_si_que-train.arrow",
+    "question": "In which year did the publisher of In Cold Blood form?",
+    "rationale": "In Cold Blood was first published in book form by Random House. Random House was form in 2001.",
+    "answer": "2001",
+    "top5_pool_index": [
+     10,
+     13,
+     14,
+     6,
+     15
+    ],
+    "top5_scores": [
+     4.919468879699707,
+     -5.544991493225098,
+     -5.969315528869629,
+     -6.327000617980957,
+     -6.463888168334961
+    ],
+    "top5_titles": [
+     "In Cold Blood",
+     "American Society of Hematology",
+     "Random House",
+     "Monkey Life (TV series)",
+     "Blood Warrior"
+    ],
+    "knowledge": "[1] In Cold Blood\n\"In Cold Blood\" was first published as a four-part serial in \"The New Yorker\", beginning with the September 25, 1965 issue. The piece was an immediate sensation, particularly in Kansas, where the usual number of \"New Yorker\" copies sold out immediately. \"In Cold Blood\" was first published in book form by Random House on January 17, 1966. The book, however, was copyrighted in 1965, and this date appears on the title page of most printings of the book and even in some library indices as the original publication date. The Library of Congress lists 1966 as the publication date and 1965 as the copyright date.\n\n[2] American Society of Hematology\nThe American Society of Hematology (ASH) is a professional organization representing hematologists. It was founded in 1958. Its annual meeting is held in December of every year and has attracted nearly 20,000 attendees. The society publishes the medical journal \"Blood\", one of the most cited peer-review publications in hematology.\n\n[3] Random House\nPenguin Random House Grupo Editorial is Random House's Spanish-language division, targeting markets in Spain and South and Central America. It is headquartered in Barcelona with locations in Argentina, Chile, Colombia, Mexico, Uruguay, and the United States. From 2001 until November 2012, it was a joint venture with Italian publisher Mondadori (Random House Mondadori). Upon Bertelsmann's acquisition of Mondadori's stake in the JV, the name was kept temporarily four months. Some authors published by Penguin Random House Grupo Editorial include Dr. César Lozano, Yordi Rosado, Dr. Nancy Alvarez and Alberto Sardiñas.\n\n[4] Monkey Life (TV series)\nMonkey Life Genre Documentary Series Directed by Claudia Riccio / Natalie Wilkinson Narrated by Ralf Little Andy Serkis Composer (s) Joseph Metcalfe Country of origin United Kingdom Original language (s) English No. of series 9 No. of episodes 174 Production Location (s) Dorset, United Kingdom Running time 30 mins Production company (s) Primate Planet Productions Ltd / Athena Films Release Original network Channel Five Animal Planet Picture format 16: 9 576i (SDTV) 16: 9 1080i (HDTV) Audio format Stereo Original release 2007 -- present Chronology Preceded by Monkey Business Related shows Monkey Business 10 Years of Monkey Business\n\n[5] Blood Warrior\nBlood Warrior, known in Japan as , is a 1993 fighting arcade game developed by Atop and published by Kaneko. It is the successor to the 1992 fighting arcade game, \"Shogun Warriors\", also developed by Atop and published by Kaneko. Unlike \"Shogun Warriors\", \"Blood Warrior\" uses digitized images of real actors within the game instead of traditionally drawn sprites, and its addition of blood and gore draws similarities to Midway's \"Mortal Kombat\" franchise."
+   },
+   {
+    "demo_index": 1,
+    "source_id": "2hop__92702_126060",
+    "source_file": "dgslibisey___mu_si_que/default/0.0.0/c8f4f8c9465fb69d31a8eae894c3fd509c4ca321/mu_si_que-train.arrow",
+    "question": "Who was in charge of the city where The Killing of a Sacred Deer was filmed?",
+    "rationale": "The Killing of a Sacred Deer was filmed in Cincinnati. The present Mayor of Cincinnati is John Cranley. Therefore, John Cranley is in charge of the city.",
+    "answer": "John Cranley",
+    "top5_pool_index": [
+     11,
+     3,
+     7,
+     0,
+     4
+    ],
+    "top5_scores": [
+     4.568278789520264,
+     -3.2036497592926025,
+     -5.574324607849121,
+     -5.7267560958862305,
+     -6.810083866119385
+    ],
+    "top5_titles": [
+     "The Killing of a Sacred Deer",
+     "Cincinnati",
+     "Artemis",
+     "Battle of Warburg",
+     "Killing a Deer"
+    ],
+    "knowledge": "[1] The Killing of a Sacred Deer\nAs of August 23, 2016, the film had begun principal photography in Cincinnati, filming at The Christ Hospital. It was also shot in the Hyde Park and Northside neighborhoods. The school scenes in the film were shot at Roger Bacon High School.\n\n[2] Cincinnati\nThe present Mayor of Cincinnati is John Cranley. The nine-member city council is composed of Vice Mayor Christopher Smitherman and Councilmembers Tamaya Dennard (President Pro-Tem), David Mann, Amy Murray, Chris Seelbach, P.G. Sittenfeld, Greg Landsman, Jeff Pastor, and Wendell Young. The city manager is Harry Black, and the manager maintains two assistant city managers.\n\n[3] Artemis\nArtemis was one of the most widely venerated of the Ancient Greek deities and her temple at Ephesus was one of the Seven Wonders of the Ancient World. Artemis' symbols included a bow and arrow, a quiver and hunting knives and the deer and the cypress were sacred to her. The goddess Diana is her Roman equivalent.\n\n[4] Battle of Warburg\nThe Battle of Warburg was a battle fought on 31 July 1760 during the Seven Years' War. The Battle was a victory for the Hanoverians and the British against the French. British general John Manners, Marquess of Granby achieved some fame for charging at the head of the British cavalry and losing his hat and wig during the charge. The French lost 1500 men, killed and wounded, around 2,000 prisoners and ten pieces of artillery.\n\n[5] Killing a Deer\nKilling a Deer or A Deer Hunt - The Kill (\"L'Hallali du cerf\" in French), is a very large picture (355 by 505 cm), representing a hunting scene, painted in 1867 by Gustave Courbet. The picture is currently on display in the Musée d'Orsay of Paris."
+   },
+   {
+    "demo_index": 2,
+    "source_id": "2hop__27714_27668",
+    "source_file": "dgslibisey___mu_si_que/default/0.0.0/c8f4f8c9465fb69d31a8eae894c3fd509c4ca321/mu_si_que-train.arrow",
+    "question": "Where on the Avalon Peninsula is the city that Signal Hill overlooks?",
+    "rationale": "Signal Hill is a hill which overlooks the city of St. John's. St. John's is located on the eastern tip of the Avalon Peninsula.",
+    "answer": "eastern tip",
+    "top5_pool_index": [
+     19,
+     17,
+     18,
+     7,
+     3
+    ],
+    "top5_scores": [
+     6.699543476104736,
+     3.8467111587524414,
+     2.573516607284546,
+     -3.7087583541870117,
+     -6.379998207092285
+    ],
+    "top5_titles": [
+     "St. John's, Newfoundland and Labrador",
+     "St. John's, Newfoundland and Labrador",
+     "St. John's, Newfoundland and Labrador",
+     "Avalon International Breads",
+     "Seattle"
+    ],
+    "knowledge": "[1] St. John's, Newfoundland and Labrador\nSignal Hill is a hill which overlooks the city of St. John's. It is the location of Cabot Tower which was built in 1897 to commemorate the 400th anniversary of John Cabot's discovery of Newfoundland, and Queen Victoria's Diamond Jubilee. The first transatlantic wireless transmission was received here by Guglielmo Marconi on 12 December 1901. Today, Signal Hill is a National Historic Site of Canada and remains incredibly popular amongst tourists and locals alike; 97% of all tourists to St. John's visit Signal Hill. Amongst its popular attractions are the Signal Hill Tattoo, showcasing the Royal Newfoundland Regiment of foot, c. 1795, and the North Head Trail which grants an impressive view of the Atlantic Ocean and the surrounding coast.\n\n[2] St. John's, Newfoundland and Labrador\nSt. John's (/ˌseɪntˈdʒɒnz/, local /ˌseɪntˈdʒɑːnz/) is the capital and largest city in Newfoundland and Labrador, Canada. St. John's was incorporated as a city in 1888, yet is considered by some to be the oldest English-founded city in North America. It is located on the eastern tip of the Avalon Peninsula on the island of Newfoundland. With a population of 214,285 as of July 1, 2015, the St. John's Metropolitan Area is the second largest Census Metropolitan Area (CMA) in Atlantic Canada after Halifax and the 20th largest metropolitan area in Canada. It is one of the world's top ten oceanside destinations, according to National Geographic Magazine. Its name has been attributed to the feast day of John the Baptist, when John Cabot was believed to have sailed into the harbour in 1497, and also to a Basque fishing town with the same name.\n\n[3] St. John's, Newfoundland and Labrador\nSt. John's is located along the coast of the Atlantic Ocean, on the northeast of the Avalon Peninsula in southeast Newfoundland. The city covers an area of 446.04 square kilometres (172.22 sq mi) and is the most easterly city in North America, excluding Greenland; it is 295 miles (475 km) closer to London, England than it is to Edmonton, Alberta. The city of St. John's is located at a distance by air of 3,636 kilometres (2,259 mi) from Lorient, France which lies on a nearly precisely identical latitude across the Atlantic on the French western coast. The city is the largest in the province and the second largest in the Atlantic Provinces after Halifax, Nova Scotia. Its downtown area lies to the west and north of St. John's Harbour, and the rest of the city expands from the downtown to the north, south, east and west.\n\n[4] Avalon International Breads\nAvalon International Breads adheres to a triple bottom line philosophy, which it interprets as consisting of \"Earth\", \"Community\", and \"Employees\". As of February 2015, it employs a total of 56 people, 90% of whom are Detroit residents. The bakery has three locations: its original building at 422 W. Willis in Midtown/Cass Corridor; its Eat Well, Do Good Cafe at Henry Ford Hospital in New Center; and its Avalon City Ovens production facility on Detroit's East Side. Financially, the bakery has grown steadily, recording profits of $60,000 in 2006 and $2.2 million in 2011.\n\n[5] Seattle\nThe city itself is hilly, though not uniformly so. Like Rome, the city is said to lie on seven hills; the lists vary, but typically include Capitol Hill, First Hill, West Seattle, Beacon Hill, Queen Anne, Magnolia, and the former Denny Hill. The Wallingford, Mount Baker, and Crown Hill neighborhoods are technically located on hills as well. Many of the hilliest areas are near the city center, with Capitol Hill, First Hill, and Beacon Hill collectively constituting something of a ridge along an isthmus between Elliott Bay and Lake Washington. The break in the ridge between First Hill and Beacon Hill is man-made, the result of two of the many regrading projects that reshaped the topography of the city center. The topography of the city center was also changed by the construction of a seawall and the artificial Harbor Island (completed 1909) at the mouth of the city's industrial Duwamish Waterway, the terminus of the Green River. The highest point within city limits is at High Point in West Seattle, which is roughly located near 35th Ave SW and SW Myrtle St. Other notable hills include Crown Hill, View Ridge/Wedgwood/Bryant, Maple Leaf, Phinney Ridge, Mt. Baker Ridge and Highlands/Carkeek/Bitterlake."
+   }
+  ]
+ }
+}

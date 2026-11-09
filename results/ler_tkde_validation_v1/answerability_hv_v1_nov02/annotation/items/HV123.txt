@@ -1,0 +1,27 @@
+Item HV123
+
+Question:
+Which film has the director who died earlier, The Prince And The Dancer or The Brown Wallet?
+
+Answer to judge:
+The Prince And The Dancer
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Brown Wallet
+The Brown Wallet is a 1936 British crime film, directed by Michael Powell and starring Patric Knowles. " The Brown Wallet", adapted from a short story by Stacy Aumonier, was one of over 20 quota quickies directed by Powell between 1931 and 1936. It is among eleven of these films of which no extant print is known to survive, and it s current status is" missing, believed lost".
+
+[2] The Prince and the Dancer
+The Prince and the Dancer( German: Der Prinz und die Tänzerin) is a 1926 German silent film directed by Richard Eichberg and starring Willy Fritsch, Lucy Doraine and Hans Albers.
+
+[3] Michael Powell
+Michael Latham Powell( 30 September 1905 – 19 February 1990) was an English film director, celebrated for his partnership with Emeric Pressburger. Through their production company" The Archers", they together wrote, produced and directed a series of classic British films, notably" 49th Parallel"( 1941)," The Life and Death of Colonel Blimp"( 1943)," A Matter of Life and Death"( 1946, also called" Stairway to HeavenBlack Narcissus"( 1947)," The Red Shoes"( 1948), and" The Tales of Hoffmann"( 1951). His later controversial 1960 film" Peeping Tom", while today considered a classic, and a contender as the first" slasher", was so vilified on first release that his career was seriously damaged. Many film- makers such as Martin Scorsese, Francis Ford Coppola and George A. Romero have cited Powell as an influence. In 1981, he received the BAFTA Academy Fellowship Award along with his partner Pressburger, the highest honour the British Film Academy can give a filmmaker.
+
+[4] The Prince and the Pauper (1977 film)
+The Prince and the Pauper( US title: Crossed Swords) is a 1977 action adventure film directed by Richard Fleischer, based on" The Prince and the Pauper" by Mark Twain. It stars Oliver Reed, Ernest Borgnine, Raquel Welch, George C. Scott, Charlton Heston, Sir Rex Harrison, and Mark Lester, playing the dual role of Edward VI of England and Tom Canty.
+
+[5] Richard Eichberg
+Richard Eichberg( 27 October 1888 – 8 May 1953) was a German film director and producer. He directed 87 films between 1915 and 1949. He also produced 77 films between 1915 and 1950. He was born in Berlin, Germany and died in Munich, Germany.
+
+[6] Ben Palmer
+Ben Palmer is a British film and television director who is known for being the director of" Bo' Selecta" and" The Inbetweeners".

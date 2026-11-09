@@ -1,0 +1,27 @@
+Item HV152
+
+Question:
+What river is the mouth of the watercourse that turns into the Mtetengwe?
+
+Answer to judge:
+Mzingwane River
+
+Passages shown to the system (exactly as displayed):
+
+[1] Mtetengwe River
+The Mtetengwe River is a tributary of the Mzingwane River in Beitbridge District, Zimbabwe. There are two dams on its tributaries: Tongwe Dam on the Tongwe River, which provides water for an irrigation scheme, and Giraffe Dam which supplies water for cattle.
+
+[2] Maryland River
+Maryland River is a watercourse of the Clarence River catchment in the Northern Tablelands district of New South Wales, Australia. Its upper reaches run close to the border between New South Wales and Queensland.
+
+[3] Plymouth
+The settlement of Plympton, further up the River Plym than the current Plymouth, was also an early trading port, but the river silted up in the early 11th century and forced the mariners and merchants to settle at the current day Barbican near the river mouth. At the time this village was called Sutton, meaning south town in Old English. The name Plym Mouth, meaning "mouth of the River Plym" was first mentioned in a Pipe Roll of 1211. The name Plymouth first officially replaced Sutton in a charter of King Henry VI in 1440. See Plympton for the derivation of the name Plym.
+
+[4] Darling Mills Creek
+The Darling Mills Creek, an urban watercourse that is part of the Parramatta River catchment, is located in Greater Western Sydney, New South Wales, Australia.
+
+[5] Mzingwane River
+The Mzingwane River, formerly known Umzingwane River as or Umzingwani River is a major left-bank tributary of the Limpopo River in Zimbabwe. It rises near Fort Usher, Matobo District, south of Bulawayo and flows into the Limpopo River near Beitbridge, downstream of the mouth of the Shashe River and upstream of the mouth of the Bubye River.
+
+[6] Arado River
+Arado (plow) River in the north of Portugal. The river's source is the Gerês Mountain, and the mouth cascades into the Fafião river, (41°42'10.88"N; 8° 6'33.50"W), Fafião place, Cabril village, Montalegre municipality. From Arado cascate (41°43'25.53"N; 8° 7'46.98"W) till the mouth, runs .

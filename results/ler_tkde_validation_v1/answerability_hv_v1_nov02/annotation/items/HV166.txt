@@ -1,0 +1,27 @@
+Item HV166
+
+Question:
+What is the place of birth of Catherine Barclay's husband?
+
+Answer to judge:
+Frankfurt am Main, Hessen
+
+Passages shown to the system (exactly as displayed):
+
+[1] Catherine Barclay
+Catherine Barclay (born 12 June 1973) is a former professional tennis player from Australia. Barclay's parents were the owners of a tennis facility in Sydney, and she began playing tennis at the age of eight. In her junior career, she was a winner of the Wimbledon girls doubles. In her professional career, she won three ITF titles in singles and 30 in doubles. She was a quarterfinalist in the Wimbledon women's doubles and mixed doubles. In the 2002 season, she won two double titles on the WTA Tour. On 30 August 2000, she was awarded the Australian Sports Medal for her strong commitment to tennis. She retired in 2004. In 2003, she married to field hockey player Christopher Reitz of Germany, and they reside in Sydney, Australia.
+
+[2] Rocky Shades
+Robert K. Barclay( born 22 January 1960), professionally known as Rocky Shades, is an English singer.
+
+[3] Dominic Barclay
+Dominic Alexander Barclay( born 5 September 1976) is an English footballer who played as a forward in the Football League.
+
+[4] Christopher Reitz
+Christopher Reitz (born 3 April 1973 in Frankfurt am Main, Hessen) is a German field hockey goalkeeper, who represented Germany in the 1992, 1996 and 2000 Summer Olympics. He is now an orthopaedic surgeon in Sydney, Australia.
+
+[5] Jon Leach
+Jonathan Leach( born April 18, 1973) is a former professional tennis player from the United States. He is the husband of Lindsay Davenport.
+
+[6] Stan Marks
+Stan Marks is an Australian writer and journalist. He is the husband of Holocaust survivor Eva Marks.

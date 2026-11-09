@@ -1,0 +1,27 @@
+Item CAL07
+
+Question:
+Which film has the director who died first, Panic On The Air or Devil And The Deep?
+
+Answer to judge:
+Panic On The Air
+
+Passages shown to the system (exactly as displayed):
+
+[1] Devil and the Deep
+Devil and the Deep is a 1932 American pre-Code drama film directed by Marion Gering, based on Maurice Larrouy's novel(" Sirenes et Tritons"), and starring Tallulah Bankhead, Gary Cooper, Charles Laughton and Cary Grant. It follows a naval commander who has alienated his wife due to his insane jealousy over every man she speaks to. After his obsessive behavior drives her to the arms of a handsome lieutenant, tragic drama ensues.
+
+[2] Panic on the Air
+Panic on the Air is a 1936 American drama film directed by D. Ross Lederman and starring Lew Ayres.
+
+[3] Marion Gering
+Marion Gering( June 9, 1901 in Rostov- on- Don – April 19, 1977 in New York City) was a Russian- born American stage producer and director. He moved to the United States in 1924 as a member of a Soviet trade commission in trading Siberian furs. He became involved in the theatrical community in Chicago, founding the Chicago Play Producing Company. His production of Georg Kaiser's" Gas", which was presented at the Goodman Theatre on January 28, 1926, was particularly successful. In 1927 he began producing plays in New York City, and married actress Dorothy Libaire in 1930. Gering became a Hollywood film director for Paramount Pictures in 1931, directing Gary Cooper and Carole Lombard in" I Take This Woman" on his debut. In 1932 he directed Tallulah Bankhead, Gary Cooper, Charles Laughton, and a young Cary Grant in" Devil and the Deep". He collaborated several times with producer Albert Lewis, producing films together like" Ready for Love" and later stage productions like" The Walking Gentleman" at the Playhouse Theatre. In 1935 he directed George Raft and Carole Lombard in the film" Rumba", inspired by the success of" Bolero" the previous year, but it was n't as successful. Gering's stint with Paramount came to an end in 1936, and he then joined Columbia Pictures between 1937 and 1939, and directed the 1937 British picture" Thunder in the City" for the Atlantic Film Company. His film career came to a halt by the end of the decade. He tried in the subsequent period, albeit in vain, to build on his previous accomplishments as a theatre producer and to pursue film directing in Europe. Between 1947 and 1949 he attempted to relaunch his film career in Cuba but with little success. In 1950 he briefly returned to film directing Michael Whalen, Doris Dowling and Tommy Wonder in t...
+
+[4] Marion Hänsel
+Marion Hänsel( born 12 February 1949) is a Belgian film director, producer, actress and screenwriter. Her film" Between the Devil and the Deep Blue Sea" was entered into the 1995 Cannes Film Festival.
+
+[5] D. Ross Lederman
+David Ross Lederman (December 12, 1894 – August 24, 1972) was an American film director noted for his Western/action/adventure films of the 1930s and 1940s. Starting out as an extra in Mack Sennett's Keystone Cops series, Lederman worked his way through the ranks of film production, and first made his mark as a second-unit director. He directed several B-Western serials in the early 1930s, such as "Two-Fisted Law" and "Texas Cyclone" both 1932, in which he worked with Tim McCoy and a young John Wayne. Becoming a full feature director in the late 1930s, Lederman specialized in action films and especially westerns, continuing to produce films with McCoy at Columbia Pictures.
+
+[6] Brian Kennedy (gallery director)
+Brian Patrick Kennedy( born 5 November 1961) is an Irish- born art museum director who has worked in Ireland and Australia, and now lives and works in the United States. He is currently the director of the Peabody Essex Museum. He was the director of the Toledo Museum of Art in Ohio from 2010 to 2019. He was the director of the Hood Museum of Art from 2005 to 2010, and the National Gallery of Australia( Canberra) from 1997- 2004.

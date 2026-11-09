@@ -1,0 +1,27 @@
+Item HV053
+
+Question:
+What is the date of death of the director of film Le Bossu (1959 Film)?
+
+Answer to judge:
+27 November 1985
+
+Passages shown to the system (exactly as displayed):
+
+[1] Le Bossu (1959 film)
+Le Bossu is a French-Italian swashbuckler film starring Jean Marais and directed by André Hunebelle. The film also featured Bourvil, possibly the most popular French comedian of the time. So successful was the formula that Hunebelle teamed up the same two actors for his next action film, "Captain Blood".
+
+[2] René Le Bossu
+René Le Bossu or( 16 March 163114 March 1680) was a French critic. His surname comes from the French word for" humpback".
+
+[3] Jacques Le Bossu
+Jacques Le Bossu (Paris, 1546 – Rome, 1626) was a French Benedictine theologian and Doctor of the Sorbonne.
+
+[4] Bill Smith (footballer, born 1897)
+William Thomas Smith( born 9 April 1897, date of death unknown) was an English professional footballer.
+
+[5] André Hunebelle
+André Hunebelle was a French maître verrier (master glassmaker) and film director. He was born on 1 September 1896 in Meudon (Hauts-de-Seine), and died on 27 November 1985 in Nice (Alpes-Maritimes).
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

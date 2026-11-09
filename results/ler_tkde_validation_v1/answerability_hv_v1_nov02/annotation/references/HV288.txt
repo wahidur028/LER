@@ -1,0 +1,4 @@
+Item HV288
+
+Reference answer:
+45

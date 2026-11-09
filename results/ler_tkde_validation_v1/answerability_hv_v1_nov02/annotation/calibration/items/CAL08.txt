@@ -1,0 +1,27 @@
+Item CAL08
+
+Question:
+What is the area of the desert that Ghanzi is in the middle of?
+
+Answer to judge:
+900000 km2
+
+Passages shown to the system (exactly as displayed):
+
+[1] Ghanzi
+Ghanzi is a town in the middle of the Kalahari Desert the western part of the Republic of Botswana in southern Africa.  At the time of the 2011 census, there were 12,167 people living in the town with another 861 nearby.  It is the administrative center of Ghanzi District and is known as the "Capital of the Kalahari".  Ghanzi District measures 117910 km2 and is bordered by Ngamiland to the north, Central District to the east, and Kgalagadi and Kweneg Districts to the south.  Its western border is shared with Namibia.
+
+[2] Kang, Botswana
+Kang is a village in Kgalagadi District of Botswana.  It is situated in the Kalahari Desert and lies on the Trans-Kalahari Highway between Ghanzi in the north and Sekoma in the south.  Kang also provides access to the Kgalagadi Transfrontier Park in the south-west and the Central Kalahari Game Reserve in the north-east.  The route via Ghanzi takes one to the Namibian border, whilst that to Sekoma leads to Gaborone, the capital of Botswana.  The population was 5,985 according to the 2011 census.
+
+[3] Ghanzi District
+Ghanzi (sometimes Gantsi) is a district in western Botswana, bordering Namibia in the west and extending east into much of the interior of the country.  The district's administrative centre is the town of Ghanzi.  Most of the eastern half of Ghanzi makes up the Central Kalahari Game Reserve.  The human population at the 2001 census was 43,370, less populous than that of any other district in Botswana.  Ghanzi's area is 117,910 km².
+
+[4] Ncojane
+Ncojane or Nojane is a town in the Kalahari desert of Ghanzi District, western Botswana.  It is located 20 kilometres from the border with Namibia, and it has both primary and secondary schools and a clinic.  The population was 1,439 in 2001 census.
+
+[5] Kalahari Desert
+The Kalahari Desert is a large semi-arid sandy savanna in Southern Africa extending for 900000 km2 , covering much of Botswana, parts of Namibia and regions of South Africa.
+
+[6] Dasht-e Kavir
+Dasht-e Kavir (Persian: دشت كوير‎ ‎ , 'Low Plains' in classical Persian, from "khwar" (low), and "dasht" (plain), flatland), also known as Kavir-e Namak ( 'salty lowlands') and the Great Salt Desert, is a large desert lying in the middle of the Iranian plateau.  It is about 800 km by 320 km with a total surface area of about 77600 sqkm , making it the Earth's 26th largest desert.  The area of this desert stretches from the Alborz mountain range in the north-west to the Dasht-e Lut in the south-east and is partitioned between the Iranian provinces of Khorasan, Semnan, Tehran, Isfahan and Yazd

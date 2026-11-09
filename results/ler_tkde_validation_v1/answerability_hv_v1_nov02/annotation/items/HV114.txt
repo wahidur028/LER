@@ -1,0 +1,27 @@
+Item HV114
+
+Question:
+Which film whose director was born first, If You Won A Hundred Million or Night Arrival?
+
+Answer to judge:
+If You Won A Hundred Million
+
+Passages shown to the system (exactly as displayed):
+
+[1] If You Won a Hundred Million
+If You Won a Hundred Million( Italian: Se vincessi cento milioni) is a 1953 Italian comedy film directed by Carlo Campogalliani and Carlo Moscovini and starring Tino Scotti, Nerio Bernardi and Anna Carena. It is an anthology film split into several different episodes.
+
+[2] Night Arrival
+Night Arrival( Spanish: Llegada de noche) is a 1949 Spanish crime film directed by José Antonio Nieves Conde and starring Adriana Benetti, Manolo Fábregas and Pedro Maratea.
+
+[3] Henry Moore (cricketer)
+Henry Walter Moore( 1849 – 20 August 1916) was an English- born first- class cricketer who spent most of his life in New Zealand.
+
+[4] Hartley Lobban
+Hartley W Lobban (9 May 1926 – 15 October 2004) was a Jamaican-born first-class cricketer who played 17 matches for Worcestershire in the early 1950s.
+
+[5] Carlo Campogalliani
+Carlo Campogalliani( 10 October 1885 – 10 August 1974) was an Italian screenwriter, actor and film director. Campogalliani directed around eighty films during his career and acted in another fifty. He directed the 1934 sports film" Stadio". He was married to the actress Letizia Quaranta who appeared in several of his films.
+
+[6] José Antonio Nieves Conde
+José Antonio Nieves Conde( 22 December 1915 in Segovia, Castilla y León, Spain – 14 September 2006) was a Spanish film maker, journalist, and screenplay writer, the director of feature films such as" SurcosFurrows"]( 1951)," AngustiaAnguish"]( 1947), and" BalarrasaReckless"]( 1950).

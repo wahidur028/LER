@@ -1,0 +1,27 @@
+Item HV097
+
+Question:
+How many households does the network that Di-Gata Defenders plays on in South Africa reach?
+
+Answer to judge:
+5 million
+
+Passages shown to the system (exactly as displayed):
+
+[1] Di-Gata Defenders
+Di-Gata Defenders is a Canadian action/adventure, science fiction, fantasy animated series created by Greg Collinson, LuxAnimation, and Nelvana Entertainment.  In North America, the show has aired on Teletoon in Canada and on Fox network's 4Kids TV block on July 28, 2007.  Internationally, the series aired on the Cartoon Network in Australia, Maori Television in New Zealand, Astro Ceria in Malaysia, Hero TV in the Philippines on November 3, 2006, Jetix and Kix!  in the UK, Disney XD in The Netherlands and Nickelodeon (KTV), (Nickelodeon (Africa)) in South Africa.
+
+[2] Nickelodeon (Africa)
+Nickelodeon Africa is a 24-hour children's channel.  Nickelodeon currently reaches 1.5 million households in 49 countries across the continent.
+
+[3] Daggakraal
+Daggakraal, "one of South Africa's most impoverished and isolated communities", is a town in Gert Sibande District Municipality near Volksrust in the Mpumalanga province of South Africa.  The town had about 1,450 households in 2014.
+
+[4] Sundarbag
+Sundarbag is a small village of the Kushwaha community in Kaimur district of Bihar, India.  The village is located on a very important road which connects GT road, a national highway at Kudra (a railway station) to one of the state highway at Parsathua.  This region comes under the rice and wheat basket of Bihar, very rich in land fertility.  It has well-developed canal irrigation and pumping groundwater.  It has a population of approximately 150.  The main economic activity of the villagers is agricultural.  Many households are engaged in other activities, like business and food processing activities, while some households are under service sector—serving as teacher, lawyer, and other government services.  The reach of electricity is major force of transformation in the life of villagers but the traditional way of living is still prominent.  Parsathua is a market near Sundarbag.
+
+[5] Orange River
+The Orange River (Afrikaans/Dutch: Oranjerivier) is the longest river in South Africa and the Orange River Basin extends extensively into Namibia and Botswana to the north.  It rises in the Drakensberg mountains in Lesotho, flowing westwards through South Africa to the Atlantic Ocean.  The river forms part of the international borders between South Africa and Namibia and between South Africa and Lesotho, as well as several provincial borders within South Africa.  Except for Upington, it does not pass through any major cities.  The Orange River plays an important role in the South African economy by providing water for irrigation, as well as hydroelectric power.  The river was named by Robert Jacob Gordon after the Dutch Royal House.  Other names include Gariep River (used by the Khoi people), Groote River or Senqu River (used in Lesotho).  The official name, however, is the Orange River.
+
+[6] Total South Africa
+Total South Africa, headquartered in Rosebank, South Africa, is an energy company that manufactures and sells a full range of petroleum products to the retail, commercial and industrial markets in South Africa.  It is part of the French-based multinational corporation, Total S.A. (Euronext: FP, NYSE: TOT), one of the six "Supermajor" oil companies in the world.  Total South Africa has a network of 530 service stations throughout South Africa, and is a key player in the petrochemicals market with products ranging from jet fuel and liquefied petroleum gas to lubricants, greases and kerosene.

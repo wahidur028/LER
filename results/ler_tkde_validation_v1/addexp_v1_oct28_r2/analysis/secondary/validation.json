@@ -1,0 +1,170 @@
+{
+ "all_pass": true,
+ "n": 27,
+ "study3_fresh_triggers": {
+  "1": {
+   "hotpotqa": 12,
+   "2wiki": 40,
+   "musique": 37
+  },
+  "2": {
+   "hotpotqa": 12,
+   "2wiki": 40,
+   "musique": 37
+  },
+  "3": {
+   "hotpotqa": 12,
+   "2wiki": 40,
+   "musique": 37
+  }
+ },
+ "checks": [
+  {
+   "check": "c101: 1,500 backbone rows",
+   "pass": true,
+   "detail": 1500
+  },
+  {
+   "check": "c101 e1: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 473
+  },
+  {
+   "check": "c101 e2: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 473
+  },
+  {
+   "check": "c101 e3: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 473
+  },
+  {
+   "check": "c102: 1,500 backbone rows",
+   "pass": true,
+   "detail": 1500
+  },
+  {
+   "check": "c102 e1: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 496
+  },
+  {
+   "check": "c102 e2: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 496
+  },
+  {
+   "check": "c102 e3: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 496
+  },
+  {
+   "check": "c103: 1,500 backbone rows",
+   "pass": true,
+   "detail": 1500
+  },
+  {
+   "check": "c103 e1: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 493
+  },
+  {
+   "check": "c103 e2: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 493
+  },
+  {
+   "check": "c103 e3: repair keys == triggers, no duplicates",
+   "pass": true,
+   "detail": 493
+  },
+  {
+   "check": "Studies 1/2: row-level structural checks",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "check": "s3 e1: 300 rows in backbone and Iter-RetGen; repairs == triggers",
+   "pass": true,
+   "detail": [
+    300,
+    300,
+    89
+   ]
+  },
+  {
+   "check": "s3 e2: 300 rows in backbone and Iter-RetGen; repairs == triggers",
+   "pass": true,
+   "detail": [
+    300,
+    300,
+    89
+   ]
+  },
+  {
+   "check": "s3 e3: 300 rows in backbone and Iter-RetGen; repairs == triggers",
+   "pass": true,
+   "detail": [
+    300,
+    300,
+    89
+   ]
+  },
+  {
+   "check": "Study 3: row-level, prefix and ledger checks",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "check": "per-question rows reproduce primary macro F1: S_LER",
+   "pass": true,
+   "detail": 0.6355202693984185
+  },
+  {
+   "check": "per-question rows reproduce primary macro F1: S_APPEND2",
+   "pass": true,
+   "detail": 0.5890537801391593
+  },
+  {
+   "check": "per-question rows reproduce primary macro F1: S_ICR_Q",
+   "pass": true,
+   "detail": 0.5838949782873075
+  },
+  {
+   "check": "per-question rows reproduce primary macro F1: T_COND",
+   "pass": true,
+   "detail": 0.6167148945095298
+  },
+  {
+   "check": "per-question rows reproduce primary macro F1: T_QONLY",
+   "pass": true,
+   "detail": 0.5855339142132334
+  },
+  {
+   "check": "class contributions sum to overall: LER_minus_ICRQ",
+   "pass": true,
+   "detail": 0.05162529111111111
+  },
+  {
+   "check": "class contributions sum to overall: d_removed",
+   "pass": true,
+   "detail": 0.031180980296296297
+  },
+  {
+   "check": "class contributions sum to overall: change",
+   "pass": true,
+   "detail": -0.015285508962962963
+  },
+  {
+   "check": "class contributions sum to overall: d_full",
+   "pass": true,
+   "detail": 0.04646648925925925
+  },
+  {
+   "check": "bridge exclusion removes 329 2Wiki questions",
+   "pass": true,
+   "detail": 329
+  }
+ ]
+}

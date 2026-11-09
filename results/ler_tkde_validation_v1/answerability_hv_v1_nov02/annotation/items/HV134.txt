@@ -1,0 +1,27 @@
+Item HV134
+
+Question:
+Who is the Chief Judge of the place where Orezi was born?
+
+Answer to judge:
+Rosaline Bozimo
+
+Passages shown to the system (exactly as displayed):
+
+[1] Orezi
+Esegine Allen (born 28 March 1986), better known by his stage name Orezi, is a Nigerian musician from Delta State. He rose to prominence with his song "Rihanna" in 2013.
+
+[2] Chief Justice of the United States
+The Chief Justice of the United States is the chief judge of the Supreme Court of the United States. As such, he is head of the United States federal court system, which functions as the judicial branch of the nation's federal government. The Chief Justice is one of nine Supreme Court justices; the other eight have the title Associate Justice.
+
+[3] Jonathan Lippman
+Jonathan Lippman (born May 19, 1945) is an American jurist who served as Chief Judge of the New York Court of Appeals from 2009 through 2015. He is currently Of Counsel in the Litigation & Trial Department of Latham & Watkins’ New York office.
+
+[4] Chief Judge of Rivers State
+As of 2016, Adama Lamikanra is currently the acting Chief Judge of Rivers State. She is preceded by Daisy W. Okocha, the first woman to ever serve in that office.
+
+[5] Rosaline Bozimo
+Rosaline Patricia Irorefe Bozimo (born 1 January 1946) is a Nigerian lawyer who was appointed Chief Justice of Delta State with effect from 23 March 2003. She retired on 1 January 2011 and was succeeded by Honorable Justice Abiodun Smith.
+
+[6] Bart Magunda Katureebe
+Bart Magunda Katureebe is a Ugandan judge and the Chief Justice of Uganda. He was appointed to that position on 5 March 2015. Before that, he was a justice of the Supreme Court of Uganda.

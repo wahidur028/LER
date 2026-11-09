@@ -1,0 +1,27 @@
+Item HV295
+
+Question:
+What is the place of birth of the director of film Winds Of The Pampas?
+
+Answer to judge:
+Italian
+
+Passages shown to the system (exactly as displayed):
+
+[1] Winds of the Pampas
+Winds of the Pampas is a 1927 American silent drama film directed by Arthur Varney and starring Ralph Cloninger, Harry Holden and Vesey O'Davoren.
+
+[2] Brian Kennedy (gallery director)
+Brian Patrick Kennedy( born 5 November 1961) is an Irish- born art museum director who has worked in Ireland and Australia, and now lives and works in the United States. He is currently the director of the Peabody Essex Museum. He was the director of the Toledo Museum of Art in Ohio from 2010 to 2019. He was the director of the Hood Museum of Art from 2005 to 2010, and the National Gallery of Australia( Canberra) from 1997- 2004.
+
+[3] Olav Aaraas
+Olav Aaraas( born 10 July 1950) is a Norwegian historian and museum director. He was born in Fredrikstad. From 1982 to 1993 he was the director of Sogn Folk Museum, from 1993 to 2010 he was the director of Maihaugen and from 2001 he has been the director of the Norwegian Museum of Cultural History. In 2010 he was decorated with the Royal Norwegian Order of St. Olav.
+
+[4] Michael Govan
+Michael Govan( born 1963) is the director of the Los Angeles County Museum of Art since 2006. Prior to this, Govan worked as the director of the Dia Art Foundation in New York City.
+
+[5] Arthur Varney
+Arthur Varney was an Italian-born American screenwriter and film director. Born as Amerigo Serrao he emigrated to the United States and became a naturalized citizen. In the 1930s he found work on the British film industry as Arthur Varney, and occasionally also used the credit of Grover Lee. He died in 1960.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

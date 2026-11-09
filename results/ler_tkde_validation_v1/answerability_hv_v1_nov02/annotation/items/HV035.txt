@@ -1,0 +1,27 @@
+Item HV035
+
+Question:
+Which film has the director died later, Face Of A Fugitive or Cage Of Gold?
+
+Answer to judge:
+Face Of A Fugitive
+
+Passages shown to the system (exactly as displayed):
+
+[1] Cage of Gold
+Cage of Gold is a 1950 British drama film directed by Basil Dearden, and starring Jean Simmons, David Farrar, and James Donald.
+
+[2] Face of a Fugitive
+Face of a Fugitive is a 1959 Eastman Color Western film directed by Paul Wendkos. It stars Fred MacMurray, Lin McCarthy and Dorothy Green and was based on the short story" Long Gone" by Peter Dawson, the nom de plume of Jonathan H. Glidden( older brother of Luke Short). Dawson was the author of 120 Western short stories and novelettes as well as 15 book length Western serials. The working title was" Justice Ends with a Gun".
+
+[3] Querelle
+Querelle is a 1982 West German- French English- language drama film directed by Rainer Werner Fassbinder and starring Brad Davis, adapted from French author Jean Genet's 1947 novel" Querelle of Brest". It marked Fassbinder's final film as a writer/ director; it was posthumously released just months after the director died of a drug overdose in June 1982.
+
+[4] The Ravine of Death
+The Ravine of Death or Cage of Death( German: Die Schlucht des Todes) is a 1923 German silent thriller film directed by Luciano Albertini, Albert- Francis Bertoni and Max Obal. It starred Albertini, Lya De Putti and Hermann Picha.
+
+[5] Basil Dearden
+Basil Dearden( born Basil Clive Dear; 1 January 1911 – 23 March 1971) was an English film director.
+
+[6] Paul Wendkos
+Abraham Paul Wendkos (September 20, 1925 - November 12, 2009) was an American television and film director.

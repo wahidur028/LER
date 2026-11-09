@@ -1,0 +1,27 @@
+Item HV195
+
+Question:
+Which film has the director who is older than the other, Airheads or Return To Cabin By The Lake? 
+
+Answer to judge:
+Return To Cabin By The Lake
+
+Passages shown to the system (exactly as displayed):
+
+[1] Return to Cabin by the Lake
+Return to Cabin by the Lake is a 2001 American crime comedy telefilm, starring Judd Nelson. It was directed by Po-Chih Leong. The movie is a sequel to "Cabin by the Lake".
+
+[2] Airheads
+Airheads is a 1994 American comedy film written by Rich Wilkes and directed by Michael Lehmann. It stars Brendan Fraser, Steve Buscemi, and Adam Sandler as a band of loser musicians who stage a hijacking of a radio station in order to get airplay for their demo recording. Joe Mantegna, Michael McKean, Ernie Hudson, Judd Nelson, David Arquette and Michael Richards play supporting roles.
+
+[3] Rufus Norris
+Rufus Norris( born 16 January 1965) is a British theatre and film director, who is currently the Artistic Director of the National Theatre.
+
+[4] Michael Lehmann
+Michael Stephen Lehmann (born March 30, 1957) is an American film and television director.
+
+[5] Po-Chih Leong
+Leong Po-Chih (b. 31 December 1939) is a British-Chinese film director.
+
+[6] Logan Sandler
+Logan Sandler is an American writer and director who is best known for his first feature film" Live Cargo".

@@ -1,0 +1,27 @@
+Item HV062
+
+Question:
+Which film has the director who was born first, Orikkal Koodi or Man From Plains?
+
+Answer to judge:
+Man From Plains
+
+Passages shown to the system (exactly as displayed):
+
+[1] Man from Plains
+Man from Plains( originally titled He Comes in Peace) is a 2007 American documentary film written and directed by Jonathan Demme, which chronicles former President of the United States Jimmy Carter's book tour across America to publicize his book. For the book promotion, Carter grants interviews to selected newspapers, magazines, and television shows, such as CNN, PBS, Air America Radio, NPR," Chicago LifeLos Angeles Times", and" The Tonight Show with Jay Leno".
+
+[2] Orikkal Koodi
+Orikkal Koodi is a 1981 Indian Malayalam- language film, directed by I. V. Sasi and produced by S. R. Shaji. The film stars Madhu, Sukumaran, Kaviyoor Ponnamma and Lakshmi in the lead roles. background music was by Shyam.
+
+[3] Jonathan Demme
+Robert Jonathan Demme( February 22, 1944 – April 26, 2017) was an American director, producer, and screenwriter. He is best known for directing the psychological horror" The Silence of the Lambs"( 1991), for which he won the Academy Award for Best Director. He also directed" Melvin and Howard"( 1980)," Swing Shift"( 1984)," Something Wild"( 1986)," Married to the Mob"( 1988), the concert film" Stop Making Sense"( 1984)," Philadelphia"( 1993) and" Rachel Getting Married"( 2008).
+
+[4] Henry Moore (cricketer)
+Henry Walter Moore( 1849 – 20 August 1916) was an English- born first- class cricketer who spent most of his life in New Zealand.
+
+[5] I. V. Sasi
+Irruppam Veedu Sasidaran( 28 March 1948 – 24 October 2017), better known as I. V. Sasi, was an Indian film director who made over 150 films in various Indian languages. He is well known for his work in Malayalam cinema of the 1970s, 1980s and 1990s, although he directed a few Tamil and Hindi films as well. In 2015, he was awarded the J. C. Daniel Award, the highest award in Malayalam cinema.
+
+[6] John McMahon (Surrey and Somerset cricketer)
+John William Joseph McMahon( 28 December 1917 – 8 May 2001) was an Australian- born first- class cricketer who played for Surrey and Somerset in England from 1947 to 1957.

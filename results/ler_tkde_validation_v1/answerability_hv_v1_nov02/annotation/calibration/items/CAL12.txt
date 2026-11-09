@@ -1,0 +1,27 @@
+Item CAL12
+
+Question:
+Where was the director of film The Beautiful Adventure (1932 German-Language Film) born?
+
+Answer to judge:
+St. Pauli, the poorest part of Hamburg
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Beautiful Adventure (1932 German-language film)
+The Beautiful Adventure  s a 1932 German romantic comedy film directed by Reinhold Schünzel and starring Käthe von Nagy, Wolf Albach-Retty and Alfred Abel. The film's sets were designed by the art director Werner Schlichting. A separate French language version was also made.
+
+[2] The Beautiful Adventure (1932 French-language film)
+The Beautiful Adventure is a 1932 German French- language romantic comedy film directed by Roger Le Bon and Reinhold Schünzel and starring Jean Périer, Paule Andral and Daniel Lecourtois. It is a French- language version of the German film" The Beautiful Adventure". As was common at the time, the two films were shot in completely different versions with major changes to the cast and some scenes.
+
+[3] The Beautiful Adventure (1942 film)
+The Beautiful Adventure( French: La Belle aventure) is a 1942 French romantic comedy film directed by Marc Allégret and starring Claude Dauphin, Micheline Presle and Louis Jourdan. It is based on a play by Gaston Arman de Caillavet, Robert de Flers and Étienne Rey. The film's sets were designed by the art director Paul Bertrand.
+
+[4] The Beautiful Adventure (1959 film)
+The Beautiful Adventure is a 1959 West German comedy film directed by Kurt Hoffmann and starring Liselotte Pulver, Robert Graf and Bruni Löbel. It was shot at the Bavaria Studios in Munich. The film's sets were designed by the art director Robert Herlth.
+
+[5] Reinhold Schünzel
+Reinhold Schünzel (7 November 1888 – 11 November 1954) was a German actor and director, active in both Germany and the United States. The son of a German father and a Jewish mother, he was born in St. Pauli, the poorest part of Hamburg. Despite being Jewish, Schünzel was allowed by the Nazis to continue making films for several years until he eventually left to live abroad.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

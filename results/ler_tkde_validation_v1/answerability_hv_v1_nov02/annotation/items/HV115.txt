@@ -1,0 +1,27 @@
+Item HV115
+
+Question:
+What is the place of birth of the director of film The Naked Island?
+
+Answer to judge:
+Hiroshima Prefecture
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Naked Island
+The Naked Island  is a black-and-white film from 1960, directed by Kaneto Shindō. The film is notable for having almost no spoken dialogue.
+
+[2] Clear Skies (film)
+Clear Skies is a 1961 Soviet romance film directed by Grigori Chukhrai. It won the Grand Prix( in a tie with Kaneto Shindo's" The Naked Island") at the 2nd Moscow International Film Festival.
+
+[3] Russell Braddon
+Russell Reading Braddon( 25 January 1921 – 20 March 1995) was an Australian writer of novels, biographies and TV scripts. His chronicle of his four years as a prisoner of war," The Naked Island", sold more than a million copies. Braddon was born in Sydney, the son of a barrister. He served in the Malayan campaign during World War II. He was held as a prisoner of war by the Japanese in Pudu and Changi prisons and on the Thailand- Burma Railway between 1942 and 1945. During this time he met Ronald Searle, whose Changi sketches illustrate" The Naked Island". After the war, he went on to study law at University of Sydney. Nevertheless he failed to obtain a law degree( he maintained that he had lost interest in the subject) and he abandoned undergraduate life in 1948. In 1949, Braddon moved to England after suffering a mental breakdown and followed by a suicide attempt. Doctors attributed this breakdown to his POW experiences, and urged him to take a year to recuperate. He described his writing career as" beginning by chance The Naked Island", published in 1952, was one of the first accounts of a Japanese prisoner of war's experience. Braddon went on to produce a wide range of works, including novels, biographies, histories, TV scripts and newspaper articles. In addition, he was a frequent broadcaster on British radio and television. He died in 1995 at his home in Urunga, New South Wales, having returned to Australia two years before. " Proud Australian Boy: A Biography of Russell Braddon" by Nigel Starck was published in Australia in 2011.
+
+[4] Brian Kennedy (gallery director)
+Brian Patrick Kennedy( born 5 November 1961) is an Irish- born art museum director who has worked in Ireland and Australia, and now lives and works in the United States. He is currently the director of the Peabody Essex Museum. He was the director of the Toledo Museum of Art in Ohio from 2010 to 2019. He was the director of the Hood Museum of Art from 2005 to 2010, and the National Gallery of Australia( Canberra) from 1997- 2004.
+
+[5] Kaneto Shindo
+Shindo was born in Hiroshima Prefecture, and he made several films about Hiroshima and the atomic bomb. Like his early mentor Kenji Mizoguchi, many of his films feature strong female characters. He was a pioneer of independent film production in Japan, founding a company called Kindai Eiga Kyokai. He continued working as a scriptwriter, director and author until his death at the age of 100. Shindo made a series of autobiographical films, beginning with the first film he directed, 1951's "Story of a Beloved Wife", about his struggle to become a screenwriter, through 1986's "Tree Without Leaves", about his childhood, born into a wealthy family which became destitute, 2000's "By Player", about his film company, seen through the eyes of his friend Taiji Tonoyama, and his last film, "Postcard", directed at the age of 98, loosely based on his military service.
+
+[6] Olav Aaraas
+Olav Aaraas( born 10 July 1950) is a Norwegian historian and museum director. He was born in Fredrikstad. From 1982 to 1993 he was the director of Sogn Folk Museum, from 1993 to 2010 he was the director of Maihaugen and from 2001 he has been the director of the Norwegian Museum of Cultural History. In 2010 he was decorated with the Royal Norwegian Order of St. Olav.

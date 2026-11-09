@@ -1,0 +1,27 @@
+Item HV202
+
+Question:
+Which film has the director born later, Mr. Washington Goes To Town or Rübezahl'S Wedding?
+
+Answer to judge:
+Mr. Washington Goes To Town
+
+Passages shown to the system (exactly as displayed):
+
+[1] Rübezahl's Wedding
+Rübezahl's Wedding( German: Rübezahls Hochzeit) is a 1916 German silent fantasy drama film directed by Rochus Gliese and Paul Wegener and starring Wegener, Lyda Salmonova and Georg Jacoby. It was the first in a trilogy of fairytale films made by Wegener also including" Hans Trutz in the Land of Plenty" and" The Pied Piper of Hamelin". It was shot at the Tempelhof Studios in Berlin and on location in a variety of settings, including mountain shots in the Riesengebirge and a farm near Dresden. The film's sets were designed by Gliese.
+
+[2] Mr. Washington Goes to Town
+Mr. Washington Goes to Town is a 1942 American comedy film directed by Jed Buell and William Beaudine and starring F. E. Miller, Mantan Moreland and Maceo Bruce Sheffield. It was a low- budget film aimed primarily at black audiences, which was written and shot in six days at a cost of$ 15,000.
+
+[3] Lucky Ghost
+Lucky Ghost is a 1942 American film directed by William Beaudine. The film is a sequel to the 1941 film "Mr. Washington Goes to Town". The film is also known as Lady Luck (new American title).
+
+[4] Mr. Deeds Goes to Town
+Mr. Deeds Goes to Town( a.k.a. A Gentleman Goes to Town and Opera Hat) is a 1936 American romantic comedy film directed by Frank Capra, starring Gary Cooper and Jean Arthur in her first featured role. Based on the 1935 short story" Opera Hat" by Clarence Budington Kelland, which appeared in serial form in" The American Magazine", the screenplay was written by Robert Riskin in his fifth collaboration with Frank Capra.
+
+[5] Rochus Gliese
+Rochus Gliese( 6 January 1891 — 22 December 1978) was a German actor, director, production designer, and Academy Award- nominated art director of early films from the 1910s and 1920s. He was born in Berlin, Germany. He is most remembered in the United States for his work as an art director on the film. Most of his other films did not receive wide release in the United States. His final film as a director was 1930's" Die Jagd nach dem GlückRunning After Luck"), though he did some behind- the- scenes roles through the 1930s and in the 1950s. His final work was 1955's" Fidelo", where he worked as a set decorator. He died in 1978 in Berlin.
+
+[6] William Beaudine
+William Washington Beaudine (January 15, 1892 – March 18, 1970) was an American film actor and director. He was one of Hollywood's most prolific directors, turning out films in remarkable numbers and in a wide variety of genres.

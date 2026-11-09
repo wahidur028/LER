@@ -1,0 +1,27 @@
+Item HV199
+
+Question:
+Which film has the director died first, The Handsome Fisherman or Chance At Heaven?
+
+Answer to judge:
+Chance At Heaven
+
+Passages shown to the system (exactly as displayed):
+
+[1] Chance at Heaven
+Chance at Heaven is a 1933 American Pre-Code drama film directed by William A. Seiter and written by Julien Josephson and Sarah Y. Mason. The film stars Ginger Rogers, Joel McCrea, Marian Nixon, Andy Devine and Lucien Littlefield. The film was released on October 27, 1933, by RKO Pictures.
+
+[2] The Handsome Fisherman
+The Handsome Fisherman( Turkish: Balikçı Güzeli) is a 1953 Turkish adventure film directed by Baha Gelenbevi and starring Cüneyt Gökçer, Ayten Çankaya and Münir Özkul.
+
+[3] Oleg I of Ryazan
+Oleg I Ingvarevich the Red, or" the Handsome", was Prince of Ryazan from 1252 to 1258.
+
+[4] Le Masque de la Méduse
+Le masque de la Méduse is a 2009 fantasy horror film directed by Jean Rollin. The film is a modern-day telling of the Greek mythological tale of the Gorgon and was inspired by the 1964 classic Hammer Horror film of the same name and the 1981 cult classic" Clash of the Titans". It was Rollin's final film, as the director died in 2010.
+
+[5] William A. Seiter
+William A. Seiter( June 10, 1890 – July 26, 1964) was an American film director.
+
+[6] Baha Gelenbevi
+Baha Gelenbevi (7 January 1907, İstanbul - 7 August 1984, İstanbul) was active in the nascent Turkish film industry in the years 1940 to 1960.

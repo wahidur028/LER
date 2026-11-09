@@ -1,0 +1,325 @@
+{
+ "all_pass": true,
+ "n": 60,
+ "checks": [
+  {
+   "check": "generator rule matches the protocol on every variant, metric and contrast",
+   "pass": true,
+   "detail": 40
+  },
+  {
+   "check": "B: every record has the protocol family",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "check": "B: Bonferroni status follows the family",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B: scorer role and primary-family flag",
+   "pass": true,
+   "detail": "primary"
+  },
+  {
+   "check": "B: every number equals the original",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "B: every number equals r1",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "B: labels changed from r1",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "B: frozen scorer hash recorded, scorer inputs unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D: every record has the protocol family",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "check": "D: Bonferroni status follows the family",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D: scorer role and primary-family flag",
+   "pass": true,
+   "detail": "sensitivity"
+  },
+  {
+   "check": "D: every number equals the original",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "D: every number equals r1",
+   "pass": true,
+   "detail": "exact text of every float"
+  },
+  {
+   "check": "D: labels changed from r1",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "check": "D: frozen scorer hash recorded, scorer inputs unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "40 rows, 12 columns"
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: every r1 cell equal except the labels",
+   "pass": true,
+   "detail": "13 columns"
+  },
+  {
+   "check": "PRIMARY_CONTRASTS.csv: primary rows are exactly the variant B F1 five",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "20 rows, 11 columns"
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: every r1 cell equal except the labels",
+   "pass": true,
+   "detail": "12 columns"
+  },
+  {
+   "check": "analysis/B/PRIMARY_CONTRASTS.csv: primary rows are exactly the variant B F1 five",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: same rows, order and every original cell except family",
+   "pass": true,
+   "detail": "20 rows, 11 columns"
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: every r1 cell equal except the labels",
+   "pass": true,
+   "detail": "12 columns"
+  },
+  {
+   "check": "analysis/D/PRIMARY_CONTRASTS.csv: primary rows are exactly the variant B F1 five",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "top-level: all variant D rows are sensitivity",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "top-level: variant D F1 rows of the five keep their intervals, with sensitivity status",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "top-level: rows blank in the original stay blank",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ledger: only the IRG-11 implementation cell changed",
+   "pass": true,
+   "detail": [
+    [
+     "IRG-11",
+     "campaign_implementation"
+    ]
+   ]
+  },
+  {
+   "check": "ledger: byte difference is confined to that cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ledger: IRG-11 states the rule and drops the wrong one",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "parser: frozen file unchanged in r2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "parser: executed behaviour matches the IRG-11 text",
+   "pass": true,
+   "detail": "11 cases"
+  },
+  {
+   "check": "audit: claim verdict TRUE",
+   "pass": true,
+   "detail": "TRUE"
+  },
+  {
+   "check": "audit: nine iteration-by-execution cells of 300 with the marker",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audit: 900 at each endpoint",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audit: no missing marker, empty response or fallback",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audit: saved answers reproduce exactly",
+   "pass": true,
+   "detail": {
+    "saved_answers_that_disagree_with_a_reparse_or_downstream_copy": 0,
+    "answers_affected_by_a_missing_marker": 0,
+    "answers_from_the_fallback": 0,
+    "answers_empty_because_of_parsing": 0
+   }
+  },
+  {
+   "check": "audit: separate plain-text recount from the request ledgers",
+   "pass": true,
+   "detail": 2700
+  },
+  {
+   "check": "runner record: verdict UNVERIFIED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no text says the archived and fresh runs are the same pipeline",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "each reader-facing file marks equivalence unverified",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "all other package files are byte-identical to the original",
+   "pass": true,
+   "detail": "116 identical; []"
+  },
+  {
+   "check": "no unexpected added file",
+   "pass": true,
+   "detail": 15
+  },
+  {
+   "check": "r1 records carried unchanged",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "check": "predictions and per-question scores byte-identical",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "check": "scores and class results byte-identical",
+   "pass": true,
+   "detail": 6
+  },
+  {
+   "check": "resources byte-identical",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "check": "populations and admissions byte-identical",
+   "pass": true,
+   "detail": 7
+  },
+  {
+   "check": "tables byte-identical",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "check": "frozen protocol and code byte-identical",
+   "pass": true,
+   "detail": 8
+  },
+  {
+   "check": "claims: only the between-session row changed",
+   "pass": true,
+   "detail": [
+    [
+     22,
+     "source_field"
+    ],
+    [
+     22,
+     "status"
+    ]
+   ]
+  },
+  {
+   "check": "LER_ADDEXP_2026-10-31_package.zip hash unchanged",
+   "pass": true,
+   "detail": "099291dee766f0a6"
+  },
+  {
+   "check": "LER_ADDEXP_2026-10-31_package_r1.zip hash unchanged",
+   "pass": true,
+   "detail": "f5d8e12b2bc20c05"
+  },
+  {
+   "check": "original directory matches its package manifest",
+   "pass": true,
+   "detail": 127
+  },
+  {
+   "check": "r1 directory matches its package manifest",
+   "pass": true,
+   "detail": 134
+  },
+  {
+   "check": "frozen code hashes verify",
+   "pass": true,
+   "detail": 37
+  },
+  {
+   "check": "frozen input hashes verify",
+   "pass": true,
+   "detail": 41
+  },
+  {
+   "check": "initial input hashes, both manuscripts included verify",
+   "pass": true,
+   "detail": 16
+  },
+  {
+   "check": "saved run files verify",
+   "pass": true,
+   "detail": 72
+  },
+  {
+   "check": "protocol stamp verifies",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

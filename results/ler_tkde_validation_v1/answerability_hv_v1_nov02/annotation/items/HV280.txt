@@ -1,0 +1,27 @@
+Item HV280
+
+Question:
+In the Cherokee Rose episode of "The Walking Dead," the character that continues to search for Sophia Peletier is portrayed by an actor who is also famous for his work in what company's advertisements?
+
+Answer to judge:
+Prada
+
+Passages shown to the system (exactly as displayed):
+
+[1] Cherokee Rose (The Walking Dead)
+"Cherokee Rose" is the fourth episode of the second season and 10th episode overall of the post-apocalyptic horror television series "The Walking Dead", which aired on AMC in the United States on November 6, 2011.  The episode was written by Evan Reilly and directed by Billy Gierhart.  In the episode, the group of survivors move to the home of Hershel Greene (Scott Wilson).  While the group contemplates on what to do, Daryl Dixon (Norman Reedus) continues to search for Sophia Peletier (Madison Lintz).
+
+[2] Save the Last One
+"Save the Last One" is the third episode of the second season and 9th episode overall of the post-apocalyptic horror television series "The Walking Dead".  It first aired on AMC in the United States on October 30, 2011.  The episode was written by Scott M. Gimple and directed by Phil Abraham.  In the episode, Shane Walsh (Jon Bernthal) and Otis (Pruitt Taylor Vince) desperately attempt to flee the walker-infested high school in order to deliver supplies to a dying Carl Grimes (Chandler Riggs).  Meanwhile, Daryl Dixon (Norman Reedus) and Andrea (Laurie Holden) continue to search for Sophia Peletier (Madison Lintz).
+
+[3] Sophia Peletier
+Sophia Peletier is a fictional character from the comic series "The Walking Dead" and is portrayed by Madison Lintz in the television series of the same name.  She is the daughter of Carol Peletier, who is fiercely protective of her, as is Carl Grimes, with whom she becomes close friends during the zombie outbreak.  She becomes a major focal point in both media, despite her limited involvement in many of the central conflicts faced by the other characters.
+
+[4] What Lies Ahead
+"What Lies Ahead" is the first episode of the second season and 7th episode overall of the post-apocalyptic horror television series "The Walking Dead".  It originally aired on AMC in the United States on October 16, 2011.  It was written by series developer Frank Darabont (under the pseudonym "Ardeth Bey") and series creator Robert Kirkman, and directed by Gwyneth Horder-Payton and Ernest Dickerson.  In this episode, Rick Grimes (Andrew Lincoln) leads his group toward Fort Benning, Georgia, but during an encounter with a herd of zombies, colloquially referred to as "walkers", Sophia Peletier (Madison Lintz) goes missing, and a search group is formed.
+
+[5] Norman Reedus
+Norman Mark Reedus (born January 6, 1969) is an American actor and model, best known for his role as Daryl Dixon on the AMC horror drama series "The Walking Dead", and as Murphy MacManus in "The Boondock Saints".  He has also acted in numerous films, appeared in and created several videos, provided video game voiceovers, and modeled for various fashion designers (most recognizably Prada in the 1990s).
+
+[6] Carol Peletier
+Carol Peletier ( ) is a fictional character from the comic book series "The Walking Dead" and is portrayed by Melissa McBride in the American television series of the same name.  Carol is introduced in the comics in the third issue of the first volume, "Days Gone Bye," in 2003, and the third episode of the first season of the television series in 2010, as a meek housewife and mother of Sophia at the survival camp in Atlanta, Georgia.  Initially a recurring cast member, McBride was upgraded to a series regular position at the onset of the second season, and the character's role has predominantly increased since the fourth season.  The character's arc has been described as a "hero's journey" by executive producer Scott M. Gimple, having made many difficult decisions in order to survive.

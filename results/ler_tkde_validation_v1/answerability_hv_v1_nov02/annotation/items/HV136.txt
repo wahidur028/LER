@@ -1,0 +1,27 @@
+Item HV136
+
+Question:
+What was the name of the Hero and the Terror star's character in Walker, Texas Ranger?
+
+Answer to judge:
+Cordell Walker
+
+Passages shown to the system (exactly as displayed):
+
+[1] Hero and the Terror
+Hero and the Terror is a 1988 action film starring martial arts star Chuck Norris, directed by William Tannen. Produced by Menahem Golan, written by Michael Blodgett, and was distributed by Cannon Films. The film stars Norris as Danny O'Brien as a cop trying to stop a serial killer, Simon Moon known as "The Terror".
+
+[2] Sheree J. Wilson
+Sheree Julienne Wilson (born December 12, 1958) is an American actress, producer, businesswoman, and model. She is best known for her roles as April Stevens Ewing on the American primetime television series Dallas (1986 -- 1991) and as Alex Cahill - Walker on the television series Walker, Texas Ranger (1993 -- 2001).
+
+[3] Sheree J. Wilson
+Sheree Julienne Wilson (born on December 12, 1958) is an American actress, producer, businesswoman, and model. She is best known for her roles as April Stevens Ewing on the American primetime television series Dallas (1986 -- 1991) and as Alex Cahill - Walker on the television series Walker, Texas Ranger (1993 -- 2001).
+
+[4] Walker, Texas Ranger
+Name Portrayed by Occupation Seasons Pilot 5 6 7 8 Cordell Walker Chuck Norris Texas Ranger Main James Trivette Clarence Gilyard Texas Ranger Main Alexandra Cahill Sheree J. Wilson Assistant District Attorney Main CD Parker Gailard Sartain former Texas Ranger, bar owner Main Noble Willingham Main Raymond Firewalker Floyd Westerman, Apesanahkwat Walker's uncle Main Guest Trent Malloy Jimmy Wlcek karate instructor, private detective Recurring Main Carlos Sandoval Marco Sanchez police detective Recurring Main Francis Gage Judson Mills Texas Ranger Main Sydney Cooke Nia Peeples Texas Ranger Main
+
+[5] Seth Maness
+Michael Seth Maness ( ; born October 14, 1988) is an American professional baseball pitcher in the Texas Rangers organization. He previously played in MLB for the St. Louis Cardinals and Kansas City Royals.
+
+[6] Scott Cooley
+Scott Cooley (1845 – June 1876) was an Old West Texas Ranger and later outlaw, best known for his association with gunman Johnny Ringo.

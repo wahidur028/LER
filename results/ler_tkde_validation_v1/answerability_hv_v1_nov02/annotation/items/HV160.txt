@@ -1,0 +1,27 @@
+Item HV160
+
+Question:
+How many United States House of Representatives does Maine's congressional districts have?
+
+Answer to judge:
+2
+
+Passages shown to the system (exactly as displayed):
+
+[1] Maine's congressional districts
+Maine is divided into 2 congressional districts, each represented by an elected member of the United States House of Representatives.
+
+[2] Maine Democratic caucuses, 2008
+The Maine Democratic Presidential Caucuses took place on February 10, 2008, and had 24 delegates at stake.  The winner in each of Maine's two congressional districts received all of that district's total delegates, which totaled 16.  Another eight delegates were awarded to the statewide winner, Barack Obama, at the Maine Democratic Party Statewide Convention on May 31, 2008.  These 24 delegates represented Maine at the Democratic National Convention in Denver, Colorado.  Another 10 unpledged delegates, known as superdelegates, also attended the convention and cast their votes as well.
+
+[3] Thomas M. Reynolds
+Thomas M. Reynolds (born September 3, 1950), commonly known as Tom Reynolds, is a politician from the U.S. state of New York, formerly representing the state's 27th and 26th Congressional districts in the United States House of Representatives.  He is best known as the engineer of historic losses in his capacity at Chairman of the Republican Congressional Campaign Committee.  Reynolds was chairman of the National Republican Congressional Committee, the official Republican House campaign organization, for the 2006 election cycle.  He retired amid scandal at the end of the 110th Congress.  Chris Lee was elected to succeed him.
+
+[4] Massachusetts's congressional districts
+Massachusetts is currently divided into 9 congressional districts, each represented by a member of the United States House of Representatives.  After the 2010 census, the number of Massachusetts' seats was decreased from 10 to 9 due to the State's low growth in population since the year 2000.  This mandatory redistricting after the 2010 census eliminated Massachusetts's 10th congressional district, and also caused a major shift in how the state's congressional districts are currently drawn.
+
+[5] Oklahoma's congressional districts
+As of the 2010 census, there are five Oklahoma United States congressional districts.  Oklahoma was one of the states that was able to keep the same number of congressional districts from the previous census.  Oklahoma, in the past, has had as many as nine House of Representatives seats.
+
+[6] Wisconsin's 8th congressional district
+Wisconsin's 8th congressional district is a congressional district of the United States House of Representatives in northeastern Wisconsin.  The district includes Green Bay and Appleton.  It is currently represented by Mike Gallagher, a Republican.  Gallagher won the open seat vacated by Reid Ribble.  It is also one of two Congressional Districts to ever elect a Catholic Priest, Robert John Cornell.

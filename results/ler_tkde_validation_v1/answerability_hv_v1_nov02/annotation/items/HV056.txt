@@ -1,0 +1,27 @@
+Item HV056
+
+Question:
+In what county is the community, to which the character Everett Turner is travelling to in the book "Away West", located?
+
+Answer to judge:
+Graham County
+
+Passages shown to the system (exactly as displayed):
+
+[1] Away West
+Scraps of Time: 1879, Away West is a 2006 book by Patricia McKissack about a farmboy, Everett Turner, who runs away and joins the Exodusters, travelling to Nicodemus, Kansas.
+
+[2] Everett, New Jersey
+Everett is an unincorporated community located along the border of Holmdel and Middletown townships in Monmouth County, New Jersey, United States.  The community is located on Everett Road (County Route 52), along which the township line runs, at its intersection with Stillwell Road and Sunnyside Road.  Most of the area in Everett is composed of homes with some farmlands nearby.  Holmdel's Bell Labs Complex is located to the west of Everett.
+
+[3] Turner, Montana
+Turner is a census-designated place and unincorporated community in Blaine County, Montana, United States.  Turner is located on Montana State Highway 241 41.5 mi east-northeast of Chinook.  Its population was 61 as of the 2010 census.  Turner has a post office with ZIP code 59542; it also has an airport, Turner Airport.  Turner is the farthest community in the continental U.S. from a Major League Baseball park; it lies 646.93 mi from Safeco Field in Seattle, the nearest park.
+
+[4] Llanegryn
+Llanegryn is a village and a community in Gwynedd, north-west Wales.  It was formerly part of the historic county of Merionethshire (Welsh: "Meirionnydd, Sir Feirionnydd" ).  It is located within Snowdonia National Park south of the Snowdonia ("Eryri") mountain range.  Travelling by road, it is around 4 mi north-east of Tywyn and 17 mi south-west of Dolgellau.  The nearest railway stations are at Tonfanau and Llwyngwril, both less than 3 mi away.
+
+[5] Nicodemus, Kansas
+Nicodemus is an unincorporated community in Graham County, Kansas, United States.  The community was founded in 1877 and is named for the Biblical figure Nicodemus.
+
+[6] Turner Historic District
+The Turner Historic District encompasses the 19th-century core of the small community of Cypert in rural Phillips County, Arkansas.  Located at the junction of Arkansas Highway 318 and County Road 606, south-southwest of Marvell, the district includes a store and house, both built and operated by members of the Turner family, who were among the first to settle the area.  The John L. Turner House, built in 1896, is unusual as a relatively high-style Queen Anne Victorian for such a remote rural area.  The N. B. Turner & Son Store, built in 1892, is wood-frame structure with Folk Victorian styling.  Both properties continue to be owned by members of the Turner family.

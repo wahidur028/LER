@@ -1,0 +1,27 @@
+Item HV221
+
+Question:
+Where did Ulysses S. Grant Jr.'s father graduate from?
+
+Answer to judge:
+U.S. military academy
+
+Passages shown to the system (exactly as displayed):
+
+[1] Ulysses S. Grant Jr.
+Ulysses Simpson "Buck" Grant Jr. (July 22, 1852 – September 25, 1929) was an American attorney and entrepreneur. He was the second son of President Ulysses S. Grant.
+
+[2] Ulysses S. Grant
+Ulysses S. Grant (born Hiram Ulysses Grant; April 27, 1822 – July 23, 1885) was an American soldier and politician who served as the 18th president of the United States from 1869 to 1877. Before his presidency, Grant led the Union Army in winning the American Civil War. As president, Grant worked with the Radical Republicans in the Reconstruction of the Union while having to deal with corruption in his administration. Raised in Ohio, young Grant possessed an exceptional ability with horses, which served him well through his military career. He was admitted to West Point and graduated from the U.S. military academy in 1843. Grant served with distinction in the Mexican–American War. In 1848, he married Julia Dent, and together they had four children. Grant abruptly resigned his army commission in 1854 and returned to his family, but lived in poverty for seven years. During the Civil War, he joined the Union Army in 1861, and led the Vicksburg campaign, which gained control of the Mississippi River in 1863. After Grant's victory at Chattanooga, President Abraham Lincoln promoted Grant to Lieutenant General. For thirteen months, Grant fought Robert E. Lee during the high casualty Overland Campaign and at Petersburg. On April 9, 1865, Lee surrendered to Grant at Appomattox. A week later, Lincoln was assassinated, and was succeeded by President Andrew Johnson, who promoted Grant to General of the Army in 1866. Later Grant openly broke with Johnson over Reconstruction policies; Grant used the reconstruction acts, which had been passed over Johnson's veto, to enforce civil rights for African freedmen. A war hero but a reluctant politician , Grant was unanimously nominated by the Republican Party and was elected president in 1868. As president, Grant stabilized the post-war nati...
+
+[3] Ulysses S. Grant IV
+Ulysses S. Grant IV( May 23, 1893 – March 11, 1977) was the son of Ulysses S. Grant, Jr. and the grandson of General of the Army and President of the United States Ulysses S. Grant and United States Senator Jerome B. Chaffee of Colorado. He was an American geologist and paleontologist known for his work on the fossil mollusks of the California Pacific Coast. He was born at his father's farm, Merryweather Farm, in Salem Center, Westchester County, New York. Shortly after his birth, the family moved to San Diego, California.
+
+[4] Chapman Grant
+Chapman Grant (March 27, 1887 – January 5, 1983) was an American herpetologist, historian, and publisher. He was the last living grandson of United States President Ulysses S. Grant He was married and had two children, one of whom survived him, his only son Ulysses S. Grant V.
+
+[5] Albie Grant
+Albert V." Albie" Grant, Jr.( October 7, 1943 – April 14, 2004) was an American college basketball standout at Long Island University( LIU), professional player for the ABA's New Jersey Americans, school teacher, and medical doctor.
+
+[6] W. V. Grant
+Walter Vinson Grant, Jr., who goes by W. V. Grant( born May 25, 1945), is a televangelist whose ministry has been based in the Greater Dallas area.

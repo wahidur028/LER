@@ -1,0 +1,27 @@
+Item HV218
+
+Question:
+Which film has the director who died later, The More The Merrier or Sleep, My Love?
+
+Answer to judge:
+Sleep, My Love
+
+Passages shown to the system (exactly as displayed):
+
+[1] The More the Merrier
+The More the Merrier is a 1943 American comedy film made by Columbia Pictures which makes fun of the housing shortage during World War II, especially in Washington, D.C. The picture stars Jean Arthur, Joel McCrea and Charles Coburn. The movie was directed by George Stevens. The film was written by Richard Flournoy, Lewis R. Foster, Frank Ross, and Robert Russell, from" Two's a Crowd", an original story by Garson Kanin( uncredited). This film was remade in 1966 as" Walk, Do n't Run", with Cary Grant, Samantha Eggar and Jim Hutton.
+
+[2] Sleep, My Love
+Sleep, My Love is a 1948 American film noir directed by Douglas Sirk and starring Claudette Colbert, Robert Cummings and Don Ameche.
+
+[3] Charles Coburn
+Charles Douville Coburn( June 19, 1877 – August 30, 1961) was an American actor. He was nominated for a Best Supporting Actor Academy Award three times – in" The Devil and Miss Jones"( 1941)," The More the Merrier"( 1943), and" The Green Years"( 1946) – winning for his performance in" The More the Merrier". He was honored with a star on the Hollywood Walk of Fame in 1960 for his contribution to the film industry.
+
+[4] Robert W. Russell
+Robert Wallace Russell( January 19, 1912 – February 11, 1992) was an American writer for movies, plays, and documentaries. He was nominated for two Academy Awards for Best Writing, Original Story and Best Writing, Screenplay on the 1943 film" The More the Merrier". He died in 1992 in New York City, shortly after his 80th birthday.
+
+[5] George Stevens
+George Cooper Stevens( December 18, 1904 – March 8, 1975) was an American film director, producer, screenwriter and cinematographer. Among his most notable films are" A Place in the Sun"( 1951; winner of six Academy Awards including Best Director)," Shane"( 1953; Oscar nominated)," Giant"( 1956; Oscar for Best Director), and" The Diary of Anne Frank"( 1959; nominated for Best Director).
+
+[6] Douglas Sirk
+Douglas Sirk( born Hans Detlef Sierck; 26 April 1897 – 14 January 1987) was a German film director best known for his work in Hollywood melodramas of the 1950s. Sirk started his career in Germany as a stage and screen director, but he left to Hollywood in 1937 because his Jewish wife was persecuted by the Nazis. In the 1950s, he achieved his greatest commercial success with film melodramas like" Imitation of Life All That Heaven Allows Written on the WindMagnificent Obsession" and" A Time to Love and a Time to Die". While those films where initially panned by critics as sentimental women's pictures, they are today widely regarded by film directors, critics and scholars as masterpieces. His work is seen as" critique of the bourgeoisie in general and of 1950s America in particular", while painting a" compassionate portrait of characters trapped by social conditions". Beyond the surface of the film, Sirk worked with complex mise en scenes and lush Technicolor colors to subtly underline his message.

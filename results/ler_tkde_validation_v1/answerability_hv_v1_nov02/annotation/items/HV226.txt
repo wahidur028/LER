@@ -1,0 +1,27 @@
+Item HV226
+
+Question:
+Which film has the director who died later, Revenge Of The Snakes or The Colditz Story?
+
+Answer to judge:
+Revenge Of The Snakes
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Colditz Story
+The Colditz Story is a 1955 British prisoner of war film starring John Mills and Eric Portman and directed by Guy Hamilton. It is based on the book written by Pat Reid, a British army officer who was imprisoned in Oflag IV- C, Colditz Castle, in Germany during the Second World War and who was the Escape Officer for British POWs within the castle.
+
+[2] Revenge of the Snakes
+Revenge of the Snakes or( Turkish language: Yılanların öcü) is a 1962 Turkish realist drama film directed by Metin Erksan and based on a novel by Fakir Baykurt. The film covered issues of an unwanted pregnancy in a small farming village and addressed numerous moral and social issues. The film was remade in 1985.
+
+[3] Machiel van den Heuvel
+Machiel van den Heuvel( 7 May 1900, Haarlemmermeer – 29 June 1946, near Bandung) was a Dutch army officer. As a prisoner- of- war in Oflag IV- C at Colditz Castle, Germany, during World War II, he served as Escape Officer for the Dutch POWs, a role also held by Captain Pat Reid, the author of" The Colditz Story", for the British. Van den Heuvel played a key role in most Dutch officer escapes( such as Hans Larive, Francis Steinmetz and Anthony Luteyn) during the war.
+
+[4] Kenneth Lockwood
+Captain Kenneth Lockwood( 17 December 1911- 8 October 2007) was a stockbroker and an officer in the British Army. He was one of the first six British prisoners of war to arrive at Oflag IV- C, Colditz, in 1940. He made and assisted in numerous escape attempts, working with the chairman of the escape committee, Pat Reid, and was still at the castle when it was liberated by the US Army in April 1945. He was the honorary secretary of the Colditz Association for 50 years. Lockwood was born in London, the son of a jobber at the London Stock Exchange. He was educated at Whitgift School in Croydon, and then worked for his father's firm in the City of London. He joined the Territorial Army's 22nd( County of London) Battalion of the London Regiment( The Queen's Royal West Surreys) in 1933. He was mobilized in August 1939 and trained at Yeovil before being posted to Le Mans, commanding a company of the 1st/ 6th Battalion of the Queen's Royal Regiment. After marching with his unit to Belgium, he was captured in the retreat to Dunkirk in May 1940. He was sent to Oflag VII- C, at Laufen Castle. With six other prisoners, including Pat Reid, he dug a tunnel to escape, thought to be the first escape from a German prisoner of war camp in the Second World War. They escaped in two groups of three, with Reid leading the first group and Lockwood in the second group with Captain Harry Elliott of the Irish Guards and Captain Dick Howe of the Royal Tank Regiment. All six were recaptured and sent to Colditz Castle, where they became the first British prisoners to join three Canadians, who had arrived the previous day, and over 100 Poles, who had been there since September 1939. Lockwood made and assisted in numerous escape attempts, working with the chairman of the escape committee, Pat Reid. R...
+
+[5] Guy Hamilton
+Mervyn Ian Guy Hamilton, DSC( 16 September 1922 – 20 April 2016) was an English film director. He directed 22 films from the 1950s to the 1980s, including four James Bond films.
+
+[6] Metin Erksan
+Metin Erksan( January 1, 1929 – August 4, 2012), born İsmail Metin Karamanbey, was a Turkish film director and art historian.

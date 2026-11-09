@@ -1,0 +1,27 @@
+Item HV266
+
+Question:
+Which film has the director died later, Beyaz Ölüm or Raggedy Rose?
+
+Answer to judge:
+Beyaz Ölüm
+
+Passages shown to the system (exactly as displayed):
+
+[1] Raggedy Rose
+Raggedy Rose is a 1926 film American silent comedy film starring Mabel Normand. The film was co-written by Stan Laurel, and directed by Richard Wallace.
+
+[2] Beyaz Ölüm
+Beyaz Ölüm is a 1983 Turkish crime drama film, directed by Halit Refiğ and starring Tarik Akan, Ahu Tugba, and Yaprak Özdemiroglu.
+
+[3] Richard Wallace (director)
+Richard Wallace( August 26, 1894 – November 3, 1951) was an American film director. He began working in the editing department at Mack Sennett Studios in the early 1920s. He later moved on to rival Hal Roach Studios where he began directing two- reel films, on some of which he collaborated with Stan Laurel. In 1926, Wallace began directing feature- length films. Several of Wallace's memorable films include three Shirley Temple films," A Night to Remember"( 1943) with Loretta Young, and" The Little Minister"( 1934) with Katharine Hepburn. He was a founding member of the Directors Guild of America. He died of a heart attack.
+
+[4] Witold Leszczyński
+Witold Leszczyński( 16 August 1933 – 1 September 2007) was a Polish film director and screenwriter. In 1967 he graduated from the National Film School in Łódź. He directed over thirty films between 1959 and 2007. Most known for" Żywot MateuszaMatthew's Days") based on a novel by Norwegian writer Tarjei Vesaas," Konopielka", adapted from the novel of Edward Redliński," Siekierezada" based on a novel by Edward Stachura and many others films. He received numerous awards, including Grand Prix at the Polish Film Festival in 1986. The director died during the shoot of his film" Stary człowiek i pies The Old Man and the Dog") in 2007.
+
+[5] Halit Refiğ
+Halit Refiğ (5 March 1934 – 11 October 2009) was a Turkish film director, film producer, screenwriter and writer. He made around sixty films, including feature films, documentaries and TV serials. He is considered to be the pioneer of the National Cinema movement and the initiator of the production of TV serials in Turkey.
+
+[6] Mohsen Eslamzadeh
+Mohsen Eslamzadeh is an Iranian documentary filmmaker. He is the director of" Alone Among The Taliban". This film has won the best documentary award at the 44th Athens International Film and Video Festival in the United States. This film has won the best documentary award at the 12th Marbella International Film Festival in Spain. This film has won the Shahid Avini Award offers.

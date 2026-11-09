@@ -1,0 +1,27 @@
+Item HV210
+
+Question:
+Which film has the director who was born later, The Golden Trail or Young Medardus?
+
+Answer to judge:
+Young Medardus
+
+Passages shown to the system (exactly as displayed):
+
+[1] Young Medardus
+Young Medardus( German: Der junge Medardus) is a 1923 Austrian silent historical drama film directed by Michael Curtiz and starring Victor Varconi, Egon von Jordan and Agnes Esterhazy. Based on a play by Arthur Schnitzler, it is set during the 1809 French occupation of Vienna during the Napoleonic Wars. It was shot at the Schönbrunn Studios in Vienna and on location in the city. The film's sets were designed by the art directors Artur Berger and Julius von Borsody.
+
+[2] The Golden Trail
+The Golden Trail is an American silent film released in 1920. Directed by Jean Hersholt and Lewis H. Moomaw, the script was written by Elizabeth Mahoney.
+
+[3] Michael Curtiz
+Michael Curtiz (born Manó Kaminer(1886-1905) Mihály Kertész (1905); December 24, 1886 April 11, 1962) was a Hungarian-born American film director, recognized as one of the most prolific directors in history. He directed classic films from the silent era and numerous others during Hollywood's Golden Age, when the studio system was prevalent. Curtiz was already a well-known director in Europe when Warner Bros. invited him to Hollywood in 1926, when he was 39 years of age. He had already directed 64 films in Europe, and soon helped Warner Bros. become the fastest-growing movie studio. He directed 102 films during his Hollywood career, mostly at Warners, where he directed ten actors to Oscar nominations. James Cagney and Joan Crawford won their only Academy Awards under Curtiz's direction. He put Doris Day and John Garfield on screen for the first time, and he made stars of Errol Flynn, Olivia de Havilland, and Bette Davis. He himself was nominated five times and won twice, once for Best Short Subject for "Sons of Liberty" and once as Best Director for "Casablanca". Curtiz introduced to Hollywood a unique visual style using artistic lighting, extensive and fluid camera movement, high crane shots, and unusual camera angles. He was versatile and could handle any kind of picture: melodrama, comedy, love story, film noir, musical, war story, Western, or historical epic. He always paid attention to the human-interest aspect of every story, stating that the "human and fundamental problems of real people" were the basis of all good drama. Curtiz helped popularize the classic swashbuckler with films such as "Captain Blood" (1935) and "The Adventures of Robin Hood" (1938). He directed many dramas which today are also considered classics, "Angels with Dirty Faces" (1938), "The Sea Wo...
+
+[4] Catherine I of Russia
+Catherine I( born, later known as Marta Samuilovna Skavronskaya; –) was the second wife of Peter the Great and Empress of Russia from 1725 until her death.
+
+[5] Jean Hersholt
+Jean Pierre Carl Buron( 12 July 1886 – 2 June 1956), known professionally as Jean Hersholt, was a Danish- American actor. He is best known for starring on the radio series" Dr. Christian"( 1937 – 1954) and in the film" Heidi"( 1937). Asked how to pronounce his name, he told" The Literary Digest In English," her'sholt"; in Danish," hairs'hult Of his total credits, 75 were silent films and 65 were sound films( 140 total); he directed four.
+
+[6] W. Augustus Barratt
+W. Augustus Barratt( 1873- 1947) was a Scottish- born, later American, songwriter and musician.

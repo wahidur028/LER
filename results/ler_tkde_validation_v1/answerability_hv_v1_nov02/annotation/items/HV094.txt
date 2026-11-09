@@ -1,0 +1,27 @@
+Item HV094
+
+Question:
+The American rock band from Ukiah, California in which Davey Havok and Adam Carson participate has made how many live albums?  
+
+Answer to judge:
+1
+
+Passages shown to the system (exactly as displayed):
+
+[1] AFI (band)
+AFI (abbreviation for A Fire Inside) is an American rock band from Ukiah, California, formed in 1991.  They have had the same lineup since 1998: lead vocalist Davey Havok, drummer and backup vocalist Adam Carson, with bassist Hunter Burgan and guitarist Jade Puget, who both play keyboard and contribute backup vocals.  Of the current lineup, Havok and Carson are the two remaining original members.
+
+[2] Adam Carson
+Adam Alexander Carson (born February 5, 1975) is the drummer of the punk rock and horror punk band AFI.  He and Davey Havok are the two original members left in the lineup.  Carson also filled in as drummer for the psychobilly band Tiger Army.  His drumming can be found on Tiger Army's "Early Years EP" as well as their debut album "Tiger Army".  Carson was also a member of Influence 13 – a band formed by Nick 13, Jade Puget (who joined AFI in 1998), Geoff Kresge (who left AFI in 1996), and two other friends.
+
+[3] Davey Havok
+David Paden Marchand (born November 20, 1975), known professionally as Davey Havok, is the lead vocalist of the American rock band AFI, the electronic music band Blaqk Audio, hardcore band XTRMST, and new wave band Dreamcar.
+
+[4] Knife Fight (film)
+Knife Fight is an American political thriller film.  It stars Rob Lowe, Carrie-Anne Moss, Jamie Chung, Richard Schiff, Amanda Crew, Julie Bowen and Ryan Alosio.  It is directed by Bill Guttentag and co-written by Bill Guttentag and former Al Gore spokesman Chris Lehane.  The film was shot in San Francisco, California.  The film premiered at the 2012 Tribeca Film Festival and was released theatrically in the United States on January 25, 2013 and was released on demand and digitally on January 28, 2013.  Davey Havok of the band AFI makes an appearance.
+
+[5] Geoff Kresge
+Geoff Kresge is a songwriter, guitarist, bassist, and record producer.  He played with the punk rock/horror punk band AFI for most of their early career, from 1992 through 1997, and co-wrote the majority of their early material alongside frontman Davey Havok.  During an AFI hiatus in 1993, he briefly moved to New York to join street punk band Blanks 77.  He later went on to play with Canadian horror rock group The Forbidden Dimension and also a high-energy rock band, The Daggers, before subsequently joining the psychobilly band Tiger Army.  Though he played an electric bass in his previous bands, for Tiger Army he chose an upright bass.
+
+[6] AFI discography
+The discography of American alternative rock band AFI consists of ten studio albums, one live album, one compilation album, one video album, twelve extended plays, nineteen singles and fourteen music videos.

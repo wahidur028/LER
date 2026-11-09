@@ -1,0 +1,27 @@
+Item HV030
+
+Question:
+Which film has the director who died earlier, Legion Of Terror or Tumse Achha Kaun Hai?
+
+Answer to judge:
+Legion Of Terror
+
+Passages shown to the system (exactly as displayed):
+
+[1] Tumse Achha Kaun Hai
+Tumse Achha Kaun Hai is a 1969 Indian film, written by Sachin Bhowmick and produced- directed by Pramod Chakravorty. The film starred Shammi Kapoor, Babita, Mehmood, Lalita Pawar and Pran. The music was composed by the duo Shankar Jaikishan and song lyrics written by Hasrat Jaipuri.
+
+[2] Legion of Terror
+Legion of Terror is a 1936 American drama/action film, directed by Charles C. Coleman. The film, which stars Bruce Cabot, Marguerite Churchill, Ward Bond, and Crawford Weaver, is a fictionalized story about the real-life Ku Klux Klan splinter group called the Black Legion of the 1930s. It was inspired by the May 1935 murder in Michigan of Charles Poole, a Works Progress Administration worker. The film preceded and also inspired the making of the critically acclaimed 1937 Warner Bros. feature film "Black Legion", which co-starred Humphrey Bogart, Dick Foran, Erin O'Brien-Moore and Ann Sheridan which was based on the same case.
+
+[3] Kaun Hai Jo Sapno Mein Aaya
+Kaun Hai Jo Sapno Mein Aaya is a 2004 Indian Romantic movie.
+
+[4] Hard to Die
+Hard to Die( also known as Tower of Terror or Sorority House Massacre III) is a 1990 American comedy slasher film written by Mark Thomas McGee and James B. Rogers, directed by Jim Wynorski, and starring Gail Harris and Melissa Moore. The film features a similar storyline and many of the same actresses from Wynorski's previous film. The film was released as a direct- to- video film in 1990, but it was released theatrically in 1992 under the name" Tower of Terror" and received an NC- 17 rating.
+
+[5] Pramod Chakravorty
+Pramod Chakravorty( 15 August 1929 – 12 December 2004) was an Indian Hindi film producer and director.
+
+[6] Charles C. Coleman (director)
+Charles Clifford Coleman( December 29, 1901 – May 25, 1972) was an American film director. Although as a full director he only generally directed 1930s B-films( often credited as C.C. Coleman Jr.), it was an assistant director he was most prolific. As assistant director he worked on some of the biggest and most acclaimed pictures of the Golden Hollywood era, and was a frequent collaborator with Billy Wilder. Among his credits as assistant director are" Twentieth Century"( 1934)," Mr Deeds Goes to Town"( 1936)," Lost Horizon"( 1937)," Holiday Inn"( 1942)," Five Graves to Cairo"( 1943)," Double Indemnity"( 1944)," The Blue Dahlia"( 1946)," The Heiress"( 1949)," Sunset Boulevard Ace in the Hole"( 1951)," A Place in the Sun"( 1951)," Stalag 17"( 1954)," Sabrina"( 1954)," The Spirit of St. Louis"( 1957)," Vertigo"( 1958), and" Hud"( 1963).

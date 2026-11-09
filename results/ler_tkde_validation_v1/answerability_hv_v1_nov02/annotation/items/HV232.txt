@@ -1,0 +1,27 @@
+Item HV232
+
+Question:
+What is the place of birth of the director of film The Bartered Bride (1932 Film)?
+
+Answer to judge:
+Germany
+
+Passages shown to the system (exactly as displayed):
+
+[1] The Bartered Bride (1932 film)
+The Bartered Bride  is a 1932 German musical comedy film directed by Max Ophüls and starring Jarmila Novotná, Otto Wernicke and Karl Valentin. It is based on the comic opera of the same name by Czech composer Bedřich Smetana. It was shot at the Bavaria Studios in Munich. The film's sets were designed by the art director Erwin Scharf.
+
+[2] Karel Hruška
+Karel Hruška( 14 June 1891 – 17 October 1966) was a Czech tenor, radio personality, and actor of the stage and film. He was an unusual singer for his day in that he recorded and performed both classical and popular music. Possessing a great comic talent, he specialized in creating character parts on the opera stage. He was a much loved Principál komediantů in Bedřich Smetana's" The Bartered Bride", notably portraying the role a total of 855 times during his career.
+
+[3] Erwin Sembach
+Erwin Schück( 1879 – 1919), better known by his stage name Erwin Sembach, was an opera singer with the Vienna Volksoper during its earliest years of producing operas, immediately before and during World War I. His greatest roles there were Masetto in Mozart's" Don Giovanni", Papageno in Mozart's" The Magic Flute", and Krušina in Smetana's" The Bartered Bride".
+
+[4] The Bartered Bride (1960 film)
+The Bartered Bride is a 1960 TV play broadcast by the Australian Broadcasting Corporation. It was an opera directed by Christopher Muir.
+
+[5] Max Ophüls
+Maximillian Oppenheimer (6 May 1902 – 26 March 1957), known as Max Ophüls , was a German-born film director who worked in Germany (1931–1933), France (1933–1940 and 1950–1957), and the United States (1947–1950). He made nearly 30 films, the latter ones being especially notable: "La Ronde" (1950), "Le Plaisir" (1952), "The Earrings of Madame de…" (1953) and "Lola Montès" (1955). He was credited as Max Opuls on several of his American films, including "The Reckless MomentCaughtLetter from an Unknown Woman", and "The Exile". The annual Filmfestival Max Ophüls Preis in Saarbrücken is named after him.
+
+[6] Peter Levin
+Peter Levin is an American director of film, television and theatre.

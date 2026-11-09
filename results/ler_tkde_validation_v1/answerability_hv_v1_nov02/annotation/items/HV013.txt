@@ -1,0 +1,27 @@
+Item HV013
+
+Question:
+What car did the German rally driver, who won victories for Fiat, Opel, Lancia, and Audi drive?
+
+Answer to judge:
+Lancia Rally 037
+
+Passages shown to the system (exactly as displayed):
+
+[1] Walter Röhrl
+Walter Röhrl (born 7 March 1947) is a German rally and auto racing driver, with victories for Fiat, Opel, Lancia and Audi as well as Porsche, Ford and BMW.
+
+[2] Armin Kremer
+Armin Kremer (born December 4, 1968, Crivitz, East Germany) is a German rally driver who is currently competing in the 2013 World Rally Championship season in the WRC-2 class.  He began rallying in the WRC at the 1995 Rally de Portugal and has entered various rallies since.  He won the European Rally Championship in 2001 driving a Toyota Corolla WRC and the Asia-Pacific Rally Championship in 2003 in a Mitsubishi Lancer Evo VII.
+
+[3] Armin Schwarz
+Armin Schwarz (born 16 July 1963) is a German rally driver.  He competed in the World Rally Championship from 1988 to 2005, winning the 1991 Rally Catalunya and taking six other podium finishes.  Outside the WRC, he won the German Rally Championship (1987–88), the European Rally Championship (1996) and the "Rally Masters" event at the Race of Champions (2000).
+
+[4] Lars-Erik Torph
+Lars-Erik Torph (January 11, 1961 – January 23, 1989) was a Swedish rally driver.  He debuted in the World Rally Championship in 1980 and took his first points at his home event, the Swedish Rally, in 1984.  Driving a Toyota Celica TCT, a Toyota Supra 3.0i and an Audi Coupé Quattro, he went on to finish on the podium four times.  After just turning 28, Torph and his co-driver Bertil-Rune Rehnfeldt died while spectating the 1989 Monte Carlo Rally, after Lancia driver Alex Fiorio lost control of his Delta Integrale and crashed into them.
+
+[5] Antonio Fassina
+Antonio "Tony" Fassina (born July 26, 1945) is a former rally driver from Italy.  He won the Italian Rally Championship in 1976 and 1979 driving a Lancia Stratos HF, and then again in 1981 behind the wheel of an Opel Ascona.  In 1982, he drove the Ascona to victory in the European Rally Championship.  He also competed with success in the Italian round of the World Rally Championship, Rallye Sanremo, scoring four top five results between 1976 and 1981, including outright victory in the 1979 event ahead of Walter Röhrl.
+
+[6] Lancia Rally 037
+The Lancia Rally ("Tipo 151", also known as the Lancia Rally 037, Lancia 037 or Lancia-Abarth #037 from its Abarth project code "037") was a mid-engine sports car and rally car built by Lancia in the early 1980s to compete in the FIA Group B World Rally Championship.  Driven by Markku Alén, Attilio Bettega, and Walter Röhrl, the car won Lancia the manufacturers' world championship in the 1983 season.  It was the last rear-wheel drive car to win the WRC.
