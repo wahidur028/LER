@@ -1,0 +1,148 @@
+{
+  "cr_v1_memory_csv": [
+    {
+      "scope": "c101_e1",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5329.0",
+      "peak_device_gpu_mb": "8811.0",
+      "peak_runner_rss_mb": "1632.0078125",
+      "peak_ollama_rss_mb": "11824.03515625",
+      "elapsed_s": "40702.14323558658",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c101_e2",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8941.0",
+      "peak_runner_rss_mb": "1650.34375",
+      "peak_ollama_rss_mb": "12471.1875",
+      "elapsed_s": "40754.5589718055",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c101_e3",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8679.0",
+      "peak_runner_rss_mb": "1661.63671875",
+      "peak_ollama_rss_mb": "12686.19140625",
+      "elapsed_s": "40699.394134283066",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c102_e1",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8675.0",
+      "peak_runner_rss_mb": "1650.23828125",
+      "peak_ollama_rss_mb": "12287.54296875",
+      "elapsed_s": "41646.625784318894",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c102_e2",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8699.0",
+      "peak_runner_rss_mb": "1663.41015625",
+      "peak_ollama_rss_mb": "12656.78515625",
+      "elapsed_s": "41501.63998828083",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c102_e3",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8643.0",
+      "peak_runner_rss_mb": "1675.45703125",
+      "peak_ollama_rss_mb": "12559.015625",
+      "elapsed_s": "41657.41634527035",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c103_e1",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8727.0",
+      "peak_runner_rss_mb": "1653.37109375",
+      "peak_ollama_rss_mb": "12446.890625",
+      "elapsed_s": "40597.94814779982",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c103_e2",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "8867.0",
+      "peak_runner_rss_mb": "2392.1640625",
+      "peak_ollama_rss_mb": "12627.65234375",
+      "elapsed_s": "40505.78275216743",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "c103_e3",
+      "label": "shared provisioning (all four policies, one process pair)",
+      "baseline_device_gpu_mb": "5333.0",
+      "peak_device_gpu_mb": "9341.0",
+      "peak_runner_rss_mb": "1652.88671875",
+      "peak_ollama_rss_mb": "12616.12890625",
+      "elapsed_s": "40709.04498097859",
+      "calls": "",
+      "mean_mb": "",
+      "max_mb": ""
+    },
+    {
+      "scope": "LER conditioned scoring, per call",
+      "label": "attributable: cross-encoder allocation above its resident weights",
+      "baseline_device_gpu_mb": "",
+      "peak_device_gpu_mb": "",
+      "peak_runner_rss_mb": "",
+      "peak_ollama_rss_mb": "",
+      "elapsed_s": "",
+      "calls": "5127",
+      "mean_mb": "228.12649246254512",
+      "max_mb": "356.56201171875"
+    },
+    {
+      "scope": "question-only re-ranking, per question (shared)",
+      "label": "shared, outside every policy boundary",
+      "baseline_device_gpu_mb": "",
+      "peak_device_gpu_mb": "",
+      "peak_runner_rss_mb": "",
+      "peak_ollama_rss_mb": "",
+      "elapsed_s": "",
+      "calls": "13500",
+      "mean_mb": "99.45893211082176",
+      "max_mb": "178.14892578125"
+    }
+  ],
+  "reader": {
+    "name": "gemma4:latest",
+    "parameter_size": "8.0B",
+    "quantization_level": "Q4_K_M",
+    "size_vram_bytes": 3418252901,
+    "context_length": 32768,
+    "digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb"
+  },
+  "ollama_env": {
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_KEEP_ALIVE": "-1"
+  }
+}

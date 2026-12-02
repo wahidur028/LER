@@ -1,0 +1,31 @@
+{
+ "now": {
+  "torch": "2.5.1",
+  "transformers": "5.7.0",
+  "tokenizers": "0.22.2",
+  "numpy": "2.2.5"
+ },
+ "dist_info": {
+  "transformers": {
+   "dist_info": "transformers-5.7.0.dist-info",
+   "installed": "2026-04-29T06:39:06Z"
+  },
+  "tokenizers": {
+   "dist_info": "tokenizers-0.22.2.dist-info",
+   "installed": "2026-04-29T06:38:46Z"
+  },
+  "numpy": {
+   "dist_info": "numpy-2.2.5.dist-info",
+   "installed": "2026-06-09T07:17:36Z"
+  },
+  "safetensors": {
+   "dist_info": "safetensors-0.7.0.dist-info",
+   "installed": "2026-04-29T06:37:08Z"
+  }
+ },
+ "recorded_by_run": {
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35"
+ },
+ "note": "The run did not record library versions."
+}

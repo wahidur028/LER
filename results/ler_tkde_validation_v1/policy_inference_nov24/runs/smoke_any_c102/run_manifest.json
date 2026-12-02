@@ -1,0 +1,48 @@
+{
+  "tool": "ler_infer.py",
+  "started_utc": "2026-11-24T09:18:15Z",
+  "argv": [
+    "--cohort",
+    "102",
+    "--sample",
+    "1",
+    "--seed",
+    "3",
+    "--out",
+    "runs/smoke_any_c102"
+  ],
+  "policies": [
+    "FIRST_TOP4",
+    "FIRST_TOP6",
+    "FIRST_TOP8",
+    "FIRST_POOL",
+    "LER_ADD2",
+    "LER_ADD4"
+  ],
+  "force_repair": false,
+  "model": "gemma4:latest",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "ollama_version": "{\"version\":\"0.34.2\"}",
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 32768
+  },
+  "code_sha256": {
+    "reports/ler_tkde_validation_v1/policy_inference_nov24/ler_infer.py": "69a5dd7bd558d78b3d5cc3daecf96cff077fa673875ab26e4714c886d94b1523",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "questions": [
+    [
+      "hotpotqa",
+      "5ae694a15542991bbc976141"
+    ]
+  ]
+}

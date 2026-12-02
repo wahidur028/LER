@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LER Policy Explorer</title>
+<style>
+:root {
+  --bg: #f6f7f9; --card: #ffffff; --ink: #1d2330; --muted: #5d6677; --line: #dfe3ea; --accent: #2f5fd0; --accent-ink: #fff;
+  --ok: #1f7a3a; --ok-bg: #e5f4ea; --part: #8a5a00; --part-bg: #fbf0d9; --bad: #a32b2b; --bad-bg: #f8e3e3;
+  --nf: #5d6677; --nf-bg: #eceff3; --tag: #eef2fb; --tag-ink: #2f4a8a; --gold: #7a5b00; --gold-bg: #fff3c4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171c; --card: #1d2128; --ink: #e6e9ef; --muted: #9aa3b2; --line: #2e343e; --accent: #6d93ff; --accent-ink: #0d1117;
+    --ok: #7fd69a; --ok-bg: #1f3427; --part: #f0c46c; --part-bg: #3a3020; --bad: #ff9a9a; --bad-bg: #3d2224;
+    --nf: #aab2c0; --nf-bg: #2a2f38; --tag: #24304a; --tag-ink: #b8c9f5; --gold: #ffd866; --gold-bg: #3b3317;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--card); }
+header h1 { font-size: 18px; margin: 0; }
+.pill { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--nf-bg); color: var(--nf); }
+.pill.ready { background: var(--ok-bg); color: var(--ok); } .pill.busy { background: var(--part-bg); color: var(--part); }
+.pill.err { background: var(--bad-bg); color: var(--bad); }
+main { display: grid; grid-template-columns: minmax(300px, 400px) 1fr; gap: 16px; padding: 16px 20px; max-width: 1500px; margin: 0 auto; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; padding: 12px 16px; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+.card h2 { font-size: 15px; margin: 0 0 10px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; align-items: center; }
+label { font-size: 14px; }
+select, input[type=search], button { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 7px; padding: 6px 9px; }
+select#qlist { width: 100%; height: 260px; padding: 4px; }
+select#qlist option { padding: 4px 6px; border-bottom: 1px solid var(--line); white-space: normal; }
+input[type=search] { width: 100%; }
+button { cursor: pointer; } button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; padding: 8px 18px; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.group { margin: 6px 0 10px; } .group .gt { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+.muted { color: var(--muted); font-size: 13px; }
+.q { font-size: 17px; font-weight: 600; margin: 2px 0 8px; }
+.gold-ans { display: inline-block; background: var(--ok-bg); color: var(--ok); padding: 2px 9px; border-radius: 6px; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.res { cursor: pointer; } tr.res:hover td { background: var(--nf-bg); }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 6px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.b-ok { background: var(--ok-bg); color: var(--ok); } .b-part { background: var(--part-bg); color: var(--part); }
+.b-bad { background: var(--bad-bg); color: var(--bad); } .b-nf { background: var(--nf-bg); color: var(--nf); }
+.tag { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 5px; background: var(--tag); color: var(--tag-ink); margin-left: 4px; }
+.tag.gold { background: var(--gold-bg); color: var(--gold); }
+.tag.pick { background: var(--ok-bg); color: var(--ok); }
+ol.added { margin: 4px 0 2px; padding-left: 20px; font-size: 13px; } ol.added li { margin: 2px 0; }
+h3 { font-size: 14px; margin: 14px 0 4px; }
+pre.query { white-space: pre-wrap; word-break: break-word; background: var(--bg); border: 1px solid var(--line); border-radius: 7px;
+  padding: 10px 12px; font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 300px; overflow: auto; margin: 4px 0; }
+table.map tr.cut td { border-bottom: 2px solid var(--ok); }
+table.map tr.linked td:first-child { box-shadow: inset 3px 0 0 var(--ok); }
+.details td { background: var(--bg); font-size: 13px; }
+.details ol { margin: 4px 0; padding-left: 22px; }
+.answer { font-weight: 600; }
+.pool li { margin-bottom: 4px; } .pool details summary { cursor: pointer; }
+.pool .ptext { margin: 4px 0 8px; padding: 8px 10px; border-left: 3px solid var(--line); color: var(--ink); font-size: 13px; white-space: pre-wrap; }
+.err { color: var(--bad); font-weight: 600; }
+.foot { font-size: 12px; color: var(--muted); }
+.wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>LER Policy Explorer</h1>
+  <span id="status" class="pill">Loading model…</span>
+  <span class="muted" id="statusNote"></span>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>1 · Choose a question</h2>
+      <div class="row">
+        <label>Cohort <select id="cohort"><option>101</option><option>102</option><option>103</option></select></label>
+        <label>Dataset <select id="dataset"><option value="hotpotqa">HotpotQA</option><option value="2wiki">2WikiMultiHopQA</option><option value="musique">MuSiQue</option></select></label>
+      </div>
+      <div class="row">
+        <label><input type="radio" name="filt" value="all" checked> All questions</label>
+        <label><input type="radio" name="filt" value="abst"> Only where the published top-4 first pass said NOT_FOUND</label>
+      </div>
+      <div class="row"><input type="search" id="search" placeholder="Filter by words or question ID"></div>
+      <select id="qlist" size="12"></select>
+      <div class="row" style="margin-top:8px; justify-content: space-between;">
+        <span class="muted" id="qcount"></span>
+        <button id="random">Random question</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>2 · Choose passage settings</h2>
+      <div class="group"><div class="gt">First pass only (one reading, no repair)</div>
+        <div class="checks">
+          <label><input type="checkbox" class="pol" value="FIRST_TOP4" checked> Top 4 passages</label>
+          <label><input type="checkbox" class="pol" value="FIRST_TOP6" checked> Top 6 passages</label>
+          <label><input type="checkbox" class="pol" value="FIRST_TOP8" checked> Top 8 passages</label>
+          <label><input type="checkbox" class="pol" value="FIRST_POOL" checked> Whole pool</label>
+        </div></div>
+      <div class="group"><div class="gt">LER (top-4 first pass; rereads only if it says NOT_FOUND)</div>
+        <div class="checks">
+          <label><input type="checkbox" class="pol" value="LER_ADD2" checked> Top 4 + 2 added</label>
+          <label><input type="checkbox" class="pol" value="LER_ADD4" checked> Top 4 + 4 added</label>
+        </div></div>
+      <label class="muted"><input type="checkbox" id="force"> Also run the LER reread when the first pass answers (shown for inspection only)</label>
+      <div class="row" style="margin-top:12px;">
+        <button class="primary" id="run" disabled>Run</button>
+        <span class="muted" id="elapsed"></span>
+      </div>
+      <div id="runErr" class="err"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card" id="qcard"><h2>Question</h2><div class="muted">Pick a question on the left, then press Run.</div></div>
+    <div class="card" id="rcard" hidden>
+      <h2>Results</h2>
+      <div class="wrap"><table>
+        <thead><tr><th>Setting</th><th class="num">Passages</th><th>Answer</th><th>Result</th><th class="num">F1</th>
+          <th class="num">Response time</th><th class="num">Model time</th><th class="num">Tokens</th><th class="num">Calls</th></tr></thead>
+        <tbody id="rbody"></tbody>
+      </table></div>
+      <p class="foot">Click a row to see all passages that setting read.
+        <b>LER</b> keeps the top 4 and adds passages from the rest of the pool: first those whose title appears in the top-4 text
+        (<span class="tag">linked</span>), then by the LER score (the cross-encoder scoring each passage against the question plus a short digest of the top 4).
+        <span class="tag gold">gold evidence</span>: passages the dataset marks as holding the needed facts (shown for reference; never used by the system).
+        <b>Response time</b>: elapsed seconds to produce that setting's answer on its own: passage ranking plus reading, and for LER also its top-4 first pass and the reread.
+        <b>Model time</b>: summed language-model request time. <b>Tokens</b>: model input + output (output includes hidden reasoning).
+        Settings run one after another on one GPU. Answers can occasionally change between runs even with identical prompts.</p>
+    </div>
+    <div class="card" id="lcard" hidden>
+      <h2>LER: augmented query and title priority map</h2>
+      <div id="lbody"></div>
+    </div>
+    <div class="card" id="pcard" hidden>
+      <h2>Passage pool, ranked by the cross-encoder</h2>
+      <p class="muted" style="margin-top:0">Click a title to read the passage.
+        <span class="tag">top 4</span> what the first pass reads.
+        <span class="tag pick">added by LER</span> the passages LER added in its reread.
+        <span class="tag gold">gold evidence</span> the passages the dataset itself marks as containing the facts needed for the answer
+        (HotpotQA and 2Wiki “supporting facts”, MuSiQue “supporting paragraphs”). This label is shown only so you can judge the choices; the system never sees it.</p>
+      <ol class="pool" id="pool"></ol>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const NAMES = {FIRST_TOP4: "First pass · top 4", FIRST_TOP6: "First pass · top 6", FIRST_TOP8: "First pass · top 8",
+  FIRST_POOL: "First pass · whole pool", LER_ADD2: "LER · top 4 + 2", LER_ADD4: "LER · top 4 + 4"};
+let questions = [], current = null, ready = false, running = false, timer = null;
+
+function el(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v); }
+  for (const k of kids) e.append(k);
+  return e;
+}
+
+async function fetchT(url, opts = {}, ms = 15000) {      // every request has a timeout; nothing can hang forever
+  const ac = new AbortController(); const t = setTimeout(() => ac.abort(), ms);
+  try { return await fetch(url, {...opts, signal: ac.signal, cache: "no-store"}); } finally { clearTimeout(t); }
+}
+const pause = (ms) => new Promise(ok => setTimeout(ok, ms));
+
+async function status() {
+  try {
+    const s = await (await fetchT("/api/status", {}, 8000)).json();
+    ready = s.ready;
+    const p = $("status");
+    if (s.error) { p.className = "pill err"; p.textContent = "Model failed to load"; $("statusNote").textContent = s.error; }
+    else if (!s.ready) { p.className = "pill"; p.textContent = "Loading model…"; setTimeout(status, 2000); }
+    else if (running || s.busy) { p.className = "pill busy"; p.textContent = "Running…"; }
+    else { p.className = "pill ready"; p.textContent = "Ready"; $("statusNote").textContent = s.runs ? `${s.runs} question(s) run this session` : ""; }
+    updateRun();
+  } catch (e) { $("status").className = "pill err"; $("status").textContent = "Server not reachable"; }
+}
+
+function updateRun() { $("run").disabled = !(ready && current && !running && document.querySelectorAll(".pol:checked").length); }
+
+async function loadQuestions() {
+  $("qlist").innerHTML = ""; $("qcount").textContent = "Loading questions…"; current = null; updateRun();
+  try {
+    const r = await fetchT(`/api/questions?cohort=${$("cohort").value}&dataset=${$("dataset").value}`, {}, 60000);
+    questions = await r.json(); renderList();
+  } catch (e) { $("qcount").textContent = "Could not load the questions; reload the page."; }
+}
+
+function renderList() {
+  const abst = document.querySelector("input[name=filt]:checked").value === "abst";
+  const s = $("search").value.trim().toLowerCase();
+  const list = questions.filter(q => (!abst || q.abst) && (!s || q.q.toLowerCase().includes(s) || q.id.toLowerCase().includes(s)));
+  const sel = $("qlist"); sel.innerHTML = "";
+  for (const q of list) sel.append(el("option", {value: q.id, text: q.q, title: `${q.id}${q.abst ? " · published first pass: NOT_FOUND" : ""}`}));
+  $("qcount").textContent = `${list.length} of ${questions.length} questions`;
+  if (current && list.some(q => q.id === current.id)) sel.value = current.id; else { current = null; }
+  updateRun();
+}
+
+function pick(id) {
+  current = questions.find(q => q.id === id) || null;
+  if (!current) return;
+  $("qlist").value = id;
+  const c = $("qcard"); c.innerHTML = "";
+  c.append(el("h2", {text: "Question"}), el("div", {class: "q", text: current.q}),
+    el("div", {class: "muted", text: `${$("dataset").selectedOptions[0].text} · cohort ${$("cohort").value} · ID ${current.id}` +
+      (current.abst ? " · the published top-4 first pass said NOT_FOUND" : " · the published top-4 first pass answered")}),
+    el("div", {class: "muted", text: "The correct answer is shown after the run."}));
+  $("rcard").hidden = true; $("pcard").hidden = true; $("lcard").hidden = true; $("runErr").textContent = "";
+  updateRun();
+}
+
+function resultBadge(d) {
+  if (/^not_found$/i.test(d.answer.trim())) return el("span", {class: "badge b-nf", text: "Abstained"});
+  if (d.em === 1) return el("span", {class: "badge b-ok", text: "Correct"});
+  if (d.f1 > 0) return el("span", {class: "badge b-part", text: "Partly correct"});
+  return el("span", {class: "badge b-bad", text: "Wrong"});
+}
+
+function passageList(d, poolById, rankOf, added) {
+  const ol = el("ol");
+  d.evidence.forEach((e, i) => {
+    const p = poolById[e.pid] || {};
+    const li = el("li", {}, el("span", {text: e.title}), el("span", {class: "muted", text: ` (rank ${rankOf[e.pid]})`}));
+    if (added && added[e.pid]) li.append(el("span", {class: "tag", text: added[e.pid].linked ? "added by LER · linked" : "added by LER"}));
+    if (p.gold) li.append(el("span", {class: "tag gold", text: "gold evidence"}));
+    ol.append(li);
+  });
+  return ol;
+}
+
+function addedList(added, poolById, rankOf) {
+  const ol = el("ol", {class: "added"});
+  for (const x of added) {
+    const li = el("li", {}, el("b", {text: x.title}),
+      el("span", {class: "muted", text: ` · pool rank ${rankOf[x.pid]} · LER score ${x.score.toFixed(2)}`}));
+    if (x.linked) li.append(el("span", {class: "tag", text: "linked", title: "Its title appears in the text of the top-4 passages"}));
+    if ((poolById[x.pid] || {}).gold) li.append(el("span", {class: "tag gold", text: "gold evidence"}));
+    ol.append(li);
+  }
+  return ol;
+}
+
+function renderLer(row, poolById, rankOf, picks) {
+  const L = row.ler, box = $("lbody"); box.innerHTML = "";
+  if (!L) { $("lcard").hidden = true; return; }
+  box.append(el("p", {class: "muted", style: "margin-top:0", text: L.triggered
+    ? "LER ran because the top-4 first pass said NOT_FOUND. It keeps those 4 passages and chooses extra ones from the rest of the pool as follows."
+    : "Inspection only: the first pass answered, so the published LER would not reread. Shown because the inspection option is ticked."}));
+  box.append(el("h3", {text: "Augmented query"}),
+    el("p", {class: "muted", text: "The exact text the cross-encoder scores every remaining passage against: the question, then “Already known:” followed by the title and first 220 characters of each top-4 passage."}),
+    el("pre", {class: "query", text: L.query}));
+  box.append(el("h3", {text: "Title priority map"}),
+    el("p", {class: "muted", text: "Every passage outside the top 4, in LER's order. Priority 1: linked passages, whose title appears in the text of the top-4 passages. " +
+      "Priority 2: LER score on the augmented query (higher first); ties keep the original pool order. LER +2 takes the rows above the first green line, LER +4 the rows above the second."}));
+  const heads = ["LER order", "Passage", "Linked (priority 1)", "Title mentioned in top-4 passage", "LER score", "Original rank", "Picked by"];
+  const t = el("table", {class: "map"});
+  t.append(el("thead", {}, el("tr", {}, ...heads.map((h, i) => el("th", {class: [0, 4, 5].includes(i) ? "num" : "", text: h})))));
+  const tb = el("tbody");
+  L.ranking.forEach((x, i) => {
+    const tr = el("tr", {class: [(i === 1 || i === 3) ? "cut" : "", x.linked ? "linked" : ""].join(" ").trim()});
+    const title = el("td", {}, el("span", {text: x.title}));
+    if ((poolById[x.pid] || {}).gold) title.append(el("span", {class: "tag gold", text: "gold evidence"}));
+    tr.append(el("td", {class: "num", text: String(i + 1)}), title,
+      el("td", {}, x.linked ? el("span", {class: "badge b-ok", text: "Yes"}) : el("span", {class: "muted", text: "No"})),
+      el("td", {class: "muted", text: x.linked ? (x.mentioned_in.length ? x.mentioned_in.join("; ") : "(across two top-4 passages)") : "—"}),
+      el("td", {class: "num", text: x.score.toFixed(2)}), el("td", {class: "num", text: String(rankOf[x.pid])}),
+      el("td", {}, ...(picks[x.pid] || []).map(p => el("span", {class: "tag pick", text: p}))));
+    tb.append(tr);
+  });
+  t.append(tb);
+  box.append(el("div", {class: "wrap"}, t),
+    el("p", {class: "foot", text: "Original rank = position in the first pass's question-only ranking (ranks 1–4 are the top 4). Top-6 and top-8 would read ranks 5–6 and 5–8; LER can reach further down."}));
+  $("lcard").hidden = false;
+}
+
+function render(res) {
+  const row = res.row, poolById = {}, rankOf = {};
+  res.pool.forEach((p, i) => { poolById[p.pid] = p; rankOf[p.pid] = i + 1; });
+  const c = $("qcard"); c.innerHTML = "";
+  c.append(el("h2", {text: "Question"}), el("div", {class: "q", text: row.question}));
+  const ans = el("div", {}, el("span", {class: "muted", text: "Correct answer: "}), el("span", {class: "gold-ans", text: row.refs[0] || "—"}));
+  if (row.refs.length > 1) ans.append(el("span", {class: "muted", text: `  (also accepted: ${row.refs.slice(1).join("; ")})`}));
+  c.append(ans, el("div", {class: "muted", style: "margin-top:6px", text:
+    `${row.dataset} · cohort ${row.cohort} · ID ${row.example_id} · ${row.pool_size} passages in the pool`}));
+
+  const tb = $("rbody"); tb.innerHTML = "";
+  for (const [name, d] of Object.entries(row.policies)) {
+    const n = d.evidence.length, isLer = name.startsWith("LER");
+    let ptxt = isLer && d.repaired ? `4 + ${n - 4}` : String(n);
+    const ansCell = el("td", {}, el("span", {class: "answer", text: d.answer}));
+    if (isLer) {
+      ansCell.append(el("div", {class: "muted", text: d.repaired
+        ? `First pass said NOT_FOUND → reread top 4 + these ${d.repair.added.length} passages chosen by LER:`
+        : "First pass answered → no reread, no passages added."}));
+      if (d.repaired) ansCell.append(addedList(d.repair.added, poolById, rankOf));
+      else if (d.forced_repair_for_inspection) {
+        const f = d.forced_repair_for_inspection;
+        ansCell.append(el("div", {class: "muted", text: `Inspection only: a reread would add these passages and answer “${f.answer}”:`}),
+          addedList(f.added, poolById, rankOf));
+      }
+    }
+    const c0 = d.cost, tok = c0.prompt_tokens + c0.completion_tokens;
+    const tr = el("tr", {class: "res"}, el("td", {text: NAMES[name]}), el("td", {class: "num", text: ptxt}), ansCell,
+      el("td", {}, resultBadge(d)), el("td", {class: "num", text: d.f1 == null ? "–" : d.f1.toFixed(2)}),
+      el("td", {class: "num", text: `${d.wall_s.toFixed(1)} s`}), el("td", {class: "num", text: `${c0.summed_request_latency_s.toFixed(1)} s`}),
+      el("td", {class: "num", text: tok.toLocaleString()}), el("td", {class: "num", text: String(c0.generation_calls)}));
+    const added = {};
+    if (d.repair) d.repair.added.forEach(x => added[x.pid] = x);
+    const det = el("td", {colspan: "9"});
+    det.append(el("div", {class: "muted", text: "Passages read, in the order shown to the reader:"}), passageList(d, poolById, rankOf, added));
+    if (d.repaired) det.append(el("div", {class: "muted", text: `First-pass answer: ${d.first_answer}. Reread answer: ${d.answer}.` + (d.repair.quote ? ` Quote: “${d.repair.quote}”` : "")}));
+    if (d.forced_repair_for_inspection) {
+      const f = d.forced_repair_for_inspection, fa = {}; f.added.forEach(x => fa[x.pid] = x);
+      det.append(el("div", {class: "muted", text: `Inspection only — LER reread despite the first-pass answer would say: ${f.answer}. Added:`}),
+        passageList(f, poolById, rankOf, fa));
+    }
+    const dr = el("tr", {class: "details"}, det); dr.hidden = true;
+    tr.addEventListener("click", () => { dr.hidden = !dr.hidden; });
+    tb.append(tr, dr);
+  }
+  $("rcard").hidden = false;
+
+  const picks = {};                                   // pid -> ["LER +2", "LER +4"]
+  for (const [name, d] of Object.entries(row.policies)) {
+    const src = d.repair || d.forced_repair_for_inspection;
+    if (name.startsWith("LER") && src) src.added.forEach(x => (picks[x.pid] = picks[x.pid] || []).push(name === "LER_ADD2" ? "LER +2" : "LER +4"));
+  }
+  renderLer(row, poolById, rankOf, picks);
+  const ol = $("pool"); ol.innerHTML = "";
+  res.pool.forEach((p, i) => {
+    const sm = el("summary", {}, el("span", {text: p.title}), el("span", {class: "muted", text: `  question-only score ${p.score.toFixed(2)}`}));
+    if (i < 4) sm.append(el("span", {class: "tag", text: "top 4"}));
+    if (picks[p.pid]) sm.append(el("span", {class: "tag pick", text: `added by ${picks[p.pid].join(" and ")}`}));
+    if (p.gold) sm.append(el("span", {class: "tag gold", text: "gold evidence"}));
+    ol.append(el("li", {}, el("details", {}, sm, el("div", {class: "ptext", text: p.text}))));
+  });
+  $("pcard").hidden = false;
+}
+
+async function run() {
+  if (!current) return;
+  const pols = [...document.querySelectorAll(".pol:checked")].map(x => x.value);
+  running = true; updateRun(); status(); $("runErr").textContent = "";
+  const t0 = performance.now();
+  timer = setInterval(() => { $("elapsed").textContent = `Running… ${((performance.now() - t0) / 1000).toFixed(0)} s`; }, 500);
+  try {
+    // 1) start the run; the server answers at once with a job id
+    const r = await fetchT("/api/run", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({cohort: $("cohort").value, dataset: $("dataset").value, id: current.id, policies: pols, force_repair: $("force").checked})}, 20000);
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.statusText);
+    // 2) ask every 1.5 s whether it has finished (short requests; a lost one is simply retried)
+    let res = null, fails = 0;
+    for (;;) {
+      await pause(1500);
+      let s;
+      try { s = await (await fetchT(`/api/job?id=${j.job}`, {}, 10000)).json(); fails = 0; }
+      catch (e) {
+        if (++fails >= 40) throw new Error("Lost contact with the server for a minute. Reload the page; finished runs are kept in the server log.");
+        continue;
+      }
+      if (s.status === "done") { res = s.result; break; }
+      if (s.status === "error") throw new Error(s.error);
+      if (s.status === "unknown") throw new Error("The server no longer knows this run (was it restarted?). Press Run again.");
+    }
+    render(res);
+    $("elapsed").textContent = `Done in ${((performance.now() - t0) / 1000).toFixed(1)} s (all settings)`;
+  } catch (e) { $("runErr").textContent = e.message; $("elapsed").textContent = ""; }
+  finally { clearInterval(timer); running = false; status(); }
+}
+
+$("cohort").onchange = loadQuestions; $("dataset").onchange = loadQuestions;
+document.querySelectorAll("input[name=filt]").forEach(x => x.onchange = renderList);
+$("search").oninput = renderList;
+$("qlist").onchange = () => pick($("qlist").value);
+$("random").onclick = () => { const o = $("qlist").options; if (o.length) pick(o[Math.floor(Math.random() * o.length)].value); };
+document.querySelectorAll(".pol").forEach(x => x.onchange = updateRun);
+$("run").onclick = run;
+status(); loadQuestions();
+</script>
+</body>
+</html>

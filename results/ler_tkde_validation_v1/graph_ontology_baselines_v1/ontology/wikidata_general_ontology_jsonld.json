@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "wdx": "http://wikidata-derived.example.org/",
+    "Person": {
+      "@id": "wdx:Person",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "alternate_name": "schema:Text",
+        "date_of_birth": "schema:Date",
+        "place_of_birth": "wdx:Place",
+        "date_of_death": "schema:Date",
+        "place_of_death": "wdx:Place",
+        "country_of_citizenship": "wdx:Country",
+        "occupation": "schema:Text",
+        "position_held": "schema:Text",
+        "spouse": "wdx:Person",
+        "father": "wdx:Person",
+        "mother": "wdx:Person",
+        "child": "wdx:Person",
+        "sibling": "wdx:Person",
+        "educated_at": "wdx:Organization",
+        "employer": "wdx:Organization",
+        "member_of": "wdx:Organization",
+        "member_of_sports_team": "wdx:Organization",
+        "award_received": "wdx:Award",
+        "notable_work": "wdx:CreativeWork"
+      }
+    },
+    "CreativeWork": {
+      "@id": "wdx:CreativeWork",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "work_type": "schema:Text",
+        "publication_date": "schema:Date",
+        "director": "wdx:Person",
+        "screenwriter": "wdx:Person",
+        "producer": "wdx:Person",
+        "composer": "wdx:Person",
+        "performer": "wdx:Person",
+        "author": "wdx:Person",
+        "cast_member": "wdx:Person",
+        "editor": "wdx:Person",
+        "cinematographer": "wdx:Person",
+        "production_company": "wdx:Organization",
+        "publisher": "wdx:Organization",
+        "record_label": "wdx:Organization",
+        "country_of_origin": "wdx:Country",
+        "original_language": "schema:Text",
+        "genre": "schema:Text",
+        "based_on": "wdx:CreativeWork",
+        "part_of_series": "schema:Text",
+        "award_received": "wdx:Award"
+      }
+    },
+    "Organization": {
+      "@id": "wdx:Organization",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "organization_type": "schema:Text",
+        "inception": "schema:Date",
+        "dissolved": "schema:Date",
+        "founded_by": "wdx:Person",
+        "headquarters_location": "wdx:Place",
+        "country": "wdx:Country",
+        "parent_organization": "wdx:Organization",
+        "owned_by": "wdx:Organization",
+        "leader": "wdx:Person",
+        "member": "wdx:Person",
+        "league": "wdx:Organization",
+        "home_venue": "wdx:Place",
+        "industry": "schema:Text"
+      }
+    },
+    "Place": {
+      "@id": "wdx:Place",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "place_type": "schema:Text",
+        "located_in": "wdx:Place",
+        "country": "wdx:Country",
+        "population": "schema:Text",
+        "area": "schema:Text",
+        "inception": "schema:Date",
+        "head_of_government": "wdx:Person",
+        "named_after": "schema:Text"
+      }
+    },
+    "Country": {
+      "@id": "wdx:Country",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "capital": "wdx:Place",
+        "continent": "schema:Text",
+        "head_of_state": "wdx:Person",
+        "head_of_government": "wdx:Person",
+        "official_language": "schema:Text",
+        "currency": "schema:Text",
+        "population": "schema:Text"
+      }
+    },
+    "Event": {
+      "@id": "wdx:Event",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "event_type": "schema:Text",
+        "start_date": "schema:Date",
+        "end_date": "schema:Date",
+        "location": "wdx:Place",
+        "participant": "schema:Text",
+        "winner": "schema:Text",
+        "organizer": "wdx:Organization"
+      }
+    },
+    "Award": {
+      "@id": "wdx:Award",
+      "@type": "schema:Thing",
+      "@context": {
+        "name": "schema:name",
+        "conferred_by": "wdx:Organization",
+        "date_received": "schema:Date",
+        "for_work": "wdx:CreativeWork"
+      }
+    }
+  }
+}

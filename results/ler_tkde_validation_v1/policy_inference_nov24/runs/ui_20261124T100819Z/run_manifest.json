@@ -1,0 +1,25 @@
+{
+  "tool": "ui_server.py",
+  "started_utc": "2026-11-24T10:08:19Z",
+  "model": "gemma4:latest",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "ollama_version": "0.34.2",
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 32768
+  },
+  "code_sha256": {
+    "reports/ler_tkde_validation_v1/policy_inference_nov24/policy_engine.py": "7d933a635d64bce6584ec9bfb78213d96384cc10a0f9942718d4d2f546539273",
+    "reports/ler_tkde_validation_v1/policy_inference_nov24/ler_infer.py": "963aa9158d34c1774d1cf6fea86429155a92c93188cfede5ff16d8103cf6ccfb",
+    "reports/ler_tkde_validation_v1/policy_inference_nov24/ui_server.py": "63929066f7662be79443cbb9427373fbbc55aaeea5b88c2eec9b30dac1f8a13d",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/score_v2.py": "7a539bdcea02a9c2f19a46b292e9c0e31ee52f174f2691249efee58205d811d9",
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  }
+}

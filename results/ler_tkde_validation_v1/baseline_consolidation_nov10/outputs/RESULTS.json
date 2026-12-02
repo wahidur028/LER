@@ -1,0 +1,1182 @@
+{
+ "rows": [
+  {
+   "method": "LER",
+   "executions": 3,
+   "f1": 0.6262261072261073,
+   "em": 0.5333333333333333,
+   "answered": 0.8233333333333334,
+   "tokens_per_q": 2435.3211111111113,
+   "prompt_tokens_per_q": 1452.5,
+   "completion_tokens_per_q": 982.821111111111,
+   "calls_per_q": 1.7666666666666666,
+   "time_s_per_q": 8.53016916566425
+  },
+  {
+   "method": "IRCoT",
+   "executions": 1,
+   "f1": 0.598972545972546,
+   "em": 0.51,
+   "answered": 0.7833333333333333,
+   "tokens_per_q": 4589.62,
+   "prompt_tokens_per_q": 2634.5233333333335,
+   "completion_tokens_per_q": 1955.0966666666666,
+   "calls_per_q": 3.796666666666667,
+   "time_s_per_q": 17.16683927478269,
+   "ler_minus_f1": 0.027253561253561254,
+   "ci95": [
+    -0.003762385762385759,
+    0.05905194805194806
+   ],
+   "ci_bonf": [
+    -0.016069930069930065,
+    0.07101098901098901
+   ],
+   "ler_minus_em": 0.023333333333333334,
+   "em_ci95": [
+    -0.01,
+    0.05666666666666667
+   ]
+  },
+  {
+   "method": "Adaptive-RAG-style",
+   "executions": 1,
+   "f1": 0.5781043401043401,
+   "em": 0.4866666666666667,
+   "answered": 0.7466666666666667,
+   "tokens_per_q": 3970.31,
+   "prompt_tokens_per_q": 2061.443333333333,
+   "completion_tokens_per_q": 1908.8666666666666,
+   "calls_per_q": 3.8733333333333335,
+   "time_s_per_q": 16.34140827546517,
+   "ler_minus_f1": 0.04812176712176713,
+   "ci95": [
+    0.017263403263403268,
+    0.08022244422244422
+   ],
+   "ci_bonf": [
+    0.00616816516816517,
+    0.09213186813186813
+   ],
+   "ler_minus_em": 0.04666666666666667,
+   "em_ci95": [
+    0.013333333333333336,
+    0.08
+   ]
+  },
+  {
+   "method": "Search-o1",
+   "executions": 1,
+   "f1": 0.6211046413492055,
+   "em": 0.4866666666666667,
+   "answered": 0.9866666666666667,
+   "tokens_per_q": 7829.16,
+   "prompt_tokens_per_q": 7002.033333333334,
+   "completion_tokens_per_q": 827.1266666666667,
+   "calls_per_q": 5.3133333333333335,
+   "time_s_per_q": 8.421562211622174,
+   "ler_minus_f1": 0.005121465876901747,
+   "ci95": [
+    -0.0411819858863968,
+    0.05168756690538759
+   ],
+   "ci_bonf": [
+    -0.060436096259721774,
+    0.06971460082715163
+   ],
+   "ler_minus_em": 0.04666666666666667,
+   "em_ci95": [
+    -0.006666666666666665,
+    0.09999999999999999
+   ]
+  },
+  {
+   "method": "THOR",
+   "executions": 1,
+   "f1": 0.5491563614690549,
+   "em": 0.45666666666666667,
+   "answered": 0.99,
+   "tokens_per_q": 39956.58666666667,
+   "prompt_tokens_per_q": 21540.92,
+   "completion_tokens_per_q": 18415.666666666668,
+   "calls_per_q": 31.016666666666666,
+   "time_s_per_q": 153.67557768320043,
+   "ler_minus_f1": 0.07706974575705226,
+   "ci95": [
+    0.028354689170478647,
+    0.1267079467373585
+   ],
+   "ci_bonf": [
+    0.007691198378504884,
+    0.146821031508338
+   ],
+   "ler_minus_em": 0.07666666666666667,
+   "em_ci95": [
+    0.02666666666666667,
+    0.12666666666666668
+   ]
+  },
+  {
+   "method": "Iter-RetGen T=1",
+   "executions": 3,
+   "f1": 0.5821890103963331,
+   "em": 0.4766666666666667,
+   "answered": 1.0,
+   "tokens_per_q": 3428.2933333333335,
+   "prompt_tokens_per_q": 2891.85,
+   "completion_tokens_per_q": 536.4433333333334,
+   "calls_per_q": 1.0,
+   "time_s_per_q": 4.812543935854402,
+   "ler_minus_f1": 0.044037096829774185,
+   "ci95": [
+    -0.0003713643547739662,
+    0.08860497018025622
+   ],
+   "ci_bonf": [
+    -0.01675381483505053,
+    0.10676450779494258
+   ],
+   "ler_minus_em": 0.05666666666666667,
+   "em_ci95": [
+    0.009999999999999995,
+    0.10666666666666667
+   ]
+  },
+  {
+   "method": "Iter-RetGen T=2",
+   "executions": 3,
+   "f1": 0.6727974844219612,
+   "em": 0.5766666666666667,
+   "answered": 1.0,
+   "tokens_per_q": 6751.993333333333,
+   "prompt_tokens_per_q": 5706.27,
+   "completion_tokens_per_q": 1045.7233333333334,
+   "calls_per_q": 2.0,
+   "time_s_per_q": 9.423530231321024,
+   "ler_minus_f1": -0.04657137719585395,
+   "ci95": [
+    -0.08889825158851782,
+    -0.004474513173360637
+   ],
+   "ci_bonf": [
+    -0.10540186311386847,
+    0.01107592675226766
+   ],
+   "ler_minus_em": -0.043333333333333335,
+   "em_ci95": [
+    -0.09000000000000001,
+    0.0033333333333333335
+   ]
+  },
+  {
+   "method": "Iter-RetGen T=3",
+   "executions": 3,
+   "f1": 0.6425980483000944,
+   "em": 0.5433333333333333,
+   "answered": 1.0,
+   "tokens_per_q": 10090.516666666666,
+   "prompt_tokens_per_q": 8520.553333333333,
+   "completion_tokens_per_q": 1569.9633333333334,
+   "calls_per_q": 3.0,
+   "time_s_per_q": 14.145335343927146,
+   "ler_minus_f1": -0.01637194107398711,
+   "ci95": [
+    -0.056154818611340356,
+    0.02348348069000243
+   ],
+   "ci_bonf": [
+    -0.07328134506395376,
+    0.03861575520718743
+   ],
+   "ler_minus_em": -0.01,
+   "em_ci95": [
+    -0.05666666666666667,
+    0.03666666666666667
+   ]
+  },
+  {
+   "method": "ICR-Q",
+   "executions": 3,
+   "f1": 0.5903473193473193,
+   "em": 0.5011111111111112,
+   "answered": 0.7811111111111111,
+   "tokens_per_q": 2500.9766666666665,
+   "prompt_tokens_per_q": 1501.2022222222222,
+   "completion_tokens_per_q": 999.7744444444444,
+   "calls_per_q": 1.8011111111111113,
+   "time_s_per_q": 8.740433528588879,
+   "ler_minus_f1": 0.03587878787878788,
+   "ci95": [
+    0.011414141414141413,
+    0.06197979797979799
+   ],
+   "ci_bonf": [
+    0.001999999999999997,
+    0.07333333333333333
+   ],
+   "ler_minus_em": 0.032222222222222215,
+   "em_ci95": [
+    0.00888888888888889,
+    0.05666666666666667
+   ],
+   "icr_attention_tokens_per_q": 716.8333333333334
+  }
+ ],
+ "per_dataset_f1": {
+  "LER": {
+   "hotpotqa": 0.7396500166500166,
+   "2wiki": 0.6836363636363636,
+   "musique": 0.4553919413919414
+  },
+  "IRCoT": {
+   "hotpotqa": 0.720979686979687,
+   "2wiki": 0.6369047619047619,
+   "musique": 0.43903318903318905
+  },
+  "Adaptive-RAG-style": {
+   "hotpotqa": 0.6914558774558774,
+   "2wiki": 0.6135714285714285,
+   "musique": 0.4292857142857143
+  },
+  "Search-o1": {
+   "hotpotqa": 0.7705389162911541,
+   "2wiki": 0.704537919732842,
+   "musique": 0.38823708802362034
+  },
+  "THOR": {
+   "hotpotqa": 0.6884877344877345,
+   "2wiki": 0.6270336134453782,
+   "musique": 0.3319477364740523
+  },
+  "Iter-RetGen T=1": {
+   "hotpotqa": 0.7188200012547838,
+   "2wiki": 0.5510024846244526,
+   "musique": 0.4767445453097627
+  },
+  "Iter-RetGen T=2": {
+   "hotpotqa": 0.7566042170389997,
+   "2wiki": 0.7066277237255498,
+   "musique": 0.5551605125013341
+  },
+  "Iter-RetGen T=3": {
+   "hotpotqa": 0.7724837819185646,
+   "2wiki": 0.6908243978243978,
+   "musique": 0.46448596515732066
+  },
+  "ICR-Q": {
+   "hotpotqa": 0.7229833499833499,
+   "2wiki": 0.5986666666666667,
+   "musique": 0.44939194139194144
+  }
+ },
+ "contrasts_f1": {
+  "LER - IRCoT": {
+   "delta": 0.027253561253561254,
+   "ci95": [
+    -0.003762385762385759,
+    0.05905194805194806
+   ],
+   "ci_bonferroni": [
+    -0.016069930069930065,
+    0.07101098901098901
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0914,
+   "p_bonferroni": 0.7312,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "IRCoT": -1.0
+   }
+  },
+  "LER - Adaptive-RAG-style": {
+   "delta": 0.04812176712176713,
+   "ci95": [
+    0.017263403263403268,
+    0.08022244422244422
+   ],
+   "ci_bonferroni": [
+    0.00616816516816517,
+    0.09213186813186813
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.002,
+   "p_bonferroni": 0.016,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Adaptive-RAG-style": -1.0
+   }
+  },
+  "LER - Search-o1": {
+   "delta": 0.005121465876901747,
+   "ci95": [
+    -0.0411819858863968,
+    0.05168756690538759
+   ],
+   "ci_bonferroni": [
+    -0.060436096259721774,
+    0.06971460082715163
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.8296,
+   "p_bonferroni": 1.0,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Search-o1": -1.0
+   }
+  },
+  "LER - THOR": {
+   "delta": 0.07706974575705226,
+   "ci95": [
+    0.028354689170478647,
+    0.1267079467373585
+   ],
+   "ci_bonferroni": [
+    0.007691198378504884,
+    0.146821031508338
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0023,
+   "p_bonferroni": 0.0184,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "THOR": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=1": {
+   "delta": 0.044037096829774185,
+   "ci95": [
+    -0.0003713643547739662,
+    0.08860497018025622
+   ],
+   "ci_bonferroni": [
+    -0.01675381483505053,
+    0.10676450779494258
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0514,
+   "p_bonferroni": 0.4112,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=1": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=2": {
+   "delta": -0.04657137719585395,
+   "ci95": [
+    -0.08889825158851782,
+    -0.004474513173360637
+   ],
+   "ci_bonferroni": [
+    -0.10540186311386847,
+    0.01107592675226766
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0308,
+   "p_bonferroni": 0.2464,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=2": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=3": {
+   "delta": -0.01637194107398711,
+   "ci95": [
+    -0.056154818611340356,
+    0.02348348069000243
+   ],
+   "ci_bonferroni": [
+    -0.07328134506395376,
+    0.03861575520718743
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.4103,
+   "p_bonferroni": 1.0,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=3": -1.0
+   }
+  },
+  "LER - ICR-Q": {
+   "delta": 0.03587878787878788,
+   "ci95": [
+    0.011414141414141413,
+    0.06197979797979799
+   ],
+   "ci_bonferroni": [
+    0.001999999999999997,
+    0.07333333333333333
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0034,
+   "p_bonferroni": 0.0272,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "ICR-Q": -1.0
+   }
+  }
+ },
+ "contrasts_em": {
+  "LER - IRCoT": {
+   "delta": 0.023333333333333334,
+   "ci95": [
+    -0.01,
+    0.05666666666666667
+   ],
+   "ci_bonferroni": [
+    -0.02,
+    0.06999999999999999
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.1706,
+   "p_bonferroni": 1.0,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "IRCoT": -1.0
+   }
+  },
+  "LER - Adaptive-RAG-style": {
+   "delta": 0.04666666666666667,
+   "ci95": [
+    0.013333333333333336,
+    0.08
+   ],
+   "ci_bonferroni": [
+    0.0033333333333333327,
+    0.09333333333333334
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.005,
+   "p_bonferroni": 0.04,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Adaptive-RAG-style": -1.0
+   }
+  },
+  "LER - Search-o1": {
+   "delta": 0.04666666666666667,
+   "ci95": [
+    -0.006666666666666665,
+    0.09999999999999999
+   ],
+   "ci_bonferroni": [
+    -0.02666666666666667,
+    0.12
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0881,
+   "p_bonferroni": 0.7048,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Search-o1": -1.0
+   }
+  },
+  "LER - THOR": {
+   "delta": 0.07666666666666667,
+   "ci95": [
+    0.02666666666666667,
+    0.12666666666666668
+   ],
+   "ci_bonferroni": [
+    0.01,
+    0.14666666666666667
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0021,
+   "p_bonferroni": 0.0168,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "THOR": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=1": {
+   "delta": 0.05666666666666667,
+   "ci95": [
+    0.009999999999999995,
+    0.10666666666666667
+   ],
+   "ci_bonferroni": [
+    -0.01333333333333333,
+    0.12333333333333334
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0219,
+   "p_bonferroni": 0.1752,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=1": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=2": {
+   "delta": -0.043333333333333335,
+   "ci95": [
+    -0.09000000000000001,
+    0.0033333333333333335
+   ],
+   "ci_bonferroni": [
+    -0.11,
+    0.02
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0723,
+   "p_bonferroni": 0.5784,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=2": -1.0
+   }
+  },
+  "LER - Iter-RetGen T=3": {
+   "delta": -0.01,
+   "ci95": [
+    -0.05666666666666667,
+    0.03666666666666667
+   ],
+   "ci_bonferroni": [
+    -0.07666666666666666,
+    0.05333333333333334
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.6767,
+   "p_bonferroni": 1.0,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "Iter-RetGen T=3": -1.0
+   }
+  },
+  "LER - ICR-Q": {
+   "delta": 0.032222222222222215,
+   "ci95": [
+    0.00888888888888889,
+    0.05666666666666667
+   ],
+   "ci_bonferroni": [
+    0.0,
+    0.06666666666666667
+   ],
+   "m": 8,
+   "bonferroni_level": 0.99375,
+   "p_two_sided_boot": 0.0063,
+   "p_bonferroni": 0.0504,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "ICR-Q": -1.0
+   }
+  }
+ },
+ "family_size": 8,
+ "ler_session_drift_f1": {
+  "LER fresh - LER archived": {
+   "delta": 0.01583507603507604,
+   "ci95": [
+    -0.003258941058941056,
+    0.03585982905982906
+   ],
+   "ci_bonferroni": [
+    -0.003258941058941056,
+    0.03585982905982906
+   ],
+   "m": 1,
+   "bonferroni_level": 0.95,
+   "p_two_sided_boot": 0.1042,
+   "p_bonferroni": 0.1042,
+   "n": 300,
+   "strata": {
+    "2wiki": 100,
+    "hotpotqa": 100,
+    "musique": 100
+   },
+   "weights": {
+    "LER": 1.0,
+    "LER_archived": -1.0
+   }
+  }
+ },
+ "archived_ler_f1": 0.6103910311910312,
+ "archived_ler_answers_differ": 31,
+ "icr_forward_tokens_note": "ICR attention forward tokens are Hugging Face tokenizer counts on the ICR model, not Ollama LLM tokens",
+ "inputs": {
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/ler_backbone/backbone.jsonl": "12882ff90f3a395170b1e3fbaf0afbb2cc931b3a93f2d787ccdfb36787ae264c",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/ler_backbone/requests.jsonl": "8ed2e64df749cba0e47471a22a5dc7f8e6597befdec279a41bb55e485c337ff2",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/ler_repair/repair.jsonl": "c8fcb2c5f99b5f448bcdca377f010d180cfb5c64d28426772dad30ab7b2fd5c2",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/ler_repair/requests.jsonl": "666ae44d9b17c978a538175ddc7c0b34237bf47268244e82b1c79a8422debb52",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/iterretgen/iterretgen.jsonl": "247631ca3a46b3d1d53186749a03583a314f91cc6c5331a697c36f3a0a1a7867",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec1/iterretgen/requests.jsonl": "168abc3be50d9293dc0c8620710cfe2b7a91608c5f3c146646595ffc3fdd49d9",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/ler_backbone/backbone.jsonl": "375cfb82c5d37c446f43a38046d366bd88455d81bf8a3810a0ad7bb08009d70c",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/ler_backbone/requests.jsonl": "c773eda00b4ba28aec076ba13f6818bdcc9e7436d240477cec1ccc92342dce10",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/ler_repair/repair.jsonl": "1e87dd237906b144ea627a2d329f6357a8111102e420d0de510b5fc9632c0069",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/ler_repair/requests.jsonl": "18cfc62b75e9f2505abd3b4812ad4bf14e51d051a75fe7d73aa48efe5db59130",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/iterretgen/iterretgen.jsonl": "f4a552152721bc166ac2c672b14f4e97eebe00c3745867e352150640b351dff0",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/iterretgen/requests.jsonl": "7d3bcc01f2365688acb2012a25db910789e2f8f9b1638e636cd436906b6ab983",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/ler_backbone/backbone.jsonl": "6fc3a54c496f139844d810882ce2d5a1c76af754893fbe32e3ff8be0cdff2b04",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/ler_backbone/requests.jsonl": "f59d9823642c5df15a49223342ab55c544c26e7ee99a571de229db0ea2411a12",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/ler_repair/repair.jsonl": "0d808c80be231b5675cc394580e9e086dd5ccec93cd73bb1bc9c63c7716badf8",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/ler_repair/requests.jsonl": "6294ae3960ad82df21e6ac5c093ed0cdbb81795eaf9618a91912aa13b03f4728",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/iterretgen/iterretgen.jsonl": "d9274b318c42b6cab802d04aff5628ffa4f04c0c3d752f556e0173f0216b1d2f",
+  "reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec3/iterretgen/requests.jsonl": "acb79fbf9577a04c571d727045d7bf19dc44a8801db7c5e606ae397c6c63063e",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec1/repair.jsonl": "d9a6898514742c9427023c42fcd6cf8c376c249b2b67419233ff51c07475de7e",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec1/requests.jsonl": "712664aa0fa3bfe53af9a576c6eecbc5320df1e089facf3660fb652beca1fb03",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec1/run_manifest.json": "c5e39bc6987a22e84c7232ad9a7d2414cd6f28529f5e0c5fdc7e8057b2e129d1",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec2/repair.jsonl": "fcac6b5e0636558cc7e466084587fd36bebf95f3d38f33805c70a0ca47dab5c9",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec2/requests.jsonl": "66e590f5da71518c9cb57d673f95d6cafcb2041077ee8cf40fe50b54f118bd39",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec2/run_manifest.json": "1a872a5c6b6d6f93462a48a8d29a27561c7c1451aebaa8bb1b63d2566e44cd64",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec3/repair.jsonl": "f8d418882063ea854bd636bcce17e2aa54a800c5c22f3d8b9c22590bfa47e3c4",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec3/requests.jsonl": "790df4180c7f1d2b9818e9a796bae12483157afe7d33163e42c9ca8283fad304",
+  "reports/ler_tkde_validation_v1/baseline_consolidation_nov10/runs/icr_q/exec3/run_manifest.json": "9eae411fe5ab0152457cc99772727f00478143902f358bf61157b9b859a485fc",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/baseline_rows.jsonl": "0f62d9f727d9de02cfb8a75374c30f81fa3f4a1f148522d627cb2b983e33a279",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/requests.jsonl": "8d03a1df2b764e163b55382c3a273684a5a309eb190491c23f62f15f0596d330",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/ircot/run_manifest.json": "051c25e9e7c68afdae6cd7c77c188989c51972f9d840f563d46965442ac4bf52",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag/baseline_rows.jsonl": "345d723588222e0739d9a511a89503743be0484e4659fddd582970a48d098318",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag/requests.jsonl": "585900e5aa61f146bda32abafa45bd9b8e5b8aabc7b4913fd41bb6da88871781",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/adaptive_rag/run_manifest.json": "dff29d766b7c53e5c94bb76df1a1f1ec62684fb17e701d3814595181a0414631",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/search_o1/baseline_rows.jsonl": "9d8f944e259a67a48d19caad7866899257afbd08df635d129ca9de78e68b1ee6",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/search_o1/requests.jsonl": "c415a26dacbcf431e43d32affce0480844867046e9a29110503e4d3c61b97c39",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/search_o1/run_manifest.json": "8ecbb4b3b6d30936b104e444f66eb38ad9af622d63508f6d4a3347b110bba8fe",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/thor/baseline_rows.jsonl": "a4c46ed3f77f3b40dfb06450dd8f5e07a0175011b2f8b6b429e4897301e083dd",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/thor/requests.jsonl": "188693982145949ec493915c8299563a09e7b05b0fe77c628246318be31623ee",
+  "reports/ler_tkde_validation_v1/FULL_V2/e4/thor/run_manifest.json": "4e202c016bee10018ad5a21d35747495304df3e5c2875f05b5198df997b38911",
+  "reports/experiments/e4_cohort/hotpotqa_e4.jsonl": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+  "reports/experiments/e4_cohort/2wiki_e4.jsonl": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+  "reports/experiments/e4_cohort/musique_e4.jsonl": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+  "reports/ler_tkde_validation_v1/alias_sensitivity_v1/mapping/alias_refs.json": "a7bd020aa96d32659b635fe8bf4b9738433b8405d350970092bed4666be9ffda"
+ },
+ "script_sha256": "39f8392a250362b0f27c4416fc82c3ec2cf1f322bedddcb74a41768f5100d623",
+ "score_addexp_sha256": "bbc6b8d967a69dca4edf58f526762e5a3827656072763ae55b532a7e22c41857",
+ "checks": [
+  {
+   "check": "LER exec1: repair rows == backbone triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "LER exec1: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen exec1: 900 requests (3 per question)",
+   "pass": true,
+   "got": 900,
+   "want": 900
+  },
+  {
+   "check": "LER exec2: repair rows == backbone triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "LER exec2: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen exec2: 900 requests (3 per question)",
+   "pass": true,
+   "got": 900,
+   "want": 900
+  },
+  {
+   "check": "LER exec3: repair rows == backbone triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "LER exec3: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen exec3: 900 requests (3 per question)",
+   "pass": true,
+   "got": 900,
+   "want": 900
+  },
+  {
+   "check": "ICR-Q: all three executions COMPLETE",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec1: rows == fresh LER triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "ICR-Q exec1: E0 preserved and 2 passages added",
+   "pass": true,
+   "got": 89,
+   "want": 89
+  },
+  {
+   "check": "ICR-Q exec1: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec1: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "ICR-Q exec2: rows == fresh LER triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "ICR-Q exec2: E0 preserved and 2 passages added",
+   "pass": true,
+   "got": 89,
+   "want": 89
+  },
+  {
+   "check": "ICR-Q exec2: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec2: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "ICR-Q exec3: rows == fresh LER triggers",
+   "pass": true,
+   "got": "set of 89",
+   "want": "set of 89"
+  },
+  {
+   "check": "ICR-Q exec3: E0 preserved and 2 passages added",
+   "pass": true,
+   "got": 89,
+   "want": 89
+  },
+  {
+   "check": "ICR-Q exec3: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec3: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "IRCoT: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "IRCoT: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "Adaptive-RAG-style: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Adaptive-RAG-style: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "Search-o1: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Search-o1: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "THOR: row request_ids == request ledger",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "THOR: no request error",
+   "pass": true,
+   "got": 0,
+   "want": 0
+  },
+  {
+   "check": "300 questions",
+   "pass": true,
+   "got": 300,
+   "want": 300
+  },
+  {
+   "check": "LER exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "LER exec2: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "LER exec3: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=1 exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=1 exec2: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=1 exec3: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=2 exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=2 exec2: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=2 exec3: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=3 exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=3 exec2: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Iter-RetGen T=3 exec3: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec2: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "ICR-Q exec3: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "IRCoT exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Adaptive-RAG-style exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "Search-o1 exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "THOR exec1: same 300 question keys as the fresh LER reference",
+   "pass": true,
+   "got": true,
+   "want": true
+  },
+  {
+   "check": "LER: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.6262,
+   "want": 0.6262
+  },
+  {
+   "check": "LER: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.5333,
+   "want": 0.5333
+  },
+  {
+   "check": "Iter-RetGen T=1: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.5822,
+   "want": 0.5822
+  },
+  {
+   "check": "Iter-RetGen T=1: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.4767,
+   "want": 0.4767
+  },
+  {
+   "check": "Iter-RetGen T=2: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.6728,
+   "want": 0.6728
+  },
+  {
+   "check": "Iter-RetGen T=2: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.5767,
+   "want": 0.5767
+  },
+  {
+   "check": "Iter-RetGen T=3: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.6426,
+   "want": 0.6426
+  },
+  {
+   "check": "Iter-RetGen T=3: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.5433,
+   "want": 0.5433
+  },
+  {
+   "check": "IRCoT: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.599,
+   "want": 0.599
+  },
+  {
+   "check": "IRCoT: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.51,
+   "want": 0.51
+  },
+  {
+   "check": "Adaptive-RAG-style: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.5781,
+   "want": 0.5781
+  },
+  {
+   "check": "Adaptive-RAG-style: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.4867,
+   "want": 0.4867
+  },
+  {
+   "check": "Search-o1: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.6211,
+   "want": 0.6211
+  },
+  {
+   "check": "Search-o1: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.4867,
+   "want": 0.4867
+  },
+  {
+   "check": "THOR: variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.5492,
+   "want": 0.5492
+  },
+  {
+   "check": "THOR: variant-B EM reproduces the recorded value",
+   "pass": true,
+   "got": 0.4567,
+   "want": 0.4567
+  },
+  {
+   "check": "LER: answers identical across the 3 executions",
+   "pass": true,
+   "got": 300,
+   "want": 300
+  },
+  {
+   "check": "Iter-RetGen T=1: answers identical across the 3 executions",
+   "pass": true,
+   "got": 300,
+   "want": 300
+  },
+  {
+   "check": "Iter-RetGen T=2: answers identical across the 3 executions",
+   "pass": true,
+   "got": 300,
+   "want": 300
+  },
+  {
+   "check": "Iter-RetGen T=3: answers identical across the 3 executions",
+   "pass": true,
+   "got": 300,
+   "want": 300
+  },
+  {
+   "check": "archived LER (2026-10-04): variant-B F1 reproduces the recorded value",
+   "pass": true,
+   "got": 0.6104,
+   "want": 0.6104
+  }
+ ]
+}

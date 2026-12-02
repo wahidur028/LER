@@ -1,0 +1,182 @@
+{
+ "sampling_seed": 20261110,
+ "rng": "Python 3.10.19 random.Random (Mersenne Twister), random.sample",
+ "stratum_order": [
+  "101/hotpotqa",
+  "101/2wiki",
+  "101/musique",
+  "103/hotpotqa",
+  "103/2wiki",
+  "103/musique"
+ ],
+ "initial_order": "cohort file order (sorted question IDs)",
+ "files": {
+  "101/hotpotqa": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/hotpotqa_c101_s100.jsonl",
+   "sha256": "ba3f4573a45bfa211ba4de2b30c22b136fd8ea03e785212a70503a79b60a345b",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+   "source_sha256": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073"
+  },
+  "101/2wiki": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/2wiki_c101_s100.jsonl",
+   "sha256": "b2ebc46f7ddcfa1c8658fab14cbf599960549d2ff888b2c75a8f9ed1bf636171",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+   "source_sha256": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413"
+  },
+  "101/musique": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/musique_c101_s100.jsonl",
+   "sha256": "ddd86985ae60607a9191a79cee17df0ba2c08a76cac37b3f703fd27b4f1fda44",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl",
+   "source_sha256": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca"
+  },
+  "102/hotpotqa": {
+   "path": "reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+   "sha256": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed102/hotpotqa_test500_seed102.jsonl",
+   "source_sha256": "90d0945a9b9266562c3887d00769d6ec16867b44049812837bbf90297ae1eb14"
+  },
+  "102/2wiki": {
+   "path": "reports/experiments/e4_cohort/2wiki_e4.jsonl",
+   "sha256": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed102/2wiki_test500_seed102.jsonl",
+   "source_sha256": "c229cafcdf1de03f145e19f44b784a3489d6721f46f9e8c51bed7bd05c831e96"
+  },
+  "102/musique": {
+   "path": "reports/experiments/e4_cohort/musique_e4.jsonl",
+   "sha256": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed102/musique_test500_seed102.jsonl",
+   "source_sha256": "06d28863aa98197ba0dcd218525ae4a560fae8659569b428b8c6897028be6d5b"
+  },
+  "103/hotpotqa": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/hotpotqa_c103_s100.jsonl",
+   "sha256": "d2559f3cb1580466b76d22e4f6e2362dda52f036a8f32f167dcc4a5b1068fae8",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+   "source_sha256": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9"
+  },
+  "103/2wiki": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/2wiki_c103_s100.jsonl",
+   "sha256": "56b40ea673310ca01e27f2c885b7254933c4fb2c617be8777cfd30ec6c12dd96",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+   "source_sha256": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105"
+  },
+  "103/musique": {
+   "path": "reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/musique_c103_s100.jsonl",
+   "sha256": "1a720c65632cdffdb52a8313114f1db86d52ec0b38777effcc837edfa25b8bb4",
+   "source": "reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl",
+   "source_sha256": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42"
+  }
+ },
+ "question_types": {
+  "101/hotpotqa": {
+   "bridge": 76,
+   "comparison": 24
+  },
+  "101/2wiki": {
+   "bridge_comparison": 20,
+   "compositional": 49,
+   "comparison": 17,
+   "inference": 14
+  },
+  "101/musique": {
+   "2hop": 51,
+   "3hop": 37,
+   "4hop": 12
+  },
+  "102/hotpotqa": {
+   "bridge": 78,
+   "comparison": 22
+  },
+  "102/2wiki": {
+   "comparison": 25,
+   "compositional": 41,
+   "inference": 10,
+   "bridge_comparison": 24
+  },
+  "102/musique": {
+   "2hop": 100
+  },
+  "103/hotpotqa": {
+   "bridge": 82,
+   "comparison": 18
+  },
+  "103/2wiki": {
+   "compositional": 40,
+   "bridge_comparison": 23,
+   "comparison": 27,
+   "inference": 10
+  },
+  "103/musique": {
+   "2hop": 51,
+   "3hop": 28,
+   "4hop": 21
+  }
+ },
+ "checks": [
+  {
+   "check": "cohort 101 hotpotqa: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 101 2wiki: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 101 musique: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 hotpotqa: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 hotpotqa: inherited file equals the first 100 rows of the cohort file",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 2wiki: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 2wiki: inherited file equals the first 100 rows of the cohort file",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 musique: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 102 musique: inherited file equals the first 100 rows of the cohort file",
+   "pass": true
+  },
+  {
+   "check": "cohort 103 hotpotqa: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 103 2wiki: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "cohort 103 musique: source file has 500 questions in sorted-ID order",
+   "pass": true
+  },
+  {
+   "check": "900 questions",
+   "pass": true
+  },
+  {
+   "check": "900 unique (dataset, id)",
+   "pass": true
+  },
+  {
+   "check": "nine cells of exactly 100",
+   "pass": true
+  },
+  {
+   "check": "cohort memberships disjoint",
+   "pass": true
+  }
+ ],
+ "manifest_sha256": "7e7e50196aee55a7cc29ca379f9c92ef0ae36dbfe352fc7c332f7fc3dbd0554a",
+ "script_sha256": "01af9767fe28968def3467bbb173fb226ce50be86d62ed526d1c13f0eb8fe39b"
+}

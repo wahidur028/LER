@@ -1,0 +1,107 @@
+{
+ "per_cohort": {
+  "101": {
+   "n": 1500,
+   "triggers": 473,
+   "new_answers": 192,
+   "new_exact": 153,
+   "f1_base": 0.5172917603690849,
+   "f1_ler": 0.6296600106373351,
+   "em_base": 0.42933333333333334,
+   "em_ler": 0.5313333333333333,
+   "f1_gain_by_dataset": {
+    "hotpotqa": 0.05966752136752137,
+    "2wiki": 0.18253246753246755,
+    "musique": 0.0949047619047619
+   },
+   "base_in_total": 1515010,
+   "base_out_total": 1067639,
+   "base_calls_total": 1986,
+   "base_ce_pairs_total": 19968,
+   "base_ce_s_total": 260.6347196372226,
+   "base_lat_total": 9946.050087795593,
+   "rep_in_total": 772352,
+   "rep_out_total": 541425,
+   "rep_calls_total": 768,
+   "rep_ce_pairs_total": 5276,
+   "rep_ce_s_total": 108.37980602588505,
+   "rep_lat_total": 5036.194763769396,
+   "rep_wall_total": 5149.257834420539
+  },
+  "102": {
+   "n": 1500,
+   "triggers": 496,
+   "new_answers": 227,
+   "new_exact": 168,
+   "f1_base": 0.5030971898550373,
+   "f1_ler": 0.6287864746443219,
+   "em_base": 0.42133333333333334,
+   "em_ler": 0.5333333333333333,
+   "f1_gain_by_dataset": {
+    "hotpotqa": 0.06286666666666667,
+    "2wiki": 0.2324917748917749,
+    "musique": 0.08170941280941281
+   },
+   "base_in_total": 1520195,
+   "base_out_total": 1081716,
+   "base_calls_total": 1989,
+   "base_ce_pairs_total": 19961,
+   "base_ce_s_total": 257.9716848684475,
+   "base_lat_total": 9904.328999885358,
+   "rep_in_total": 789335,
+   "rep_out_total": 559091,
+   "rep_calls_total": 777,
+   "rep_ce_pairs_total": 5225,
+   "rep_ce_s_total": 107.59583813231438,
+   "rep_lat_total": 5032.667265559547,
+   "rep_wall_total": 5144.154339913279
+  },
+  "103": {
+   "n": 1500,
+   "triggers": 493,
+   "new_answers": 239,
+   "new_exact": 180,
+   "f1_base": 0.5138979139711338,
+   "f1_ler": 0.6486697754429952,
+   "em_base": 0.4306666666666667,
+   "em_ler": 0.5506666666666666,
+   "f1_gain_by_dataset": {
+    "hotpotqa": 0.053092063492063496,
+    "2wiki": 0.25947849927849925,
+    "musique": 0.09174502164502166
+   },
+   "base_in_total": 1524914,
+   "base_out_total": 1069975,
+   "base_calls_total": 2006,
+   "base_ce_pairs_total": 19984,
+   "base_ce_s_total": 261.339524875395,
+   "base_lat_total": 9842.425207640044,
+   "rep_in_total": 771372,
+   "rep_out_total": 548010,
+   "rep_calls_total": 767,
+   "rep_ce_pairs_total": 5424,
+   "rep_ce_s_total": 111.44075592886657,
+   "rep_lat_total": 5050.5047414992005,
+   "rep_wall_total": 5167.2399245733395
+  }
+ },
+ "pooled": {
+  "questions": 4500,
+  "triggers": 1462,
+  "new_answers": 658,
+  "new_exact": 501,
+  "baseline_tokens": 7779449,
+  "repair_tokens": 3981585,
+  "baseline_calls": 5981,
+  "repair_calls": 2312,
+  "baseline_time_s": 30472.75022470206,
+  "repair_time_s": 15446.783170915209,
+  "repair_ce_pairs": 15925,
+  "baseline_ce_pairs": 59913,
+  "f1_gain_by_dataset_mean": {
+   "hotpotqa": 0.05854208384208384,
+   "2wiki": 0.22483424723424725,
+   "musique": 0.08945306545306546
+  }
+ }
+}

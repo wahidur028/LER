@@ -1,0 +1,10 @@
+{
+ "n": 3,
+ "su_overlap": 0,
+ "decomp_batch_total_s": 5.047016435069963,
+ "wall_s": 25.218133449554443,
+ "gpu_peak_gb": 10.034580707550049,
+ "script_sha256": "45f1ec00a11d705746486fad7c03e3c784b8790ecda9eaaf40747b36c12c1ca5",
+ "pa_core_sha256": "85237a49ea340a651ce41c7e09c9b535262f8f105a7c436210fdd966b315d646",
+ "plan_sha256": "807b77c84a876615aaaac23c5e1e70ba4c5e6bb6b49fee9196489653db92baff"
+}

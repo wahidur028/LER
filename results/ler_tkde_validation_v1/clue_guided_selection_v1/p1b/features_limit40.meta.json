@@ -1,0 +1,11 @@
+{
+ "n": 40,
+ "n_triggers": 15,
+ "su_overlap": 0,
+ "decomp_batch_total_s": 33.176766328979284,
+ "wall_s": 90.52456498146057,
+ "gpu_peak_gb": 14.779062747955322,
+ "script_sha256": "84ab0e711f799bc779e8a14544fb1a15c41ab9175667f1cdf09df45d857976ac",
+ "p1_features_sha256": "45f1ec00a11d705746486fad7c03e3c784b8790ecda9eaaf40747b36c12c1ca5",
+ "plan_sha256": "55d1182b45f88c3b7f68c18a9f615f475d421c0d6971dbed05d0117ca4feb3f5"
+}

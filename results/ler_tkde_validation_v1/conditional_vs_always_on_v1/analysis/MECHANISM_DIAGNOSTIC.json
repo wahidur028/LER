@@ -1,0 +1,118 @@
+{
+  "A_contribution_to_C_minus_U2": {
+    "exact": {
+      "question_executions": 5971,
+      "f1": 0.021583567872456695,
+      "em": 0.02614814814814806
+    },
+    "abstention": {
+      "question_executions": 5127,
+      "f1": -0.00047497064117280323,
+      "em": 0.00037037037037037035
+    },
+    "non-exact": {
+      "question_executions": 2402,
+      "f1": -0.00690997526617172,
+      "em": -0.015407407407407384
+    }
+  },
+  "A_total": {
+    "f1": 0.014198621965112172,
+    "em": 0.011111111111111047
+  },
+  "U2_rates_by_C_top4_block": {
+    "exact: U2 not exact (C exact)": 0.059119075531736724,
+    "non-exact: U2 exact": 0.08659450457951708
+  },
+  "B_rereading_baselines": {
+    "B1_TOP4_e_vs_e+1": {
+      "P(not exact | exact)": 0.04873555518338637,
+      "P(exact | non-exact)": 0.05745212323064113,
+      "P(exact | abstention)": 0.02984201287302516,
+      "counts": {
+        "abstention->abstention": 4806,
+        "abstention->exact": 153,
+        "abstention->non-exact": 168,
+        "exact->abstention": 148,
+        "exact->exact": 5680,
+        "exact->non-exact": 143,
+        "non-exact->abstention": 173,
+        "non-exact->exact": 138,
+        "non-exact->non-exact": 2091
+      }
+    },
+    "B2_U2_e_vs_e+1": {
+      "P(not exact | exact)": 0.04632263307598537,
+      "P(exact | non-exact)": 0.06504672897196262,
+      "P(exact | abstention)": 0.04880883207437536,
+      "counts": {
+        "abstention->abstention": 3119,
+        "abstention->exact": 168,
+        "abstention->non-exact": 155,
+        "exact->abstention": 169,
+        "exact->exact": 7041,
+        "exact->non-exact": 173,
+        "non-exact->abstention": 154,
+        "non-exact->exact": 174,
+        "non-exact->non-exact": 2347
+      }
+    },
+    "B3_repair_C_vs_U2": {
+      "P(not exact | exact)": 0.08770806658130602,
+      "P(exact | non-exact)": 0.10187110187110188,
+      "P(exact | abstention)": 0.026913099870298315,
+      "counts": {
+        "abstention->abstention": 2890,
+        "abstention->exact": 83,
+        "abstention->non-exact": 111,
+        "exact->abstention": 94,
+        "exact->exact": 1425,
+        "exact->non-exact": 43,
+        "non-exact->abstention": 101,
+        "non-exact->exact": 49,
+        "non-exact->non-exact": 331
+      }
+    }
+  },
+  "C_broken_answers": {
+    "broken_to_abstention": 165,
+    "broken_to_abstention: one added linked": 27,
+    "broken_to_abstention: E0 holds every supporting passage": 139,
+    "broken_to_non-exact": 188,
+    "broken_to_non-exact: one added linked": 35,
+    "broken_to_non-exact: E0 holds every supporting passage": 164,
+    "non-exact: answer in an added passage only": 12,
+    "non-exact: answer in E0 only": 154,
+    "non-exact: answer in both": 20,
+    "non-exact: answer in neither": 2,
+    "broken_to_abstention: no added linked": 128,
+    "broken_to_non-exact: no added linked": 130,
+    "broken_to_abstention: both added linked": 10,
+    "broken_to_non-exact: both added linked": 23
+  },
+  "E_top4_answered_block": {
+    "runs": 8373,
+    "C - U2 f1": 0.014673592606285047,
+    "C - U2 em": 0.010740740740740745,
+    "C - fresh Top-4 f1": 0.014010418750941625,
+    "C - fresh Top-4 em": 0.011333333333333334,
+    "U2 abstains": 357,
+    "fresh Top-4 abstains": 321
+  },
+  "E_bootstrap_contribution_to_aggregate_f1": {
+    "C - U2 (answered runs)": {
+      "delta": 0.014673592606285054,
+      "ci95": [
+        0.010748627242235043,
+        0.01852593059047008
+      ]
+    },
+    "fresh Top-4 - U2 (answered runs)": {
+      "delta": 0.000663173855343431,
+      "ci95": [
+        -0.003151885920378427,
+        0.00446735040712619
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "passed": 8,
+ "total": 8,
+ "results": [
+  {
+   "test": "fusion_before_truncation_admits_dense_only",
+   "status": "PASS",
+   "doc": "A passage found only by the dense retriever enters the pool when its fused score earns it -- the defect was truncating the sparse list first."
+  },
+  {
+   "test": "NEGATIVE_sparse_first_truncation_drops_dense_only",
+   "status": "PASS",
+   "doc": "The historical rule (sparse then dense, dedup, cut to P) never admits a dense-only passage when BM25 fills P."
+  },
+  {
+   "test": "fusion_matches_documented_formula",
+   "status": "PASS",
+   "doc": "fused = 0.5 * minmax(dense) + 0.5 * minmax(sparse) over the union, absent = 0 -- the run_direct_baseline 'hybrid' rule."
+  },
+  {
+   "test": "deterministic_tie_break",
+   "status": "PASS",
+   "doc": "Equal fused scores are ordered by corpus id."
+  },
+  {
+   "test": "corpus_keeps_distinct_same_title_passages",
+   "status": "PASS",
+   "doc": "Two questions carrying different text under one title yield two corpus passages; identical (title, text) merge."
+  },
+  {
+   "test": "gold_mapping_is_exact",
+   "status": "PASS",
+   "doc": "Every question-local passage maps to the corpus passage with its own text."
+  },
+  {
+   "test": "NEGATIVE_historical_dense_model_has_no_tokenizer",
+   "status": "PASS",
+   "doc": "The historical BGE-M3 directory has no tokenizer files: the loader falls back to 5 tokens, every word is <unk>."
+  },
+  {
+   "test": "dense_model_tokenizer_is_real",
+   "status": "PASS",
+   "doc": "The directory the runner uses has the official BGE-M3 tokenizer (250,002 entries) and splits words into subwords."
+  }
+ ]
+}

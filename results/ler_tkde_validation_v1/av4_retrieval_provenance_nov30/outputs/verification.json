@@ -1,0 +1,321 @@
+{
+ "all_pass": true,
+ "n_checks": 13,
+ "n_failed": 0,
+ "runtime_s": 173.0,
+ "script_sha256": "5b6c8525fa76a260a377bb1beb0f0e42aa1331e1dd51f4e835b2bdf96c186dc5",
+ "checks": [
+  {
+   "id": "C1",
+   "check": "initial abstentions: P20 711, P50 707 (status.txt TRIGGERS, scores.json triggers, backbone trigger flags); 1,500 questions",
+   "pass": true,
+   "detail": {
+    "status": {
+     "P20": {
+      "STATUS": "COMPLETE",
+      "QUESTIONS": "1500",
+      "TRIGGERS": "711",
+      "FINISHED": "2026-10-04T02:48:37+0000"
+     },
+     "P50": {
+      "STATUS": "COMPLETE",
+      "QUESTIONS": "1500",
+      "TRIGGERS": "707",
+      "FINISHED": "2026-10-04T08:08:37+0000"
+     }
+    },
+    "backbone_trigger_flags": {
+     "P20": 711,
+     "P50": 707
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "check": "all 7 code files hashed in both manifests are byte-identical today (so the current code is the executed code)",
+   "pass": true,
+   "detail": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": {
+     "manifest": "3fbf799d7dc8f320",
+     "now": "3fbf799d7dc8f320"
+    },
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/opendomain_v2_runner.py": {
+     "manifest": "9d37441c5072ece8",
+     "now": "9d37441c5072ece8"
+    },
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": {
+     "manifest": "01a58aa750f936a9",
+     "now": "01a58aa750f936a9"
+    },
+    "cessa_phase1/agents/answer_agent.py": {
+     "manifest": "9f7843b97bbaadb0",
+     "now": "9f7843b97bbaadb0"
+    },
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": {
+     "manifest": "082c4d46897d2dbf",
+     "now": "082c4d46897d2dbf"
+    },
+    "cessa_phase1/retrieval/bm25_retriever.py": {
+     "manifest": "4dd7f118c125b451",
+     "now": "4dd7f118c125b451"
+    },
+    "cessa_phase1/retrieval/hf_dense_retriever.py": {
+     "manifest": "d5add206de05f21f",
+     "now": "d5add206de05f21f"
+    }
+   }
+  },
+  {
+   "id": "C3",
+   "check": "P20 and P50 manifests differ only in config.pool_size, fingerprint and started",
+   "pass": true,
+   "detail": {
+    "config.pool_size": [
+     20,
+     50
+    ],
+    "fingerprint": [
+     "da6053ebfb5c6821ec8a36678ec1e18c8a97c6795e3b57a1ebfd7903788ccc0f",
+     "52cc52dc52de07ad213de8c899c65d02aeb4b8730c9803a7dcc31c2650237a27"
+    ],
+    "started": [
+     "2026-10-03T21:31:15+0000",
+     "2026-10-04T02:48:54+0000"
+    ]
+   }
+  },
+  {
+   "id": "C4",
+   "check": "driver.log: one attempt for each pool size, rc=0; no REFUSING or Traceback in the run logs (no resume from saved pools)",
+   "pass": true,
+   "detail": {
+    "driver_log": [
+     "av4 driver start 2026-10-03T21:25:39+00:00 pid 402387 - waiting for AV2_AV3/all.done",
+     "AV2/AV3 finished; smoke 2026-10-03T21:25:39+00:00",
+     "smoke ok 2026-10-03T21:31:03+00:00",
+     "P=20 attempt 1 start 2026-10-03T21:31:03+00:00",
+     "P=20 attempt 1 rc=0 2026-10-04T02:48:39+00:00",
+     "P=50 attempt 1 start 2026-10-04T02:48:39+00:00",
+     "P=50 attempt 1 rc=0 2026-10-04T08:08:38+00:00",
+     "av4 driver done 2026-10-04T08:08:38+00:00"
+    ],
+    "refusing_or_traceback": {
+     "P20": 0,
+     "P50": 0
+    }
+   }
+  },
+  {
+   "id": "C5",
+   "check": "corpus files, passage maps and corpus stats are byte-identical in P20 and P50 and agree with AV4_CORPUS_MANIFEST.json",
+   "pass": true,
+   "detail": {
+    "files": {
+     "corpus_2wiki.jsonl": "f9254d731a223aae",
+     "corpus_hotpotqa.jsonl": "ade679475f10fa9e",
+     "corpus_musique.jsonl": "1ea4b39ed1fac0dc",
+     "corpus_stats.json": "5995c530d8d3c251",
+     "pid_map_2wiki.json": "1fa089eb16cd8aa5",
+     "pid_map_hotpotqa.json": "b92d4c8b728e2e70",
+     "pid_map_musique.json": "f9badf8a6c295efa"
+    },
+    "corpus_size": {
+     "hotpotqa": 4933,
+     "2wiki": 3341,
+     "musique": 6897
+    }
+   }
+  },
+  {
+   "id": "C6",
+   "check": "RuntimeConfig has no bm25_k1 / bm25_b, so the runner's getattr defaults (1.5, 0.75) apply; the manifests record the same values",
+   "pass": true,
+   "detail": {
+    "P20": {
+     "b": 0.75,
+     "k1": 1.5
+    },
+    "P50": {
+     "b": 0.75,
+     "k1": 1.5
+    }
+   }
+  },
+  {
+   "id": "C7",
+   "check": "EvidenceItem has no 'title' or 'title_clean' attribute, so _get_any(doc, ['title','title_clean']) returns '' in both retrievers",
+   "pass": true,
+   "detail": {
+    "fields": [
+     "evidence_id",
+     "text",
+     "source_doc_id",
+     "retriever_source",
+     "score_sparse",
+     "score_semantic",
+     "score_theme",
+     "score_episode",
+     "metadata"
+    ]
+   }
+  },
+  {
+   "id": "C8",
+   "check": "BM25 indexed BODY TEXT ONLY: on every saved row, the saved BM25 list (ids and scores) equals a recomputation over body text, and not over title + body",
+   "pass": true,
+   "detail": {
+    "P20": {
+     "rows": 1500,
+     "equal_body_only": 1500,
+     "equal_title_plus_body": 0
+    },
+    "P50": {
+     "rows": 1500,
+     "equal_body_only": 1500,
+     "equal_title_plus_body": 0
+    }
+   }
+  },
+  {
+   "id": "C9",
+   "check": "fusion: on every saved row, fuse(saved BM25 list, saved dense list, P, alpha=0.5) gives the saved fused list and the saved pool",
+   "pass": true,
+   "detail": {
+    "P20": 1500,
+    "P50": 1500
+   }
+  },
+  {
+   "id": "C10",
+   "check": "dense lists: P entries for each question, scores sorted descending and inside [-1, 1] (cosine of L2-normalised vectors)",
+   "pass": true,
+   "detail": {
+    "P20": {
+     "len": [
+      20
+     ],
+     "sparse_len": [
+      20
+     ],
+     "pool_len": [
+      20
+     ],
+     "min": 0.6297075152397156,
+     "max": 0.947601318359375,
+     "sorted_desc": true
+    },
+    "P50": {
+     "len": [
+      50
+     ],
+     "sparse_len": [
+      50
+     ],
+     "pool_len": [
+      50
+     ],
+     "min": 0.618181586265564,
+     "max": 0.947601318359375,
+     "sorted_desc": true
+    }
+   }
+  },
+  {
+   "id": "C11",
+   "check": "dense tokenizer files in models/hf/bge-m3-safetensors-tokfix equal the manifest hashes in both runs; vocabulary 250,002",
+   "pass": true,
+   "detail": {
+    "sentencepiece.bpe.model": "cfc8146abe2a0488",
+    "special_tokens_map.json": "8c785abebea9ae32",
+    "tokenizer.json": "21106b6d7dab2952",
+    "tokenizer_config.json": "a62b2b6784f99025"
+   }
+  },
+  {
+   "id": "C12",
+   "check": "weights: tokfix/model.safetensors -> bge-m3-safetensors-complete; its SHA-256 is the BAAI/bge-m3 cache blob of snapshot 9a0624b8...; config.json, tokenizer_config.json, tokenizer.json and sentencepiece.bpe.model match snapshot 5617a9f6... (refs/main)",
+   "pass": true,
+   "detail": {
+    "model_safetensors_sha256": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e",
+    "tokfix_symlinks": {
+     "README.md": "../bge-m3-safetensors-complete/README.md",
+     "config.json": "../bge-m3-safetensors-complete/config.json",
+     "config_sentence_transformers.json": "../bge-m3-safetensors-complete/config_sentence_transformers.json",
+     "model.safetensors": "../bge-m3-safetensors-complete/model.safetensors",
+     "modules.json": "../bge-m3-safetensors-complete/modules.json",
+     "sentence_bert_config.json": "../bge-m3-safetensors-complete/sentence_bert_config.json"
+    },
+    "byte_equal": {
+     "config.json": true,
+     "tokenizer_config.json": true
+    },
+    "refs_main": "5617a9f61b028005a4858fdac845db406aefb181",
+    "snapshots": {
+     "5617a9f61b028005a4858fdac845db406aefb181": {
+      "README.md": "e5a320176edd6ee1cfb256e68ee5ac0004de9447",
+      "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+      "config_sentence_transformers.json": "1fba91c78a6c8e17227058ab6d4d3acb5d8630a9",
+      "modules.json": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+      "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "sentence_bert_config.json": "0140ba1eac83a3c9b857d64baba91969d988624b",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+     },
+     "9a0624b896d81da7492a910ffa53731274b6cf3d": {
+      "model.safetensors": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e"
+     }
+    }
+   }
+  },
+  {
+   "id": "C13",
+   "check": "file dates: weights, config, tokfix files, schemas.py and config.py are older than the P20 start (date evidence only; not a recorded hash)",
+   "pass": true,
+   "detail": {
+    "P20_started": "2026-10-03T21:31:15Z",
+    "model.safetensors": "2026-06-11T03:27:31Z",
+    "complete/config.json": "2026-06-11T03:27:21Z",
+    "tokfix folder files (latest)": "2026-10-03T21:23:09Z",
+    "cessa_phase1/schemas.py": "2026-04-29T10:09:45Z",
+    "cessa_phase1/config.py": "2026-05-03T07:33:56Z"
+   }
+  },
+  {
+   "id": "C14",
+   "check": "library versions (informational; not recorded by the run)",
+   "pass": null,
+   "detail": {
+    "now": {
+     "torch": "2.5.1",
+     "transformers": "5.7.0",
+     "tokenizers": "0.22.2",
+     "numpy": "2.2.5"
+    },
+    "dist_info": {
+     "transformers": {
+      "dist_info": "transformers-5.7.0.dist-info",
+      "installed": "2026-04-29T06:39:06Z"
+     },
+     "tokenizers": {
+      "dist_info": "tokenizers-0.22.2.dist-info",
+      "installed": "2026-04-29T06:38:46Z"
+     },
+     "numpy": {
+      "dist_info": "numpy-2.2.5.dist-info",
+      "installed": "2026-06-09T07:17:36Z"
+     },
+     "safetensors": {
+      "dist_info": "safetensors-0.7.0.dist-info",
+      "installed": "2026-04-29T06:37:08Z"
+     }
+    },
+    "recorded_by_run": {
+     "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+     "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35"
+    },
+    "note": "The run did not record library versions."
+   }
+  }
+ ]
+}

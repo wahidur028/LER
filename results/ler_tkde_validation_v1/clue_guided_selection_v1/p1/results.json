@@ -1,0 +1,425 @@
+{
+ "n": 563,
+ "n_missing_subset": 375,
+ "equivalence_LER_top4": "563/563",
+ "fits": {
+  "0": {
+   "floor": 0.7,
+   "pi0": 4.0,
+   "a": 0.15496724663184416,
+   "b": -2.78087236610406,
+   "taus": {
+    "R1 kmin=1": 0.05,
+    "R1 kmin=2": 0.05,
+    "R2 kmin=1": 0.05,
+    "R2 kmin=2": 0.05
+   }
+  },
+  "1": {
+   "floor": 0.7,
+   "pi0": 4.0,
+   "a": 0.15631925453239343,
+   "b": -2.8132090518792254,
+   "taus": {
+    "R1 kmin=1": 0.05,
+    "R1 kmin=2": 0.05,
+    "R2 kmin=1": 0.05,
+    "R2 kmin=2": 0.05
+   }
+  },
+  "2": {
+   "floor": 0.95,
+   "pi0": 4.0,
+   "a": 0.14376868846510193,
+   "b": -2.7416446525058094,
+   "taus": {
+    "R1 kmin=1": 0.05,
+    "R1 kmin=2": 0.05,
+    "R2 kmin=1": 0.05,
+    "R2 kmin=2": 0.05
+   }
+  },
+  "3": {
+   "floor": 0.7,
+   "pi0": 4.0,
+   "a": 0.15626912183868524,
+   "b": -2.7925421577245513,
+   "taus": {
+    "R1 kmin=1": 0.05,
+    "R1 kmin=2": 0.05,
+    "R2 kmin=1": 0.05,
+    "R2 kmin=2": 0.05
+   }
+  },
+  "4": {
+   "floor": 0.7,
+   "pi0": 4.0,
+   "a": 0.15819999502669452,
+   "b": -2.7696781500624317,
+   "taus": {
+    "R1 kmin=1": 0.05,
+    "R1 kmin=2": 0.05,
+    "R2 kmin=1": 0.05,
+    "R2 kmin=2": 0.05
+   }
+  }
+ },
+ "arms": {
+  "LER k=1": {
+   "full_support": 0.6341030195381883,
+   "full_support_missing_subset": 0.45066666666666666,
+   "recall_missing_groups": 0.4536489151873767,
+   "precision_added": 0.4092526690391459,
+   "avg_k": 0.9982238010657194,
+   "k_dist": {
+    "0": 1,
+    "1": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9420289855072463,
+    "2wiki": 0.7911111111111111,
+    "musique": 0.42379182156133827
+   },
+   "extract_prompts_per_q": 0.0,
+   "ce_pairs_per_q": 10.760213143872114,
+   "est_inline_s": 0.21546123812228152,
+   "stops": {}
+  },
+  "LER k=2": {
+   "full_support": 0.7442273534635879,
+   "full_support_missing_subset": 0.616,
+   "recall_missing_groups": 0.5996055226824457,
+   "precision_added": 0.2704626334519573,
+   "avg_k": 1.9964476021314388,
+   "k_dist": {
+    "0": 1,
+    "2": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9710144927536232,
+    "2wiki": 0.9777777777777777,
+    "musique": 0.49070631970260226
+   },
+   "extract_prompts_per_q": 0.0,
+   "ce_pairs_per_q": 10.760213143872114,
+   "est_inline_s": 0.21546123812228152,
+   "stops": {}
+  },
+  "LER k=3": {
+   "full_support": 0.7637655417406749,
+   "full_support_missing_subset": 0.6453333333333333,
+   "recall_missing_groups": 0.6449704142011834,
+   "precision_added": 0.19395017793594305,
+   "avg_k": 2.994671403197158,
+   "k_dist": {
+    "0": 1,
+    "3": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9855072463768116,
+    "2wiki": 0.9822222222222222,
+    "musique": 0.5241635687732342
+   },
+   "extract_prompts_per_q": 0.0,
+   "ce_pairs_per_q": 10.760213143872114,
+   "est_inline_s": 0.21546123812228152,
+   "stops": {}
+  },
+  "LER k=4": {
+   "full_support": 0.7850799289520426,
+   "full_support_missing_subset": 0.6773333333333333,
+   "recall_missing_groups": 0.6863905325443787,
+   "precision_added": 0.15480427046263345,
+   "avg_k": 3.9928952042628776,
+   "k_dist": {
+    "0": 1,
+    "4": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 0.9911111111111112,
+    "musique": 0.5576208178438662
+   },
+   "extract_prompts_per_q": 0.0,
+   "ce_pairs_per_q": 10.760213143872114,
+   "est_inline_s": 0.21546123812228152,
+   "stops": {}
+  },
+  "LER-fullE0 k=2": {
+   "full_support": 0.7282415630550622,
+   "full_support_missing_subset": 0.592,
+   "recall_missing_groups": 0.591715976331361,
+   "precision_added": 0.2669039145907473,
+   "avg_k": 1.9964476021314388,
+   "k_dist": {
+    "0": 1,
+    "2": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9565217391304348,
+    "2wiki": 0.9688888888888889,
+    "musique": 0.4684014869888476
+   },
+   "extract_prompts_per_q": 0.0,
+   "ce_pairs_per_q": 0.0,
+   "est_inline_s": 0.0,
+   "stops": {}
+  },
+  "PA k=1": {
+   "full_support": 0.6394316163410302,
+   "full_support_missing_subset": 0.45866666666666667,
+   "recall_missing_groups": 0.46153846153846156,
+   "precision_added": 0.41637010676156583,
+   "avg_k": 0.9982238010657194,
+   "k_dist": {
+    "0": 1,
+    "1": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9420289855072463,
+    "2wiki": 0.7955555555555556,
+    "musique": 0.4312267657992565
+   },
+   "extract_prompts_per_q": 6.156305506216697,
+   "ce_pairs_per_q": 23.70159857904085,
+   "est_inline_s": 0.6649320742611962,
+   "stops": {}
+  },
+  "PA k=2": {
+   "full_support": 0.7460035523978685,
+   "full_support_missing_subset": 0.6186666666666667,
+   "recall_missing_groups": 0.6015779092702169,
+   "precision_added": 0.2713523131672598,
+   "avg_k": 1.9964476021314388,
+   "k_dist": {
+    "0": 1,
+    "2": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9710144927536232,
+    "2wiki": 0.9777777777777777,
+    "musique": 0.4944237918215613
+   },
+   "extract_prompts_per_q": 6.156305506216697,
+   "ce_pairs_per_q": 23.70159857904085,
+   "est_inline_s": 0.6649320742611962,
+   "stops": {}
+  },
+  "PA k=3": {
+   "full_support": 0.7673179396092362,
+   "full_support_missing_subset": 0.6506666666666666,
+   "recall_missing_groups": 0.6469428007889546,
+   "precision_added": 0.19454329774614473,
+   "avg_k": 2.994671403197158,
+   "k_dist": {
+    "0": 1,
+    "3": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9855072463768116,
+    "2wiki": 0.9822222222222222,
+    "musique": 0.5315985130111525
+   },
+   "extract_prompts_per_q": 6.156305506216697,
+   "ce_pairs_per_q": 23.70159857904085,
+   "est_inline_s": 0.6649320742611962,
+   "stops": {}
+  },
+  "PA k=4": {
+   "full_support": 0.7868561278863233,
+   "full_support_missing_subset": 0.68,
+   "recall_missing_groups": 0.6804733727810651,
+   "precision_added": 0.1534697508896797,
+   "avg_k": 3.9928952042628776,
+   "k_dist": {
+    "0": 1,
+    "4": 562
+   },
+   "by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 0.9911111111111112,
+    "musique": 0.5613382899628253
+   },
+   "extract_prompts_per_q": 6.156305506216697,
+   "ce_pairs_per_q": 23.70159857904085,
+   "est_inline_s": 0.6649320742611962,
+   "stops": {}
+  },
+  "PA-adaptive R1 kmin=1": {
+   "full_support": 0.7779751332149201,
+   "full_support_missing_subset": 0.6666666666666666,
+   "recall_missing_groups": 0.6666666666666666,
+   "precision_added": 0.15950920245398773,
+   "avg_k": 3.763765541740675,
+   "k_dist": {
+    "0": 1,
+    "1": 33,
+    "2": 9,
+    "3": 12,
+    "4": 508
+   },
+   "by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 0.9911111111111112,
+    "musique": 0.5427509293680297
+   },
+   "extract_prompts_per_q": 10.545293072824157,
+   "ce_pairs_per_q": 26.460035523978686,
+   "est_inline_s": 0.855860707963932,
+   "stops": {
+    "k_max": 508,
+    "low_p": 54,
+    "pool_exhausted": 1
+   }
+  },
+  "PA-adaptive R1 kmin=2": {
+   "full_support": 0.7797513321492007,
+   "full_support_missing_subset": 0.6693333333333333,
+   "recall_missing_groups": 0.6725838264299803,
+   "precision_added": 0.15779731605738084,
+   "avg_k": 3.838365896980462,
+   "k_dist": {
+    "0": 1,
+    "2": 36,
+    "3": 15,
+    "4": 511
+   },
+   "by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 0.9911111111111112,
+    "musique": 0.5464684014869888
+   },
+   "extract_prompts_per_q": 10.662522202486679,
+   "ce_pairs_per_q": 26.53108348134991,
+   "est_inline_s": 0.8609077285795035,
+   "stops": {
+    "k_max": 511,
+    "low_p": 51,
+    "pool_exhausted": 1
+   }
+  },
+  "PA-adaptive R2 kmin=1": {
+   "full_support": 0.7353463587921847,
+   "full_support_missing_subset": 0.6026666666666667,
+   "recall_missing_groups": 0.6035502958579881,
+   "precision_added": 0.21220527045769763,
+   "avg_k": 2.561278863232682,
+   "k_dist": {
+    "0": 1,
+    "1": 257,
+    "2": 13,
+    "3": 9,
+    "4": 283
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9565217391304348,
+    "2wiki": 0.96,
+    "musique": 0.49070631970260226
+   },
+   "extract_prompts_per_q": 9.321492007104796,
+   "ce_pairs_per_q": 25.492007104795736,
+   "est_inline_s": 0.7986408502370579,
+   "stops": {
+    "chain_complete": 237,
+    "k_max": 283,
+    "low_p": 42,
+    "pool_exhausted": 1
+   }
+  },
+  "PA-adaptive R2 kmin=2": {
+   "full_support": 0.7655417406749556,
+   "full_support_missing_subset": 0.648,
+   "recall_missing_groups": 0.6489151873767258,
+   "precision_added": 0.19296187683284458,
+   "avg_k": 3.02841918294849,
+   "k_dist": {
+    "0": 1,
+    "2": 266,
+    "3": 11,
+    "4": 285
+   },
+   "by_dataset": {
+    "hotpotqa": 0.9710144927536232,
+    "2wiki": 0.9866666666666667,
+    "musique": 0.5278810408921933
+   },
+   "extract_prompts_per_q": 10.039076376554174,
+   "ce_pairs_per_q": 26.071047957371224,
+   "est_inline_s": 0.8324210010784008,
+   "stops": {
+    "chain_complete": 234,
+    "k_max": 285,
+    "low_p": 43,
+    "pool_exhausted": 1
+   }
+  }
+ },
+ "contrasts_full_support": {
+  "PA k=2 - LER k=2": {
+   "delta": 0.0017761989342806395,
+   "ci95": [
+    0.0,
+    0.0053285968028419185
+   ]
+  },
+  "PA k=2 - LER-fullE0 k=2": {
+   "delta": 0.017761989342806393,
+   "ci95": [
+    -0.0017761989342806395,
+    0.03907637655417407
+   ]
+  },
+  "LER-fullE0 k=2 - LER k=2": {
+   "delta": -0.015985790408525755,
+   "ci95": [
+    -0.035523978685612786,
+    0.003552397868561279
+   ]
+  },
+  "PA-adaptive R1 kmin=1 - LER k=4": {
+   "delta": -0.007104795737122558,
+   "ci95": [
+    -0.021314387211367674,
+    0.007104795737122558
+   ]
+  },
+  "PA-adaptive R1 kmin=2 - LER k=4": {
+   "delta": -0.0053285968028419185,
+   "ci95": [
+    -0.019538188277087035,
+    0.007104795737122558
+   ]
+  },
+  "PA-adaptive R2 kmin=1 - LER k=4": {
+   "delta": -0.0497335701598579,
+   "ci95": [
+    -0.07104795737122557,
+    -0.03019538188277087
+   ]
+  },
+  "PA-adaptive R2 kmin=2 - LER k=4": {
+   "delta": -0.019538188277087035,
+   "ci95": [
+    -0.035523978685612786,
+    -0.0053285968028419185
+   ]
+  }
+ },
+ "adaptive_margin_vs_LER_line": {
+  "PA-adaptive R1 kmin=1": -0.0020696030211155847,
+  "PA-adaptive R1 kmin=2": -0.001883464944521407,
+  "PA-adaptive R2 kmin=1": -0.019847366777192788,
+  "PA-adaptive R2 kmin=2": 0.0011704614646859124
+ },
+ "gate": {
+  "G1.1 PA k=2 - LER k=2 >= +0.030 and CI excludes 0": false,
+  "G1.2 best adaptive (PA-adaptive R2 kmin=2) above LER fixed-k line": true,
+  "G1.3 PA k=2 - LER-fullE0 k=2 > 0": true,
+  "PASS": false
+ },
+ "time_per_extract_prompt_s": 0.030916929199725267,
+ "time_per_ce_pair_s": 0.020023881984622727,
+ "script_sha256": "01aa07d736b9c0b1da27511c264d2418edaa1630c7b8572ea1fd045c53ba97a9",
+ "pa_core_sha256": "a2de984aa7a0736c53d99766919353e35069c3bf62d120fb4a1f685eb302a6a0",
+ "features_sha256": "00e7a498db2a375498195f2b4c904bb07b185ba3cf47191a4cf55fdb1d067382"
+}

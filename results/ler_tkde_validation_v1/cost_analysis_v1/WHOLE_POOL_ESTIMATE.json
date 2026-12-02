@@ -1,0 +1,12 @@
+{
+  "input_tokens_per_call_fit": {
+    "intercept": 244.98944531583794,
+    "per_passage": 124.66183252887043
+  },
+  "pool_size_by_dataset_shared": {
+    "hotpotqa": 9.952666666666667,
+    "2wiki": 10.0,
+    "musique": 19.989333333333335
+  },
+  "note": "linear fit of input tokens per reader call on displayed passages (TOP4/6/8, execution 1); whole-pool prompts are not clipped at 1,800 characters, so this is a lower bound"
+}

@@ -1,0 +1,339 @@
+{
+ "per_cohort": {
+  "101": {
+   "n": 1500,
+   "triggers": 473,
+   "base": {
+    "in": 1515010,
+    "out": 1067639,
+    "calls": 1986,
+    "ce_pairs": 19968,
+    "ce_s": 260.6347196372226,
+    "lat": 9946.050087795593
+   },
+   "f1_base": 0.5172917603690849,
+   "em_base": 0.42933333333333334,
+   "arms": {
+    "Append 2": {
+     "rep": {
+      "in": 854257,
+      "out": 585763,
+      "calls": 827,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5046.135392041877
+     },
+     "new_answers": 132,
+     "new_exact": 97,
+     "mean_passages": 6.0,
+     "f1": 0.5906300961074206,
+     "em": 0.494
+    },
+    "Append 4": {
+     "rep": {
+      "in": 991657,
+      "out": 572441,
+      "calls": 773,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 4978.5601989831775
+     },
+     "new_answers": 184,
+     "new_exact": 145,
+     "mean_passages": 8.0,
+     "f1": 0.622387527564852,
+     "em": 0.5259999999999999
+    },
+    "Title only": {
+     "rep": {
+      "in": 807894,
+      "out": 557470,
+      "calls": 789,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 4808.354735337198
+     },
+     "new_answers": 167,
+     "new_exact": 133,
+     "mean_passages": 6.0,
+     "f1": 0.6172966443739688,
+     "em": 0.518
+    },
+    "LER": {
+     "rep": {
+      "in": 768020,
+      "out": 540612,
+      "calls": 763,
+      "ce_pairs": 5276,
+      "ce_s": 107.6333118211478,
+      "lat": 4649.36772627756
+     },
+     "new_answers": 195,
+     "new_exact": 154,
+     "mean_passages": 6.0,
+     "f1": 0.6300060423833669,
+     "em": 0.532
+    },
+    "Whole pool": {
+     "rep": {
+      "in": 1570958,
+      "out": 575533,
+      "calls": 727,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5568.913232478313
+     },
+     "new_answers": 230,
+     "new_exact": 168,
+     "mean_passages": 15.154334038054968,
+     "f1": 0.6426823254790048,
+     "em": 0.5413333333333333
+    }
+   }
+  },
+  "102": {
+   "n": 1500,
+   "triggers": 496,
+   "base": {
+    "in": 1520195,
+    "out": 1081716,
+    "calls": 1989,
+    "ce_pairs": 19961,
+    "ce_s": 257.9716848684475,
+    "lat": 9904.328999885358
+   },
+   "f1_base": 0.5030971898550373,
+   "em_base": 0.42133333333333334,
+   "arms": {
+    "Append 2": {
+     "rep": {
+      "in": 883049,
+      "out": 604441,
+      "calls": 850,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5298.167017268017
+     },
+     "new_answers": 142,
+     "new_exact": 98,
+     "mean_passages": 5.995967741935484,
+     "f1": 0.5799363279099646,
+     "em": 0.48666666666666664
+    },
+    "Append 4": {
+     "rep": {
+      "in": 1016146,
+      "out": 599200,
+      "calls": 795,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5289.344744389877
+     },
+     "new_answers": 213,
+     "new_exact": 162,
+     "mean_passages": 7.991935483870968,
+     "f1": 0.6234021404599878,
+     "em": 0.5293333333333333
+    },
+    "Title only": {
+     "rep": {
+      "in": 820933,
+      "out": 580907,
+      "calls": 803,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5087.914277294651
+     },
+     "new_answers": 190,
+     "new_exact": 145,
+     "mean_passages": 5.995967741935484,
+     "f1": 0.6112902153480627,
+     "em": 0.518
+    },
+    "LER": {
+     "rep": {
+      "in": 799688,
+      "out": 571070,
+      "calls": 786,
+      "ce_pairs": 5225,
+      "ce_s": 106.59975340031087,
+      "lat": 4982.6443097200245
+     },
+     "new_answers": 219,
+     "new_exact": 162,
+     "mean_passages": 5.995967741935484,
+     "f1": 0.6261367638669224,
+     "em": 0.5293333333333333
+    },
+    "Whole pool": {
+     "rep": {
+      "in": 1560392,
+      "out": 601375,
+      "calls": 754,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5634.194080094807
+     },
+     "new_answers": 260,
+     "new_exact": 190,
+     "mean_passages": 14.534274193548388,
+     "f1": 0.6466926257628143,
+     "em": 0.548
+    }
+   }
+  },
+  "103": {
+   "n": 1500,
+   "triggers": 493,
+   "base": {
+    "in": 1524914,
+    "out": 1069975,
+    "calls": 2006,
+    "ce_pairs": 19984,
+    "ce_s": 261.339524875395,
+    "lat": 9842.425207640044
+   },
+   "f1_base": 0.5138979139711338,
+   "em_base": 0.4306666666666667,
+   "arms": {
+    "Append 2": {
+     "rep": {
+      "in": 875905,
+      "out": 602963,
+      "calls": 850,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5279.072314905003
+     },
+     "new_answers": 144,
+     "new_exact": 104,
+     "mean_passages": 6.0,
+     "f1": 0.592324898098118,
+     "em": 0.5
+    },
+    "Append 4": {
+     "rep": {
+      "in": 1019660,
+      "out": 598505,
+      "calls": 800,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5285.491224614903
+     },
+     "new_answers": 206,
+     "new_exact": 150,
+     "mean_passages": 8.0,
+     "f1": 0.6264132832022925,
+     "em": 0.5306666666666667
+    },
+    "Title only": {
+     "rep": {
+      "in": 818697,
+      "out": 577947,
+      "calls": 801,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5061.145465515554
+     },
+     "new_answers": 196,
+     "new_exact": 146,
+     "mean_passages": 6.0,
+     "f1": 0.623743657116877,
+     "em": 0.528
+    },
+    "LER": {
+     "rep": {
+      "in": 771208,
+      "out": 544061,
+      "calls": 766,
+      "ce_pairs": 5424,
+      "ce_s": 110.63854520209134,
+      "lat": 4747.070510193706
+     },
+     "new_answers": 232,
+     "new_exact": 173,
+     "mean_passages": 6.0,
+     "f1": 0.6433928153660352,
+     "em": 0.5459999999999999
+    },
+    "Whole pool": {
+     "rep": {
+      "in": 1590006,
+      "out": 587596,
+      "calls": 739,
+      "ce_pairs": 0,
+      "ce_s": 0.0,
+      "lat": 5655.521687749773
+     },
+     "new_answers": 257,
+     "new_exact": 201,
+     "mean_passages": 15.002028397565923,
+     "f1": 0.6602460874350967,
+     "em": 0.5646666666666667
+    }
+   }
+  }
+ },
+ "pooled": {
+  "Append 2": {
+   "questions": 4500,
+   "triggers": 1462,
+   "repair_tokens": 4406378,
+   "repair_calls": 2527,
+   "repair_time_s": 15623.374724214897,
+   "new_answers": 418,
+   "new_exact": 299,
+   "baseline_tokens": 7779449,
+   "baseline_calls": 5981,
+   "baseline_time_s": 30472.75022470206
+  },
+  "Append 4": {
+   "questions": 4500,
+   "triggers": 1462,
+   "repair_tokens": 4797609,
+   "repair_calls": 2368,
+   "repair_time_s": 15553.396167987958,
+   "new_answers": 603,
+   "new_exact": 457,
+   "baseline_tokens": 7779449,
+   "baseline_calls": 5981,
+   "baseline_time_s": 30472.75022470206
+  },
+  "Title only": {
+   "questions": 4500,
+   "triggers": 1462,
+   "repair_tokens": 4163848,
+   "repair_calls": 2393,
+   "repair_time_s": 14957.414478147402,
+   "new_answers": 553,
+   "new_exact": 424,
+   "baseline_tokens": 7779449,
+   "baseline_calls": 5981,
+   "baseline_time_s": 30472.75022470206
+  },
+  "LER": {
+   "questions": 4500,
+   "triggers": 1462,
+   "repair_tokens": 3994659,
+   "repair_calls": 2315,
+   "repair_time_s": 14703.95415661484,
+   "new_answers": 646,
+   "new_exact": 489,
+   "baseline_tokens": 7779449,
+   "baseline_calls": 5981,
+   "baseline_time_s": 30472.75022470206
+  },
+  "Whole pool": {
+   "questions": 4500,
+   "triggers": 1462,
+   "repair_tokens": 6485860,
+   "repair_calls": 2220,
+   "repair_time_s": 16858.629000322893,
+   "new_answers": 747,
+   "new_exact": 559,
+   "baseline_tokens": 7779449,
+   "baseline_calls": 5981,
+   "baseline_time_s": 30472.75022470206
+  }
+ }
+}

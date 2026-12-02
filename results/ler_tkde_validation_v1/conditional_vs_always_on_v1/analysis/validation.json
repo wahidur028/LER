@@ -1,0 +1,265 @@
+{
+  "checks": [
+    {
+      "check": "nine U executions STATUS=COMPLETE, SCORED=True, 1,500 rows",
+      "pass": true
+    },
+    {
+      "check": "one Ollama version (0.34.2) and the frozen model digest",
+      "pass": true
+    },
+    {
+      "check": "identical code hashes across executions",
+      "pass": true
+    },
+    {
+      "check": "runner hash = frozen hash = current file",
+      "pass": true
+    },
+    {
+      "check": "protocol hash in every manifest = frozen PROTOCOL_U.md = current file",
+      "pass": true
+    },
+    {
+      "check": "no gold used at run time",
+      "pass": true
+    },
+    {
+      "check": "identical fixed configuration across executions",
+      "pass": true
+    },
+    {
+      "check": "c101: backbone hash = frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "c102: backbone hash = frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "c103: backbone hash = frozen AV2/AV3 rows",
+      "pass": true
+    },
+    {
+      "check": "one invocation per execution (no resume was needed)",
+      "pass": true
+    },
+    {
+      "check": "unique question per execution",
+      "pass": true
+    },
+    {
+      "check": "question set = CR-v1 question set of the same cohort and execution",
+      "pass": true
+    },
+    {
+      "check": "positions 0..1499",
+      "pass": true
+    },
+    {
+      "check": "E0 = recorded first 4 of the question-only ranking",
+      "pass": true
+    },
+    {
+      "check": "evidence = E0 + added (<= 2, outside E0)",
+      "pass": true
+    },
+    {
+      "check": "added = min(2, max(0, pool - 4))",
+      "pass": true
+    },
+    {
+      "check": "reader calls 1 or 2",
+      "pass": true
+    },
+    {
+      "check": "U2 = the step (answer, tokens, calls, retried)",
+      "pass": true
+    },
+    {
+      "check": "U1 = the first request (tokens)",
+      "pass": true
+    },
+    {
+      "check": "U1 answer = U2 answer if no retry, NOT_FOUND if retried",
+      "pass": true
+    },
+    {
+      "check": "policy times positive; U1 <= U2",
+      "pass": true
+    },
+    {
+      "check": "every referenced request exists, referenced once",
+      "pass": true
+    },
+    {
+      "check": "referenced requests: no error, done_reason stop, no overflow risk",
+      "pass": true
+    },
+    {
+      "check": "row tokens reconcile with the request log",
+      "pass": true
+    },
+    {
+      "check": "status READER_CALLS = referenced requests",
+      "pass": true
+    },
+    {
+      "check": "no discarded scored request",
+      "pass": true,
+      "detail": {
+        "pools_with_nothing_to_add": 18,
+        "retried": 3667,
+        "recovered_by_retry": 639,
+        "retry_admitted": 474,
+        "c101_e1_discarded_requests": 0,
+        "c101_e2_discarded_requests": 0,
+        "c101_e3_discarded_requests": 0,
+        "c102_e1_discarded_requests": 0,
+        "c102_e2_discarded_requests": 0,
+        "c102_e3_discarded_requests": 0,
+        "c103_e1_discarded_requests": 0,
+        "c103_e2_discarded_requests": 0,
+        "c103_e3_discarded_requests": 0
+      }
+    },
+    {
+      "check": "selector: U selection = C repair selection on every CR-v1 trigger",
+      "pass": true,
+      "detail": {
+        "compared": 5127,
+        "query equal": 5127,
+        "added equal": 5127,
+        "link flags of added equal": 5127,
+        "ranking order and link flags equal": 5127,
+        "reader evidence equal": 5127,
+        "prompt characters equal": 5127,
+        "max |score difference|": 0.0,
+        "questions with the same added passages in all 3 U executions": 4500
+      }
+    },
+    {
+      "check": "scorer reproduces the published alias-scored CR-v1 LER unit (F1, EM)",
+      "pass": true,
+      "detail": {
+        "C_f1": 0.6413467822225452,
+        "published_f1": 0.6413467822225452,
+        "C_em": 0.5579999999999999,
+        "published_em": 0.5579999999999999
+      }
+    },
+    {
+      "check": "timeline reconstruction scale within 1% of the measured wall",
+      "pass": true,
+      "detail": {
+        "c101_e1": {
+          "start": "2026-11-25T02:23:35.600000+00:00",
+          "end": "2026-11-25T05:45:44+00:00",
+          "scale": 1.0012976800464044
+        },
+        "c101_e2": {
+          "start": "2026-11-25T12:24:05.200000+00:00",
+          "end": "2026-11-25T15:40:25+00:00",
+          "scale": 1.001317920039225
+        },
+        "c101_e3": {
+          "start": "2026-11-25T22:18:20.600000+00:00",
+          "end": "2026-11-26T01:35:23+00:00",
+          "scale": 1.0013821778281111
+        },
+        "c102_e1": {
+          "start": "2026-11-25T05:46:12.200000+00:00",
+          "end": "2026-11-25T09:06:54+00:00",
+          "scale": 1.0009055770617126
+        },
+        "c102_e2": {
+          "start": "2026-11-25T15:40:51.500000+00:00",
+          "end": "2026-11-25T19:02:47+00:00",
+          "scale": 1.0018804230355458
+        },
+        "c102_e3": {
+          "start": "2026-11-26T01:35:49.800000+00:00",
+          "end": "2026-11-26T04:57:17+00:00",
+          "scale": 1.0014750145332683
+        },
+        "c103_e1": {
+          "start": "2026-11-25T09:07:21.200000+00:00",
+          "end": "2026-11-25T12:23:39+00:00",
+          "scale": 1.001091378052086
+        },
+        "c103_e2": {
+          "start": "2026-11-25T19:03:34.300000+00:00",
+          "end": "2026-11-25T22:17:55+00:00",
+          "scale": 1.001524209781562
+        },
+        "c103_e3": {
+          "start": "2026-11-26T04:57:43.600000+00:00",
+          "end": "2026-11-26T08:12:08+00:00",
+          "scale": 1.0015166147190708
+        }
+      }
+    }
+  ],
+  "all_pass": true,
+  "selector": {
+    "compared": 5127,
+    "query equal": 5127,
+    "added equal": 5127,
+    "link flags of added equal": 5127,
+    "ranking order and link flags equal": 5127,
+    "reader evidence equal": 5127,
+    "prompt characters equal": 5127,
+    "max |score difference|": 0.0,
+    "questions with the same added passages in all 3 U executions": 4500
+  },
+  "details": {
+    "pools_with_nothing_to_add": 18,
+    "retried": 3667,
+    "recovered_by_retry": 639,
+    "retry_admitted": 474,
+    "c101_e1_discarded_requests": 0,
+    "c101_e2_discarded_requests": 0,
+    "c101_e3_discarded_requests": 0,
+    "c102_e1_discarded_requests": 0,
+    "c102_e2_discarded_requests": 0,
+    "c102_e3_discarded_requests": 0,
+    "c103_e1_discarded_requests": 0,
+    "c103_e2_discarded_requests": 0,
+    "c103_e3_discarded_requests": 0
+  },
+  "page_jobs": [
+    [
+      "2026-11-25T02:27:21+00:00",
+      "2026-11-25T02:27:38+00:00"
+    ],
+    [
+      "2026-11-25T03:08:24+00:00",
+      "2026-11-25T03:08:54+00:00"
+    ],
+    [
+      "2026-11-25T04:41:54+00:00",
+      "2026-11-25T04:43:02+00:00"
+    ],
+    [
+      "2026-11-25T04:45:16+00:00",
+      "2026-11-25T04:45:54+00:00"
+    ],
+    [
+      "2026-11-25T04:48:47+00:00",
+      "2026-11-25T04:50:06+00:00"
+    ],
+    [
+      "2026-11-25T04:54:00+00:00",
+      "2026-11-25T04:55:13+00:00"
+    ],
+    [
+      "2026-11-25T04:57:41+00:00",
+      "2026-11-25T04:59:11+00:00"
+    ]
+  ],
+  "page_overlap_questions": 91,
+  "overlap_margin_s": 30.0,
+  "replicates": 20000,
+  "seed": 20261002,
+  "elapsed_s": 105.55156898498535
+}

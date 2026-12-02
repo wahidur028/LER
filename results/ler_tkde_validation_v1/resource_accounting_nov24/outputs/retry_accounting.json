@@ -1,0 +1,39 @@
+{
+ "totals": {
+  "questions": 4500,
+  "first_pass_retried": 1589,
+  "first_pass_answered_on_retry": 127,
+  "first_pass_exact_on_retry": 45,
+  "abstentions": 1462,
+  "ler_retried": 850,
+  "retry_flag": 106,
+  "admitted_via_retry": 59,
+  "exact_via_retry": 34,
+  "partial_via_retry": 10,
+  "ler_admitted": 658,
+  "ler_exact": 501,
+  "ler_tokens": 3981585,
+  "retry_tokens": 1500980,
+  "retry_calls": 850
+ },
+ "f1_published": [
+  0.6296600106373351,
+  0.6287864746443219,
+  0.6486697754429952
+ ],
+ "f1_no_retry": [
+  0.6213647725420971,
+  0.6226306304884778,
+  0.6369872357604556
+ ],
+ "em_published": [
+  0.5313333333333333,
+  0.5333333333333333,
+  0.5506666666666666
+ ],
+ "em_no_retry": [
+  0.5246666666666666,
+  0.528,
+  0.54
+ ]
+}

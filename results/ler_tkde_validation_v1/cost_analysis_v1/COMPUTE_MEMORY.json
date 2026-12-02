@@ -1,0 +1,39 @@
+{
+  "ce_resident_mb": [
+    2174.06787109375
+  ],
+  "qrank_ce_extra_mb_mean": 99.45893211082176,
+  "qrank_ce_extra_mb_max": 178.14892578125,
+  "selection_ce_extra_mb": {
+    "C": {
+      "calls": 5127,
+      "mean": 228.12649246254512,
+      "max": 356.56201171875
+    },
+    "U": {
+      "calls": 13500,
+      "mean": 187.3480201099537,
+      "max": 356.125
+    }
+  },
+  "cr_device_gpu_mb_baseline": [
+    5329.0,
+    5333.0
+  ],
+  "cr_device_gpu_mb_peak": [
+    8643.0,
+    9341.0
+  ],
+  "cr_runner_rss_mb_peak": [
+    1632.0078125,
+    2392.1640625
+  ],
+  "cr_ollama_rss_mb_peak": [
+    11824.03515625,
+    12686.19140625
+  ],
+  "reader_vram_mb": 3259.899998664856,
+  "reader": "gemma4:latest 8.0B Q4_K_M",
+  "reader_context": 32768,
+  "qrank_ce_pairs_mean": 13.314
+}

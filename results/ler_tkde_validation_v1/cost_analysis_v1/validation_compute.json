@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "check": "13,500 question-executions per policy",
+      "pass": true
+    },
+    {
+      "check": "policy time equals LEVELS.csv (analyze_costs.py) for every policy",
+      "pass": true,
+      "detail": {
+        "TOP4": [
+          7.621365802849194,
+          7.621365802849194
+        ],
+        "TOP6": [
+          7.800986455763104,
+          7.800986455763105
+        ],
+        "TOP8": [
+          7.868932515776682,
+          7.868932515776682
+        ],
+        "TOP4_1": [
+          5.433039298235956,
+          5.433039298235956
+        ],
+        "TOP6_1": [
+          5.7626429842340725,
+          5.7626429842340725
+        ],
+        "TOP8_1": [
+          5.997330923559075,
+          5.997330923559075
+        ],
+        "U1": [
+          6.028041258729658,
+          6.028041258729657
+        ],
+        "U2": [
+          7.75110543301298,
+          7.751105433012979
+        ],
+        "C": [
+          11.455683670479804,
+          11.455683670479807
+        ]
+      }
+    },
+    {
+      "check": "GPU time <= end-to-end time on every question-execution",
+      "pass": true
+    },
+    {
+      "check": "one cross-encoder resident size",
+      "pass": true,
+      "detail": [
+        2174.06787109375
+      ]
+    },
+    {
+      "check": "question-ranking CE pairs: same in the CR-v1 and U rows of every question-execution",
+      "pass": true,
+      "detail": 13.314
+    }
+  ],
+  "all_pass": true,
+  "script_sha256": "4ed74d2238299caaba5769f341d30cf7a87193b33d6156057918b041282eec9d",
+  "runtime_s": 7.868211507797241
+}

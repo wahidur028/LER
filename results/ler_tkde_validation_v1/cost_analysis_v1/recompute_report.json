@@ -1,0 +1,308 @@
+{
+ "all_pass": true,
+ "n_checks": 73,
+ "n_failed": 0,
+ "replicates": 20000,
+ "tolerance": 1e-09,
+ "runtime_s": 84.9,
+ "checks": [
+  {
+   "check": "121,500 rows = 9 policies x 3 cohorts x 3 executions x 1,500 questions; 4,500 reference sets",
+   "pass": true
+  },
+  {
+   "check": "1,500 questions per cohort, 500 per dataset, present for every policy and execution",
+   "pass": true
+  },
+  {
+   "check": "rescoring with the verbatim project scorer: 0 mismatches in EM, F1, answered, wrong_zero_f1",
+   "pass": true,
+   "detail": {
+    "em": 0,
+    "f1": 0,
+    "answered": 0,
+    "wrong_zero_f1": 0
+   }
+  },
+  {
+   "check": "internal consistency: retries = calls - reads; 1 <= reads <= 2; calls <= 2 x reads; GPU time <= end-to-end time",
+   "pass": true
+  },
+  {
+   "check": "U1 = first request of U2: answer = U2 answer if U2 made 1 call, else NOT_FOUND; same selection; U1 tokens <= U2 tokens",
+   "pass": true
+  },
+  {
+   "check": "Top-k_1 = first request of Top-k: same rule, tokens <= Top-k tokens",
+   "pass": true
+  },
+  {
+   "check": "C = Top-4 answer when C made one read (no repair)",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP4: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP6: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP8: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP4_1: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP6_1: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv TOP8_1: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv U1: all 37 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv U2: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "LEVELS.csv C: all 38 columns",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv: 27 rows",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4_1 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4_1 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP4_1 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6_1 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6_1 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP6_1 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8_1 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8_1 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv TOP8_1 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U1 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U1 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U1 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U2 hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U2 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv U2 musique",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv C hotpotqa",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv C 2wiki",
+   "pass": true
+  },
+  {
+   "check": "DATASET_LEVELS.csv C musique",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv TOP6",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv TOP8",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv TOP4_1",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv TOP6_1",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv TOP8_1",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv U1",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv U2",
+   "pass": true
+  },
+  {
+   "check": "EFFICIENCY_VS_TOP4.csv C",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP4",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP6",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP8",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP4_1",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP6_1",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv TOP8_1",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv U1",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv U2",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_LEVELS.csv C",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_MEMORY.json: CE memory, CE pairs, reader size",
+   "pass": true
+  },
+  {
+   "check": "COMPUTE_MEMORY.json: GPU and RAM ranges = run_facts memory rows",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP4",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP6",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP8",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP4_1",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP6_1",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv TOP8_1",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv U1",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv U2",
+   "pass": true
+  },
+  {
+   "check": "ALL_IN_ONE.csv C",
+   "pass": true
+  },
+  {
+   "check": "CONTRASTS_VS_C.csv: 672 rows recomputed (delta, 95% interval and sign; 20000 replicates)",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,1479 @@
+{
+ "methods": [
+  "IRCoT",
+  "Adaptive-RAG-style",
+  "Search-o1",
+  "THOR",
+  "Iter-RetGen T=1",
+  "Iter-RetGen T=2",
+  "Iter-RetGen T=3",
+  "ICR-Q",
+  "LER",
+  "HippoRAG 2",
+  "OG-RAG",
+  "HippoRAG 2 + common reader",
+  "OG-RAG + common reader"
+ ],
+ "aggregates": {
+  "IRCoT": {
+   "f1": {
+    "mean": 0.6166341462556544,
+    "sd": 0.01642150017516344,
+    "cohort_values": [
+     0.6314412809412809,
+     0.598972545972546,
+     0.6194886118531362
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7274129574129574,
+    "2wiki": 0.6902260702260702,
+    "musique": 0.43226341112793554
+   },
+   "em": {
+    "mean": 0.5188888888888888,
+    "sd": 0.00769800358919506,
+    "cohort_values": [
+     0.5233333333333333,
+     0.5099999999999999,
+     0.5233333333333333
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.58,
+    "2wiki": 0.6166666666666667,
+    "musique": 0.36
+   },
+   "answered": {
+    "mean": 0.7988888888888889,
+    "sd": 0.02694301256218258,
+    "cohort_values": [
+     0.8300000000000001,
+     0.7833333333333333,
+     0.7833333333333333
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.92,
+    "2wiki": 0.83,
+    "musique": 0.6466666666666666
+   },
+   "tokens": 4821.582222222222,
+   "calls": 3.8766666666666665,
+   "time": 18.25703946713358
+  },
+  "Adaptive-RAG-style": {
+   "f1": {
+    "mean": 0.5891962148809414,
+    "sd": 0.017143147890337124,
+    "cohort_values": [
+     0.608941280941281,
+     0.5781043401043401,
+     0.5805430235972032
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.6942678617678618,
+    "2wiki": 0.6565594035594036,
+    "musique": 0.4167613793155589
+   },
+   "em": {
+    "mean": 0.49333333333333335,
+    "sd": 0.008819171036881963,
+    "cohort_values": [
+     0.5033333333333333,
+     0.48666666666666664,
+     0.49
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.55,
+    "2wiki": 0.5866666666666667,
+    "musique": 0.3433333333333333
+   },
+   "answered": {
+    "mean": 0.7644444444444445,
+    "sd": 0.03976784481816286,
+    "cohort_values": [
+     0.81,
+     0.7466666666666667,
+     0.7366666666666667
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.8833333333333333,
+    "2wiki": 0.8,
+    "musique": 0.61
+   },
+   "tokens": 4188.7988888888885,
+   "calls": 3.928888888888889,
+   "time": 17.3819455005332
+  },
+  "Search-o1": {
+   "f1": {
+    "mean": 0.6089846800518681,
+    "sd": 0.017895845577633268,
+    "cohort_values": [
+     0.6174192222498397,
+     0.6211046413492055,
+     0.588430176556559
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7133477299595664,
+    "2wiki": 0.7061610259092661,
+    "musique": 0.40744528428677174
+   },
+   "em": {
+    "mean": 0.4811111111111111,
+    "sd": 0.00962250448649376,
+    "cohort_values": [
+     0.47,
+     0.48666666666666664,
+     0.48666666666666664
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.56,
+    "2wiki": 0.6033333333333334,
+    "musique": 0.28
+   },
+   "answered": {
+    "mean": 0.9844444444444443,
+    "sd": 0.00384900179459753,
+    "cohort_values": [
+     0.9866666666666667,
+     0.9866666666666667,
+     0.98
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.9866666666666667,
+    "2wiki": 0.9833333333333333,
+    "musique": 0.9833333333333333
+   },
+   "tokens": 8314.375555555556,
+   "calls": 5.521111111111111,
+   "time": 9.239270633373202
+  },
+  "THOR": {
+   "f1": {
+    "mean": 0.5528410443063866,
+    "sd": 0.008358439869284544,
+    "cohort_values": [
+     0.5624087239920573,
+     0.549156361469055,
+     0.5469580474580474
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.6750718294051627,
+    "2wiki": 0.676326407796996,
+    "musique": 0.30712489571700097
+   },
+   "em": {
+    "mean": 0.4588888888888889,
+    "sd": 0.0019245008972987169,
+    "cohort_values": [
+     0.45999999999999996,
+     0.4566666666666667,
+     0.46
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.5433333333333333,
+    "2wiki": 0.5966666666666667,
+    "musique": 0.23666666666666666
+   },
+   "answered": {
+    "mean": 0.9899999999999999,
+    "sd": 0.0,
+    "cohort_values": [
+     0.9899999999999999,
+     0.9899999999999999,
+     0.9899999999999999
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.9933333333333333,
+    "2wiki": 0.9933333333333333,
+    "musique": 0.9833333333333333
+   },
+   "tokens": 41588.13,
+   "calls": 32.04333333333334,
+   "time": 159.92364071905405
+  },
+  "Iter-RetGen T=1": {
+   "f1": {
+    "mean": 0.6232193661887901,
+    "sd": 0.03770782192614391,
+    "cohort_values": [
+     0.6563544593807752,
+     0.5821890103963331,
+     0.631114628789262
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7679828032943975,
+    "2wiki": 0.6411998921072147,
+    "musique": 0.460475403164758
+   },
+   "em": {
+    "mean": 0.5211111111111111,
+    "sd": 0.03976784481816287,
+    "cohort_values": [
+     0.5533333333333333,
+     0.4766666666666666,
+     0.5333333333333333
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.63,
+    "2wiki": 0.5733333333333334,
+    "musique": 0.36
+   },
+   "answered": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "cohort_values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 1.0,
+    "musique": 1.0
+   },
+   "tokens": 3466.8288888888887,
+   "calls": 1.0,
+   "time": 5.037441036144479
+  },
+  "Iter-RetGen T=2": {
+   "f1": {
+    "mean": 0.6705143179040873,
+    "sd": 0.008722069473060551,
+    "cohort_values": [
+     0.677867724867725,
+     0.6727974844219613,
+     0.6608777444225756
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7965008223124165,
+    "2wiki": 0.7315531380857467,
+    "musique": 0.48348899331409834
+   },
+   "em": {
+    "mean": 0.5677777777777777,
+    "sd": 0.010183501544346316,
+    "cohort_values": [
+     0.57,
+     0.5766666666666667,
+     0.5566666666666666
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.66,
+    "2wiki": 0.66,
+    "musique": 0.38333333333333336
+   },
+   "answered": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "cohort_values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 1.0,
+    "musique": 1.0
+   },
+   "tokens": 6815.7,
+   "calls": 2.0,
+   "time": 9.824254741761834
+  },
+  "Iter-RetGen T=3": {
+   "f1": {
+    "mean": 0.6529833645283362,
+    "sd": 0.012831176724429077,
+    "cohort_values": [
+     0.6673274160480043,
+     0.6425980483000943,
+     0.64902462923691
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7936643809759751,
+    "2wiki": 0.7061939199145081,
+    "musique": 0.4590917926945252
+   },
+   "em": {
+    "mean": 0.5533333333333333,
+    "sd": 0.00881917103688194,
+    "cohort_values": [
+     0.5566666666666666,
+     0.5433333333333333,
+     0.5599999999999999
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.6566666666666666,
+    "2wiki": 0.6366666666666667,
+    "musique": 0.36666666666666664
+   },
+   "answered": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "cohort_values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 1.0,
+    "musique": 1.0
+   },
+   "tokens": 10166.385555555555,
+   "calls": 3.0,
+   "time": 14.598809306522211
+  },
+  "ICR-Q": {
+   "f1": {
+    "mean": 0.6000384117850578,
+    "sd": 0.032965356053646686,
+    "cohort_values": [
+     0.638040404040404,
+     0.5791397491397491,
+     0.5829350821750202
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7518392903392904,
+    "2wiki": 0.6149179894179894,
+    "musique": 0.43335795559789364
+   },
+   "em": {
+    "mean": 0.5011111111111112,
+    "sd": 0.03948745698648198,
+    "cohort_values": [
+     0.5466666666666667,
+     0.4766666666666666,
+     0.48
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.6166666666666667,
+    "2wiki": 0.5433333333333333,
+    "musique": 0.3433333333333333
+   },
+   "answered": {
+    "mean": 0.7799999999999999,
+    "sd": 0.026457513110645908,
+    "cohort_values": [
+     0.8099999999999999,
+     0.77,
+     0.7599999999999999
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.9533333333333334,
+    "2wiki": 0.7733333333333333,
+    "musique": 0.6133333333333333
+   },
+   "tokens": 2573.733333333333,
+   "calls": 1.8066666666666666,
+   "time": 9.610664106971688
+  },
+  "LER": {
+   "f1": {
+    "mean": 0.636992895572875,
+    "sd": 0.019096914346522352,
+    "cohort_values": [
+     0.6558181818181819,
+     0.6176354756354757,
+     0.6375250292649673
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7496170681170681,
+    "2wiki": 0.708473544973545,
+    "musique": 0.4528880736280117
+   },
+   "em": {
+    "mean": 0.5377777777777778,
+    "sd": 0.02168802366215898,
+    "cohort_values": [
+     0.5599999999999999,
+     0.5166666666666667,
+     0.5366666666666667
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.61,
+    "2wiki": 0.64,
+    "musique": 0.36333333333333334
+   },
+   "answered": {
+    "mean": 0.8244444444444445,
+    "sd": 0.006938886664887083,
+    "cohort_values": [
+     0.8266666666666667,
+     0.8166666666666668,
+     0.8300000000000001
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.9566666666666667,
+    "2wiki": 0.8633333333333333,
+    "musique": 0.6533333333333333
+   },
+   "tokens": 2481.1755555555555,
+   "calls": 1.77,
+   "time": 9.589298514169123
+  },
+  "HippoRAG 2": {
+   "f1": {
+    "mean": 0.6337912407935077,
+    "sd": 0.01255222191259044,
+    "cohort_values": [
+     0.6479567314973035,
+     0.6240509721992992,
+     0.6293660186839203
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.7683451341374058,
+    "2wiki": 0.6967554242585632,
+    "musique": 0.4362731639845538
+   },
+   "em": {
+    "mean": 0.5322222222222223,
+    "sd": 0.012619796324000645,
+    "cohort_values": [
+     0.5466666666666667,
+     0.5266666666666667,
+     0.5233333333333333
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.6233333333333333,
+    "2wiki": 0.6233333333333333,
+    "musique": 0.35
+   },
+   "answered": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "cohort_values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 1.0,
+    "2wiki": 1.0,
+    "musique": 1.0
+   },
+   "tokens": 4928.404444444444,
+   "calls": 2.0,
+   "time": 4.967379790581763,
+   "index_tokens": 14401.52,
+   "index_tokens_nosharing": 16877.152222222223,
+   "index_calls": 22.415555555555557,
+   "index_calls_nosharing": 26.637777777777778,
+   "index_time": 33.89752598645761,
+   "index_model_s_nosharing": 38.075119463766974
+  },
+  "OG-RAG": {
+   "f1": {
+    "mean": 0.22617182626320434,
+    "sd": 0.03144391793975892,
+    "cohort_values": [
+     0.19611418139419803,
+     0.2588393409422821,
+     0.22356195645313293
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.3244921002874025,
+    "2wiki": 0.25653783036135974,
+    "musique": 0.09748554814085086
+   },
+   "em": {
+    "mean": 0.16,
+    "sd": 0.03711842908553349,
+    "cohort_values": [
+     0.12,
+     0.19333333333333336,
+     0.16666666666666666
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.21666666666666667,
+    "2wiki": 0.20666666666666667,
+    "musique": 0.056666666666666664
+   },
+   "answered": {
+    "mean": 0.98,
+    "sd": 0.009999999999999898,
+    "cohort_values": [
+     0.9700000000000001,
+     0.9899999999999999,
+     0.98
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.9833333333333333,
+    "2wiki": 0.9933333333333333,
+    "musique": 0.9633333333333334
+   },
+   "tokens": 1093.2733333333333,
+   "calls": 1.0,
+   "time": 5.244451452831272,
+   "index_tokens": 9644.17888888889,
+   "index_tokens_nosharing": 9648.043333333333,
+   "index_calls": 1.2833333333333334,
+   "index_calls_nosharing": 1.2844444444444445,
+   "index_time": 51.33852183728841,
+   "index_model_s_nosharing": 51.14709826238997
+  },
+  "HippoRAG 2 + common reader": {
+   "f1": {
+    "mean": 0.5606418309598135,
+    "sd": 0.025006594239379586,
+    "cohort_values": [
+     0.5869026205276205,
+     0.5579089336589337,
+     0.537113938692886
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.6900855163355163,
+    "2wiki": 0.6007037037037037,
+    "musique": 0.3911362728402202
+   },
+   "em": {
+    "mean": 0.46444444444444444,
+    "sd": 0.018954135676924406,
+    "cohort_values": [
+     0.48,
+     0.47000000000000003,
+     0.44333333333333336
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.55,
+    "2wiki": 0.5333333333333333,
+    "musique": 0.31
+   },
+   "answered": {
+    "mean": 0.7377777777777778,
+    "sd": 0.02694301256218248,
+    "cohort_values": [
+     0.7666666666666666,
+     0.7333333333333334,
+     0.7133333333333334
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.8933333333333333,
+    "2wiki": 0.7333333333333333,
+    "musique": 0.5866666666666667
+   },
+   "tokens": 1791.0466666666666,
+   "calls": 1.2655555555555555,
+   "time": 6.525836966050168,
+   "index_tokens": 14401.52,
+   "index_tokens_nosharing": 16877.152222222223,
+   "index_calls": 22.415555555555557,
+   "index_calls_nosharing": 26.637777777777778,
+   "index_time": 33.89752598645761,
+   "index_model_s_nosharing": 38.075119463766974
+  },
+  "OG-RAG + common reader": {
+   "f1": {
+    "mean": 0.1719473736140403,
+    "sd": 0.020320083913329057,
+    "cohort_values": [
+     0.15607864357864357,
+     0.19484981684981686,
+     0.1649136604136604
+    ]
+   },
+   "f1_by_dataset": {
+    "hotpotqa": 0.25422083472083473,
+    "2wiki": 0.20516666666666666,
+    "musique": 0.05645461945461945
+   },
+   "em": {
+    "mean": 0.13333333333333333,
+    "sd": 0.026666666666666665,
+    "cohort_values": [
+     0.10666666666666667,
+     0.16,
+     0.13333333333333333
+    ]
+   },
+   "em_by_dataset": {
+    "hotpotqa": 0.19333333333333333,
+    "2wiki": 0.17666666666666667,
+    "musique": 0.03
+   },
+   "answered": {
+    "mean": 0.3111111111111111,
+    "sd": 0.015030832509409633,
+    "cohort_values": [
+     0.31,
+     0.32666666666666666,
+     0.2966666666666667
+    ]
+   },
+   "answered_by_dataset": {
+    "hotpotqa": 0.42333333333333334,
+    "2wiki": 0.33666666666666667,
+    "musique": 0.17333333333333334
+   },
+   "tokens": 2182.7522222222224,
+   "calls": 1.72,
+   "time": 7.576856122495503,
+   "index_tokens": 9644.17888888889,
+   "index_tokens_nosharing": 9648.043333333333,
+   "index_calls": 1.2833333333333334,
+   "index_calls_nosharing": 1.2844444444444445,
+   "index_time": 51.33852183728841,
+   "index_model_s_nosharing": 51.14709826238997
+  }
+ },
+ "contrasts": {
+  "f1_family10": {
+   "LER - IRCoT": {
+    "delta": 0.020358749317220547,
+    "ci95": [
+     0.00235838235838236,
+     0.03859174049758015
+    ],
+    "ci_bonferroni": [
+     -0.005059461127305688,
+     0.046471284929756156
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0269,
+    "p_bonferroni": 0.269,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "IRCoT": -1.0
+    }
+   },
+   "LER - Adaptive-RAG-style": {
+    "delta": 0.04779668069193353,
+    "ci95": [
+     0.02788900195092146,
+     0.0679917274752156
+    ],
+    "ci_bonferroni": [
+     0.019684189105241737,
+     0.07739579340508133
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Adaptive-RAG-style": -1.0
+    }
+   },
+   "LER - Search-o1": {
+    "delta": 0.028008215521006838,
+    "ci95": [
+     0.00013377409194147708,
+     0.056186350413399734
+    ],
+    "ci_bonferroni": [
+     -0.01083997195492352,
+     0.06806525781842214
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0491,
+    "p_bonferroni": 0.491,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Search-o1": -1.0
+    }
+   },
+   "LER - THOR": {
+    "delta": 0.08415185126648835,
+    "ci95": [
+     0.05519360835700705,
+     0.11292379841906845
+    ],
+    "ci_bonferroni": [
+     0.04307324768582079,
+     0.12518068357447443
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "THOR": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=1": {
+    "delta": 0.01377352938408484,
+    "ci95": [
+     -0.011670104659351834,
+     0.03892003390926305
+    ],
+    "ci_bonferroni": [
+     -0.02278770140101487,
+     0.05010866131295821
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.2978,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=1": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=2": {
+    "delta": -0.033521422331212275,
+    "ci95": [
+     -0.058907778003270565,
+     -0.008859296119216728
+    ],
+    "ci_bonferroni": [
+     -0.06973905640109032,
+     0.0022950430522873317
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0088,
+    "p_bonferroni": 0.08800000000000001,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=2": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=3": {
+    "delta": -0.015990468955461256,
+    "ci95": [
+     -0.04120042507658607,
+     0.008700144540397454
+    ],
+    "ci_bonferroni": [
+     -0.05190834517470374,
+     0.020240377193559915
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.2076,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=3": -1.0
+    }
+   },
+   "LER - ICR-Q": {
+    "delta": 0.03695448378781712,
+    "ci95": [
+     0.02251478768145435,
+     0.051814814814814814
+    ],
+    "ci_bonferroni": [
+     0.016189933523266857,
+     0.05823171889838557
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "ICR-Q": -1.0
+    }
+   },
+   "LER - HippoRAG 2": {
+    "delta": 0.0032016547793673467,
+    "ci95": [
+     -0.022242884880363245,
+     0.028006399591841216
+    ],
+    "ci_bonferroni": [
+     -0.033159316786753434,
+     0.03840243610849879
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.8097,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "HippoRAG 2": -1.0
+    }
+   },
+   "LER - OG-RAG": {
+    "delta": 0.41082106930967055,
+    "ci95": [
+     0.3786700542113877,
+     0.4425183094324034
+    ],
+    "ci_bonferroni": [
+     0.3661198061040346,
+     0.4572120316779087
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "OG-RAG": -1.0
+    }
+   }
+  },
+  "em_family10": {
+   "LER - IRCoT": {
+    "delta": 0.01888888888888889,
+    "ci95": [
+     7.709882115452476e-19,
+     0.03777777777777778
+    ],
+    "ci_bonferroni": [
+     -0.007777777777777777,
+     0.04555555555555556
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0465,
+    "p_bonferroni": 0.46499999999999997,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "IRCoT": -1.0
+    }
+   },
+   "LER - Adaptive-RAG-style": {
+    "delta": 0.044444444444444446,
+    "ci95": [
+     0.02444444444444445,
+     0.06444444444444444
+    ],
+    "ci_bonferroni": [
+     0.016666666666666666,
+     0.07333333333333333
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Adaptive-RAG-style": -1.0
+    }
+   },
+   "LER - Search-o1": {
+    "delta": 0.05666666666666667,
+    "ci95": [
+     0.025555555555555554,
+     0.08777777777777779
+    ],
+    "ci_bonferroni": [
+     0.012222222222222221,
+     0.10111111111111111
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0002,
+    "p_bonferroni": 0.002,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Search-o1": -1.0
+    }
+   },
+   "LER - THOR": {
+    "delta": 0.07888888888888888,
+    "ci95": [
+     0.04888888888888889,
+     0.10888888888888888
+    ],
+    "ci_bonferroni": [
+     0.03666666666666667,
+     0.12111111111111111
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "THOR": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=1": {
+    "delta": 0.01666666666666667,
+    "ci95": [
+     -0.01111111111111111,
+     0.043333333333333335
+    ],
+    "ci_bonferroni": [
+     -0.022222222222222223,
+     0.05555555555555555
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.2392,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=1": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=2": {
+    "delta": -0.030000000000000002,
+    "ci95": [
+     -0.05777777777777778,
+     -0.003333333333333333
+    ],
+    "ci_bonferroni": [
+     -0.06888888888888889,
+     0.007777777777777778
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0284,
+    "p_bonferroni": 0.28400000000000003,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=2": -1.0
+    }
+   },
+   "LER - Iter-RetGen T=3": {
+    "delta": -0.015555555555555557,
+    "ci95": [
+     -0.043333333333333335,
+     0.011111111111111112
+    ],
+    "ci_bonferroni": [
+     -0.05444444444444444,
+     0.02333333333333333
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.2624,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "Iter-RetGen T=3": -1.0
+    }
+   },
+   "LER - ICR-Q": {
+    "delta": 0.03666666666666667,
+    "ci95": [
+     0.022222222222222223,
+     0.051111111111111114
+    ],
+    "ci_bonferroni": [
+     0.015555555555555557,
+     0.05777777777777778
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "ICR-Q": -1.0
+    }
+   },
+   "LER - HippoRAG 2": {
+    "delta": 0.005555555555555556,
+    "ci95": [
+     -0.021111111111111115,
+     0.03222222222222223
+    ],
+    "ci_bonferroni": [
+     -0.03333333333333333,
+     0.044444444444444446
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.6975,
+    "p_bonferroni": 1.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "HippoRAG 2": -1.0
+    }
+   },
+   "LER - OG-RAG": {
+    "delta": 0.37777777777777777,
+    "ci95": [
+     0.3433333333333334,
+     0.41111111111111115
+    ],
+    "ci_bonferroni": [
+     0.33,
+     0.4244444444444444
+    ],
+    "m": 10,
+    "bonferroni_level": 0.995,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "OG-RAG": -1.0
+    }
+   }
+  },
+  "f1_secondary_95": {
+   "LER - HippoRAG 2 + common reader": {
+    "delta": 0.07635106461306151,
+    "ci95": [
+     0.05245747446186042,
+     0.10039513271195416
+    ],
+    "ci_bonferroni": [
+     0.05245747446186042,
+     0.10039513271195416
+    ],
+    "m": 1,
+    "bonferroni_level": 0.95,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "HippoRAG 2 + common reader": -1.0
+    }
+   },
+   "LER - OG-RAG + common reader": {
+    "delta": 0.4650455219588346,
+    "ci95": [
+     0.4331109739360513,
+     0.4964064228016756
+    ],
+    "ci_bonferroni": [
+     0.4331109739360513,
+     0.4964064228016756
+    ],
+    "m": 1,
+    "bonferroni_level": 0.95,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "LER": 1.0,
+     "OG-RAG + common reader": -1.0
+    }
+   },
+   "HippoRAG 2 + common reader - HippoRAG 2": {
+    "delta": -0.07314940983369417,
+    "ci95": [
+     -0.0963301770832801,
+     -0.05087578525867874
+    ],
+    "ci_bonferroni": [
+     -0.0963301770832801,
+     -0.05087578525867874
+    ],
+    "m": 1,
+    "bonferroni_level": 0.95,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "HippoRAG 2 + common reader": 1.0,
+     "HippoRAG 2": -1.0
+    }
+   },
+   "OG-RAG + common reader - OG-RAG": {
+    "delta": -0.05422445264916409,
+    "ci95": [
+     -0.07217357545611686,
+     -0.03662240505743614
+    ],
+    "ci_bonferroni": [
+     -0.07217357545611686,
+     -0.03662240505743614
+    ],
+    "m": 1,
+    "bonferroni_level": 0.95,
+    "p_two_sided_boot": 0.0,
+    "p_bonferroni": 0.0,
+    "n": 900,
+    "strata": {
+     "101/2wiki": 100,
+     "101/hotpotqa": 100,
+     "101/musique": 100,
+     "102/2wiki": 100,
+     "102/hotpotqa": 100,
+     "102/musique": 100,
+     "103/2wiki": 100,
+     "103/hotpotqa": 100,
+     "103/musique": 100
+    },
+    "weights": {
+     "OG-RAG + common reader": 1.0,
+     "OG-RAG": -1.0
+    }
+   }
+  }
+ },
+ "diagnostics": {
+  "HippoRAG 2": {
+   "rows": 900,
+   "pipeline_errors": 0,
+   "length_stops": 1,
+   "empty_contents": 0,
+   "filter_fallback_questions": 168,
+   "openie_outputs_replaced": 269,
+   "gold_group_recall_at_5": 0.8875,
+   "mean_graph": {
+    "num_phrase_nodes": 125.70222222222222,
+    "num_passage_nodes": 13.318888888888889,
+    "num_extracted_triples": 125.81666666666666,
+    "num_synonymy_triples": 17.06111111111111
+   }
+  },
+  "OG-RAG": {
+   "rows": 900,
+   "pipeline_errors": 0,
+   "length_stops": 0,
+   "empty_contents": 19,
+   "empty_context_questions": 2,
+   "chunks": 1156,
+   "invalid_json_chunks": 1,
+   "no_graph_chunks": 3,
+   "items_dropped": 0,
+   "null_values_removed": 2685,
+   "mean_hypergraph": {
+    "nodes": 77.30555555555556,
+    "hyperedges": 41.94111111111111
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "900 study: 900 questions for every published method",
+   "pass": true
+  },
+  {
+   "check": "scorer reproduces the published LER EM/F1 on every question",
+   "pass": true,
+   "detail": {
+    "mismatches": 0
+   }
+  },
+  {
+   "check": "every new method has all 900 questions",
+   "pass": true,
+   "detail": {
+    "HippoRAG 2": 900,
+    "OG-RAG": 900,
+    "HippoRAG 2 + common reader": 900,
+    "OG-RAG + common reader": 900
+   }
+  },
+  {
+   "check": "boot() with m=8 reproduces the 8 published F1 contrasts exactly (delta, 95%, 99.375%)",
+   "pass": true
+  },
+  {
+   "check": "family10: the 8 old contrasts keep their published delta and 95% interval",
+   "pass": true
+  }
+ ],
+ "partial": false,
+ "inputs": {
+  "per_question_900": "c20e2c1acc3edf5f3bd8696b81bdee494e0e1a9bfc74aa043e04420a99e1ec32",
+  "results_900": "ee59f784ed0d9143b3def9fb500c3edbcca12d84e2a6bbe1ac8d617d9927d192",
+  "hipporag_N": "46cf1037bcdc90c4aca4ec354dca20ca8fb4385b4328e1d443977949522ae2f1",
+  "ograg_T": "f1d40ca5bd7ee50340ec0c06116af86b30c629a2202db124e74aca2f02c35554"
+ },
+ "protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b",
+ "script_sha256": "6f363a925def89de35b40d458274d22db46a0a418271d399c77f11021afb00b9"
+}

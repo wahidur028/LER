@@ -1,0 +1,149 @@
+{
+ "tokfix": {
+  "README.md": {
+   "symlink": "../bge-m3-safetensors-complete/README.md",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "config.json": {
+   "symlink": "../bge-m3-safetensors-complete/config.json",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "config_sentence_transformers.json": {
+   "symlink": "../bge-m3-safetensors-complete/config_sentence_transformers.json",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "model.safetensors": {
+   "symlink": "../bge-m3-safetensors-complete/model.safetensors",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "modules.json": {
+   "symlink": "../bge-m3-safetensors-complete/modules.json",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "sentence_bert_config.json": {
+   "symlink": "../bge-m3-safetensors-complete/sentence_bert_config.json",
+   "mtime": "2026-10-03T21:22:50Z"
+  },
+  "sentencepiece.bpe.model": {
+   "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+   "bytes": 5069051,
+   "mtime": "2026-10-03T21:23:09Z"
+  },
+  "special_tokens_map.json": {
+   "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+   "bytes": 964,
+   "mtime": "2026-10-03T21:22:52Z"
+  },
+  "tokenizer.json": {
+   "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+   "bytes": 17098108,
+   "mtime": "2026-10-03T21:23:05Z"
+  },
+  "tokenizer_config.json": {
+   "sha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+   "bytes": 444,
+   "mtime": "2026-10-03T21:23:09Z"
+  }
+ },
+ "complete": {
+  "DOWNLOAD_NOTE.txt": {
+   "bytes": 95,
+   "mtime": "2026-10-19T00:48:28Z"
+  },
+  "README.md": {
+   "bytes": 15822,
+   "mtime": "2026-06-11T03:27:20Z"
+  },
+  "colbert_linear.pt": {
+   "bytes": 2100674,
+   "mtime": "2026-10-19T00:48:28Z"
+  },
+  "config.json": {
+   "bytes": 687,
+   "mtime": "2026-06-11T03:27:21Z"
+  },
+  "config_sentence_transformers.json": {
+   "bytes": 123,
+   "mtime": "2026-06-11T03:27:19Z"
+  },
+  "model.safetensors": {
+   "bytes": 2271064456,
+   "mtime": "2026-06-11T03:27:31Z",
+   "sha256": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e"
+  },
+  "modules.json": {
+   "bytes": 349,
+   "mtime": "2026-06-11T03:27:19Z"
+  },
+  "sentence_bert_config.json": {
+   "bytes": 54,
+   "mtime": "2026-06-11T03:27:21Z"
+  },
+  "sparse_linear.pt": {
+   "bytes": 3516,
+   "mtime": "2026-10-19T00:48:26Z"
+  }
+ },
+ "complete_has_1_Pooling_folder": false,
+ "hf_cache": {
+  "refs_main": "5617a9f61b028005a4858fdac845db406aefb181",
+  "snapshots_symlink_to_blob": {
+   "5617a9f61b028005a4858fdac845db406aefb181": {
+    "README.md": "e5a320176edd6ee1cfb256e68ee5ac0004de9447",
+    "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+    "config_sentence_transformers.json": "1fba91c78a6c8e17227058ab6d4d3acb5d8630a9",
+    "modules.json": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+    "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+    "sentence_bert_config.json": "0140ba1eac83a3c9b857d64baba91969d988624b",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+   },
+   "9a0624b896d81da7492a910ffa53731274b6cf3d": {
+    "model.safetensors": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e"
+   }
+  },
+  "blobs": {
+   "0140ba1eac83a3c9b857d64baba91969d988624b": {
+    "bytes": 54,
+    "mtime": "2026-06-11T03:27:21Z"
+   },
+   "1fba91c78a6c8e17227058ab6d4d3acb5d8630a9": {
+    "bytes": 123,
+    "mtime": "2026-06-11T03:27:19Z"
+   },
+   "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08": {
+    "bytes": 17098108,
+    "mtime": "2026-10-03T21:23:05Z"
+   },
+   "952a9b81c0bfd99800fabf352f69c7ccd46c5e43": {
+    "bytes": 349,
+    "mtime": "2026-06-11T03:27:19Z"
+   },
+   "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e": {
+    "bytes": 2271064456,
+    "mtime": "2026-06-11T03:27:31Z"
+   },
+   "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38": {
+    "bytes": 2271145830,
+    "mtime": "2026-06-11T03:27:26Z"
+   },
+   "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865": {
+    "bytes": 5069051,
+    "mtime": "2026-10-03T21:23:06Z"
+   },
+   "dc69ac559dcba2694012009aaa108c614541789a": {
+    "bytes": 444,
+    "mtime": "2026-10-03T21:23:09Z"
+   },
+   "e5a320176edd6ee1cfb256e68ee5ac0004de9447": {
+    "bytes": 15822,
+    "mtime": "2026-06-11T03:27:20Z"
+   },
+   "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad": {
+    "bytes": 687,
+    "mtime": "2026-06-11T03:27:21Z"
+   }
+  }
+ }
+}

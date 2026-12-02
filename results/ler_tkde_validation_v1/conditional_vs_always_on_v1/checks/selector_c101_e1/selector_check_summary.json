@@ -1,0 +1,13 @@
+{
+  "compare_run": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/common_reader_v1/c101_e1",
+  "questions_checked": 556,
+  "e0_equal": 556,
+  "query_equal": 556,
+  "ranking_equal": 556,
+  "linked_equal": 556,
+  "added_equal": 556,
+  "prompt_equal": 556,
+  "signature_equal": 556,
+  "max_abs_score_diff": 0.0,
+  "all_equal": true
+}

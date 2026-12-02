@@ -1,0 +1,172 @@
+[
+ {
+  "run": "runs/c101/ircot",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1155,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1155
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c101/arag",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1148,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1148
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c101/search_o1",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1653,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1653
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c101/thor",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 9666,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 9666
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c101/iterretgen",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 900,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 900
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c103/ircot",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1195,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1195
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c103/arag",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1226,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1226
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c103/search_o1",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 1722,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 1722
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c103/thor",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 9868,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 9868
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "runs/c103/iterretgen",
+  "status": "STATUS=COMPLETE",
+  "rows": 300,
+  "rows_expected": 300,
+  "unique_keys": 300,
+  "requests": 900,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 900
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ }
+]

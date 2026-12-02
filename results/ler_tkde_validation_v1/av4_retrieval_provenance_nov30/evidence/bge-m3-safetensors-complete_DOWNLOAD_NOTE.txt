@@ -1,0 +1,1 @@
+downloaded from huggingface.co/BAAI/bge-m3 on 2026-10-19 (sparse_linear.pt, colbert_linear.pt)

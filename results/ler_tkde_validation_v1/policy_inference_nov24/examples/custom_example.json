@@ -1,0 +1,15 @@
+{
+  "id": "example1",
+  "question": "In which city was the director of the film Parasite born?",
+  "answers": ["Daegu"],
+  "passages": [
+    {"title": "Parasite (2019 film)", "text": "Parasite is a 2019 South Korean black comedy thriller film directed by Bong Joon-ho, who co-wrote the screenplay with Han Jin-won. It won the Palme d'Or at the 2019 Cannes Film Festival."},
+    {"title": "Bong Joon-ho", "text": "Bong Joon-ho is a South Korean filmmaker. He was born in Daegu, South Korea, in 1969, and studied sociology at Yonsei University."},
+    {"title": "Cannes Film Festival", "text": "The Cannes Film Festival is an annual film festival held in Cannes, France, which previews new films of all genres."},
+    {"title": "Han Jin-won", "text": "Han Jin-won is a South Korean screenwriter and film director who co-wrote Parasite."},
+    {"title": "Memories of Murder", "text": "Memories of Murder is a 2003 South Korean crime thriller film co-written and directed by Bong Joon-ho."},
+    {"title": "Yonsei University", "text": "Yonsei University is a private research university in Seoul, South Korea."},
+    {"title": "Daegu", "text": "Daegu is a city in South Korea and the third-largest urban agglomeration in the country."},
+    {"title": "Song Kang-ho", "text": "Song Kang-ho is a South Korean actor who starred in Parasite and Memories of Murder."}
+  ]
+}

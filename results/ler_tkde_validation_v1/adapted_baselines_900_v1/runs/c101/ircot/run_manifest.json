@@ -1,0 +1,43 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/exp_e4_baselines.py": "f8d53c42130c20ee9a39ecaa2de09b22c9328270ce9e6744e8de1e808fc1ac7f",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/e4_v2_runner.py": "b8bda9b04f9d7be71c2daa6c93315644bef9337d0322e39c31f6607880d0f6af",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "ce_batch": 8,
+    "dataset_file": [
+      "hotpotqa=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/hotpotqa_c101_s100.jsonl",
+      "2wiki=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/2wiki_c101_s100.jsonl",
+      "musique=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort101/musique_c101_s100.jsonl"
+    ],
+    "device": "cuda",
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "k_init": 4,
+    "k_step": 2,
+    "limit_per_dataset": 0,
+    "max_evidence": 4,
+    "max_steps": 4,
+    "method": "ircot",
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete"
+  },
+  "fingerprint": "4fc66048b885ad91c60b65e5d9a16fd73ac63c6f8037e5763d16fb3fc7d1c604",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "b2ebc46f7ddcfa1c8658fab14cbf599960549d2ff888b2c75a8f9ed1bf636171",
+    "hotpotqa": "ba3f4573a45bfa211ba4de2b30c22b136fd8ea03e785212a70503a79b60a345b",
+    "musique": "ddd86985ae60607a9191a79cee17df0ba2c08a76cac37b3f703fd27b4f1fda44"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "retriever": "the backbone cross-encoder over the question's pool (passage identity)",
+  "schema_version": "ler_tkde_validation.e4_v2_manifest.v1",
+  "started": "2026-11-10T02:11:18+0000"
+}

@@ -1,0 +1,47 @@
+{
+ "n": 20,
+ "eligible": {
+  "musique": 200,
+  "2wiki": 157,
+  "hotpotqa": 18
+ },
+ "excluded_su_overlap": 0,
+ "excluded_gold_not_in_pool": 0,
+ "parse_ok_object_prompt": 20,
+ "parse_ok_array_prompt": 20,
+ "units_name_gold_bridge": 0,
+ "qa_truncated_prompts": 0,
+ "ler_full_support_k2": 13,
+ "gpu_peak_gb": 9.51,
+ "wall_s": 307.5,
+ "script_sha256": "dfac2b3a303a54648dc1d64804aa9600cc28a6346d4b9148b71293811f8e8962",
+ "parse_modes_object": {
+  "flat_kv_repair": 20
+ },
+ "parse_modes_array": {
+  "flat_kv_repair": 20
+ },
+ "VA": {
+  "with_clue": 17,
+  "bridge_hit": 11,
+  "missing_title_hit": 9,
+  "bridge_or_title_hit": 12,
+  "directed_right_q": 4,
+  "directed_wrong_total": 1,
+  "full_support_k2": 13
+ },
+ "VB": {
+  "with_clue": 16,
+  "bridge_hit": 8,
+  "missing_title_hit": 6,
+  "bridge_or_title_hit": 9,
+  "directed_right_q": 2,
+  "directed_wrong_total": 0,
+  "full_support_k2": 14
+ },
+ "time_mean_s": {
+  "decompose": 4.172,
+  "clue_qa": 0.39,
+  "clue_rank_ce": 0.508
+ }
+}

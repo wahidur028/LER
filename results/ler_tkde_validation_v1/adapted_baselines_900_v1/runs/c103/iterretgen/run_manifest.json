@@ -1,0 +1,46 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/llm/ollama_client.py": "40f7e66d3e601db68220f9cdd35706da20112035b75d0050c90d6262d9c27c03",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/iterretgen_lib.py": "2dfe2458e84bf5d055672fb7aba18ca4ba99a0f49656e842573c50405159e3a2",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/iterretgen_runner.py": "2597ce8cf46b497fb4a21882292e266ea6e5e7ccbe6122e39b087f0831850499"
+  },
+  "config": {
+    "ce_batch": 8,
+    "dataset_file": [
+      "hotpotqa=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/hotpotqa_c103_s100.jsonl",
+      "2wiki=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/2wiki_c103_s100.jsonl",
+      "musique=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/musique_c103_s100.jsonl"
+    ],
+    "device": "cuda",
+    "exec_index": 1,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "limit_per_dataset": 0,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete"
+  },
+  "fingerprint": "c0e5f62dbbfc3f2f6bc14088a19fc6cac98837011f74cff4b08f9c77465935c2",
+  "frozen": {
+    "direct_max_words": 10,
+    "max_chars_per_doc": 1800,
+    "system": "Answer the last question in the same format as the examples: think step by step, then end with \"So the answer is\" followed by the answer.",
+    "t_max": 3,
+    "top_k": 5
+  },
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "56b40ea673310ca01e27f2c885b7254933c4fb2c617be8777cfd30ec6c12dd96",
+    "demo_knowledge": "06caf0490fbde0d5b743fe8ca783465e637b6912a96d5c73ea02beb8b386e21d",
+    "hotpotqa": "d2559f3cb1580466b76d22e4f6e2362dda52f036a8f32f167dcc4a5b1068fae8",
+    "musique": "1a720c65632cdffdb52a8313114f1db86d52ec0b38777effcc837edfa25b8bb4"
+  },
+  "label": "Iter-RetGen, closed-pool adaptation",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "addexp_v1_oct28.iterretgen_manifest.v1",
+  "started": "2026-11-12T11:04:25+0000"
+}

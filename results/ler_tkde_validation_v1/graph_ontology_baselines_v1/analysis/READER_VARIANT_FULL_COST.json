@@ -1,0 +1,24 @@
+{
+ "hipporag_N": {
+  "questions": 900,
+  "reader_only_tokens": 1791.0466666666666,
+  "retrieval_call_tokens": 3090.06,
+  "full_tokens": 4881.106666666667,
+  "reader_only_calls": 1.2655555555555555,
+  "full_calls": 2.2655555555555558,
+  "reader_only_time_s": 6.525836966050168,
+  "retrieval_time_s": 0.8748308444654362,
+  "full_time_s": 7.400667810515604
+ },
+ "ograg_T": {
+  "questions": 900,
+  "reader_only_tokens": 2182.7522222222224,
+  "retrieval_call_tokens": 0.0,
+  "full_tokens": 2182.7522222222224,
+  "reader_only_calls": 1.72,
+  "full_calls": 1.72,
+  "reader_only_time_s": 7.576856122495503,
+  "retrieval_time_s": 0.02540305037025569,
+  "full_time_s": 7.602259172865759
+ }
+}

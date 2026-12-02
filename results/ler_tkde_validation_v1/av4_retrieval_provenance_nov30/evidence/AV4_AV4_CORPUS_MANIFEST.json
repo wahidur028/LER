@@ -1,0 +1,33 @@
+{
+ "identity_rule": "same corpus passage iff title and text are byte-identical; cpid = <ds>:c:sha256(title NUL text)[:16]",
+ "fusion": "project hybrid alpha=0.5 min-max over union of BM25 top-P and BGE-M3 dense top-P, then top-P (fusion before truncation)",
+ "datasets": {
+  "hotpotqa": {
+   "corpus_size": 4933,
+   "local_passages": 4970,
+   "merged_exact_duplicates": 37,
+   "titles_with_multiple_distinct_passages": 1,
+   "historical_corpus_size": 4932,
+   "gold_groups": 1000,
+   "gold_groups_absent_from_corpus": 0
+  },
+  "2wiki": {
+   "corpus_size": 3341,
+   "local_passages": 5000,
+   "merged_exact_duplicates": 1659,
+   "titles_with_multiple_distinct_passages": 7,
+   "historical_corpus_size": 3334,
+   "gold_groups": 1210,
+   "gold_groups_absent_from_corpus": 0
+  },
+  "musique": {
+   "corpus_size": 6897,
+   "local_passages": 9998,
+   "merged_exact_duplicates": 3101,
+   "titles_with_multiple_distinct_passages": 423,
+   "historical_corpus_size": 5836,
+   "gold_groups": 1325,
+   "gold_groups_absent_from_corpus": 0
+  }
+ }
+}

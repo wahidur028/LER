@@ -1,0 +1,20 @@
+{
+  "hotpotqa": {
+    "corpus_size": 4933,
+    "local_passages": 4970,
+    "merged_exact_duplicates": 37,
+    "titles_with_multiple_distinct_passages": 1
+  },
+  "2wiki": {
+    "corpus_size": 3341,
+    "local_passages": 5000,
+    "merged_exact_duplicates": 1659,
+    "titles_with_multiple_distinct_passages": 7
+  },
+  "musique": {
+    "corpus_size": 6897,
+    "local_passages": 9998,
+    "merged_exact_duplicates": 3101,
+    "titles_with_multiple_distinct_passages": 423
+  }
+}

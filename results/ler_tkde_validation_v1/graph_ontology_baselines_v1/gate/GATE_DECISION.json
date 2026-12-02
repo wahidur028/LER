@@ -1,0 +1,86 @@
+{
+ "mode": {
+  "hipporag": "N",
+  "ograg": "T"
+ },
+ "reason": {
+  "hipporag": "F1 difference < 0.02: fewer total tokens",
+  "ograg": "higher dev macro F1 (difference >= 0.02)"
+ },
+ "results": {
+  "hipporag_N": {
+   "macro_f1": 0.7677008177008178,
+   "f1_by_dataset": {
+    "hotpotqa": 0.8292929292929294,
+    "2wiki": 0.8666666666666666,
+    "musique": 0.6071428571428571
+   },
+   "total_tokens": 636700,
+   "failures": {
+    "errors": 0,
+    "empty_contents": 0,
+    "length_stops": 0
+   },
+   "pipeline_error_questions": 0,
+   "filter_fallback_questions": 5,
+   "openie_outputs_replaced_chunks": 7,
+   "manifest_protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b"
+  },
+  "hipporag_T": {
+   "macro_f1": 0.7534920634920635,
+   "f1_by_dataset": {
+    "hotpotqa": 0.8438095238095238,
+    "2wiki": 0.7666666666666666,
+    "musique": 0.65
+   },
+   "total_tokens": 1141857,
+   "failures": {
+    "errors": 0,
+    "empty_contents": 0,
+    "length_stops": 0
+   },
+   "pipeline_error_questions": 0,
+   "filter_fallback_questions": 7,
+   "openie_outputs_replaced_chunks": 12,
+   "manifest_protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b"
+  },
+  "ograg_N": {
+   "macro_f1": 0.21646232439335888,
+   "f1_by_dataset": {
+    "hotpotqa": 0.4111111111111111,
+    "2wiki": 0.18827586206896552,
+    "musique": 0.05
+   },
+   "total_tokens": 264789,
+   "failures": {
+    "errors": 0,
+    "empty_contents": 0,
+    "length_stops": 0
+   },
+   "pipeline_error_questions": 0,
+   "empty_context_questions": 0,
+   "invalid_json_chunks": 0,
+   "manifest_protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b"
+  },
+  "ograg_T": {
+   "macro_f1": 0.3567564745196324,
+   "f1_by_dataset": {
+    "hotpotqa": 0.4904761904761905,
+    "2wiki": 0.43157894736842106,
+    "musique": 0.14821428571428572
+   },
+   "total_tokens": 317231,
+   "failures": {
+    "errors": 0,
+    "empty_contents": 0,
+    "length_stops": 0
+   },
+   "pipeline_error_questions": 0,
+   "empty_context_questions": 0,
+   "invalid_json_chunks": 0,
+   "manifest_protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b"
+  }
+ },
+ "protocol_sha256": "79da55ff74ded99fed0ff1295369f92f5d6a0008f0939b3a7e11e5414c45545b",
+ "script_sha256": "b80c1985ff968ffe7129349638a43a7e6526663a5124cb8235f470d13c2b586c"
+}

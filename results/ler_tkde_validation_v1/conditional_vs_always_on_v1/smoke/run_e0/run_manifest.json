@@ -1,0 +1,60 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/common_reader_v1/cr_runner.py": "0f6d280f1199d48ee04c3bf602ff983aa37ebf06c606f32b418caa888802a832",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/conditional_vs_always_on_v1/aon_runner.py": "534056fd40089964c3d2e5860dfb4da5b02d8c67c6e5b9a172ed236389982de6",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/llm/ollama_client.py": "40f7e66d3e601db68220f9cdd35706da20112035b75d0050c90d6262d9c27c03",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "backbone_run": "reports/ler_tkde_validation_v1/AV2_AV3/cohort101",
+    "clip": 1800,
+    "cohort": "101",
+    "compare_run": null,
+    "dataset_file": [
+      "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed101/hotpotqa_test500_seed101.jsonl",
+      "2wiki=reports/recover_untouched_test_v1/cohorts/seed101/2wiki_test500_seed101.jsonl",
+      "musique=reports/recover_untouched_test_v1/cohorts/seed101/musique_test500_seed101.jsonl"
+    ],
+    "device": "cuda",
+    "execution": 0,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "k": 2,
+    "max_reader_calls": 10000,
+    "mode": "run",
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "protocol": "reports/ler_tkde_validation_v1/conditional_vs_always_on_v1/PROTOCOL_U1.md",
+    "question_ce_batch": 8,
+    "question_ids": "reports/ler_tkde_validation_v1/conditional_vs_always_on_v1/smoke/question_ids.json",
+    "repair_ce_batch": 16,
+    "request_timeout": 900,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "snippet_chars": 220,
+    "warmup": 3
+  },
+  "fingerprint": "e328711bfa66ee9a1d6432eded458aca6f16e61999f99d25d1270f6c0787b38a",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "93e22cbe8a3137becc7448018969fab6c4c644a0f140767ab093ca55da4dc413",
+    "backbone": "410a9acabc1e1dee213e6824aa430208f854c3f0c500a0839fe6d64be82c26d4",
+    "hotpotqa": "7a9d61f608a878fb160fe84ad77eda58304119b004c10dc4fbf70a20eb155073",
+    "musique": "eb112e0e4a982c7edcb8cbf99e9456a881b4915582b3a5cf14ccca06a9a5a7ca",
+    "protocol": "7eb3880f911bce2472c919a527a26b8c4dd389d11661e0e20a54ec83fa93f794",
+    "question_ids": "0cd9f32df3e3cc8bad6510bb2db3349915239fd32d148c1969fad59a405112c0"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "ollama_version": "0.34.2",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "policy": "U1",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.cao_v1_manifest.v1",
+  "scored": false,
+  "started": "2026-11-25T01:58:33+0000",
+  "study": "CAO-v1"
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "run": "_smoke/ircot",
+  "status": "STATUS=COMPLETE",
+  "rows": 3,
+  "rows_expected": 3,
+  "unique_keys": 3,
+  "requests": 11,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 11
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "_smoke/arag",
+  "status": "STATUS=COMPLETE",
+  "rows": 3,
+  "rows_expected": 3,
+  "unique_keys": 3,
+  "requests": 11,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 11
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "_smoke/search_o1",
+  "status": "STATUS=COMPLETE",
+  "rows": 3,
+  "rows_expected": 3,
+  "unique_keys": 3,
+  "requests": 13,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 13
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "_smoke/thor",
+  "status": "STATUS=COMPLETE",
+  "rows": 3,
+  "rows_expected": 3,
+  "unique_keys": 3,
+  "requests": 104,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 104
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ },
+ {
+  "run": "_smoke/iterretgen",
+  "status": "STATUS=COMPLETE",
+  "rows": 3,
+  "rows_expected": 3,
+  "unique_keys": 3,
+  "requests": 9,
+  "request_errors": 0,
+  "models": {
+   "gemma4:latest": 9
+  },
+  "option_sets_new_not_in_reference": [],
+  "config_diff": {},
+  "code_diff": {},
+  "digest_equal": true,
+  "ok": true
+ }
+]

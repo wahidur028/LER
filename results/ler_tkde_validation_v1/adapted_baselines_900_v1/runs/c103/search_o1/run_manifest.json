@@ -1,0 +1,45 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/searcho1_v2_runner.py": "5ed570ed2c325cb1db912a0423a65c0920e3fac73a3e52a766e80b1ecefa9079",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/vendor/search_o1/prompts.py": "55953688e42263d0eadebc82390e4f3a17c3fd2aec59c2e7f1d9c0436b27bce2"
+  },
+  "config": {
+    "ce_batch": 8,
+    "continuation": "prefill",
+    "dataset_file": [
+      "hotpotqa=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/hotpotqa_c103_s100.jsonl",
+      "2wiki=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/2wiki_c103_s100.jsonl",
+      "musique=/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/adapted_baselines_900_v1/inputs/cohort103/musique_c103_s100.jsonl"
+    ],
+    "device": "cuda",
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "limit_per_dataset": 0,
+    "max_doc_len": 3000,
+    "max_search_limit": 10,
+    "max_tokens": 8192,
+    "max_turn": 15,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "think": "false",
+    "top_k": 10
+  },
+  "fingerprint": "92798321a019d19990adbde76553f702ae4e9e6659543b5fbd1c94a579925e87",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "56b40ea673310ca01e27f2c885b7254933c4fb2c617be8777cfd30ec6c12dd96",
+    "hotpotqa": "d2559f3cb1580466b76d22e4f6e2362dda52f036a8f32f167dcc4a5b1068fae8",
+    "musique": "1a720c65632cdffdb52a8313114f1db86d52ec0b38777effcc837edfa25b8bb4"
+  },
+  "method": "search_o1",
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "official_source": "github.com/RUC-NLPIR/Search-o1 commit c76a700 (MIT)",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "retriever": "the backbone cross-encoder over the question's pool (passage identity)",
+  "schema_version": "ler_tkde_validation.searcho1_v2_manifest.v1",
+  "started": "2026-11-12T12:21:39+0000"
+}

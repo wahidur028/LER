@@ -1,0 +1,54 @@
+{
+  "arms": [
+    "S_ICR_Q"
+  ],
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/icr_adapter.py": "924b5942ccdff03a35ea881aa6f82bdf1aecba64b505e07355cf2b987a69bd8e",
+    "reports/ler_tkde_validation_v1/addexp_v1_oct28/code/selection_runner.py": "1c41130c47818b7b57df8e0281fd7d8c63567d64a151aeeaf771e54c5ef41aef"
+  },
+  "config": {
+    "arms": "S_ICR_Q",
+    "backbone_run": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/addexp_v1_oct28/runs/study3/exec2/ler_backbone",
+    "clip": 1800,
+    "dataset_file": [
+      "hotpotqa=reports/experiments/e4_cohort/hotpotqa_e4.jsonl",
+      "2wiki=reports/experiments/e4_cohort/2wiki_e4.jsonl",
+      "musique=reports/experiments/e4_cohort/musique_e4.jsonl"
+    ],
+    "device": "cuda",
+    "exec_index": 2,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "icr_model": "models/hf/gemma-4-E4B-it@ee0ef602",
+    "limit_triggers": 0,
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "repair_ce_batch": 16,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "seed": 42,
+    "snippet_chars": 220
+  },
+  "fingerprint": "d04cdba3ea7f72831632759b91e405359e0d1bdd22d07d734f1545e617bdf0f3",
+  "gold_use": "none",
+  "icr_model_files": {
+    "config.json": "33b10c02df3c2e8536cf323d29d53262aaa2f4d11dbe19bc729373fbe90295d4",
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+  },
+  "inputs": {
+    "2wiki": "2511e8308b30fb343d608d451166fcc690c8fcc19aa5a2103ce6f7cbdfa7e8f7",
+    "backbone": "375cfb82c5d37c446f43a38046d366bd88455d81bf8a3810a0ad7bb08009d70c",
+    "hotpotqa": "54f544e6ea5a5c13078da936f3bbfd41c7c0d7c7ba09ea35fffc8655a5aaf1d1",
+    "musique": "8e409e702f4c7e3f85b21d94e654381fcd179e206c0dbc4952ad79974cfd592a"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "addexp_v1_oct28.selection_manifest.v1",
+  "started": "2026-11-10T01:25:22+0000"
+}
