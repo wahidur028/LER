@@ -1,0 +1,29 @@
+{
+  "input_tokens_per_call_fit": {
+    "intercept": 244.98944531583794,
+    "per_passage": 124.66183252887043
+  },
+  "pool_size_by_dataset_shared": {
+    "hotpotqa": 9.952666666666667,
+    "2wiki": 10.0,
+    "musique": 19.989333333333335
+  },
+  "note": "v1 estimate (unchanged): linear fit of input tokens per reader call on displayed passages (TOP4/6/8, execution 1). v2 adds the measured WP-v1 values; the WP-v1 prompts use the same 1,800-character cut as all policies",
+  "actual_whole_pool_WP_v1": {
+    "hotpotqa": {
+      "passages_read": 9.952666666666667,
+      "first_request_input_tokens": 1602.1806666666669,
+      "v1_fit_at_pool_size": 1485.7071105315092
+    },
+    "2wiki": {
+      "passages_read": 10.0,
+      "first_request_input_tokens": 1162.5493333333334,
+      "v1_fit_at_pool_size": 1491.6077706045423
+    },
+    "musique": {
+      "passages_read": 19.989333333333335,
+      "first_request_input_tokens": 2728.28,
+      "v1_fit_at_pool_size": 2736.896369679606
+    }
+  }
+}

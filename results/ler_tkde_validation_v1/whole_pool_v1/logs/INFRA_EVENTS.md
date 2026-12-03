@@ -1,0 +1,9 @@
+# WP-v1 infrastructure events
+
+| UTC | Event |
+|---|---|
+| 2026-11-30T02:31:42Z | Launch of run_p.sh (detached). Protocol PROTOCOL_P.md sha 6f4c9152a86c. Ollama 0.34.2, gemma4 digest c6eb396d…, pid 2997, NUM_PARALLEL=1. Policy-inference web page (port 7860, pid 27746) kept running (author rule). GPU before launch: 8335 MiB, 0 %. Prompt check 1,500/1,500 equal; smoke 6/6 pass; resume test pass. |
+| 2026-11-30T02:32:04Z | First launch stopped at once (exit 2, no run started): the driver checked PROTOCOL_P.sha256 from RECOVER/, but the file names PROTOCOL_P.md relative to the study folder. run_p.sh fixed to check inside the study folder; the protocol is unchanged (sha 6f4c9152). Relaunch. |
+| 2026-11-30T09:04:03Z | STOPPED by the author's request (priority: graph and ontology RAG baselines). Driver (pid 263373) and runner (pid 279592) stopped with SIGTERM. c101_e1 COMPLETE (1,500 rows); c102_e1 INCOMPLETE (1280 of 1,500 rows saved). Not started: c103_e1, all e2, all e3. To resume: run run_p.sh again (same fingerprint; the runner skips saved rows). Requests of the interrupted question may remain in requests.jsonl without a row; the analysis must count them as discarded. |
+| 2026-12-01T16:02:33Z | RESUME after GO-v1 test runs completed (2026-12-01 15:56Z). run_p.sh relaunched (detached); driver log appended (>>), not overwritten. Same protocol (sha 6f4c9152), Ollama pid 2997, gemma4 digest c6eb396d, context 32768; GPU before launch 8335 MiB, 0 %. Web page pid 27746 kept running. c102_e1 has 1,280 of 1,500 rows; the runner skips saved rows. |
+| 2026-12-01T16:02:51Z | Note on the resume: run_p.sh writes the runner console log with '>' so logs/p_c102_e1.log (console output of the first c102_e1 segment, 2026-11-30 06:00-09:04Z) was overwritten. rows.jsonl (1,280 rows kept) and requests.jsonl are not affected; res_c102_e1.csv is appended (sampler opens with 'a'). The console log has no data that the analysis uses. |

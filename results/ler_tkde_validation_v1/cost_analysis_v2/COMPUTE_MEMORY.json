@@ -1,0 +1,108 @@
+{
+  "ce_resident_mb": [
+    2174.06787109375
+  ],
+  "qrank_ce_extra_mb_mean": 99.45893211082176,
+  "qrank_ce_extra_mb_max": 178.14892578125,
+  "selection_ce_extra_mb": {
+    "C": {
+      "calls": 5127,
+      "mean": 228.12649246254512,
+      "max": 356.56201171875
+    },
+    "U": {
+      "calls": 13500,
+      "mean": 187.3480201099537,
+      "max": 356.125
+    }
+  },
+  "cr_device_gpu_mb_baseline": [
+    5329.0,
+    5333.0
+  ],
+  "cr_device_gpu_mb_peak": [
+    8643.0,
+    9341.0
+  ],
+  "cr_runner_rss_mb_peak": [
+    1632.0078125,
+    2392.1640625
+  ],
+  "cr_ollama_rss_mb_peak": [
+    11824.03515625,
+    12686.19140625
+  ],
+  "reader_vram_mb": 3259.899998664856,
+  "reader": "gemma4:latest 8.0B Q4_K_M",
+  "reader_context": 32768,
+  "qrank_ce_pairs_mean": 13.314,
+  "wp_ce_resident_mb": [
+    2174.06787109375
+  ],
+  "wp_qrank_ce_extra_mb_mean": 99.43587528935186,
+  "wp_qrank_ce_extra_mb_max": 178.8037109375,
+  "wp_resources_mean_of_9": {
+    "sampled_h": 3.7441689415551997,
+    "gpu_util_pct_mean": 82.75593877026495,
+    "gpu_power_w_mean": 232.10134598527708,
+    "energy_kwh": 0.8685422211524778,
+    "energy_kj_per_question": 2.0845013307659475,
+    "gpu_mem_used_gb_peak": 11.14626736111111,
+    "runner_cpu_pct_mean": 2.947219115583978,
+    "runner_rss_gb_peak": 1.7323676215277777,
+    "ollama_cpu_pct_mean": 2786.324737639783,
+    "ollama_rss_gb_peak": 14.210329861111111,
+    "system_cpu_pct_mean": 51.3909475912258,
+    "p2_reader_gen_s_per_question": 8.243414484867337
+  },
+  "wp_resources_range_of_9": {
+    "sampled_h": [
+      3.47402527001169,
+      4.190814661648538
+    ],
+    "gpu_util_pct_mean": [
+      75.266530334015,
+      87.76382563435263
+    ],
+    "gpu_power_w_mean": [
+      228.339672801636,
+      235.4366474938373
+    ],
+    "energy_kwh": [
+      0.8180839244164249,
+      0.9569357342220134
+    ],
+    "energy_kj_per_question": [
+      1.9634014185994195,
+      2.2966457621328322
+    ],
+    "gpu_mem_used_gb_peak": [
+      10.98828125,
+      11.38671875
+    ],
+    "runner_cpu_pct_mean": [
+      2.495446489434219,
+      3.331710401517547
+    ],
+    "runner_rss_gb_peak": [
+      1.5525390625,
+      2.80048828125
+    ],
+    "ollama_cpu_pct_mean": [
+      2656.6063122017717,
+      2824.272446324008
+    ],
+    "ollama_rss_gb_peak": [
+      11.8990234375,
+      15.0474609375
+    ],
+    "system_cpu_pct_mean": [
+      34.72864420706656,
+      73.36229038854806
+    ],
+    "p2_reader_gen_s_per_question": [
+      7.604834014642673,
+      9.282074587307996
+    ]
+  }
+}

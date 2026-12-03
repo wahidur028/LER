@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "check": "13,500 question-executions per policy",
+      "pass": true
+    },
+    {
+      "check": "policy time equals LEVELS.csv (analyze_costs.py) for every policy",
+      "pass": true,
+      "detail": {
+        "TOP4": [
+          7.621365802849194,
+          7.621365802849194
+        ],
+        "TOP6": [
+          7.800986455763104,
+          7.800986455763105
+        ],
+        "TOP8": [
+          7.868932515776682,
+          7.868932515776682
+        ],
+        "TOP4_1": [
+          5.433039298235956,
+          5.433039298235956
+        ],
+        "TOP6_1": [
+          5.7626429842340725,
+          5.7626429842340725
+        ],
+        "TOP8_1": [
+          5.997330923559075,
+          5.997330923559075
+        ],
+        "U1": [
+          6.028041258729658,
+          6.028041258729657
+        ],
+        "U2": [
+          7.75110543301298,
+          7.751105433012979
+        ],
+        "P1": [
+          6.8222095844925175,
+          6.822209584492517
+        ],
+        "P2": [
+          8.783267728373426,
+          8.783267728373424
+        ],
+        "C": [
+          11.455683670479804,
+          11.455683670479807
+        ]
+      }
+    },
+    {
+      "check": "GPU time <= end-to-end time on every question-execution",
+      "pass": true
+    },
+    {
+      "check": "same draw stream: C - P2 policy-time interval equals analyze_costs.py",
+      "pass": true
+    },
+    {
+      "check": "time sensitivity: policy-inference page log did not grow during WP-v1 (0 questions flagged; sensitivity = main analysis)",
+      "pass": true,
+      "detail": {
+        "offsets": [
+          "2064"
+        ],
+        "log_size_now": 2064
+      }
+    },
+    {
+      "check": "resource sampler: 9 files, no gap > 10 s except the stop in c102_e1",
+      "pass": true,
+      "detail": {
+        "c101_e1": 6.2,
+        "c101_e2": 6.5,
+        "c101_e3": 6.0,
+        "c102_e1": 111515.7,
+        "c102_e2": 6.4,
+        "c102_e3": 6.8,
+        "c103_e1": 5.3,
+        "c103_e2": 7.0,
+        "c103_e3": 5.8
+      }
+    },
+    {
+      "check": "one cross-encoder resident size",
+      "pass": true,
+      "detail": [
+        2174.06787109375
+      ]
+    },
+    {
+      "check": "question-ranking CE pairs: same in the CR-v1 and U rows of every question-execution",
+      "pass": true,
+      "detail": 13.314
+    },
+    {
+      "check": "question-ranking CE pairs: same in the CR-v1 and WP-v1 rows of every question-execution",
+      "pass": true
+    },
+    {
+      "check": "v1 COMPUTE_LEVELS.csv reproduced exactly for the 9 v1 policies",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "all_pass": true,
+  "script_sha256": "75fac2fcfe16148a8c2ef7b47171fb8b7409fe604ff26af6ab0cee75ac3ef0bd",
+  "runtime_s": 56.68720817565918
+}

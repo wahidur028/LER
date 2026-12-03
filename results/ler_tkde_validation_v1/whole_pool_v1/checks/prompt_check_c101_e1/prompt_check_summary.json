@@ -1,0 +1,19 @@
+{
+  "compare_run": "/home/jovyan/wahidur_vol/RECOVER_ASTAR/RECOVER/reports/ler_tkde_validation_v1/common_reader_v1/c101_e1",
+  "questions_checked": 1500,
+  "top8_evidence_equal": 1500,
+  "top8_prompt_equal": 1500,
+  "signature_equal": 1500,
+  "pool_prompt_contains_all_titles": 1500,
+  "pool_prompt_chars_median": 6592,
+  "pool_prompt_chars_max": 20540,
+  "pool_size_counts": {
+    "2": 2,
+    "5": 2,
+    "6": 1,
+    "10": 995,
+    "19": 2,
+    "20": 498
+  },
+  "all_equal": true
+}

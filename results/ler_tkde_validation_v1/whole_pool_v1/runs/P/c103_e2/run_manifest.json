@@ -1,0 +1,56 @@
+{
+  "code": {
+    "RECOVER_ANCHORED_CASCADE_V1/reader.py": "3fbf799d7dc8f3209aaee69410bf62922785376d7a268120132b9b2966b8c502",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/common_reader_v1/cr_runner.py": "0f6d280f1199d48ee04c3bf602ff983aa37ebf06c606f32b418caa888802a832",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/v2_common.py": "01a58aa750f936a9fff6817a6823a0ed476fbd1d8d23acaa39fbb87ef5bac1eb",
+    "RECOVER_ANCHORED_CASCADE_V1/tkde_validation/whole_pool_v1/pool_runner.py": "a01a3be18cf320e159c8712505d9c89daacd8eeb8f8f9c213385109f66a6ce68",
+    "cessa_phase1/agents/answer_agent.py": "9f7843b97bbaadb0485393946e8be23cebaa3e4a266d26b0d63674db73908057",
+    "cessa_phase1/evaluation/direct_and_rerank_baselines.py": "082c4d46897d2dbfa57a88b3764cd606efa8c942b62272cb327c6c8f7e084175",
+    "cessa_phase1/llm/ollama_client.py": "40f7e66d3e601db68220f9cdd35706da20112035b75d0050c90d6262d9c27c03",
+    "cessa_phase1/retrieval/support_unit_extractor.py": "4fb117dbc75057a505cded1dfdec5164e1f33b83f798b34a1fbbc086f8198356"
+  },
+  "config": {
+    "backbone_run": "reports/ler_tkde_validation_v1/AV2_AV3/cohort103",
+    "clip": 1800,
+    "cohort": "103",
+    "compare_run": null,
+    "dataset_file": [
+      "hotpotqa=reports/recover_untouched_test_v1/cohorts/seed103/hotpotqa_test500_seed103.jsonl",
+      "2wiki=reports/recover_untouched_test_v1/cohorts/seed103/2wiki_test500_seed103.jsonl",
+      "musique=reports/recover_untouched_test_v1/cohorts/seed103/musique_test500_seed103.jsonl"
+    ],
+    "device": "cuda",
+    "execution": 2,
+    "expected_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+    "max_reader_calls": 10000,
+    "mode": "run",
+    "num_ctx": 32768,
+    "ollama_base_url": "http://localhost:11434",
+    "ollama_model": "gemma4:latest",
+    "protocol": "reports/ler_tkde_validation_v1/whole_pool_v1/PROTOCOL_P.md",
+    "question_ce_batch": 8,
+    "question_ids": null,
+    "request_timeout": 900,
+    "reranker_model": "models/hf/bge-reranker-v2-m3-complete",
+    "warmup": 3
+  },
+  "fingerprint": "a32e01940b3b456d0c550f543c96bdac077826f4bab7649c0f5671a87b0b3c35",
+  "gold_use": "none",
+  "inputs": {
+    "2wiki": "8aea2f9bf1f57f7b6d6a95dbe7140127e9fe019c36e5ede5f4479cd713aee105",
+    "backbone": "340a086ade742d35ad7e1f880f6bd869259680ca9a7a81c0138cd0998caaf1ed",
+    "hotpotqa": "a136840da2c6e3c92fbb554f57006e60a90cde1c3ac98dab44421b4d09927cb9",
+    "musique": "74bac22585b7547f7ddaf65078a2b362e2cf6e73692b39b333173656c46afb42",
+    "protocol": "6f4c9152a86c93d60b88ccac648528e5b14b133b09be1f7b8d6007a32af79757"
+  },
+  "method_version": "LER-v2.0 (passage-faithful identity; historical readers and admission policy)",
+  "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "ollama_version": "0.34.2",
+  "platform": "Linux-5.4.0-135-generic-x86_64-with-glibc2.35",
+  "policy": "P",
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "schema_version": "ler_tkde_validation.wp_v1_manifest.v1",
+  "scored": true,
+  "started": "2026-12-02T04:01:15+0000",
+  "study": "WP-v1"
+}

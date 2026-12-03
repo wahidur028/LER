@@ -1,0 +1,198 @@
+{
+  "checks": [
+    {
+      "check": "9 x 1,500 CR-v1 rows and 9 x 1,500 U rows",
+      "pass": true
+    },
+    {
+      "check": "same question set per cohort and execution",
+      "pass": true
+    },
+    {
+      "check": "9 x 1,500 WP-v1 rows, same question set as CR-v1 per cohort and execution",
+      "pass": true
+    },
+    {
+      "check": "WP-v1: 9 status files COMPLETE, 1,500 rows, no gold use",
+      "pass": true
+    },
+    {
+      "check": "WP-v1: frozen protocol sha 6f4c9152 (file and all 9 manifests); one model digest, Ollama version and code hash set in all 9 manifests",
+      "pass": true,
+      "detail": {
+        "model_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+        "ollama": "0.34.2",
+        "fingerprints_per_execution": 9
+      }
+    },
+    {
+      "check": "WP-v1: every saved request belongs to a row (0 discarded requests)",
+      "pass": true,
+      "detail": {
+        "c101_e1": 0,
+        "c101_e2": 0,
+        "c101_e3": 0,
+        "c102_e1": 0,
+        "c102_e2": 0,
+        "c102_e3": 0,
+        "c103_e1": 0,
+        "c103_e2": 0,
+        "c103_e3": 0
+      }
+    },
+    {
+      "check": "same question set in all 3 executions",
+      "pass": true
+    },
+    {
+      "check": "TOPk first-request records reconcile (0 mismatches)",
+      "pass": true,
+      "detail": {
+        "first request = step tokens when no retry": 0,
+        "two requests when retried": 0
+      }
+    },
+    {
+      "check": "TOPk_1 time positive",
+      "pass": true
+    },
+    {
+      "check": "WP-v1 P1/P2 records reconcile (0 mismatches)",
+      "pass": true,
+      "detail": {
+        "P2 tokens and calls = step cost": 0,
+        "P2 time = unit wall time": 0,
+        "P1 tokens = first request": 0,
+        "P1 answer = P2 answer if no retry, else NOT_FOUND": 0,
+        "P1 time = P2 time if no retry, else first-request wall (protocol section 2)": 0,
+        "two requests (first, retry) when retried": 0,
+        "P reads every pool passage": 0
+      }
+    },
+    {
+      "check": "P1 time positive",
+      "pass": true
+    },
+    {
+      "check": "reproduces published F1/EM (alias CR-v1 levels, CAO-v1) and tokens/time (CR-v1 resources, CAO-v1)",
+      "pass": true,
+      "detail": {
+        "TOP4_f1": [
+          0.514671,
+          0.514671
+        ],
+        "TOP4_em": [
+          0.442296,
+          0.442296
+        ],
+        "TOP4_total_tokens": [
+          1961.062222,
+          1961.062222
+        ],
+        "TOP4_policy_s": [
+          7.621366,
+          7.621366
+        ],
+        "TOP6_f1": [
+          0.571417,
+          0.571417
+        ],
+        "TOP6_em": [
+          0.492815,
+          0.492815
+        ],
+        "TOP6_total_tokens": [
+          2276.573556,
+          2276.573556
+        ],
+        "TOP6_policy_s": [
+          7.800986,
+          7.800986
+        ],
+        "TOP8_f1": [
+          0.615278,
+          0.615278
+        ],
+        "TOP8_em": [
+          0.53637,
+          0.53637
+        ],
+        "TOP8_total_tokens": [
+          2544.082889,
+          2544.082889
+        ],
+        "TOP8_policy_s": [
+          7.868933,
+          7.868933
+        ],
+        "C_f1": [
+          0.641347,
+          0.641347
+        ],
+        "C_em": [
+          0.558,
+          0.558
+        ],
+        "C_total_tokens": [
+          3023.86163,
+          3023.86163
+        ],
+        "C_policy_s": [
+          11.455684,
+          11.455684
+        ],
+        "U1_f1_cao": [
+          0.603341,
+          0.603341
+        ],
+        "U1_total_tokens_cao": [
+          1646.323556,
+          1646.323556
+        ],
+        "U1_policy_s_cao": [
+          6.028041,
+          6.028041
+        ],
+        "U2_f1_cao": [
+          0.627148,
+          0.627148
+        ],
+        "U2_total_tokens_cao": [
+          2138.036741,
+          2138.036741
+        ],
+        "U2_policy_s_cao": [
+          7.751105,
+          7.751105
+        ],
+        "C_f1_cao": [
+          0.641347,
+          0.641347
+        ],
+        "C_total_tokens_cao": [
+          3023.86163,
+          3023.86163
+        ],
+        "C_policy_s_cao": [
+          11.455684,
+          11.455684
+        ]
+      }
+    },
+    {
+      "check": "v1 LEVELS.csv reproduced exactly for the 9 v1 policies",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "v1 CONTRASTS_VS_C.csv reproduced exactly (same draw stream)",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "all_pass": true,
+  "replicates": 20000,
+  "seed": 20261002,
+  "script_sha256": "d47affde9e12ade137f3767407fc0442b8fee70a76fce29ad7824df568376965",
+  "runtime_s": 115.95799660682678
+}
